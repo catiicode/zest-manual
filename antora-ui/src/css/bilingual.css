@@ -3,6 +3,84 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
+   Language Dropdown - Fixed Position Top Left
+   -------------------------------------------------------------------------- */
+
+.lang-dropdown {
+  position: fixed;
+  top: 8px;
+  right: 12px;
+  z-index: 1000;
+}
+
+.lang-dropdown-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: all 0.15s ease;
+}
+
+.lang-dropdown-btn:hover {
+  background: #f5f5f5;
+  border-color: #bbb;
+}
+
+.lang-arrow {
+  font-size: 10px;
+  color: #666;
+  transition: transform 0.15s ease;
+}
+
+.lang-dropdown.open .lang-arrow {
+  transform: rotate(180deg);
+}
+
+.lang-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 2px;
+  min-width: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  display: none;
+}
+
+.lang-dropdown.open .lang-dropdown-menu {
+  display: block;
+}
+
+.lang-option {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.lang-option:hover {
+  background: #f0f0f0;
+}
+
+.lang-option.active {
+  background: #4a90d9;
+  color: white;
+}
+
+/* --------------------------------------------------------------------------
    Language Block Base Styles
    -------------------------------------------------------------------------- */
 
@@ -17,76 +95,36 @@
   margin-left: 0.5em;
 }
 
-/* Nested content within language blocks */
 .lang-en > *:last-child,
 .lang-zh > *:last-child {
   margin-bottom: 0;
 }
 
 /* --------------------------------------------------------------------------
-   Language Toggle Button Group
-   -------------------------------------------------------------------------- */
-
-.lang-toggle {
-  display: flex;
-  gap: 0.25rem;
-  margin-left: auto;
-  align-items: center;
-}
-
-.lang-toggle-btn {
-  padding: 0.25rem 0.5rem;
-  font-size: 0.75rem;
-  border: 1px solid #ccc;
-  background: #f5f5f5;
-  cursor: pointer;
-  border-radius: 3px;
-  transition: all 0.2s ease;
-}
-
-.lang-toggle-btn:hover {
-  background: #e5e5e5;
-}
-
-.lang-toggle-btn.active {
-  background: #4a90d9;
-  color: white;
-  border-color: #4a90d9;
-}
-
-/* --------------------------------------------------------------------------
    Language Visibility Control
    -------------------------------------------------------------------------- */
 
-/* Chinese only mode */
 body.lang-zh-only .lang-en {
   display: none !important;
 }
 
-/* English only mode */
 body.lang-en-only .lang-zh {
   display: none !important;
 }
 
-/* Bilingual mode (default) - both visible */
 body.lang-bilingual .lang-en,
 body.lang-bilingual .lang-zh {
   display: block;
 }
 
 /* --------------------------------------------------------------------------
-   Responsive Adjustments
+   Responsive
    -------------------------------------------------------------------------- */
 
 @media (max-width: 768px) {
-  .lang-toggle {
-    margin-left: 0;
-    margin-top: 0.5rem;
-  }
-
-  .lang-toggle-btn {
-    padding: 0.5rem 0.75rem;
-    font-size: 0.875rem;
+  .lang-dropdown {
+    top: 4px;
+    right: 8px;
   }
 
   .lang-zh {

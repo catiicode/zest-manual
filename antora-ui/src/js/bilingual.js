@@ -4,6 +4,11 @@
   var STORAGE_KEY = 'zest-manual-lang-pref'
   var DEFAULT_MODE = 'bilingual'
   var VALID_MODES = ['bilingual', 'zh', 'en']
+  var MODE_LABELS = {
+    'bilingual': '双语',
+    'zh': '中文',
+    'en': 'English'
+  }
 
   function getStoredPreference() {
     try {
@@ -39,56 +44,63 @@
         body.classList.add('lang-bilingual')
     }
 
-    // Update button states
-    updateButtonStates(mode)
+    // Update dropdown display
+    updateDropdownDisplay(mode)
   }
 
-  function updateButtonStates(mode) {
-    var buttons = document.querySelectorAll('.lang-toggle-btn')
-    buttons.forEach(function (btn) {
-      var btnMode = btn.getAttribute('data-lang-mode')
-      if (btnMode === mode) {
-        btn.classList.add('active')
+  function updateDropdownDisplay(mode) {
+    // Update current label
+    var currentLabel = document.querySelector('.lang-current')
+    if (currentLabel) {
+      currentLabel.textContent = MODE_LABELS[mode] || MODE_LABELS[DEFAULT_MODE]
+    }
+
+    // Update active state on options
+    var options = document.querySelectorAll('.lang-option')
+    options.forEach(function (opt) {
+      var optMode = opt.getAttribute('data-lang-mode')
+      if (optMode === mode) {
+        opt.classList.add('active')
       } else {
-        btn.classList.remove('active')
+        opt.classList.remove('active')
       }
     })
   }
 
-  function createToggleButtons() {
-    var toolbar = document.querySelector('.navbar-end') ||
-                  document.querySelector('.navbar-item:last-child') ||
-                  document.querySelector('.navbar')
+  function initDropdown() {
+    var dropdown = document.querySelector('.lang-dropdown')
+    var btn = document.getElementById('lang-dropdown-btn')
+    var menu = document.getElementById('lang-dropdown-menu')
 
-    if (!toolbar) return
+    if (!dropdown || !btn || !menu) return
 
-    var toggleContainer = document.createElement('div')
-    toggleContainer.className = 'lang-toggle navbar-item'
-
-    var buttons = [
-      { mode: 'bilingual', label: '双语' },
-      { mode: 'zh', label: '中文' },
-      { mode: 'en', label: 'EN' }
-    ]
-
-    buttons.forEach(function (config) {
-      var btn = document.createElement('button')
-      btn.className = 'lang-toggle-btn'
-      btn.setAttribute('data-lang-mode', config.mode)
-      btn.textContent = config.label
-      btn.addEventListener('click', function () {
-        setStoredPreference(config.mode)
-        applyLanguageMode(config.mode)
-      })
-      toggleContainer.appendChild(btn)
+    // Toggle dropdown on button click
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation()
+      dropdown.classList.toggle('open')
     })
 
-    toolbar.appendChild(toggleContainer)
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function () {
+      dropdown.classList.remove('open')
+    })
+
+    // Handle option selection
+    var options = menu.querySelectorAll('.lang-option')
+    options.forEach(function (opt) {
+      opt.addEventListener('click', function (e) {
+        e.stopPropagation()
+        var mode = opt.getAttribute('data-lang-mode')
+        setStoredPreference(mode)
+        applyLanguageMode(mode)
+        dropdown.classList.remove('open')
+      })
+    })
   }
 
   function init() {
-    // Create toggle buttons
-    createToggleButtons()
+    // Initialize dropdown
+    initDropdown()
 
     // Apply stored preference
     var preference = getStoredPreference()
