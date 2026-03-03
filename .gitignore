@@ -2,8 +2,3 @@
 .idea
 node_modules/
 build/
-
-# Antora UI build artifacts
-antora-ui/ui-bundle.zip
-antora-ui/build/
-antora-ui/node_modules/
