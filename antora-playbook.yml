@@ -1,0 +1,17 @@
+site:
+  title: Zest Manual
+  start_page: manual::index.adoc
+  url: /
+content:
+  sources:
+    - url: .
+      branches: HEAD
+      start_paths:
+        - en
+        - zh-en
+ui:
+  bundle:
+    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
+    snapshot: true
+output:
+  dir: ./build/site

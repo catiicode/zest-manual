@@ -1,0 +1,14 @@
+{
+  "name": "zest-manual",
+  "private": true,
+  "description": "Zest 中英双语手册",
+  "scripts": {
+    "build": "antora antora-playbook.yml && node -e \"require('fs').writeFileSync('build/site/index.html','<!DOCTYPE html><meta http-equiv=refresh content=0;url=manual/en/index.html><a href=manual/en/index.html>Redirect</a>')\"",
+    "preview": "serve build/site"
+  },
+  "devDependencies": {
+    "@antora/cli": "^3.1.0",
+    "@antora/site-generator": "^3.1.0",
+    "serve": "^14.0.0"
+  }
+}
