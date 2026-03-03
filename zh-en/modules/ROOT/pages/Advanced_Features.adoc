@@ -1,0 +1,42 @@
+= Advanced Features / 高级功能
+:page-en: Advanced_Features
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+For geometric objects, following properties can be found on the _Advanced_ tab
+--
+
+[.lang-zh]
+--
+对于几何对象，可以在 _高级 (Advanced)_ 选项卡中找到以下属性
+--
+
+[.lang-en]
+--
+* xref:/Layers.adoc[Layers]
+* xref:/Conditional_Visibility.adoc[Conditional Visibility]
+* xref:/Dynamic_Colors.adoc[Dynamic Colors]
+* xref:/Tooltips.adoc[Tooltips]
+* xref:/Object_Position.adoc[Object Position]
+--
+
+[.lang-zh]
+--
+* xref:/Layers.adoc[图层]
+* xref:/Conditional_Visibility.adoc[条件可见性]
+* xref:/Dynamic_Colors.adoc[动态颜色]
+* xref:/Tooltips.adoc[工具提示]
+* xref:/Object_Position.adoc[对象位置]
+--
+
+[.lang-en]
+--
+For xref:/Texts.adoc[texts] there is a powerful feature: xref:/LaTeX.adoc[LaTeX]. It allows user to create nice looking
+mathematical formulas.
+--
+
+[.lang-zh]
+--
+对于 xref:/Texts.adoc[文本]，有一项强大的功能：xref:/LaTeX.adoc[LaTeX]。它允许用户创建美观的数学公式。
+--

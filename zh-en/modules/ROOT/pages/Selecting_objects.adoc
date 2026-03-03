@@ -1,0 +1,77 @@
+= Selecting objects / 选择对象
+:page-en: Selecting_objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Selecting one Object / 选择单个对象
+
+[.lang-en]
+--
+Activate the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool] and click
+(tap) on an object in order to select it.
+--
+
+[.lang-zh]
+--
+激活 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具 (Move Tool)]，然后点击（轻触）对象即可选择它。
+--
+
+== Selecting several Objects / 选择多个对象
+
+[.lang-en]
+--
+You can select several objects at the same time in the following ways:
+
+* Hold the [.kcode]#Ctrl#-key (Mac OS: [.kcode]#Cmd#-key) while clicking on different objects.
+* Use the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool] in order to
+create a *selection rectangle*.
+--
+
+[.lang-zh]
+--
+你可以通过以下方式同时选择多个对象：
+
+* 按住 [.kcode]#Ctrl# 键（Mac OS：[.kcode]#Cmd# 键）同时点击不同的对象。
+* 使用 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具] 创建 *选择矩形*。
+--
+
+[NOTE]
+====
+[.lang-en]
+All objects within the selection rectangle are selected.
+
+[.lang-zh]
+选择矩形内的所有对象都会被选中。
+====
+
+=== How to create a selection rectangle using the mouse / 如何使用鼠标创建选择矩形
+
+[.lang-en]
+--
+. Right-click on the position of the first corner of your desired selection rectangle and hold the mouse button.
+. Drag the pointer to the position of the diagonally opposite corner of your desired selection rectangle.
+. Release the mouse button in order to draw the selection rectangle.
+--
+
+[.lang-zh]
+--
+. 在所需选择矩形第一个角的位置右键点击并按住鼠标按钮。
+. 将指针拖动到所需选择矩形对角的位置。
+. 释放鼠标按钮以绘制选择矩形。
+--
+
+=== How to create a selection rectangle using a touch screen / 如何使用触摸屏创建选择矩形
+
+[.lang-en]
+--
+. Long-tap (or double-tap) on the position of the first corner of your desired selection rectangle and keep the finger
+on the screen.
+. Drag your finger to the position of the diagonally opposite corner of your desired selection rectangle.
+. Remove your finger from the screen in order to draw the selection rectangle.
+--
+
+[.lang-zh]
+--
+. 在所需选择矩形第一个角的位置长按（或双击）并保持手指在屏幕上。
+. 将手指拖动到所需选择矩形对角的位置。
+. 从屏幕上移开手指以绘制选择矩形。
+--

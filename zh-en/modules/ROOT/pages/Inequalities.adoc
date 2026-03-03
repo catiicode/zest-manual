@@ -1,0 +1,63 @@
+= Inequalities / 不等式
+:page-en: Inequalities
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra supports inequalities in one or two variables. There are no limitations for inequalities to appear in
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View],
+but only specific inequalities can be drawn in image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]:
+
+* polynomial inequalities in one variable, e.g. _x^3 > x + 1_ or _y^2>y_,
+* quadratic inequalities in two variables, e.g. _x^2 + y^2 + x*y ≤ 4_,
+* inequalities linear in one variable, e.g. _2x > sin(y)_ or _y < sqrt(x)_.
+--
+
+[.lang-zh]
+--
+GeoGebra 支持一元或二元不等式。不等式在
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中没有任何限制，但只有特定的不等式可以在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中绘制：
+
+* 一元多项式不等式，例如 _x^3 > x + 1_ 或 _y^2>y_，
+* 二元二次不等式，例如 _x^2 + y^2 + x*y ≤ 4_，
+* 关于一个变量的线性不等式，例如 _2x > sin(y)_ 或 _y < sqrt(x)_。
+--
+
+[.lang-en]
+--
+For inequality sign you can use <, >, ≤, ≥. The Symbols <= and => also valid. Conjunction and disjunction are also
+supported for inequalities, e.g. _(x>y)&&(x+y<3)_ can be drawn.
+--
+
+[.lang-zh]
+--
+不等号可以使用 <、>、≤、≥。符号 <= 和 => 也是有效的。不等式还支持合取和析取，例如 _(x>y)&&(x+y<3)_ 可以绘制。
+--
+
+[.lang-en]
+--
+In order to show the solution of an inequality as one or more intervals on the x-axis, select the _Show on x-axis_
+option in the _Style_ tab of the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[Properties dialog] of the inequality. (This does not work with every inequality.)
+--
+
+[.lang-zh]
+--
+要将不等式的解以一个或多个区间的形式显示在 x 轴上，请在不等式的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _样式 (Style)_ 选项卡中选择 _在 x 轴上显示 (Show on x-axis)_ 选项。（并非所有不等式都支持此功能。）
+--
+
+[.lang-en]
+--
+Inequalities are similar to functions. You can test whether _x_ and _y_ satisfy inequality _a_ by typing `++a(x,y)++` in
+the xref:/Input_Bar.adoc[Input Bar], also when _A_ is a point, syntax `++a(A)++` is valid. A point can be restricted to
+the region given by inequality using xref:/commands/PointIn.adoc[PointIn Command]. For inequality _b_ in one variable,
+e.g. in _x_, `++Point(b)++` yields a point restricted to the part of x-axis which satisfies inequality _b_.
+--
+
+[.lang-zh]
+--
+不等式类似于函数。你可以通过在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入 `++a(x,y)++` 来测试 _x_ 和 _y_ 是否满足不等式 _a_，当 _A_ 是一个点时，语法 `++a(A)++` 也是有效的。可以使用 xref:/commands/PointIn.adoc[PointIn 命令] 将点限制在不等式给定的区域内。对于一元不等式 _b_（例如关于 _x_ 的），`++Point(b)++` 会生成一个限制在满足不等式 _b_ 的 x 轴部分上的点。
+--

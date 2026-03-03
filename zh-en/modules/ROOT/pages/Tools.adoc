@@ -1,0 +1,100 @@
+= Tools / 工具
+:page-en: Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra's _Tools_ enable you to produce new xref:/Objects.adoc[Objects] using your pointing
+device. They can be activated by clicking on the corresponding buttons of the _xref:/Toolbar.adoc[Toolbar]_.
+--
+
+[.lang-zh]
+--
+GeoGebra 的 _工具 (Tools)_ 使您能够使用指针设备创建新的 xref:/Objects.adoc[对象]。通过点击 _xref:/Toolbar.adoc[工具栏]_ 上相应的按钮即可激活工具。
+--
+
+[NOTE]
+====
+[.lang-en]
+All tools have their xref:Commands.adoc[_Commands equivalents_] which are suitable for more
+complicated constructions.
+
+[.lang-zh]
+所有工具都有对应的 xref:Commands.adoc[_命令等价形式_]，适用于更复杂的构造。
+====
+
+== Different Toolbars for Different Views / 不同视图的不同工具栏
+
+[.lang-en]
+--
+Each xref:/Views.adoc[_View_] except the image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[Algebra View]_ has its own _Toolbar_, providing
+_Tools_ specific for the _View_ you are working with.
+
+* image:16px-Menu_view_graphics.svg.png[Graphics Tools,title="Graphics Tools",width=16,height=16]
+xref:/tools/Graphics_Tools.adoc[_Graphics View Toolbar_]
+* image:16px-Perspectives_algebra_3Dgraphics.svg.png[3D Graphics Tools,title="3D Graphics Tools",width=16,height=16]
+xref:/tools/3D_Graphics_Tools.adoc[_3D Graphics View Toolbar_]
+* image:16px-Menu_view_cas.svg.png[CAS Tools,title="CAS Tools",width=16,height=16] xref:/tools/CAS_Tools.adoc[_CAS View
+Toolbar_]
+* image:16px-Menu_view_spreadsheet.svg.png[Spreadsheet Tools,title="Spreadsheet Tools",width=16,height=16]
+xref:/tools/Spreadsheet_Tools.adoc[_Spreadsheet View Toolbar_]
+
+Once you start using another xref:/Views.adoc[_View_] within the GeoGebra window, the _xref:/Toolbar.adoc[Toolbar]_
+changes automatically. If you open another _View_ in a separate window, it will have its _xref:/Toolbar.adoc[Toolbar]_
+attached.
+--
+
+[.lang-zh]
+--
+除了 image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 之外，每个 xref:/Views.adoc[_视图_] 都有自己的 _工具栏_，提供与您正在使用的 _视图_ 相关的 _工具_。
+
+* image:16px-Menu_view_graphics.svg.png[Graphics Tools,title="Graphics Tools",width=16,height=16]
+xref:/tools/Graphics_Tools.adoc[_绘图区工具栏_]
+* image:16px-Perspectives_algebra_3Dgraphics.svg.png[3D Graphics Tools,title="3D Graphics Tools",width=16,height=16]
+xref:/tools/3D_Graphics_Tools.adoc[_三维绘图区工具栏_]
+* image:16px-Menu_view_cas.svg.png[CAS Tools,title="CAS Tools",width=16,height=16] xref:/tools/CAS_Tools.adoc[_CAS 视图工具栏_]
+* image:16px-Menu_view_spreadsheet.svg.png[Spreadsheet Tools,title="Spreadsheet Tools",width=16,height=16]
+xref:/tools/Spreadsheet_Tools.adoc[_电子表格视图工具栏_]
+
+当您在 GeoGebra 窗口中切换到另一个 xref:/Views.adoc[_视图_] 时，_xref:/Toolbar.adoc[工具栏]_ 会自动更改。如果在单独的窗口中打开另一个 _视图_，该窗口将附带其自己的 _xref:/Toolbar.adoc[工具栏]_。
+--
+
+== Toolboxes / 工具箱
+
+[.lang-en]
+--
+Each _xref:/Toolbar.adoc[Toolbar]_ is divided into _Toolboxes_, containing one or more related
+xref:Tools.adoc[_Tools_]. You may open a _Toolbox_ by clicking
+
+* on one of the default _Tools_ in the _Toolbar_ (GeoGebra Web and Tablet Apps)
+* on the little arrow in the lower right corner of the default _Tools_ (GeoGebra Desktop).
+
+You can reorder these _Toolboxes_ and save the setting in the xref:en@reference::/File_Format.adoc[GeoGebra Worksheet (*.ggb)].
+See xref:/Toolbar.adoc[Customizing the Toolbar] for details.
+--
+
+[.lang-zh]
+--
+每个 _xref:/Toolbar.adoc[工具栏]_ 都被分为多个 _工具箱 (Toolbox)_，每个工具箱包含一个或多个相关的 xref:Tools.adoc[_工具_]。您可以通过点击以下方式打开 _工具箱_：
+
+* 点击 _工具栏_ 中的某个默认 _工具_（GeoGebra 网页版和平板应用）
+* 点击默认 _工具_ 右下角的小箭头（GeoGebra 桌面版）。
+
+您可以重新排列这些 _工具箱_ 并将设置保存在 xref:en@reference::/File_Format.adoc[GeoGebra 工作表 (*.ggb)] 中。详情请参见 xref:/Toolbar.adoc[自定义工具栏]。
+--
+
+== More Information about Tools / 更多工具信息
+
+[.lang-en]
+--
+For more information please check our /Category:Tools.adoc[complete list of all available _Tools_] as well as the
+general information about xref:/Toolbar.adoc[_Toolbars_], creating _xref:/tools/Custom_Tools.adoc[Custom Tools]_ and
+xref:/Toolbar.adoc[Customizing the Toolbar].
+--
+
+[.lang-zh]
+--
+如需更多信息，请查看我们的 /Category:Tools.adoc[所有可用 _工具_ 的完整列表]，以及关于 xref:/Toolbar.adoc[_工具栏_]、创建 _xref:/tools/Custom_Tools.adoc[自定义工具]_ 和 xref:/Toolbar.adoc[自定义工具栏] 的一般信息。
+--

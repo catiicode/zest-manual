@@ -1,0 +1,174 @@
+= Labels and Captions / 标签与说明
+:page-en: Labels_and_Captions
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In GeoGebra, each object has its unique *label*. For labeling you can choose one or more letters, possibly with
+subscript. For details see xref:/Naming_Objects.adoc[Naming Objects].
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，每个对象都有其唯一的 *标签*。标签可以选择一个或多个字母，可以带有下标。详情参见 xref:/Naming_Objects.adoc[命名对象]。
+--
+
+== Show and Hide Labels / 显示和隐藏标签
+
+[.lang-en]
+--
+You can show or hide the objects labels in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View] in different ways:
+
+* Select the image:22px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=22,height=22]
+xref:/tools/Show_Hide_Label.adoc[Show / Hide Label Tool] and select the object whose label you would like to show or
+hide.
+* Open the xref:/Context_Menu.adoc[Context Menu] for the desired object and select
+image:22px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=22,height=22] _Show Label_.
+* Open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties
+Dialog] for the desired object and check or un-check the checkbox _Show Label_ on tab _Basic_.
+--
+
+[.lang-zh]
+--
+你可以通过不同方式在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示或隐藏对象标签：
+
+* 选择 image:22px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=22,height=22]
+xref:/tools/Show_Hide_Label.adoc[显示 / 隐藏标签工具 (Show / Hide Label Tool)]，然后选择要显示或隐藏标签的对象。
+* 打开所需对象的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)]，选择 image:22px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=22,height=22] _显示标签 (Show Label)_。
+* 打开所需对象的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]，在 _基本 (Basic)_ 选项卡中勾选或取消勾选 _显示标签 (Show Label)_ 复选框。
+--
+
+== Name and Value / 名称与值
+
+[.lang-en]
+--
+In GeoGebra, every object has a unique name that can be used to label the object in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_. In addition, an object
+can also be labeled using its value or its name and value. You can change this label setting in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ on tab _Basic_ by selecting the
+corresponding option _Name_, _Value_, or _Name & Value_ from the drop down menu next to the checkbox _Show Label_.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，每个对象都有一个唯一名称，可以用来在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 中标注对象。此外，对象还可以使用其值或名称与值来标注。你可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本_ 选项卡中，通过 _显示标签_ 复选框旁的下拉菜单选择相应选项 _名称 (Name)_、_值 (Value)_ 或 _名称 & 值 (Name & Value)_ 来更改此标签设置。
+--
+
+[NOTE]
+====
+[.lang-en]
+The value of a point is its coordinates, while the value of a function is its equation.
+
+[.lang-zh]
+点的值是其坐标，而函数的值是其方程。
+====
+
+== Caption / 说明
+
+[.lang-en]
+--
+However, sometimes you might want to give several objects the same label, for example, to label the four edges of a
+square _a_. In this case, GeoGebra offers captions for all objects, in addition to the three labeling options mentioned
+above. You can set the caption of an object on tab _Basic_ of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ by entering the desired caption
+into the text field called "Caption". Afterwards, you can select the labeling option "Caption" from the drop down menu
+next to the checkbox "Show Label".
+--
+
+[.lang-zh]
+--
+然而，有时你可能希望为多个对象赋予相同的标签，例如，为正方形的四条边标注 _a_。在这种情况下，GeoGebra 除了上述三种标注选项外，还为所有对象提供了说明功能。你可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本_ 选项卡中，在名为"说明 (Caption)"的文本字段中输入所需的说明文字来设置对象的说明。之后，你可以从"显示标签"复选框旁的下拉菜单中选择标注选项"说明 (Caption)"。
+--
+
+[.lang-en]
+--
+You can use following placeholders in captions:
+--
+
+[.lang-zh]
+--
+你可以在说明中使用以下占位符：
+--
+
+[.lang-en]
+--
+[cols=",",options="header",]
+|===
+|Placeholder |Meaning
+|%c |The value of the adjacent spreadsheet cell (to the right), which should be an independent text. Not dynamic: i.e. the
+caption won't be updated unless you press [.kcode]#F9# or [.kcode]#Ctrl# + [.kcode]#R#
+
+|%v |Value
+
+|%n |Name
+
+|%d |Description
+
+|%f |Definition
+
+|%x |_x_ coordinate (or _x_ coefficient for the line a x + b y + c = 0)
+
+|%y |_y_ coordinate (or _y_ coefficient for the line a x + b y + c = 0)
+
+|%z |_z_ coordinate (or constant _c_ term for the line a x + b y + c = 0)_
+|===
+--
+
+[.lang-zh]
+--
+[cols=",",options="header",]
+|===
+|占位符 |含义
+|%c |相邻电子表格单元格（右侧）的值，应为独立文本。非动态：即说明不会更新，除非按下 [.kcode]#F9# 或 [.kcode]#Ctrl# + [.kcode]#R#
+
+|%v |值 (Value)
+
+|%n |名称 (Name)
+
+|%d |描述 (Description)
+
+|%f |定义 (Definition)
+
+|%x |_x_ 坐标（或直线 a x + b y + c = 0 的 _x_ 系数）
+
+|%y |_y_ 坐标（或直线 a x + b y + c = 0 的 _y_ 系数）
+
+|%z |_z_ 坐标（或直线 a x + b y + c = 0 的常数项 _c_）
+|===
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let A be a point and (1,2) be its coordinates. Setting the caption to "Point %n has coordinates %v" results in caption
+"Point A has coordinates (1,2)"
+
+[.lang-zh]
+设 A 为一个点，其坐标为 (1,2)。将说明设置为 "Point %n has coordinates %v" 将产生说明 "Point A has coordinates (1,2)"
+====
+
+=== LaTeX in Captions / 标注中的 LaTeX
+
+[.lang-en]
+--
+You can also use xref:/LaTeX.adoc[LaTeX] in your labels, enclosing the desired LaTeX command in dollar characters (e.g.
+`++$ x^{2} $++`), and choose from a list of most commonly used Greek letters and operators, just clicking on the little
+box displayed at the end of the _Caption_ field.
+--
+
+[.lang-zh]
+--
+你还可以在标签中使用 xref:/LaTeX.adoc[LaTeX]，将所需的 LaTeX 命令用美元符号括起来（例如 `++$ x^{2} $++`），并通过点击 _说明 (Caption)_ 字段末尾显示的小方框，从最常用的希腊字母和运算符列表中选择。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+If you want to display a nicely formatted math text, use LaTeX in captions, e.g. to display a fraction like stem:[
+\frac{a}{b} ], in the caption field type: *`++$\frac{a}{b}$++`*.
+
+[.lang-zh]
+如果你想显示格式美观的数学文本，可以在说明中使用 LaTeX，例如要显示像 stem:[ \frac{a}{b} ] 这样的分数，在说明字段中输入：*`++$\frac{a}{b}$++`*。
+====

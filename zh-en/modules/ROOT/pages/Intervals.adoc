@@ -1,0 +1,55 @@
+= Intervals / 区间
+:page-en: Intervals
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+An interval is a set of numbers between upper and lower bound. To create an interval, type e.g. `++2 < x < 3++` in
+xref:/Input_Bar.adoc[Input Bar]. Interval in previous example is open. You can also define closed (`++2 ≤ x ≤ 3++`) and
+semi-closed (`++2 ≤ x < 3++`) intervals.
+--
+
+[.lang-zh]
+--
+区间是上界和下界之间的数的集合。要创建区间，例如在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入 `++2 < x < 3++`。上例中的区间是开区间。你也可以定义闭区间（`++2 ≤ x ≤ 3++`）和半闭区间（`++2 ≤ x < 3++`）。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/Boolean_values.adoc[Boolean values].
+
+[.lang-zh]
+另请参阅 xref:/Boolean_values.adoc[布尔值 (Boolean values)]。
+====
+
+[.lang-en]
+--
+To determine whether number _c_ belongs to interval _r_ type `++r(c)++` into the Input Bar, the result will be a Boolean
+value. Generalization of intervals are xref:/Inequalities.adoc[Inequalities].
+--
+
+[.lang-zh]
+--
+要确定数 _c_ 是否属于区间 _r_，请在输入栏中输入 `++r(c)++`，结果将是一个布尔值。区间的推广是 xref:/Inequalities.adoc[不等式 (Inequalities)]。
+--
+
+== Commands for intervals / 区间命令
+
+[.lang-en]
+--
+* xref:/commands/Min.adoc[Min], xref:/commands/Max.adoc[Max], xref:/commands/Midpoint.adoc[Midpoint] for an interval
+with lower bound _a_ and upper bound _b_ return numbers _a_, _b_ and stem:[\frac{a+b}2] respectively. The result
+doesn't depend on whether the interval is open, closed or semi-closed.
+* xref:/commands/Point.adoc[Point] returns a moveable xref:/Points_and_Vectors.adoc[point] whose x-coordinate belongs to
+the interval and y-coordinate is 0.
+* xref:/commands/PointIn.adoc[PointIn] returns a moveable point whose x-coordinate belongs to the interval and
+y-coordinate may be changed arbitrarily.
+--
+
+[.lang-zh]
+--
+* xref:/commands/Min.adoc[Min]、xref:/commands/Max.adoc[Max]、xref:/commands/Midpoint.adoc[Midpoint] 对于下界为 _a_、上界为 _b_ 的区间，分别返回数 _a_、_b_ 和 stem:[\frac{a+b}2]。结果不取决于区间是开的、闭的还是半闭的。
+* xref:/commands/Point.adoc[Point] 返回一个可移动的 xref:/Points_and_Vectors.adoc[点]，其 x 坐标属于该区间，y 坐标为 0。
+* xref:/commands/PointIn.adoc[PointIn] 返回一个可移动的点，其 x 坐标属于该区间，y 坐标可以任意更改。
+--

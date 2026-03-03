@@ -1,0 +1,193 @@
+= Naming Objects / 命名对象
+:page-en: Naming_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can assign a certain name to an object when you create it using the xref:/Input_Bar.adoc[Input Bar]:
+--
+
+[.lang-zh]
+--
+你可以在使用 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 创建对象时为其指定名称：
+--
+
+[.lang-en]
+--
+* xref:/Points_and_Vectors.adoc[Points]: In GeoGebra, points are always named using upper case letters. Just type in the
+name (e.g. A, P) and an equal sign in front of the coordinates or commands.
+--
+
+[.lang-zh]
+--
+* xref:/Points_and_Vectors.adoc[点]：在 GeoGebra 中，点始终使用大写字母命名。只需在坐标或命令前输入名称（如 A、P）和等号。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++C = (2, 4)++`, `++ P = (1; 180°)++`
+
+[.lang-zh]
+`++C = (2, 4)++`、`++ P = (1; 180°)++`
+====
+
+[.lang-en]
+--
+* xref:/Points_and_Vectors.adoc[Vectors]: In order to distinguish between points and vectors, vectors need to have a
+lower case name in GeoGebra. Again, type in the name (e.g. v, u) and an equal sign in front of the coordinates or
+commands.
+--
+
+[.lang-zh]
+--
+* xref:/Points_and_Vectors.adoc[向量]：为了区分点和向量，在 GeoGebra 中向量需要使用小写字母命名。同样，在坐标或命令前输入名称（如 v、u）和等号。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++v = (1, 3)++`, `++ u = (3; 90°)++`
+
+[.lang-zh]
+`++v = (1, 3)++`、`++ u = (3; 90°)++`
+====
+
+[.lang-en]
+--
+* xref:/Lines_and_Axes.adoc[Lines], circles, and xref:/Conic_sections.adoc[conic sections]: These objects can be named
+by typing in the name and a colon in front of their equations or commands.
+--
+
+[.lang-zh]
+--
+* xref:/Lines_and_Axes.adoc[直线]、圆和 xref:/Conic_sections.adoc[圆锥曲线]：这些对象可以通过在方程或命令前输入名称和冒号来命名。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++g: y = x + 3++`, `++c: (x-1)^2 + (y – 2)^2 = 4++`, `++hyp: x^2 – y^2 = 2++`
+
+[.lang-zh]
+`++g: y = x + 3++`、`++c: (x-1)^2 + (y – 2)^2 = 4++`、`++hyp: x^2 – y^2 = 2++`
+====
+
+[.lang-en]
+--
+* xref:/Functions.adoc[Functions]: You can name functions by typing, for example, `++f(x) =++` or `++g(x) =++` in front
+of the function's equation or commands.
+--
+
+[.lang-zh]
+--
+* xref:/Functions.adoc[函数]：你可以通过在函数方程或命令前输入例如 `++f(x) =++` 或 `++g(x) =++` 来命名函数。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++h(x) = 2 x + 4++`, `++q(x) = x^2, trig(x) = sin(x)++`
+
+[.lang-zh]
+`++h(x) = 2 x + 4++`、`++q(x) = x^2, trig(x) = sin(x)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+* If you don't manually assign a name to an object, GeoGebra assigns the names of new objects in alphabetical order.
+* You can create indices within the names of objects by using an underscore. For example A~1~ is entered as `++A_1++`
+and s~AB~ is entered as `++s_{AB}++` into the _Input Bar_.
+
+[.lang-zh]
+* 如果你没有手动为对象指定名称，GeoGebra 会按字母顺序为新对象分配名称。
+* 你可以使用下划线在对象名称中创建下标。例如 A~1~ 在 _输入栏_ 中输入为 `++A_1++`，s~AB~ 输入为 `++s_{AB}++`。
+====
+
+== Reserved labels / 保留标签
+
+[.lang-en]
+--
+These are the labels you can't use for objects: x, y, z, xAxis, yAxis, zAxis, abs, sgn, sqrt, exp, log, ln, ld, lg, cos,
+sin, tan, acos, arcos, arccos, asin, arcsin, atan, arctan, cosh, sinh, tanh, acosh, arcosh, arccosh, asinh, arcsinh,
+atanh, arctanh, atan2, erf, floor, ceil, round, random, conjugate, arg, gamma, gammaRegularized, beta, betaRegularized,
+sec, csc, cosec, cot, sech, csch, coth
+--
+
+[.lang-zh]
+--
+以下是不能用于对象的保留标签：x, y, z, xAxis, yAxis, zAxis, abs, sgn, sqrt, exp, log, ln, ld, lg, cos,
+sin, tan, acos, arcos, arccos, asin, arcsin, atan, arctan, cosh, sinh, tanh, acosh, arcosh, arccosh, asinh, arcsinh,
+atanh, arctanh, atan2, erf, floor, ceil, round, random, conjugate, arg, gamma, gammaRegularized, beta, betaRegularized,
+sec, csc, cosec, cot, sech, csch, coth
+--
+
+[.lang-en]
+--
+In the symbol list of the _Input Bar_, you will find special characters for the following constants:
+
+* π - the circle constant pi, which you can also type with [.kcode]#Alt# + [.kcode]#p#
+* ℯ - the Euler number, e.g. for the exponential function ℯ^x, which you can also type with [.kcode]#Alt# + [.kcode]#e#
+* ί - the imaginary unit, e.g. for complex numbers like z = 3 + ί, which you can also type with [.kcode]#Alt# +
+[.kcode]#i#
+--
+
+[.lang-zh]
+--
+在 _输入栏 (Input Bar)_ 的符号列表中，你可以找到以下常量的特殊字符：
+
+* π - 圆周率常数 pi，也可以通过 [.kcode]#Alt# + [.kcode]#p# 输入
+* ℯ - 欧拉数，例如用于指数函数 ℯ^x，也可以通过 [.kcode]#Alt# + [.kcode]#e# 输入
+* ί - 虚数单位，例如用于复数如 z = 3 + ί，也可以通过 [.kcode]#Alt# + [.kcode]#i# 输入
+--
+
+[.lang-en]
+--
+When the variable names e and i are not used yet, they are automatically read as ℯ and ί respectively for convenience.
+--
+
+[.lang-zh]
+--
+当变量名 e 和 i 尚未被使用时，为方便起见，它们会被自动读取为 ℯ 和 ί。
+--
+
+== Renaming objects / 重命名对象
+
+[.lang-en]
+--
+Select the
+image:18px-Menu-edit-rename.svg.png[Menu-edit-rename.svg,width=18,height=18] _Rename_ option in the
+xref:/Context_Menu.adoc[Context Menu] of the object or open the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog]
+window of the object and enter the new name in the _Name_ box of the _Basic_ tab.
+--
+
+[.lang-zh]
+--
+在对象的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 image:18px-Menu-edit-rename.svg.png[Menu-edit-rename.svg,width=18,height=18] _重命名 (Rename)_ 选项，或打开对象的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 窗口，在 _基本 (Basic)_ 选项卡的 _名称 (Name)_ 框中输入新名称。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Dependencies are usually automatically resolved: this means that the name of the object is also changed in its
+definition. Scripting involving objects that were assigned a new name need to be changed manually.
+* If you assign to an object a name that is already in use by another object, the name of this last object will be
+changed, e.g. if you change the name of point _B_ to _A_ and a point _A_ already exists, the former point _A_ gets the
+new name _A~1~_.
+
+[.lang-zh]
+* 依赖关系通常会自动解析：这意味着对象的名称在其定义中也会被更改。涉及被重新命名的对象的脚本需要手动更改。
+* 如果你为对象指定一个已被其他对象使用的名称，后者的名称将被更改。例如，如果你将点 _B_ 的名称更改为 _A_，而点 _A_ 已经存在，则原来的点 _A_ 将获得新名称 _A~1~_。
+====
+
+[.lang-en]
+--
+See also xref:/Labels_and_Captions.adoc[Labels and Captions].
+--
+
+[.lang-zh]
+--
+另见 xref:/Labels_and_Captions.adoc[标签与说明]。
+--

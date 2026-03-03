@@ -1,0 +1,262 @@
+= View Menu / 视图菜单
+:page-en: View_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== image:24px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=24,height=24] Algebra / 代数视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#A# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#A#)
+
+This menu item allows you to show or hide the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#A#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#A#）
+
+此菜单项允许您显示或隐藏 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)]。
+--
+
+== image:24px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=24,height=24] Graphics / 图形视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#1# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#1#)
+
+This menu item allows you to show or hide the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#1#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#1#）
+
+此菜单项允许您显示或隐藏 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)]。
+--
+
+== image:24px-Menu_view_graphics2.svg.png[Menu view graphics2.svg,width=24,height=24] Graphics 2 / 第二图形视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#2# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#2#)
+
+This menu item allows you to show or hide a image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] _Second Graphics View_.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#2#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#2#）
+
+此菜单项允许您显示或隐藏 image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] __第二图形视图__。
+--
+
+== image:24px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=24,height=24] 3D Graphics / 3D 图形视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#3# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#3#)
+
+This menu item allows you to show or hide the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D Graphics View].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#3#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#3#）
+
+此菜单项允许您显示或隐藏 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D 图形视图 (3D Graphics View)]。
+--
+
+== image:24px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=24,height=24] Spreadsheet / 电子表格视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#S# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#S#)
+
+This menu item allows you to show or hide the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[Spreadsheet View].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#S#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#S#）
+
+此菜单项允许您显示或隐藏 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)]。
+--
+
+== image:24px-Menu_view_cas.svg.png[Menu view cas.svg,width=24,height=24] CAS / CAS 视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#K# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#K#)
+
+This menu item allows you to show or hide the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#K#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#K#）
+
+此菜单项允许您显示或隐藏 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图 (CAS View)]。
+--
+
+== image:24px-Menu_view_probability.svg.png[Menu view probability.svg,width=24,height=24] Probability Calculator / 概率计算器
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#P# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#P#)
+
+This menu item allows you to show or hide the xref:/Probability_Calculator.adoc[Probability Calculator].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#P#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#P#）
+
+此菜单项允许您显示或隐藏 xref:/Probability_Calculator.adoc[概率计算器 (Probability Calculator)]。
+--
+
+== image:24px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=24,height=24] Construction Protocol / 构造步骤
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#L# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#L#)
+
+This menu item opens the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[Construction Protocol].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#L#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#L#）
+
+此菜单项打开 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[构造步骤 (Construction Protocol)]。
+--
+
+== image:Keyboard.png[Keyboard.png,width=24,height=20] Keyboard (GeoGebra Desktop only) / 键盘（仅 GeoGebra 桌面版）
+
+[.lang-en]
+--
+This menu item allows you to show or hide the Virtual Keyboard, that you can use with a mouse, and contains the standard
+keyboard characters, as well as the most used mathematical symbols and operators.
+--
+
+[.lang-zh]
+--
+此菜单项允许您显示或隐藏虚拟键盘 (Virtual Keyboard)，您可以使用鼠标操作它，它包含标准键盘字符以及最常用的数学符号和运算符。
+--
+
+== image:Empty16x16.png[Empty16x16.png,width=24,height=24] Input Bar / 输入栏
+
+[.lang-en]
+--
+This menu item allows you to show or hide the xref:/Input_Bar.adoc[Input Bar] and the Command List at the bottom of the
+GeoGebra window.
+--
+
+[.lang-zh]
+--
+此菜单项允许您显示或隐藏 GeoGebra 窗口底部的 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 和命令列表。
+--
+
+== image:Menu_Properties_Gear.png[Menu Properties Gear.png,width=24,height=24] Layout... (GeoGebra Desktop only) / 布局...（仅 GeoGebra 桌面版）
+
+[.lang-en]
+--
+This menu opens the dialog in which you can configure the layout of:
+
+* the Input Bar
+* the Toolbar
+* the Views
+* the Sidebar
+--
+
+[.lang-zh]
+--
+此菜单打开一个对话框，您可以在其中配置以下内容的布局：
+
+* 输入栏 (Input Bar)
+* 工具栏 (Toolbar)
+* 视图 (Views)
+* 侧边栏 (Sidebar)
+--
+
+== image:Empty16x16.png[Empty16x16.png,width=24,height=24] Navigation Bar (GeoGebra Web and Tablet App only) / 导航栏（仅 GeoGebra 网页版和平板应用）
+
+[.lang-en]
+--
+This menu item allows you to show or hide the xref:/Navigation_Bar.adoc[Navigation Bar] at the bottom of the GeoGebra
+window.
+--
+
+[.lang-zh]
+--
+此菜单项允许您显示或隐藏 GeoGebra 窗口底部的 xref:/Navigation_Bar.adoc[导航栏 (Navigation Bar)]。
+--
+
+== image:Menu_Refresh.png[Menu Refresh.png,width=24,height=24] Refresh Views / 刷新视图
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#F# (MacOS: [.kcode]#Cmd# + [.kcode]#F#)
+
+This menu item allows you to repaint all views on screen.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#F#（MacOS：[.kcode]#Cmd# + [.kcode]#F#）
+
+此菜单项允许您重新绘制屏幕上的所有视图。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can use this menu item to delete any traces of points or lines in the image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] _Graphics View_.
+
+[.lang-zh]
+您可以使用此菜单项删除 image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] __图形视图 (Graphics View)__中点或线的任何轨迹。
+====
+
+== image:Empty16x16.png[Empty16x16.png,width=24,height=24] Recompute all objects / 重新计算所有对象
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#R# (MacOS: [.kcode]#Cmd# + [.kcode]#R#)
+
+or [.kcode]#F9#
+
+This menu item recomputes all objects used in your GeoGebra file.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#R#（MacOS：[.kcode]#Cmd# + [.kcode]#R#）
+
+或 [.kcode]#F9#
+
+此菜单项重新计算 GeoGebra 文件中使用的所有对象。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can use this menu item to create new random numbers if you used any in your GeoGebra file.
+
+[.lang-zh]
+如果您在 GeoGebra 文件中使用了随机数，可以使用此菜单项生成新的随机数。
+====

@@ -1,0 +1,117 @@
+= Curves / 曲线
+:page-en: Curves
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra supports the following types of curves:
+--
+
+[.lang-zh]
+--
+GeoGebra 支持以下类型的曲线：
+--
+
+== Parametric curves / 参数曲线
+
+[.lang-en]
+--
+Parametric curves of the form _a(t)_ = _(f(t), g(t))_ where _t_ is real parameter within a certain range can be created:
+
+* using the xref:/commands/Curve.adoc[Curve Command] or
+* by typing their expression directly in the _input bar_, e.g.`++(t^2,t^3)++`.
+--
+
+[.lang-zh]
+--
+形如 _a(t)_ = _(f(t), g(t))_ 的参数曲线，其中 _t_ 是一定范围内的实参数，可以通过以下方式创建：
+
+* 使用 xref:/commands/Curve.adoc[Curve 命令]，或者
+* 在 _输入栏_ 中直接输入表达式，例如 `++(t^2,t^3)++`。
+--
+
+[.lang-en]
+--
+Parametric curves can be used as arguments in the following commands: xref:/commands/Tangent.adoc[Tangent],
+xref:/commands/Point.adoc[Point], xref:/commands/Intersect.adoc[Intersect], xref:/commands/Derivative.adoc[Derivative],
+xref:/commands/Length.adoc[Length], xref:/commands/Curvature.adoc[Curvature],
+xref:/commands/CurvatureVector.adoc[CurvatureVector] and xref:/commands/OsculatingCircle.adoc[OsculatingCircle].
+--
+
+[.lang-zh]
+--
+参数曲线可以作为以下命令的参数使用：xref:/commands/Tangent.adoc[Tangent]、xref:/commands/Point.adoc[Point]、xref:/commands/Intersect.adoc[Intersect]、xref:/commands/Derivative.adoc[Derivative]、xref:/commands/Length.adoc[Length]、xref:/commands/Curvature.adoc[Curvature]、xref:/commands/CurvatureVector.adoc[CurvatureVector] 和 xref:/commands/OsculatingCircle.adoc[OsculatingCircle]。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Parametric curves can be used with pre-defined functions and arithmetic operations. For example, input `++c(3)++`
+returns the point at parameter position 3 on curve _c_.
+* You can also place a point on a curve using tool image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24]
+xref:/tools/Point.adoc[Point] or command xref:/commands/Point.adoc[Point]. Since the endpoints _a_ and _b_ are dynamic
+you can use slider variables as well (see tool image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24]
+xref:/tools/Slider.adoc[Slider]).
+
+[.lang-zh]
+* 参数曲线可以与预定义函数和算术运算一起使用。例如，输入 `++c(3)++` 返回曲线 _c_ 上参数位置为 3 的点。
+* 你也可以使用工具 image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24] xref:/tools/Point.adoc[点] 或命令 xref:/commands/Point.adoc[Point] 在曲线上放置点。由于端点 _a_ 和 _b_ 是动态的，你也可以使用滑动条变量（参见工具 image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24] xref:/tools/Slider.adoc[滑动条 (Slider)]）。
+====
+
+[.lang-en]
+--
+Creating a parametric curve through some given points is not possible. You can however try e.g.
+xref:/commands/FitPoly.adoc[FitPoly Command] to get a function going through these points.
+--
+
+[.lang-zh]
+--
+无法创建通过某些给定点的参数曲线。不过你可以尝试使用例如 xref:/commands/FitPoly.adoc[FitPoly 命令] 来获取通过这些点的函数。
+--
+
+== Polar curves / 极坐标曲线
+
+[.lang-en]
+--
+In order to draw a curve defined using polar coordinates, it is possible to use one of the following (equivalent)
+syntaxes:
+--
+
+[.lang-zh]
+--
+要绘制用极坐标定义的曲线，可以使用以下（等价的）语法之一：
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ρ=sin(2 θ)++`, or `++sin(2 θ)++`, or `++f(t)=(sin(2*t); t)++`, or `++(sin(2*t); t)++`, or
+`++f(t)=(sin(2*t); t), 0< t < pi++`, or `++(sin(2*t); t), 0 < t < pi++`, or `++Curve[(sin(2*t); t), t, 0, 2pi]++`.
+
+[.lang-zh]
+`++ρ=sin(2 θ)++`、或 `++sin(2 θ)++`、或 `++f(t)=(sin(2*t); t)++`、或 `++(sin(2*t); t)++`、或
+`++f(t)=(sin(2*t); t), 0< t < pi++`、或 `++(sin(2*t); t), 0 < t < pi++`、或 `++Curve[(sin(2*t); t), t, 0, 2pi]++`。
+====
+
+== Implicit curves / 隐式曲线
+
+[.lang-en]
+--
+Implicit curves are polynomials in variables _x_ and _y_. The can be entered directly using the
+xref:/Input_Bar.adoc[Input Bar]. The xref:/commands/ImplicitCurve.adoc[ImplicitCurve] command generates an implicit
+curve through a list of points.
+--
+
+[.lang-zh]
+--
+隐式曲线是关于变量 _x_ 和 _y_ 的多项式。可以直接使用 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 输入。xref:/commands/ImplicitCurve.adoc[ImplicitCurve 命令] 可以生成通过一系列点的隐式曲线。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++x^4 + y^3 = 2xy++`
+
+[.lang-zh]
+`++x^4 + y^3 = 2xy++`
+====

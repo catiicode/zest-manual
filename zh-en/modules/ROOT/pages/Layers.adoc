@@ -1,0 +1,64 @@
+= Layers / 图层
+:page-en: Layers
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+In GeoGebra, layers are used to determine which object to select or drag when the user clicks on multiple objects at the
+same time.
+
+[.lang-zh]
+在 GeoGebra 中，图层 (Layers) 用于确定当用户同时点击多个对象时选择或拖动哪个对象。
+====
+
+[.lang-en]
+--
+By default, all objects are drawn on layer 0, which is basically the background layer of the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View]. A total of 10 layers are available (numbers 0 to 9) and higher numbered layers are drawn on top of lower numbered
+layers.
+--
+
+[.lang-zh]
+--
+默认情况下，所有对象都绑定在图层 0 上，它基本上是 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的背景图层。共有 10 个可用图层（编号 0 到 9），编号较高的图层绑定在编号较低的图层之上。
+--
+
+[.lang-en]
+--
+Using the _Advanced_ tab of the xref:/Properties_Dialog.adoc[Properties Dialog], you can change the layer for a certain
+object (layers from 0 to 9 available). Once you change the layer number for at least one object to be different from
+layer 0 (e.g. to layer 3), all new objects will be drawn on the layer with the highest number that is used for any
+object - with the exception of layer 9 (so you can reserve layer 9 for objects that must always remain on top)
+--
+
+[.lang-zh]
+--
+使用 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _高级 (Advanced)_ 选项卡，你可以更改某个对象的图层（可用图层从 0 到 9）。一旦你将至少一个对象的图层编号从图层 0 更改为其他值（例如更改为图层 3），所有新对象将绑定在当前任何对象所使用的最高编号图层上——但图层 9 除外（因此你可以保留图层 9 给那些必须始终位于最上层的对象）。
+--
+
+[NOTE]
+====
+[.lang-en]
+After selecting any object in the GeoGebra Desktop Version, you can select all objects in the same layer by selecting
+item _Select Current Layer_ (keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#L#) from the Edit menu. This menu item is only
+available if all selected objects lie on the same layer.
+
+[.lang-zh]
+在 GeoGebra 桌面版中选择任意对象后，你可以通过从编辑菜单中选择 _选择当前图层 (Select Current Layer)_（快捷键：[.kcode]#Ctrl# + [.kcode]#L#）来选择同一图层上的所有对象。此菜单项仅在所有已选对象位于同一图层时才可用。
+====
+
+== Further use of layers / 图层的其他用途
+
+[.lang-en]
+--
+* For SVG export, objects are grouped by layer.
+* Layers can be controlled using the JavaScript Interface for xref:/Export_Worksheet_Dialog.adoc[GeoGebra applets].
+--
+
+[.lang-zh]
+--
+* 在 SVG 导出时，对象按图层分组。
+* 图层可以通过 xref:/Export_Worksheet_Dialog.adoc[GeoGebra 小程序 (GeoGebra applets)] 的 JavaScript 接口进行控制。
+--

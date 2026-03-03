@@ -181,12 +181,12 @@ body {
   cursor: not-allowed;
 }
 
-/* Search results dropdown - override extension defaults for toolbar position */
+/* Search results dropdown - spans rightward to align with doc content edge */
 .toolbar .search-box .search-result-dropdown-menu {
   left: 0;
   right: auto;
   top: calc(100% + 4px);
-  width: 420px;
+  width: 500px;
   max-height: 480px;
   overflow-y: auto;
   background: #fff;

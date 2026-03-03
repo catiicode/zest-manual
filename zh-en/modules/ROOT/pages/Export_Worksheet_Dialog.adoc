@@ -1,0 +1,49 @@
+= Export Worksheet Dialog / 导出工作表对话框
+:page-en: Export_Worksheet_Dialog
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The following only applies to the GeoGebra Desktop Version.
+
+[.lang-zh]
+以下内容仅适用于 GeoGebra 桌面版。
+====
+
+[.lang-en]
+--
+GeoGebra allows you to create interactive webpages, so called Dynamic Worksheets, from your files. In the
+xref:/File_Menu.adoc[File Menu], you need to select item _Export_, then click on item _Dynamic Worksheet as Webpage
+(html)_. This opens the export dialog window for Dynamic Worksheets.
+--
+
+[.lang-zh]
+--
+GeoGebra 允许您从文件创建交互式网页，即所谓的动态工作表 (Dynamic Worksheet)。在
+xref:/File_Menu.adoc[文件菜单] 中，您需要选择 _导出 (Export)_ 项，然后点击 _动态工作表导出为网页 (html) (Dynamic Worksheet as Webpage (html))_ 项。
+这将打开动态工作表的导出对话框窗口。
+--
+
+== image:Export.png[Export.png,width=32,height=32] Upload to GeoGebra / 上传到 GeoGebra
+
+[.lang-en]
+--
+Under this tab you can enter a title for your construction, a text above and below the construction (e.g. a description
+of the construction and some tasks), and then [.kcode]#Upload# it to https://www.geogebra.org/[GeoGebra].
+--
+
+[.lang-zh]
+--
+在此选项卡下，您可以输入构造的标题、构造上方和下方的文本（例如构造的描述和一些任务），
+然后将其 [.kcode]#Upload# 上传到 https://www.geogebra.org/[GeoGebra]。
+--
+
+[NOTE]
+====
+[.lang-en]
+When you upload a file to GeoGebra, you will be asked to create an account and/or login first.
+
+[.lang-zh]
+当您将文件上传到 GeoGebra 时，系统会要求您先创建帐户和/或登录。
+====

@@ -1,0 +1,157 @@
+= Complex Numbers / 复数
+:page-en: Complex_Numbers
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra does not support complex numbers directly, but you can use xref:/Points_and_Vectors.adoc[points and vectors] to display complex numbers in the plane and perform algebraic operations with complex numbers.
+--
+
+[.lang-zh]
+--
+GeoGebra 不直接支持复数，但你可以使用 xref:/Points_and_Vectors.adoc[点和向量 (points and vectors)] 在平面上显示复数，并对复数进行代数运算。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+When entering the complex number 3 + 4ί into the Input Bar, the point (3, 4) is displayed in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View]. The complex number is shown in rectangular form as 3 + 4ί in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View].
+
+[.lang-zh]
+在输入栏中输入复数 3 + 4ί 时，image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中会显示点 (3, 4)。复数以直角坐标形式 3 + 4ί 显示在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can display any point as a complex number in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_. Open the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog] for
+the point and select _Complex Number_ from the list of Coordinates formats on tab _Algebra_.
+
+[.lang-zh]
+你可以在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _代数视图_ 中将任意点显示为复数。打开该点的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]，在 _代数 (Algebra)_ 选项卡的坐标格式列表中选择 _复数 (Complex Number)_。
+====
+
+[.lang-en]
+--
+Unless you are in the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] or you have previously defined a variable named _i_, entering _i_ is recognized
+as the ordered pair _i_ = (0, 1) or the complex number 0 + 1ί. This means that you can use _i_ to enter complex numbers into the _Input Bar_ (e.g. _w_ = 3 + 4 _i_) of the _Algebra View_.
+In the CAS View use the shortcut [.kcode]#Alt# + [.kcode]#i#. to enter the imaginary unit ί.
+--
+
+[.lang-zh]
+--
+除非你在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中，或者你之前已经定义了名为 _i_ 的变量，否则输入 _i_ 会被识别为有序对 _i_ = (0, 1) 或复数 0 + 1ί。这意味着你可以使用 _i_ 在 _代数视图_ 的 _输入栏_ 中输入复数（例如 _w_ = 3 + 4 _i_）。
+在 CAS 视图中，使用快捷键 [.kcode]#Alt# + [.kcode]#i# 输入虚数单位 ί。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Addition and subtraction:
+
+* `++(2 + 1ί) + (1 – 2ί)++` gives you the complex number 3 – 1ί.
+* `++(2 + 1ί) - (1 – 2ί)++` gives you the complex number 1 + 3ί.
+
+[.lang-zh]
+加法和减法：
+
+* `++(2 + 1ί) + (1 – 2ί)++` 得到复数 3 – 1ί。
+* `++(2 + 1ί) - (1 – 2ί)++` 得到复数 1 + 3ί。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Multiplication and division:
+
+* `++(2 + 1ί) * (1 – 2ί)++` gives you the complex number 4 – 3ί.
+* `++(2 + 1ί) / (1 – 2ί)++` gives you the complex number 0 + 1ί.
+
+[.lang-zh]
+乘法和除法：
+
+* `++(2 + 1ί) * (1 – 2ί)++` 得到复数 4 – 3ί。
+* `++(2 + 1ί) / (1 – 2ί)++` 得到复数 0 + 1ί。
+====
+
+[NOTE]
+====
+[.lang-en]
+The usual multiplication `++(2, 1)*(1, -2)++` gives you the scalar product of the two vectors.
+
+[.lang-zh]
+常规乘法 `++(2, 1)*(1, -2)++` 得到的是两个向量的数量积。
+====
+
+[.lang-en]
+--
+The following commands and xref:/Predefined_Functions_and_Operators.adoc[predefined operators] can also be used:
+
+* `++x(w)++` or `++real(w)++` return the real part of the complex number _w_
+* `++y(w)++` or `++imaginary(w)++` return the imaginary part of the complex number _w_
+* `++abs(w)++` or `++Length(w)++` return the absolute value of the complex number _w_
+* `++arg(w)++` or `++Angle(w)++` return the argument of the complex number _w_
+--
+
+[.lang-zh]
+--
+还可以使用以下命令和 xref:/Predefined_Functions_and_Operators.adoc[预定义运算符 (predefined operators)]：
+
+* `++x(w)++` 或 `++real(w)++` 返回复数 _w_ 的实部
+* `++y(w)++` 或 `++imaginary(w)++` 返回复数 _w_ 的虚部
+* `++abs(w)++` 或 `++Length(w)++` 返回复数 _w_ 的绝对值（模）
+* `++arg(w)++` 或 `++Angle(w)++` 返回复数 _w_ 的辐角
+--
+
+[NOTE]
+====
+[.lang-en]
+arg(w) is a number between -180° and 180°, while Angle[w] returns values between 0° and 360°.
+
+[.lang-zh]
+arg(w) 返回 -180° 到 180° 之间的值，而 Angle[w] 返回 0° 到 360° 之间的值。
+====
+
+[.lang-en]
+--
+* `++conjugate(w)++` or `++Reflect(w,xAxis)++` return the conjugate of the complex number _w_
+--
+
+[.lang-zh]
+--
+* `++conjugate(w)++` 或 `++Reflect(w,xAxis)++` 返回复数 _w_ 的共轭复数
+--
+
+[.lang-en]
+--
+GeoGebra also recognizes expressions involving xref:/Numbers_and_Angles.adoc[real] and complex numbers.
+--
+
+[.lang-zh]
+--
+GeoGebra 也能识别涉及 xref:/Numbers_and_Angles.adoc[实数] 和复数的表达式。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++3 + (4 + 5ί)++` gives you the complex number 7 + 5ί.
+* `++3 - (4 + 5ί)++` gives you the complex number -1 - 5ί.
+* `++3 / (0 + 1ί)++` gives you the complex number 0 - 3ί.
+* `++3 * (1 + 2ί)++` gives you the complex number 3 + 6ί.
+
+[.lang-zh]
+* `++3 + (4 + 5ί)++` 得到复数 7 + 5ί。
+* `++3 - (4 + 5ί)++` 得到复数 -1 - 5ί。
+* `++3 / (0 + 1ί)++` 得到复数 0 - 3ί。
+* `++3 * (1 + 2ί)++` 得到复数 3 + 6ί。
+====

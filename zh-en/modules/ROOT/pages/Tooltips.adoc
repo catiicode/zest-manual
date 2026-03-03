@@ -1,0 +1,63 @@
+= Tooltips / 工具提示
+:page-en: Tooltips
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Tooltips are texts that appear next to your mouse cursor when you hover the cursor over an object in
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View]. Additionally a tooltip appears, if you hover the cursor over a tool icon in the Toolbar (GeoGebra Desktop
+Version) or select a tool in the Toolbar (GeoGebra Web and Tablet App Version). In the Advanced tab of
+xref:/Properties_Dialog.adoc[Properties Dialog] you can specify five tooltip modes:
+--
+
+[.lang-zh]
+--
+工具提示 (Tooltips) 是当你将鼠标光标悬停在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics
+View)] 中的对象上时，出现在光标旁边的文本。此外，当你将光标悬停在工具栏中的工具图标上（GeoGebra 桌面版）或在工具栏中选择一个工具时（GeoGebra 网页版和平板版），也会出现工具提示。在 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的高级选项卡中，你可以指定五种工具提示模式：
+--
+
+[.lang-en]
+--
+Automatic::
+  Tooltips are shown if image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+  xref:/Algebra_View.adoc[Algebra View] only is active. Tooltip contains object type and name; in case of
+  xref:/Free_Dependent_and_Auxiliary_Objects.adoc[dependent objects] the tooltip also includes object description.
+On::
+  Tooltips are shown whether image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _Algebra
+  View_ is shown or not. Content of the Tooltip is the same as for _Automatic_.
+Off::
+  No tooltip is shown.
+Caption::
+  xref:/Labels_and_Captions.adoc[Caption] of the object is used as tooltip. You can set Caption in Basic tab of
+  Properties Dialog.
+Next Cell::
+  If the object is a image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+  xref:/Spreadsheet_View.adoc[Spreadsheet] cell, content of the cell to the right is used as tooltip.
+--
+
+[.lang-zh]
+--
+自动 (Automatic)::
+  仅当 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+  xref:/Algebra_View.adoc[代数视图 (Algebra View)] 处于活动状态时才显示工具提示。工具提示包含对象类型和名称；对于 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[从属对象 (dependent objects)]，工具提示还包括对象描述。
+开启 (On)::
+  无论 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _代数视图_ 是否显示，都会显示工具提示。工具提示的内容与 _自动_ 模式相同。
+关闭 (Off)::
+  不显示工具提示。
+标题 (Caption)::
+  使用对象的 xref:/Labels_and_Captions.adoc[标题 (Caption)] 作为工具提示。你可以在属性对话框的基本选项卡中设置标题。
+下一个单元格 (Next Cell)::
+  如果对象是 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+  xref:/Spreadsheet_View.adoc[电子表格 (Spreadsheet)] 单元格，则使用右侧单元格的内容作为工具提示。
+--
+
+[.lang-en]
+--
+In Advanced tab of xref:/Settings_Dialog.adoc[Options Dialog] you may also specify the language and timeout for tooltips.
+--
+
+[.lang-zh]
+--
+在 xref:/Settings_Dialog.adoc[选项对话框 (Options Dialog)] 的高级选项卡中，你还可以指定工具提示的语言和超时时间。
+--

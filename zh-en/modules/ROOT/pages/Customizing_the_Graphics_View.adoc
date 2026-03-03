@@ -1,0 +1,202 @@
+= Customizing the Graphics View / 自定义绘图区
+:page-en: Customizing_the_Graphics_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In order to adjust the visible part of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View], you can drag it by using tool
+image:24px-Mode_translateview.svg.png[Mode translateview.svg,width=24,height=24]
+xref:/tools/Move_Graphics_View.adoc[Move Graphics View Tool] and use the following ways of zooming:
+
+* You may use the image:24px-Mode_zoomin.svg.png[Mode zoomin.svg,width=24,height=24] xref:/tools/Zoom_In.adoc[Zoom In
+Tool] and image:24px-Mode_zoomout.svg.png[Mode zoomout.svg,width=24,height=24] xref:/tools/Zoom_Out.adoc[Zoom Out Tool]
+in order to zoom in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics
+View_.
++
+[NOTE]
+====
+
+The position of your click determines the center of zoom.
+
+====
+* You may use the scroll wheel of your mouse in order to zoom in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_.
+* You may use keyboard shortcuts to zoom in [.kcode]#Ctrl# + [.kcode]#+# and to zoom out [.kcode]#Ctrl# + [.kcode]#-#.
+* After right clicking (Mac OS: Ctrl-click) on an empty spot in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ a context menu appears which allows you to zoom.
+* You may also specify range of _x_- and _y_-axis in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog] for
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ (see
+xref:/.adoc[below]).
+--
+
+[.lang-zh]
+--
+要调整 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 的可见部分，您可以使用
+image:24px-Mode_translateview.svg.png[Mode translateview.svg,width=24,height=24]
+xref:/tools/Move_Graphics_View.adoc[移动绘图区工具] 来拖动视图，并使用以下方式进行缩放：
+
+* 您可以使用 image:24px-Mode_zoomin.svg.png[Mode zoomin.svg,width=24,height=24] xref:/tools/Zoom_In.adoc[放大工具]
+和 image:24px-Mode_zoomout.svg.png[Mode zoomout.svg,width=24,height=24] xref:/tools/Zoom_Out.adoc[缩小工具]
+来缩放 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区 (Graphics View)_。
++
+[NOTE]
+====
+
+您点击的位置决定了缩放的中心。
+
+====
+* 您可以使用鼠标滚轮来缩放 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_。
+* 您可以使用键盘快捷键 [.kcode]#Ctrl# + [.kcode]#+# 放大，[.kcode]#Ctrl# + [.kcode]#-# 缩小。
+* 右键点击（Mac OS：Ctrl-点击）image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 中的空白区域后，会出现一个允许您缩放的上下文菜单。
+* 您还可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框] 中
+指定 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 的 _x_ 轴和 _y_ 轴范围（参见 xref:/.adoc[下文]）。
+--
+
+== Showing and hiding objects / 显示和隐藏对象
+
+[.lang-en]
+--
+In the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra
+View], the icon to the left of every object shows its current visibility state (shown or hidden). You may directly click
+on the little marble icon in order to change the visibility status of an object. For more information see
+xref:/Object_Properties.adoc[visibility].
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图] 中，每个对象左侧的图标显示其当前的可见状态（显示或隐藏）。您可以直接点击小圆点图标来更改对象的可见状态。更多信息请参见 xref:/Object_Properties.adoc[可见性]。
+--
+
+== Properties of Graphics View (Properties Dialog) / 绘图区属性（属性对话框）
+
+[.lang-en]
+--
+Coordinate axes, grid and some other properties can be customized using the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog] of
+the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_. After right
+clicking (Mac OS: Ctrl-click) in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_Graphics View_, you can open this dialog window by selecting _Graphics..._ from the appearing
+xref:/Context_Menu.adoc[Context Menu].
+--
+
+[.lang-zh]
+--
+可以使用 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 的
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框] 来自定义坐标轴、网格及其他属性。在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_绘图区_ 中右键点击（Mac OS：Ctrl-点击）后，从出现的 xref:/Context_Menu.adoc[上下文菜单] 中选择 _图形 (Graphics)..._ 即可打开此对话窗口。
+--
+
+== Customizing Coordinate Axes and Grid / 自定义坐标轴和网格
+
+[.lang-en]
+--
+To show or hide the axes and the grid, right click (Mac OS: Ctrl-click) on the drawing pad and select the corresponding
+items image:20px-Stylingbar_graphicsview_show_or_hide_the_axes.svg.png[Stylingbar graphicsview show or hide the
+axes.svg,width=20,height=20] _Axes_ or image:20px-Stylingbar_graphicsview_show_or_hide_the_grid.svg.png[Stylingbar
+graphicsview show or hide the grid.svg,width=20,height=20] _Grid_ from the appearing context menu. For further setting
+you need to open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_.
+
+* On tab _Basic_, you can, for example, change the line style and color of the coordinate axes, and set the the ratio
+between the axes. To make sure the axes ratio cannot be changed by any command or user action, you may lock it using the
+lock icon.
+
+* Clicking on tabs _xAxis_ and _yAxis_ allows you to customize the axes individually, set the distance of the tickmarks,
+labeling, axes visibility, units and more. If you want the cross of the axes to be at point _(a,b)_, you can set _Cross
+at_ parameter for _xAxis_ to _b_ and for _yAxis_ to _a_. Option _Stick to edge_ means that the line remains close to the
+bottom or left border of the screen. To draw only the part of the axis to the right or to the top of the axes
+intersection, you can select _Positive direction only_.
+
+* On tab _Grid_, you can change the color and line style of the coordinate grid, set the distance and ratio for grid
+lines to a certain value, and the grid visibility. Three types of grid are available: Cartesian, polar and isometric.
+--
+
+[.lang-zh]
+--
+要显示或隐藏坐标轴和网格，请在绘图区上右键点击（Mac OS：Ctrl-点击），然后从出现的上下文菜单中选择相应的项目
+image:20px-Stylingbar_graphicsview_show_or_hide_the_axes.svg.png[Stylingbar graphicsview show or hide the
+axes.svg,width=20,height=20] _坐标轴 (Axes)_ 或 image:20px-Stylingbar_graphicsview_show_or_hide_the_grid.svg.png[Stylingbar
+graphicsview show or hide the grid.svg,width=20,height=20] _网格 (Grid)_。如需进一步设置，您需要打开 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框 (Properties Dialog)_。
+
+* 在 _基本 (Basic)_ 选项卡中，您可以更改坐标轴的线条样式和颜色，以及设置轴之间的比例。为确保轴比例不会被任何命令或用户操作更改，您可以使用锁定图标将其锁定。
+
+* 点击 _x轴 (xAxis)_ 和 _y轴 (yAxis)_ 选项卡可以分别自定义各轴，设置刻度线间距、标签、轴可见性、单位等。如果您希望坐标轴交叉点在 _(a,b)_ 处，可以将 _x轴_ 的 _交叉于 (Cross at)_ 参数设为 _b_，_y轴_ 的设为 _a_。选项 _贴边 (Stick to edge)_ 表示轴线保持靠近屏幕的底部或左侧边缘。要仅绘制轴交叉点右侧或上方的部分，可以选择 _仅正方向 (Positive direction only)_。
+
+* 在 _网格 (Grid)_ 选项卡中，您可以更改坐标网格的颜色和线条样式，将网格线的间距和比例设为特定值，以及设置网格可见性。有三种网格类型可用：直角坐标、极坐标和等距。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Axes scaling is possible in every mode by pressing and holding the [.kcode]#Shift#-key (PC: also [.kcode]#Ctrl#-key)
+while dragging the axis.
+* Range of the axes may be given dynamically, e.g. in _Basic_ tab you can set _X Min_ to `++x(A)++` and _Y Min_ to
+`++y(A)++` to ensure the lower left corner of the view remains in point _A_. In such setting, the view cannot be zoomed.
+
+[.lang-zh]
+* 在任何模式下，按住 [.kcode]#Shift# 键（PC 上也可使用 [.kcode]#Ctrl# 键）拖动坐标轴即可缩放坐标轴。
+* 坐标轴的范围可以动态设定，例如在 _基本 (Basic)_ 选项卡中，您可以将 _X 最小值 (X Min)_ 设为 `++x(A)++`，_Y 最小值 (Y Min)_ 设为 `++y(A)++`，以确保视图的左下角始终位于点 _A_。在这种设置下，视图无法缩放。
+====
+
+== Showing Navigation Bar / 显示导航栏
+
+[.lang-en]
+--
+You can add the xref:/Navigation_Bar.adoc[Navigation Bar for Construction Steps] to the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ by enabling it in
+_Basic_ tab of the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_. You can
+also add the _Play_ button to allow animating the construction steps and a button to show the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[Construction Protocol].
+--
+
+[.lang-zh]
+--
+您可以通过在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本 (Basic)_ 选项卡中启用，来将 xref:/Navigation_Bar.adoc[构造步骤导航栏] 添加到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_。您还可以添加 _播放 (Play)_ 按钮以动画展示构造步骤，以及一个用于显示 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[构造过程] 的按钮。
+--
+
+== Miscellaneous settings / 其他设置
+
+[.lang-en]
+--
+These settings are located in the last part of the _Basic_ tab of
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_.
+
+Background color
+
+Allows you to change background color of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_.
+
+Tooltips
+
+Allows you to set the behavior of tooltips in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_. See article on xref:/Tooltips.adoc[Tooltips] for details.
+
+Show mouse coordinates
+
+Enables display of mouse coordinates next to the mouse pointer.
+--
+
+[.lang-zh]
+--
+这些设置位于 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本 (Basic)_ 选项卡的最后部分。
+
+背景颜色 (Background color)
+
+允许您更改 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 的背景颜色。
+
+工具提示 (Tooltips)
+
+允许您设置 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 中工具提示的行为。详情请参阅 xref:/Tooltips.adoc[工具提示] 一文。
+
+显示鼠标坐标 (Show mouse coordinates)
+
+启用在鼠标指针旁显示鼠标坐标。
+--

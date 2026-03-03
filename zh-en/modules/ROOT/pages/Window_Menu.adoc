@@ -1,0 +1,50 @@
+= Window Menu / 窗口菜单
+:page-en: Window_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The following only applies to the GeoGebra Desktop Version.
+
+[.lang-zh]
+以下内容仅适用于 GeoGebra 桌面版。
+====
+
+== image:Menu_New.png[Menu New.png,width=24,height=24] New Window / 新建窗口
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#N# (MacOS: [.kcode]#Cmd# + [.kcode]#N#)
+
+See xref:/File_Menu.adoc[File Menu > New Window].
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#N#（MacOS：[.kcode]#Cmd# + [.kcode]#N#）
+
+参见 xref:/File_Menu.adoc[文件菜单 (File Menu) > 新建窗口 (New Window)]。
+--
+
+== List of GeoGebra windows / GeoGebra 窗口列表
+
+[.lang-en]
+--
+If you have more than one GeoGebra window open, this menu item allows you to switch between these different windows.
+--
+
+[.lang-zh]
+--
+如果您打开了多个 GeoGebra 窗口，此菜单项允许您在这些不同的窗口之间切换。
+--
+
+[NOTE]
+====
+[.lang-en]
+This might be helpful when you are using GeoGebra as a presentation tool and want to have several GeoGebra files open at
+the same time as well as to toggle between them.
+
+[.lang-zh]
+当您将 GeoGebra 用作演示工具并希望同时打开多个 GeoGebra 文件以及在它们之间切换时，此功能可能会很有帮助。
+====

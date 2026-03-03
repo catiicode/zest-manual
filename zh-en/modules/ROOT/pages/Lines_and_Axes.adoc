@@ -1,0 +1,89 @@
+= Lines and Axes / 直线与坐标轴
+:page-en: Lines_and_Axes
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Lines / 直线
+
+[.lang-en]
+--
+You can enter a line as a linear equation in _x_ and _y_ or in parametric form into the Input Bar. In both cases
+previously defined variables (e.g. numbers, points, vectors) can be used within the equation.
+--
+
+[.lang-zh]
+--
+你可以在输入栏中以 _x_ 和 _y_ 的线性方程或参数形式输入一条直线。在这两种情况下，都可以在方程中使用先前定义的变量（如数值、点、向量）。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can enter a line's name at the beginning of the input followed by a colon.
+
+[.lang-zh]
+你可以在输入的开头输入直线的名称，后跟冒号。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+2D
+
+* Type in `++g: 3x + 4y = 2++` to enter line _g_ as a linear equation.
+* You can enter a line in parametric form thus: `++g: X = (-5, 5) + t (4, -3)++`
+* Define the parameters _m_ = 2 and _b_ = -1. Then, you can enter the equation `++h: y = m*x + b++` to get a line _h_ in
+y-intercept-form.
+
+[.lang-zh]
+二维
+
+* 输入 `++g: 3x + 4y = 2++` 以线性方程的形式输入直线 _g_。
+* 你可以用参数形式输入直线：`++g: X = (-5, 5) + t (4, -3)++`
+* 定义参数 _m_ = 2 和 _b_ = -1。然后，你可以输入方程 `++h: y = m*x + b++` 来得到斜截式的直线 _h_。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+3D
+
+* You can enter a line in parametric form thus:
+** `++g: X = (1, 6, 3) + λ (7, -4, 4)++` ; or via
+** `++g: Line[(1, 6, 3), Vector[(7, -4, 4)]]++`
+* You can enter a line as an intersection of 2 planes, by one of the following 3 equivalent input :
+** `++IntersectPath[4x+7y=46,y+z=9]++`
+** `++(4x + 7y = 46, y + z = 9)++`
+** `++7y = 46 - 4x = 7(9 - z)++`
+
+[.lang-zh]
+三维
+
+* 你可以用参数形式输入直线：
+** `++g: X = (1, 6, 3) + λ (7, -4, 4)++`；或者通过
+** `++g: Line[(1, 6, 3), Vector[(7, -4, 4)]]++`
+* 你可以通过以下 3 种等价输入之一，以两个平面的交线形式输入直线：
+** `++IntersectPath[4x+7y=46,y+z=9]++`
+** `++(4x + 7y = 46, y + z = 9)++`
+** `++7y = 46 - 4x = 7(9 - z)++`
+====
+
+== Axes / 坐标轴
+
+[.lang-en]
+--
+The two coordinate axes are available in commands using the names _xAxis_ and _yAxis_.
+--
+
+[.lang-zh]
+--
+在命令中可以使用名称 _xAxis_ 和 _yAxis_ 来引用两条坐标轴。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+The command `++PerpendicularLine[A, xAxis]++` constructs the perpendicular line to the x-axis through a given point A.
+
+[.lang-zh]
+命令 `++PerpendicularLine[A, xAxis]++` 构造通过给定点 A 且垂直于 x 轴的直线。
+====

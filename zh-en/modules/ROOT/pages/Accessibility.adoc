@@ -1,0 +1,194 @@
+= Accessibility / 无障碍功能
+:page-en: Accessibility
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+For examples of accessible applets and more information see https://www.geogebra.org/m/r2EF8uRx[GeoGebra Accessibility].
+
+[.lang-zh]
+有关无障碍小程序的示例和更多信息，请参见 https://www.geogebra.org/m/r2EF8uRx[GeoGebra 无障碍功能]。
+====
+
+[.lang-en]
+--
+When designing applets it is important to allow (as much as possible) for all students to access them.
+--
+
+[.lang-zh]
+--
+在设计小程序时，重要的是尽可能让所有学生都能使用它们。
+--
+
+:toc:
+
+== Fontsize, Color & Contrast / 字号、颜色和对比度
+
+[.lang-en]
+--
+Using large fonts with a good contrast is important. Select a large font-size in Options -> Fontsize before you start
+designing your applet. You can also use the keyboard shortcut [.kcode]#Ctrl# + [.kcode]#2# to make all fonts bigger and
+all lines thicker. [.kcode]#Ctrl# + [.kcode]#3# will change the default for all new objects to be Black and unfilled.
+--
+
+[.lang-zh]
+--
+使用具有良好对比度的大字体非常重要。在开始设计小程序之前，请在 选项 (Options) -> 字号 (Fontsize) 中选择较大的字号。
+您还可以使用键盘快捷键 [.kcode]#Ctrl# + [.kcode]#2# 使所有字体变大、所有线条变粗。
+[.kcode]#Ctrl# + [.kcode]#3# 将把所有新对象的默认设置更改为黑色且无填充。
+--
+
+[.lang-en]
+--
+Ideally use dark colors on a white background and thick lines. Pure
+https://snook.ca/technical/colour_contrast/colour.html#fg=FF0000,bg=FFFFFF[Red] and
+https://snook.ca/technical/colour_contrast/colour.html#fg=00FF00,bg=FFFFFF[Green] don't have a very good contrast so you
+should use some darker versions, eg https://snook.ca/technical/colour_contrast/colour.html#fg=0000FF,bg=FFFFFF[Blue],
+https://snook.ca/technical/colour_contrast/colour.html#fg=226600,bg=FFFFFF[Dark Green],
+https://snook.ca/technical/colour_contrast/colour.html#fg=990033,bg=FFFFFF[Dark Red]
+--
+
+[.lang-zh]
+--
+理想情况下，应在白色背景上使用深色和粗线条。纯
+https://snook.ca/technical/colour_contrast/colour.html#fg=FF0000,bg=FFFFFF[红色] 和
+https://snook.ca/technical/colour_contrast/colour.html#fg=00FF00,bg=FFFFFF[绿色] 的对比度不太好，
+因此应使用较深的版本，例如 https://snook.ca/technical/colour_contrast/colour.html#fg=0000FF,bg=FFFFFF[蓝色]、
+https://snook.ca/technical/colour_contrast/colour.html#fg=226600,bg=FFFFFF[深绿色]、
+https://snook.ca/technical/colour_contrast/colour.html#fg=990033,bg=FFFFFF[深红色]
+--
+
+[.lang-en]
+--
+If you use colors to distinguish otherwise-similar objects, then consider also using dashed lines for one of them. You
+can also find websites where you can check whether your color scheme is good, for example https://www.vischeck.com/
+--
+
+[.lang-zh]
+--
+如果您使用颜色来区分其他方面相似的对象，请考虑同时为其中一个使用虚线。
+您还可以找到一些网站来检查您的配色方案是否合适，例如 https://www.vischeck.com/
+--
+
+== Sliders / 滑动条
+
+[.lang-en]
+--
+Make sliders as long as possible so that they are usable by students whose fine motor-skills are less good. Consider
+adding "decrement" and "increment" Buttons at each end of the slider as well.
+--
+
+[.lang-zh]
+--
+将滑动条 (Slider) 设置得尽可能长，以便精细运动技能较弱的学生也能使用。
+还可以考虑在滑动条的两端添加"递减"和"递增"按钮。
+--
+
+== Keyboard Shortcuts / 键盘快捷键
+
+[.lang-en]
+--
+Students can use [.kcode]#Tab# to cycle round the objects in a worksheet you have designed. It is important that you
+*uncheck "Selection Allowed"* in Object Properties -> Advanced for the objects you don't want to be selected. There is a
+keyboard shortcut [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#D# in the desktop version that will toggle this property
+for objects *other than* Buttons / Sliders / Checkboxes / Points / Input Boxes.
+--
+
+[.lang-zh]
+--
+学生可以使用 [.kcode]#Tab# 键在您设计的工作表中的对象之间循环切换。重要的是，对于不希望被选中的对象，
+您需要在 对象属性 (Object Properties) -> 高级 (Advanced) 中 *取消勾选"允许选择 (Selection Allowed)"*。
+在桌面版中，键盘快捷键 [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#D# 可以为
+按钮 / 滑动条 / 复选框 / 点 / 输入框 *以外* 的对象切换此属性。
+--
+
+[.lang-en]
+--
+The arrow keys [.kcode]#Left#, [.kcode]#Right#, [.kcode]#Up#, [.kcode]#Down# can be used to move Sliders and Points once
+they are selected.
+--
+
+[.lang-zh]
+--
+选中滑动条和点后，可以使用方向键 [.kcode]#Left#、[.kcode]#Right#、[.kcode]#Up#、[.kcode]#Down# 来移动它们。
+--
+
+[.lang-en]
+--
+[.kcode]#Space# can be used to activate a Button, toggle a Checkbox or start/stop a slider animating
+--
+
+[.lang-zh]
+--
+[.kcode]#Space# 可用于激活按钮、切换复选框或启动/停止滑动条动画
+--
+
+[.lang-en]
+--
+[.kcode]#Escape# can be used to leave a worksheet and [.kcode]#Enter# to go back in (useful if you have several GeoGebra
+worksheets on one page)
+--
+
+[.lang-zh]
+--
+[.kcode]#Escape# 可用于离开工作表，[.kcode]#Enter# 可用于返回工作表（当一个页面上有多个 GeoGebra 工作表时非常有用）
+--
+
+[.lang-en]
+--
+[.kcode]#+# and [.kcode]#−# can be used to move a point on a path (eg on a circle)
+--
+
+[.lang-zh]
+--
+[.kcode]#+# 和 [.kcode]#−# 可用于沿路径移动点（例如在圆上）
+--
+
+[.lang-en]
+--
+GeoGebra Applets are also fully touch-enabled so students can use applets on a special large tablet if necessary.
+--
+
+[.lang-zh]
+--
+GeoGebra 小程序还完全支持触摸操作，因此学生可以在需要时使用专用的大屏平板电脑操作小程序。
+--
+
+== Tooltips / 工具提示
+
+[.lang-en]
+--
+You can provide custom tooltips for certain objects by using the _Caption_ property, and changing how the tooltip is
+shown: xref:/Tooltips.adoc[Tooltips]
+--
+
+[.lang-zh]
+--
+您可以通过使用 _标题 (Caption)_ 属性来为特定对象提供自定义工具提示，并更改工具提示的显示方式：
+xref:/Tooltips.adoc[工具提示]
+--
+
+== Screen Readers / 屏幕阅读器
+
+[.lang-en]
+--
+You can have some text attached to the Graphics Views so that it is read by a screen reader.
+--
+
+[.lang-zh]
+--
+您可以将一些文本附加到图形视图 (Graphics View)，以便屏幕阅读器读取。
+--
+
+[.lang-en]
+--
+If you make a text object in GeoGebra called `++altText++`, `++altText2++`, `++altText3D++` then it will be attached to
+Graphics View 1, Graphics View 2, Graphics View 3D respectively.
+--
+
+[.lang-zh]
+--
+如果您在 GeoGebra 中创建名为 `++altText++`、`++altText2++`、`++altText3D++` 的文本对象，
+它们将分别附加到图形视图 1 (Graphics View 1)、图形视图 2 (Graphics View 2)、3D 图形视图 (Graphics View 3D)。
+--

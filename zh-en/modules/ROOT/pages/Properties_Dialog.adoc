@@ -1,0 +1,128 @@
+= Properties Dialog / 属性对话框
+:page-en: Properties_Dialog
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The Properties Dialog allows you to modify properties of objects (e. g. size, color, filling, line style, line
+thickness, visibility) as well as automate some object actions using Javascript or GeoGebra Script.
+--
+
+[.lang-zh]
+--
+_属性对话框 (Properties Dialog)_ 允许你修改对象的属性（如大小、颜色、填充、线条样式、线条粗细、可见性），以及使用 Javascript 或 GeoGebra Script 自动化某些对象操作。
+--
+
+== How to Open the Properties Dialog / 如何打开属性对话框
+
+[.lang-en]
+--
+You can open the Properties Dialog in several ways:
+
+* Select item image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _Object Properties_ from the
+image:18px-Menu-edit.svg.png[Menu-edit.svg,width=18,height=18] xref:/Edit_Menu.adoc[Edit Menu].
+
+* Right-click (Mac OS: [.kcode]#Ctrl#-click) on an object and select
+image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _Object Properties_ from the appearing
+xref:/Context_Menu.adoc[Context Menu].
+
+* Select the image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _Properties_ button from the
+_xref:/Style_Bar.adoc[Style Bar]_ (GeoGebra Web and Tablet Apps Version).
+
+* Select item image:18px-Menu_Properties_Gear.png[Menu Properties Gear.png,width=18,height=18] _Properties_ in the upper
+right corner of the GeoGebra window (GeoGebra Desktop Version).
+
+* Select the image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20]xref:/tools/Move.adoc[Move Tool] and double
+click on an object in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View]. In the appearing _xref:/Redefine_Dialog.adoc[Redefine Dialog]_ window, click on
+the button _Object Properties_ (GeoGebra Desktop).
+--
+
+[.lang-zh]
+--
+你可以通过多种方式打开属性对话框：
+
+* 从 image:18px-Menu-edit.svg.png[Menu-edit.svg,width=18,height=18] xref:/Edit_Menu.adoc[编辑菜单 (Edit Menu)] 中选择 image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _对象属性 (Object Properties)_ 项。
+
+* 右键点击（Mac OS：[.kcode]#Ctrl#-点击）对象，从出现的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _对象属性 (Object Properties)_。
+
+* 从 _xref:/Style_Bar.adoc[样式栏 (Style Bar)]_ 中选择 image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] _属性 (Properties)_ 按钮（GeoGebra 网页版和平板应用）。
+
+* 在 GeoGebra 窗口右上角选择 image:18px-Menu_Properties_Gear.png[Menu Properties Gear.png,width=18,height=18] _属性 (Properties)_ 项（GeoGebra 桌面版）。
+
+* 选择 image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20]xref:/tools/Move.adoc[移动工具 (Move Tool)]，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中双击对象。在出现的 _xref:/Redefine_Dialog.adoc[重新定义对话框 (Redefine Dialog)]_ 窗口中，点击 _对象属性 (Object Properties)_ 按钮（GeoGebra 桌面版）。
+--
+
+== Organization of Objects / 对象的组织
+
+[.lang-en]
+--
+In the image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] *Properties Dialog* objects are organized by
+types (e.g. points, lines, circles) in the list on the left hand side, which makes it easier to handle large numbers of
+objects. You need to select one or more objects from this list in order to change their properties.
+--
+
+[.lang-zh]
+--
+在 image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] *属性对话框* 中，对象按类型（如点、线、圆）组织在左侧的列表中，这使得处理大量对象更加方便。你需要从此列表中选择一个或多个对象以更改其属性。
+--
+
+[NOTE]
+====
+[.lang-en]
+By selecting a heading in the list of objects (e.g. _Point_, _Line_) you can select all objects of this type and then
+quickly change the properties for all these objects.
+
+[.lang-zh]
+通过在对象列表中选择标题（如 _点 (Point)_、_线 (Line)_），你可以选择该类型的所有对象，然后快速更改所有这些对象的属性。
+====
+
+== Modifying Object Properties / 修改对象属性
+
+[.lang-en]
+--
+You can modify the xref:/Object_Properties.adoc[_Properties_] of xref:/Selecting_objects.adoc[selected objects] using
+the tabs of the _Properties Dialog_ window.
+
+* _Basic_
+* _Text_
+* _Color_
+* _Position_
+* _Style_
+* _Algebra_
+* _Advanced_
+* _Scripting_
+--
+
+[.lang-zh]
+--
+你可以使用 _属性对话框_ 窗口的选项卡修改 xref:/Selecting_objects.adoc[已选对象] 的 xref:/Object_Properties.adoc[_属性_]。
+
+* _基本 (Basic)_
+* _文本 (Text)_
+* _颜色 (Color)_
+* _位置 (Position)_
+* _样式 (Style)_
+* _代数 (Algebra)_
+* _高级 (Advanced)_
+* _脚本 (Scripting)_
+--
+
+[NOTE]
+====
+[.lang-en]
+Depending on the selection of objects in the list, a different set of tabs may be available.
+
+[.lang-zh]
+根据列表中所选对象的不同，可用的选项卡集合可能有所不同。
+====
+
+[.lang-en]
+--
+Close the *Properties Dialog* when you are done with changing properties of objects.
+--
+
+[.lang-zh]
+--
+完成对象属性更改后，关闭 *属性对话框*。
+--

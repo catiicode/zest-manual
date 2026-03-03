@@ -1,0 +1,33 @@
+= Object Position / 对象位置
+:page-en: Object_Position
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Position of objects can be specified in the Position tab of xref:/Properties_Dialog.adoc[Properties Dialog].
+
+* For vectors, the position is specified by the start point.
+* For images, the position is specified by one, two or three corners (see xref:./tools/Image.adoc[Image properties] for
+details.)
+--
+
+[.lang-zh]
+--
+对象的位置可以在 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的"位置 (Position)"选项卡中指定。
+
+* 对于向量，位置由起点指定。
+* 对于图像，位置由一个、两个或三个角点指定（详见 xref:./tools/Image.adoc[图像属性]）。
+--
+
+[.lang-en]
+--
+Position of images and sliders may be fixed with respect to screen. This feature is by default enabled for sliders and
+disabled for images. To change it, switch _Absolute Position On Screen_ in the Position Tab of
+xref:/Properties_Dialog.adoc[Properties Dialog]. The xref:/Action_Objects.adoc[Action Objects] have always absolute
+position on screen.
+--
+
+[.lang-zh]
+--
+图像和滑动条的位置可以相对于屏幕固定。此功能默认对滑动条启用，对图像禁用。要更改此设置，请在 xref:/Properties_Dialog.adoc[属性对话框] 的"位置"选项卡中切换 _屏幕上的绝对位置 (Absolute Position On Screen)_。xref:/Action_Objects.adoc[操作对象 (Action Objects)] 始终具有屏幕上的绝对位置。
+--

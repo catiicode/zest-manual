@@ -1,0 +1,171 @@
+= Settings Dialog / 设置对话框
+:page-en: Settings_Dialog
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The following only applies to GeoGebra Classic
+
+[.lang-zh]
+以下内容仅适用于 GeoGebra 经典版 (GeoGebra Classic)
+====
+
+[.lang-en]
+--
+This dialog is available by selecting the image:18px-Menu_Properties_Gear.png[Menu Properties
+Gear.png,width=18,height=18] _Advanced_ item in xref:/Options_Menu.adoc[Options Menu], or by clicking the
+image:18px-Menu_Properties_Gear.png[Menu Properties Gear.png,width=18,height=18] _Preferences_ icon on the
+xref:/Toolbar.adoc[Toolbar]. It is divided into different sections, which are shown depending on active objects and
+Views: image:18px-Options-objects24.png[Options-objects24.png,width=18,height=18] _Properties_,
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics_,
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS_,
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet_,
+image:18px-Options-layout24.png[Options-layout24.png,width=18,height=18] _Layout_,
+image:18px-Properties_defaults_3.png[Properties defaults 3.png,width=18,height=18] _Defaults_, and
+image:18px-Options-advanced24.png[Options-advanced24.png,width=18,height=18] _Advanced_.
+--
+
+[.lang-zh]
+--
+此对话框可通过在 xref:/Options_Menu.adoc[选项菜单] 中选择 image:18px-Menu_Properties_Gear.png[Menu Properties
+Gear.png,width=18,height=18] _高级 (Advanced)_ 项，或点击 xref:/Toolbar.adoc[工具栏] 上的
+image:18px-Menu_Properties_Gear.png[Menu Properties Gear.png,width=18,height=18] _首选项 (Preferences)_ 图标来打开。它分为不同的部分，根据活动对象和视图显示：image:18px-Options-objects24.png[Options-objects24.png,width=18,height=18] _属性 (Properties)_、
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形 (Graphics)_、
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS_、
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格 (Spreadsheet)_、
+image:18px-Options-layout24.png[Options-layout24.png,width=18,height=18] _布局 (Layout)_、
+image:18px-Properties_defaults_3.png[Properties defaults 3.png,width=18,height=18] _默认值 (Defaults)_ 和
+image:18px-Options-advanced24.png[Options-advanced24.png,width=18,height=18] _高级 (Advanced)_。
+--
+
+== image:Options-objects24.png[Options-objects24.png,width=24,height=24] Properties / 属性
+
+[.lang-en]
+--
+In this section the properties of objects can be changed. Clicking on the related icon displays the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog] of
+the object.
+--
+
+[.lang-zh]
+--
+在此部分可以更改对象的属性。点击相关图标会显示该对象的
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框]。
+--
+
+== image:22px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=22,height=22] Graphics / 图形
+
+[.lang-en]
+--
+This section is displayed only if the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] is active and allows you to define its settings, e.g. background colour, axes
+and grid. See xref:/Customizing_the_Graphics_View.adoc[Customizing the Graphics View] for further details.
+--
+
+[.lang-zh]
+--
+仅当 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[绘图区] 处于活动状态时才会显示此部分，允许您定义其设置，例如背景颜色、坐标轴和网格。详情请参见 xref:/Customizing_the_Graphics_View.adoc[自定义绘图区]。
+--
+
+== image:22px-Menu_view_cas.svg.png[Menu view cas.svg,width=22,height=22] CAS
+
+[.lang-en]
+--
+This section is displayed only if the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View] is active, and allows you to:
+
+* set a timeout for the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS_ calculations, in
+seconds
+* set how to show rational exponents
+--
+
+[.lang-zh]
+--
+仅当 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图] 处于活动状态时才会显示此部分，允许您：
+
+* 以秒为单位设置 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS_ 计算的超时时间
+* 设置有理指数的显示方式
+--
+
+== image:22px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=22,height=22] Spreadsheet / 电子表格
+
+[.lang-en]
+--
+This section is displayed only if the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[Spreadsheet View] is active. Here you can customize the
+spreadsheet, setting preferences for the xref:/Input_Bar.adoc[input bar], grid lines, column/row headers and scrollbars.
+You can also enable using buttons, checkboxes and tooltips.
+--
+
+[.lang-zh]
+--
+仅当 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图] 处于活动状态时才会显示此部分。在此您可以自定义电子表格，设置 xref:/Input_Bar.adoc[输入栏]、网格线、列/行标题和滚动条的首选项。您还可以启用按钮、复选框和工具提示。
+--
+
+== image:Options-layout24.png[Options-layout24.png,width=24,height=24] Layout / 布局
+
+[.lang-en]
+--
+This section allows you to customize the layout of the main components of your GeoGebra window, setting the position of
+the _Input_Bar_, the xref:/Toolbar.adoc[Toolbar], and the sidebar, as well as the xref:/Views.adoc[Style Bar] and title
+bar visibility.
+--
+
+[.lang-zh]
+--
+此部分允许您自定义 GeoGebra 窗口主要组件的布局，设置 _输入栏 (Input Bar)_、xref:/Toolbar.adoc[工具栏] 和侧边栏的位置，以及 xref:/Views.adoc[样式栏] 和标题栏的可见性。
+--
+
+== image:Properties_defaults_3.png[Properties defaults 3.png,width=23,height=23] Defaults / 默认值
+
+[.lang-en]
+--
+This section allows you to customize the appearance and style of all the mathematical objects in GeoGebra. The list of
+all available objects is shown on the left of the dialog window, while on the right the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog]
+tabs are shown, where you can set visibility, colour, style and algebraic settings for all your mathematical objects.
+--
+
+[.lang-zh]
+--
+此部分允许您自定义 GeoGebra 中所有数学对象的外观和样式。对话框窗口左侧显示所有可用对象的列表，右侧显示
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框] 选项卡，您可以在其中设置所有数学对象的可见性、颜色、样式和代数设置。
+--
+
+== image:Options-advanced24.png[Options-advanced24.png,width=24,height=24] Advanced / 高级
+
+[.lang-en]
+--
+This section contains the following advanced global settings:
+
+* _Angle Unit_: switch between _Degree_ and _Radians_
+* _Right Angle Style_: choose the symbol for a right angle
+* _Coordinates_: define how coordinates are displayed algebraically
+* _Continuity_: if Continuity is _On_, GeoGebra tries to set new calculated points near the original ones
+* _Use Path and region Parameters_: you can turn On and Off this option
+* _Virtual Keyboard_: options to set the _virtual keyboard language_, its width,height and opacity
+* _Checkbox Size_: switch between _regular_ and _large_ checkboxes
+* _Fonts Size_: set the Menu font size
+* _Tooltips_: set the _tooltip language_ and a timeout for tooltips
+* _Language_: use digits and point names specified for your language
+--
+
+[.lang-zh]
+--
+此部分包含以下高级全局设置：
+
+* _角度单位 (Angle Unit)_：在 _度 (Degree)_ 和 _弧度 (Radians)_ 之间切换
+* _直角样式 (Right Angle Style)_：选择直角的符号
+* _坐标 (Coordinates)_：定义坐标的代数显示方式
+* _连续性 (Continuity)_：如果连续性为 _开启 (On)_，GeoGebra 会尝试将新计算的点设置在原始点附近
+* _使用路径和区域参数 (Use Path and region Parameters)_：可以开启或关闭此选项
+* _虚拟键盘 (Virtual Keyboard)_：设置 _虚拟键盘语言_、宽度、高度和透明度的选项
+* _复选框大小 (Checkbox Size)_：在 _常规 (regular)_ 和 _大 (large)_ 复选框之间切换
+* _字体大小 (Fonts Size)_：设置菜单字体大小
+* _工具提示 (Tooltips)_：设置 _工具提示语言_ 和工具提示的超时时间
+* _语言 (Language)_：使用为您的语言指定的数字和点名称
+--

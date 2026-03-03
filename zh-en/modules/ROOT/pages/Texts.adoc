@@ -1,0 +1,124 @@
+= Texts / 文本
+:page-en: Texts
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Text objects can be easily created using xref:/commands/Text.adoc[Text Command] or image:24px-Mode_text.svg.png[Mode
+text.svg,width=24,height=24] xref:/tools/Text.adoc[Insert Text Tool], or by dragging an object from the
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] to
+the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View]. Another way *for advanced users* (described below) is typing into xref:/Input_Bar.adoc[Input Bar] directly.
+--
+
+[.lang-zh]
+--
+文本对象可以通过 xref:/commands/Text.adoc[Text 命令] 或 image:24px-Mode_text.svg.png[Mode
+text.svg,width=24,height=24] xref:/tools/Text.adoc[插入文本工具 (Insert Text Tool)] 轻松创建，也可以将对象从 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 拖放到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 来创建。另一种 *适合高级用户* 的方式（如下所述）是直接在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入。
+--
+
+== Terms / 术语
+
+[.lang-en]
+--
+Static text::
+  does not depend on any mathematical objects and is usually not affected by changes of the construction.
+
+Dynamic text::
+  contains values of objects that automatically adapt to changes made to these objects.
+
+Mixed text::
+  is a combination of static and dynamic text. In order to create a mixed text you may enter the static part of the text
+  using the keyboard (e.g. Point A =). Then, click on the object whose value you want to display in the dynamic part of
+  the text.
+--
+
+[.lang-zh]
+--
+静态文本 (Static text)::
+  不依赖于任何数学对象，通常不受构造变化的影响。
+
+动态文本 (Dynamic text)::
+  包含对象的值，会自动适应这些对象的更改。
+
+混合文本 (Mixed text)::
+  是静态文本和动态文本的组合。要创建混合文本，你可以使用键盘输入文本的静态部分（例如 Point A =），然后点击你想在文本动态部分中显示其值的对象。
+--
+
+== Input via Input Bar / 通过输入栏输入
+
+[.lang-en]
+--
+Texts can also be created using the Input Bar. In this case the syntax, which seperates the dynamic and static parts, is
+to be considered.
+--
+
+[.lang-zh]
+--
+也可以使用输入栏创建文本。在这种情况下，需要注意分隔动态和静态部分的语法。
+--
+
+[NOTE]
+====
+[.lang-en]
+GeoGebra automatically adds the syntax ("Point A = " + A ) necessary to create your mixed text: quotation marks around
+the static part of the text and a plus (+) symbol to connect the different parts of the text.
+
+[.lang-zh]
+GeoGebra 会自动添加创建混合文本所需的语法（"Point A = " + A）：静态文本部分用引号括起来，用加号（+）连接文本的不同部分。
+====
+
+[.lang-en]
+--
+[cols=",",options="header",]
+|===
+|Input |Description
+|This is static text |Static text
+|A |Dynamic text (if point A exists)
+|"Point A = " + A |Two-part mixed text using the value of point A
+|"a = " + a + "cm" |Three-part mixed text using the value of number a
+|===
+--
+
+[.lang-zh]
+--
+[cols=",",options="header",]
+|===
+|输入 |描述
+|This is static text |静态文本
+|A |动态文本（如果点 A 存在）
+|"Point A = " + A |使用点 A 的值的两部分混合文本
+|"a = " + a + "cm" |使用数值 a 的值的三部分混合文本
+|===
+--
+
+[NOTE]
+====
+[.lang-en]
+If an object with the name xx already exists and you want to create a static text using the object's name, you need to
+enter it with quotation marks ("xx"). Otherwise, GeoGebra will automatically create a dynamic text that gives you the
+value of object xx instead of its name. However, you can type any text that doesn't match any existing object's name
+without the quotation marks.
+
+[.lang-zh]
+如果名为 xx 的对象已经存在，而你想使用该对象的名称创建静态文本，需要用引号括起来（"xx"）。否则，GeoGebra 会自动创建动态文本，给出对象 xx 的值而不是其名称。但是，你可以不加引号地输入任何与现有对象名称不匹配的文本。
+====
+
+[NOTE]
+====
+[.lang-en]
+Within a mixed text, the static part needs to be in between a pair of quotation marks. Different parts of a text (e.g.
+static and dynamic parts) can be connected using plus (+) symbols. Since 4.0, the + symbols are not mandatory.
+
+[.lang-zh]
+在混合文本中，静态部分需要放在一对引号之间。文本的不同部分（例如静态和动态部分）可以使用加号（+）连接。从 4.0 版本开始，加号不再是必需的。
+====
+
+[NOTE]
+====
+[.lang-en]
+Text objects can also use xref:/LaTeX.adoc[LaTeX] for typesetting math.
+
+[.lang-zh]
+文本对象还可以使用 xref:/LaTeX.adoc[LaTeX] 来排版数学公式。
+====

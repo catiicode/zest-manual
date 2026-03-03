@@ -14,12 +14,12 @@
 
 | 类别 | 文件数 | 已翻译 | 剩余 |
 |------|--------|--------|------|
-| 根页面（主文档） | 80 | 17 | 63 |
+| 根页面（主文档） | 80 | 72 | 8 |
 | 命令分类页 | 22 | 0 | 22 |
 | 命令详情页 | 502 | 1 | 501 |
 | 工具分类页 | 20 | 0 | 20 |
 | 工具详情页 | 116 | 0 | 116 |
-| **总计** | **740** | **18** | **722** |
+| **总计** | **740** | **73** | **667** |
 
 > 注：`broken.adoc` 和 `missing.adoc` 为系统生成的状态页，不需要翻译。
 
@@ -73,19 +73,19 @@
 
 GeoGebra 菜单栏的各个菜单说明。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `File_Menu.adoc` | ⬜ |
-| 2 | `Edit_Menu.adoc` | ⬜ |
-| 3 | `View_Menu.adoc` | ⬜ |
-| 4 | `Perspectives_Menu.adoc` | ⬜ |
-| 5 | `Options_Menu.adoc` | ⬜ |
-| 6 | `Tools_Menu.adoc` | ⬜ |
-| 7 | `Window_Menu.adoc` | ⬜ |
-| 8 | `Help_Menu.adoc` | ⬜ |
+| 1 | `File_Menu.adoc` | ✅ |
+| 2 | `Edit_Menu.adoc` | ✅ |
+| 3 | `View_Menu.adoc` | ✅ |
+| 4 | `Perspectives_Menu.adoc` | ✅ |
+| 5 | `Options_Menu.adoc` | ✅ |
+| 6 | `Tools_Menu.adoc` | ✅ |
+| 7 | `Window_Menu.adoc` | ✅ |
+| 8 | `Help_Menu.adoc` | ✅ |
 
 **Step 1:** 逐个翻译上述文件
 **Step 2:** 更新 `zh-en/modules/ROOT/nav.adoc`
@@ -98,27 +98,27 @@ GeoGebra 菜单栏的各个菜单说明。
 
 GeoGebra 中各类数学对象的概念说明。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `Objects.adoc` | ⬜ |
-| 2 | `General_Objects.adoc` | ⬜ |
-| 3 | `Geometric_Objects.adoc` | ⬜ |
-| 4 | `Points_and_Vectors.adoc` | ⬜ |
-| 5 | `Lines_and_Axes.adoc` | ⬜ |
-| 6 | `Conic_sections.adoc` | ⬜ |
-| 7 | `Functions.adoc` | ⬜ |
-| 8 | `Curves.adoc` | ⬜ |
-| 9 | `Inequalities.adoc` | ⬜ |
-| 10 | `Intervals.adoc` | ⬜ |
-| 11 | `Numbers_and_Angles.adoc` | ⬜ |
-| 12 | `Boolean_values.adoc` | ⬜ |
-| 13 | `Complex_Numbers.adoc` | ⬜ |
-| 14 | `Lists.adoc` | ⬜ |
-| 15 | `Matrices.adoc` | ⬜ |
-| 16 | `Texts.adoc` | ⬜ |
+| 1 | `Objects.adoc` | ✅ |
+| 2 | `General_Objects.adoc` | ✅ |
+| 3 | `Geometric_Objects.adoc` | ✅ |
+| 4 | `Points_and_Vectors.adoc` | ✅ |
+| 5 | `Lines_and_Axes.adoc` | ✅ |
+| 6 | `Conic_sections.adoc` | ✅ |
+| 7 | `Functions.adoc` | ✅ |
+| 8 | `Curves.adoc` | ✅ |
+| 9 | `Inequalities.adoc` | ✅ |
+| 10 | `Intervals.adoc` | ✅ |
+| 11 | `Numbers_and_Angles.adoc` | ✅ |
+| 12 | `Boolean_values.adoc` | ✅ |
+| 13 | `Complex_Numbers.adoc` | ✅ |
+| 14 | `Lists.adoc` | ✅ |
+| 15 | `Matrices.adoc` | ✅ |
+| 16 | `Texts.adoc` | ✅ |
 
 **Step 1:** 逐个翻译上述文件
 **Step 2:** 更新 `zh-en/modules/ROOT/nav.adoc`
@@ -131,29 +131,29 @@ GeoGebra 中各类数学对象的概念说明。
 
 对象创建、属性修改、动画、脚本等高级操作。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `Free_Dependent_and_Auxiliary_Objects.adoc` | ⬜ |
-| 2 | `Naming_Objects.adoc` | ⬜ |
-| 3 | `Labels_and_Captions.adoc` | ⬜ |
-| 4 | `Object_Properties.adoc` | ⬜ |
-| 5 | `Object_Position.adoc` | ⬜ |
-| 6 | `Change_Values.adoc` | ⬜ |
-| 7 | `Selecting_objects.adoc` | ⬜ |
-| 8 | `Context_Menu.adoc` | ⬜ |
-| 9 | `Properties_Dialog.adoc` | ⬜ |
-| 10 | `Redefine_Dialog.adoc` | ⬜ |
-| 11 | `Conditional_Visibility.adoc` | ⬜ |
-| 12 | `Dynamic_Colors.adoc` | ⬜ |
-| 13 | `Layers.adoc` | ⬜ |
-| 14 | `Tracing.adoc` | ⬜ |
-| 15 | `Point_Capturing.adoc` | ⬜ |
-| 16 | `Action_Objects.adoc` | ⬜ |
-| 17 | `Scripting.adoc` | ⬜ |
-| 18 | `Tooltips.adoc` | ⬜ |
+| 1 | `Free_Dependent_and_Auxiliary_Objects.adoc` | ✅ |
+| 2 | `Naming_Objects.adoc` | ✅ |
+| 3 | `Labels_and_Captions.adoc` | ✅ |
+| 4 | `Object_Properties.adoc` | ✅ |
+| 5 | `Object_Position.adoc` | ✅ |
+| 6 | `Change_Values.adoc` | ✅ |
+| 7 | `Selecting_objects.adoc` | ✅ |
+| 8 | `Context_Menu.adoc` | ✅ |
+| 9 | `Properties_Dialog.adoc` | ✅ |
+| 10 | `Redefine_Dialog.adoc` | ✅ |
+| 11 | `Conditional_Visibility.adoc` | ✅ |
+| 12 | `Dynamic_Colors.adoc` | ✅ |
+| 13 | `Layers.adoc` | ✅ |
+| 14 | `Tracing.adoc` | ✅ |
+| 15 | `Point_Capturing.adoc` | ✅ |
+| 16 | `Action_Objects.adoc` | ✅ |
+| 17 | `Scripting.adoc` | ✅ |
+| 18 | `Tooltips.adoc` | ✅ |
 
 **Step 1:** 逐个翻译上述文件
 **Step 2:** 更新 `zh-en/modules/ROOT/nav.adoc`
@@ -166,24 +166,24 @@ GeoGebra 中各类数学对象的概念说明。
 
 剩余的根页面，包括导出、打印、设置、工具创建等。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `Commands.adoc` | ⬜ |
-| 2 | `Tools.adoc` | ⬜ |
-| 3 | `Customizing_the_Graphics_View.adoc` | ⬜ |
-| 4 | `Settings_Dialog.adoc` | ⬜ |
-| 5 | `Keyboard_Shortcuts.adoc` | ⬜ |
-| 6 | `Predefined_Functions_and_Operators.adoc` | ⬜ |
-| 7 | `LaTeX.adoc` | ⬜ |
-| 8 | `Advanced_Features.adoc` | ⬜ |
-| 9 | `Accessibility.adoc` | ⬜ |
-| 10 | `Export_Graphics_Dialog.adoc` | ⬜ |
-| 11 | `Export_Worksheet_Dialog.adoc` | ⬜ |
-| 12 | `Export_to_LaTeX_PGF_PSTricks_and_Asymptote.adoc` | ⬜ |
-| 13 | `Printing_Options.adoc` | ⬜ |
+| 1 | `Commands.adoc` | ✅ |
+| 2 | `Tools.adoc` | ✅ |
+| 3 | `Customizing_the_Graphics_View.adoc` | ✅ |
+| 4 | `Settings_Dialog.adoc` | ✅ |
+| 5 | `Keyboard_Shortcuts.adoc` | ✅ |
+| 6 | `Predefined_Functions_and_Operators.adoc` | ✅ |
+| 7 | `LaTeX.adoc` | ✅ |
+| 8 | `Advanced_Features.adoc` | ✅ |
+| 9 | `Accessibility.adoc` | ✅ |
+| 10 | `Export_Graphics_Dialog.adoc` | ✅ |
+| 11 | `Export_Worksheet_Dialog.adoc` | ✅ |
+| 12 | `Export_to_LaTeX_PGF_PSTricks_and_Asymptote.adoc` | ✅ |
+| 13 | `Printing_Options.adoc` | ✅ |
 
 > 注：以下文件不翻译：`broken.adoc`（系统链接检查）、`missing.adoc`（系统状态）、`ToolsEN.adoc`（英文工具名列表）、`GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc`（版本对比，参考价值较低）、`Imaginary_Function.adoc`/`Real_Function.adoc`/`nCr_Function.adoc`/`nPr_Function.adoc`（极短的函数说明页，可选翻译）、`Tool_Creation_Dialog.adoc`/`Tool_Manager_Dialog.adoc`（工具创建相关，可选翻译）。
 
@@ -479,10 +479,10 @@ pnpm run build
 |------|------|--------|------|
 | 已完成 | 首批翻译样例 | 5 | ✅ 已完成 |
 | Batch 1 | 核心视图与界面基础 | 13 | ✅ 已完成 |
-| Batch 2 | 菜单系统 | 8 | ⬜ 未开始 |
-| Batch 3 | 对象与数学概念 | 16 | ⬜ 未开始 |
-| Batch 4 | 对象操作与高级功能 | 18 | ⬜ 未开始 |
-| Batch 5 | 其他根页面与索引 | 13 | ⬜ 未开始 |
+| Batch 2 | 菜单系统 | 8 | ✅ 已完成 |
+| Batch 3 | 对象与数学概念 | 16 | ✅ 已完成 |
+| Batch 4 | 对象操作与高级功能 | 18 | ✅ 已完成 |
+| Batch 5 | 其他根页面与索引 | 13 | ✅ 已完成 |
 | Batch 6 | 工具分类页 + 常用工具 | 36 | ⬜ 未开始 |
 | Batch 7 | 剩余工具详情页 | 100 | ⬜ 未开始 |
 | Batch 8 | 命令分类页 + 核心命令 | 62 | ⬜ 未开始 |

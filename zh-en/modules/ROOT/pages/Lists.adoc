@@ -1,0 +1,276 @@
+= Lists / 列表
+:page-en: Lists
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Using curly braces you can create a _list_ of several objects (e.g. points, segments, circles).
+--
+
+[.lang-zh]
+--
+使用花括号可以创建包含多个对象（例如点、线段、圆）的 _列表_。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++L = {A, B, C}++` gives you a list consisting of three prior defined points _A_, _B_, and _C_.
+* `++L = {(0, 0), (1, 1), (2, 2)}++` produces a list that consists of the entered points and also creates these nameless
+points.
+* The short syntax `++..++` creates a list of successive integers: e.g. `++-5..5++` creates the list _++{-5, -4, -3, -2,
+-1, 0, 1, 2, 3, 4, 5}++_.
+* When a rectangular set of cells in the spreadsheet is filled with data, the short syntax `++:++` creates the list of the data contained in the portion of the spreadsheet defined by the first and last given cell. The list is filled by columns, e.g. `++A1:A5++` creates the list containing the data _++{A1, A2, A3, A4, A5}++_ and `++A1:B5++` creates the list containing the data _++{A1, A2, A3, A4, A5, B1, B2, B3, B4, B5}++_.
+
+[.lang-zh]
+* `++L = {A, B, C}++` 创建一个由三个预先定义的点 _A_、_B_ 和 _C_ 组成的列表。
+* `++L = {(0, 0), (1, 1), (2, 2)}++` 生成一个由输入的点组成的列表，同时创建这些无名点。
+* 简写语法 `++..++` 创建连续整数的列表：例如 `++-5..5++` 创建列表 _++{-5, -4, -3, -2,
+-1, 0, 1, 2, 3, 4, 5}++_。
+* 当电子表格中的矩形单元格区域填有数据时，简写语法 `++:++` 创建由第一个和最后一个给定单元格定义的电子表格部分中所包含的数据列表。列表按列填充，例如 `++A1:A5++` 创建包含数据 _++{A1, A2, A3, A4, A5}++_ 的列表，`++A1:B5++` 创建包含数据 _++{A1, A2, A3, A4, A5, B1, B2, B3, B4, B5}++_ 的列表。
+====
+
+[NOTE]
+====
+[.lang-en]
+* By default, the elements of this list are not shown in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+* Lists can also be used as arguments in list operations (mentioned further in this article) or
+xref:/commands/List_Commands.adoc[List Commands].
+* Lists must contain objects of the same type (e.g. lists of numbers, lists of points...), otherwise lists operations or using lists as commands arguments might yield unreliable results.
+
+[.lang-zh]
+* 默认情况下，列表的元素不会显示在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中。
+* 列表也可以用作列表运算（本文后续提及）或 xref:/commands/List_Commands.adoc[列表命令 (List Commands)] 的参数。
+* 列表必须包含相同类型的对象（例如数值列表、点列表等），否则列表运算或将列表用作命令参数可能会产生不可靠的结果。
+====
+
+
+== Accessing Elements of Lists / 访问列表元素
+
+[.lang-en]
+--
+To access particular elements of a list you can use the xref:/commands/Element.adoc[Element Command] or the simplified
+syntax shown in the example below:
+--
+
+[.lang-zh]
+--
+要访问列表中的特定元素，可以使用 xref:/commands/Element.adoc[Element 命令] 或下面示例中所示的简化语法：
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++list = {1, 2, 3, 4, 5}++`, then:
+
+* `++list(1)++` returns the first element of the list: _1_
+* `++list(2)++` returns the second element of the list: _2_
+* .../...
+* `++list(-1)++` returns the last element of the list: _5_
+* `++list(-5)++` returns the first element of the list: _1_
+* `++list(0)++` returns _undefined_, as well as `++list(k)++` for k > 5 or k < -5
+
+[.lang-zh]
+设 `++list = {1, 2, 3, 4, 5}++`，则：
+
+* `++list(1)++` 返回列表的第一个元素：_1_
+* `++list(2)++` 返回列表的第二个元素：_2_
+* .../...
+* `++list(-1)++` 返回列表的最后一个元素：_5_
+* `++list(-5)++` 返回列表的第一个元素：_1_
+* `++list(0)++` 返回 _undefined_，当 k > 5 或 k < -5 时 `++list(k)++` 也是如此
+====
+
+== Comparing Lists of Objects / 比较对象列表
+
+[.lang-en]
+--
+You can compare two lists of objects by using the following syntaxes and commands:
+
+* `++List1 == List2++`: checks if the two lists are equal as ordered tuples, and
+yields _true_ or _false_.
+* `++List1 != List2++`: checks if the two lists are not equal as ordered tuples, and yields _true_ or _false_.
+* `++Unique(list1) == Unique(list2)++` or `++list1 \ list2 == {}++` : checks if the two lists are equal as sets (i.e.
+all repeated elements are ignored, as well as the elements order) and yields _true_ or _false_.
+* `++Sort(list1) == Sort(list2)++`: checks if the two lists are equal as
+multisets (i.e. the elements order is ignored) and yields _true_ or _false_.
+
+See also xref:/commands/Unique.adoc[Unique] and xref:/commands/Sort.adoc[Sort] commands.
+--
+
+[.lang-zh]
+--
+你可以使用以下语法和命令比较两个对象列表：
+
+* `++List1 == List2++`：检查两个列表作为有序元组是否相等，返回 _true_ 或 _false_。
+* `++List1 != List2++`：检查两个列表作为有序元组是否不相等，返回 _true_ 或 _false_。
+* `++Unique(list1) == Unique(list2)++` 或 `++list1 \ list2 == {}++`：检查两个列表作为集合是否相等（即忽略所有重复元素和元素顺序），返回 _true_ 或 _false_。
+* `++Sort(list1) == Sort(list2)++`：检查两个列表作为多重集是否相等（即忽略元素顺序），返回 _true_ 或 _false_。
+
+另请参阅 xref:/commands/Unique.adoc[Unique] 和 xref:/commands/Sort.adoc[Sort] 命令。
+--
+
+== List Operators / 列表运算符
+
+[.lang-en]
+--
+`++<Object> ∈ <List>++`: returns _true_ if _Object_ is an element of _List_
+
+`++<List1> ⊆ <List2>++`: returns _true_ if _List1_ is subset of _List2_
+
+`++<List1> ⊂ <List2>++`: returns _true_ if _List1_ is a strict subset of _List2_
+
+`++<List1> \ <List2>++`: creates the set difference of _List1_ and _List2_
+--
+
+[.lang-zh]
+--
+`++<Object> ∈ <List>++`：如果 _Object_ 是 _List_ 的元素，则返回 _true_
+
+`++<List1> ⊆ <List2>++`：如果 _List1_ 是 _List2_ 的子集，则返回 _true_
+
+`++<List1> ⊂ <List2>++`：如果 _List1_ 是 _List2_ 的真子集，则返回 _true_
+
+`++<List1> \ <List2>++`：创建 _List1_ 和 _List2_ 的差集
+--
+
+== Apply Predefined Operations and Functions to Lists / 将预定义运算和函数应用于列表
+
+[.lang-en]
+--
+If you apply xref:/Predefined_Functions_and_Operators.adoc[Predefined Functions and Operators] to lists, you will always
+get a new list as a result.
+--
+
+[.lang-zh]
+--
+如果将 xref:/Predefined_Functions_and_Operators.adoc[预定义函数和运算符 (Predefined Functions and Operators)] 应用于列表，结果总是一个新列表。
+--
+
+=== Addition and subtraction / 加法和减法
+
+[.lang-en]
+--
+* `++List1 + List2++`: adds the corresponding elements of two lists.
++
+[NOTE]
+====
+
+The two lists need to be of the same length.
+
+====
+* `++List + Number++`: adds _Number_ to every element of _List_.
+* `++List1 – List2++`: subtracts the elements of _List2_ from corresponding elements of _List1_.
++
+[NOTE]
+====
+
+The lists need to be of the same length.
+
+====
+* `++List – Number++`: subtracts _Number_ from every element of _List_.
+--
+
+[.lang-zh]
+--
+* `++List1 + List2++`：将两个列表的对应元素相加。
++
+[NOTE]
+====
+
+两个列表的长度需要相同。
+
+====
+* `++List + Number++`：将 _Number_ 加到 _List_ 的每个元素上。
+* `++List1 – List2++`：从 _List1_ 的对应元素中减去 _List2_ 的元素。
++
+[NOTE]
+====
+
+列表的长度需要相同。
+
+====
+* `++List – Number++`：从 _List_ 的每个元素中减去 _Number_。
+--
+
+=== Multiplication and division / 乘法和除法
+
+[.lang-en]
+--
+* `++List1 * List2++`: multiplies the corresponding elements of two lists.
++
+[NOTE]
+====
+
+The lists need to be of the same length. If the two lists are compatible matrices, matrix multiplication is used.
+
+====
+* `++List * Number++`: multiplies every _List_ element by the given _Number_.
+* `++List1 / List2++`: divides the elements of _List1_ by the corresponding elements of _List2_.
++
+[NOTE]
+====
+
+The two lists need to be of the same length.
+
+====
+* `++List / Number++`: divides every _List_ element by _Number_.
+* `++Number / List++`: divides _Number_ by every element of _List_.
+--
+
+[.lang-zh]
+--
+* `++List1 * List2++`：将两个列表的对应元素相乘。
++
+[NOTE]
+====
+
+列表的长度需要相同。如果两个列表是兼容的矩阵，则使用矩阵乘法。
+
+====
+* `++List * Number++`：将 _List_ 的每个元素乘以给定的 _Number_。
+* `++List1 / List2++`：将 _List1_ 的元素除以 _List2_ 的对应元素。
++
+[NOTE]
+====
+
+两个列表的长度需要相同。
+
+====
+* `++List / Number++`：将 _List_ 的每个元素除以 _Number_。
+* `++Number / List++`：将 _Number_ 除以 _List_ 的每个元素。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/Points_and_Vectors.adoc[Vector product].
+
+[.lang-zh]
+另请参阅 xref:/Points_and_Vectors.adoc[向量积 (Vector product)]。
+====
+
+=== Other examples / 其他示例
+
+[.lang-en]
+--
+* `++List ^ 2++`: squares every element of _List_.
+* `++2 ^ List++`: creates a list of powers of two, using the _List_ elements as exponents.
+* `++List1 ^ List2++`: creates a list containing _a^b_, where _a_ and _b_ are corresponding elements of _List1_ and
+_List2_.
+* `++sin(List)++`: applies the sine function to every element of _List_.
+
+User defined xref:/Functions.adoc[functions] can be applied the same way as well.
+--
+
+[.lang-zh]
+--
+* `++List ^ 2++`：对 _List_ 的每个元素求平方。
+* `++2 ^ List++`：创建以 2 为底的幂列表，使用 _List_ 的元素作为指数。
+* `++List1 ^ List2++`：创建包含 _a^b_ 的列表，其中 _a_ 和 _b_ 分别是 _List1_ 和 _List2_ 的对应元素。
+* `++sin(List)++`：对 _List_ 的每个元素应用正弦函数。
+
+用户自定义的 xref:/Functions.adoc[函数 (functions)] 也可以以相同的方式应用。
+--

@@ -1,0 +1,302 @@
+= File Menu / 文件菜单
+:page-en: File_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== [#GeoGebra_Web_and_Tablet_App_Version]#GeoGebra Web and Tablet App Version / GeoGebra 网页版和平板应用版#
+
+=== image:20px-Menu-file-new.svg.png[Menu-file-new.svg,width=20,height=20] New / 新建
+
+[.lang-en]
+--
+Opens a new and empty user interface in the same window.
+
+You are asked if you would like to save the existing construction before opening the new user interface.
+--
+
+[.lang-zh]
+--
+在同一窗口中打开一个新的空白用户界面。
+
+在打开新用户界面之前，系统会询问您是否要保存现有的构造。
+--
+
+=== image:20px-Menu-file-open.svg.png[Menu-file-open.svg,width=20,height=20] Open / 打开
+
+[.lang-en]
+--
+Allows you to open a GeoGebra worksheet (file name extension GGB) that is saved on GeoGebra or on your computer.
+--
+
+[.lang-zh]
+--
+允许您打开保存在 GeoGebra 或您的计算机上的 GeoGebra 工作表（文件扩展名为 GGB）。
+--
+
+[NOTE]
+====
+[.lang-en]
+In order to open a GeoGebra file you can also drag it to the GeoGebra window and drop it there.
+
+[.lang-zh]
+要打开 GeoGebra 文件，您也可以将其拖放到 GeoGebra 窗口中。
+====
+
+=== image:20px-Menu-file-save.svg.png[Menu-file-save.svg,width=20,height=20] Save / 保存
+
+[.lang-en]
+--
+Allows you to save your current construction on your GeoGebra account.
+--
+
+[.lang-zh]
+--
+允许您将当前构造保存到您的 GeoGebra 账户中。
+--
+
+=== image:20px-Menu-file-share.svg.png[Menu-file-share.svg,width=20,height=20] Share / 分享
+
+[.lang-en]
+--
+Uploads your worksheet directly to https://www.geogebra.org/[GeoGebra].
+--
+
+[.lang-zh]
+--
+将您的工作表直接上传到 https://www.geogebra.org/[GeoGebra]。
+--
+
+=== image:20px-Menu-file-export.svg.png[Menu-file-export.svg,width=20,height=20] Export / 导出
+
+[.lang-en]
+--
+Offers several export possibilities:
+
+* ggb
+* png
+* Animated GIF
+--
+
+[.lang-zh]
+--
+提供多种导出选项：
+
+* ggb
+* png
+* Animated GIF
+--
+
+== [#GeoGebra_Desktop_Version]#GeoGebra Desktop Version / GeoGebra 桌面版#
+
+=== image:Menu_New.png[Menu New.png,width=24,height=24] New Window / 新建窗口
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#N# (MacOS: [.kcode]#Cmd# + [.kcode]#N#)
+
+Opens a new GeoGebra window that uses the default settings of the GeoGebra user interface.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#N#（MacOS：[.kcode]#Cmd# + [.kcode]#N#）
+
+打开一个使用 GeoGebra 用户界面默认设置的新 GeoGebra 窗口。
+--
+
+[NOTE]
+====
+[.lang-en]
+If you change and save some of these settings, the new GeoGebra window will open using your customized settings.
+
+[.lang-zh]
+如果您更改并保存了某些设置，新的 GeoGebra 窗口将使用您自定义的设置打开。
+====
+
+=== New / 新建
+
+[.lang-en]
+--
+Opens a new and empty user interface in the same GeoGebra window. You are asked if you would like to save the existing
+construction before opening the new user interface.
+--
+
+[.lang-zh]
+--
+在同一 GeoGebra 窗口中打开一个新的空白用户界面。在打开新用户界面之前，系统会询问您是否要保存现有的构造。
+--
+
+=== image:Menu_Open.png[Menu Open.png,width=24,height=24] Open... / 打开...
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#O# (MacOS: [.kcode]#Cmd# + [.kcode]#O#)
+
+Opens a GeoGebra worksheet (file name extension GGB), GeoGebra tool (file name extension GGT) or dynamic worksheet (HTM
+or HTML file produced by GeoGebra) that is saved on your computer.
+
+It also allows you to open and insert a GeoGebra file in another one.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#O#（MacOS：[.kcode]#Cmd# + [.kcode]#O#）
+
+打开保存在您计算机上的 GeoGebra 工作表（文件扩展名为 GGB）、GeoGebra 工具（文件扩展名为 GGT）或动态工作表 (Dynamic Worksheets)（由 GeoGebra 生成的 HTM 或 HTML 文件）。
+
+它还允许您在另一个 GeoGebra 文件中打开并插入一个 GeoGebra 文件。
+--
+
+[NOTE]
+====
+[.lang-en]
+In order to open a GeoGebra file you can also drag it to the GeoGebra window and drop it there.
+
+[.lang-zh]
+要打开 GeoGebra 文件，您也可以将其拖放到 GeoGebra 窗口中。
+====
+
+=== image:Menu_Open.png[Menu Open.png,width=24,height=24] Open from GeoGebra... / 从 GeoGebra 打开...
+
+[.lang-en]
+--
+Opens the GeoGebra Web page, our collection of free materials, in which you can select and open a file into your
+GeoGebra window by double-clicking it.
+--
+
+[.lang-zh]
+--
+打开 GeoGebra 网页——我们的免费资源集合，您可以在其中双击选择并打开文件到您的 GeoGebra 窗口中。
+--
+
+=== Open Recent (submenu) / 最近打开（子菜单）
+
+[.lang-en]
+--
+Lists up to eight recently opened files.
+--
+
+[.lang-zh]
+--
+列出最多八个最近打开的文件。
+--
+
+=== image:Menu_Save.png[Menu Save.png,width=24,height=24] Save / 保存
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#S# (MacOS: [.kcode]#Cmd# + [.kcode]#S#)
+
+Allows you to save your current construction as a GeoGebra file (file name extension GGB) on your computer.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#S#（MacOS：[.kcode]#Cmd# + [.kcode]#S#）
+
+允许您将当前构造保存为 GeoGebra 文件（文件扩展名为 GGB）到您的计算机上。
+--
+
+[NOTE]
+====
+[.lang-en]
+If the file was saved before, this menu item overwrites the old file by using the same file name.
+
+[.lang-zh]
+如果该文件之前已保存过，此菜单项将使用相同的文件名覆盖旧文件。
+====
+
+=== Save as... / 另存为...
+
+[.lang-en]
+--
+Allows you to save your current construction as a GeoGebra file (file name extension GGB). You will be asked to enter a
+new name for your GeoGebra file before it is saved on your computer.
+--
+
+[.lang-zh]
+--
+允许您将当前构造另存为 GeoGebra 文件（文件扩展名为 GGB）。在文件保存到计算机之前，系统会要求您为 GeoGebra 文件输入一个新名称。
+--
+
+=== image:Export_small.png[Export small.png,width=24,height=24] Share / 分享
+
+[.lang-en]
+--
+Lets you upload your worksheet directly to https://www.geogebra.org/[GeoGebra], see also
+xref:/Export_Worksheet_Dialog.adoc[Dynamic Worksheet as Webpage (html)...] .
+--
+
+[.lang-zh]
+--
+允许您将工作表直接上传到 https://www.geogebra.org/[GeoGebra]，另请参阅
+xref:/Export_Worksheet_Dialog.adoc[动态工作表 (Dynamic Worksheets) 导出为网页 (html)...] 。
+--
+
+=== Export (submenu) / 导出（子菜单）
+
+[.lang-en]
+--
+Offers several export possibilities:
+
+* image:Text-html.png[Text-html.png,width=16,height=16] xref:/Export_Worksheet_Dialog.adoc[Dynamic Worksheet as Webpage
+(html)...]
+* image:Image-x-generic.png[Image-x-generic.png,width=16,height=16] xref:/Export_Graphics_Dialog.adoc[Graphics View as
+Picture (png, eps)…]
+* image:Edit-copy.png[Edit-copy.png,width=16,height=16] Graphics View to Clipboard
+* ...and xref:/Export_to_LaTeX_PGF_PSTricks_and_Asymptote.adoc[others]
+--
+
+[.lang-zh]
+--
+提供多种导出选项：
+
+* image:Text-html.png[Text-html.png,width=16,height=16] xref:/Export_Worksheet_Dialog.adoc[动态工作表导出为网页 (html)...]
+* image:Image-x-generic.png[Image-x-generic.png,width=16,height=16] xref:/Export_Graphics_Dialog.adoc[图形视图导出为图片 (png, eps)…]
+* image:Edit-copy.png[Edit-copy.png,width=16,height=16] 图形视图 (Graphics View) 复制到剪贴板
+* ...以及 xref:/Export_to_LaTeX_PGF_PSTricks_and_Asymptote.adoc[其他格式]
+--
+
+=== image:Menu_Print_Preview.png[Menu Print Preview.png,width=24,height=24] Print Preview / 打印预览
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#P# (MacOS: [.kcode]#Cmd# + [.kcode]#P#)
+
+Opens the xref:./Printing_Options.adoc[Print Preview window] for the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]. You may specify _Title_, _Author_, _Date_ and
+the _Scale_ of your printout (in cm).
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#P#（MacOS：[.kcode]#Cmd# + [.kcode]#P#）
+
+打开 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的 xref:./Printing_Options.adoc[打印预览窗口]。您可以指定打印输出的__标题__、__作者__、__日期__和__缩放比例__（单位：厘米）。
+--
+
+[NOTE]
+====
+[.lang-en]
+Press [.kcode]#Enter# after a change is made in order to update the preview of your printout.
+
+[.lang-zh]
+更改后按 [.kcode]#Enter# 键以更新打印输出的预览。
+====
+
+=== image:Menu_Close.png[Menu Close.png,width=24,height=24] Close / 关闭
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Alt# + [.kcode]#F4# (MacOS: [.kcode]#Cmd# + [.kcode]#W#)
+
+Closes the GeoGebra window. If you didn't save your construction prior to selecting _Close_, you are asked if you would
+like to do so.
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Alt# + [.kcode]#F4#（MacOS：[.kcode]#Cmd# + [.kcode]#W#）
+
+关闭 GeoGebra 窗口。如果您在选择__关闭 (Close)__之前未保存构造，系统会询问您是否要保存。
+--

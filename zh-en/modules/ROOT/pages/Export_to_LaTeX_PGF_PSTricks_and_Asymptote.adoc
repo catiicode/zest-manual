@@ -1,0 +1,109 @@
+= Export to LaTeX (PGF, PSTricks) and Asymptote / 导出为 LaTeX (PGF, PSTricks) 和 Asymptote
+:page-en: Export_to_LaTeX_PGF_PSTricks_and_Asymptote
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The following only applies to the GeoGebra Desktop Version.
+
+[.lang-zh]
+以下内容仅适用于 GeoGebra 桌面版。
+====
+
+:toc:
+
+== Export - Graphics View as Animated GIF... / 导出 - 图形视图为动画 GIF...
+
+[.lang-en]
+--
+When the dynamic construction depends on a slider, this menu item allows you to save the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]
+as an https://en.wikipedia.org/wiki/Animated_GIF#Animated_GIF[Animated GIF]. Just drag a selection rectangle around the
+portion of the construction you need to export (or resize the GeoGebra window), then select File -> Export -> Graphics
+View as Animated GIF. A dialog will let you choose the animating slider name, as well as the timing between frames and
+the option to display the animation as loop.
+--
+
+[.lang-zh]
+--
+当动态构造依赖于滑动条时，此菜单项允许您将
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图]
+保存为 https://en.wikipedia.org/wiki/Animated_GIF#Animated_GIF[动画 GIF]。只需在需要导出的构造部分周围拖动选择矩形
+（或调整 GeoGebra 窗口大小），然后选择 文件 (File) -> 导出 (Export) -> 图形视图导出为动画 GIF (Graphics View as Animated GIF)。
+对话框将允许您选择动画滑动条名称、帧之间的时间间隔以及是否循环播放动画的选项。
+--
+
+== Export - Graphics View as PSTricks... / 导出 - 图形视图为 PSTricks...
+
+[.lang-en]
+--
+Keyboard shortcut: [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#T# (MacOS: [.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#T#)
+--
+
+[.lang-zh]
+--
+键盘快捷键：[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#T#（MacOS：[.kcode]#Cmd# + [.kcode]#Shift# + [.kcode]#T#）
+--
+
+[.lang-en]
+--
+This menu item allows you to save the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_Graphics View_ as a https://tug.org/PSTricks/main.cgi/[PSTricks] picture file, which is a xref:/LaTeX.adoc[LaTeX]
+picture format.
+--
+
+[.lang-zh]
+--
+此菜单项允许您将 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_图形视图 (Graphics View)_ 保存为 https://tug.org/PSTricks/main.cgi/[PSTricks] 图片文件，这是一种 xref:/LaTeX.adoc[LaTeX]
+图片格式。
+--
+
+== Export - Graphics View as PGF/TiKZ... / 导出 - 图形视图为 PGF/TiKZ...
+
+[.lang-en]
+--
+This menu item allows you to save the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_Graphics View_ as a https://sourceforge.net/projects/pgf/[PGF] picture file, which is a xref:/LaTeX.adoc[LaTeX] picture
+format.
+--
+
+[.lang-zh]
+--
+此菜单项允许您将 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_图形视图 (Graphics View)_ 保存为 https://sourceforge.net/projects/pgf/[PGF] 图片文件，这是一种 xref:/LaTeX.adoc[LaTeX]
+图片格式。
+--
+
+== Export - Graphics View as Asymptote... / 导出 - 图形视图为 Asymptote...
+
+[.lang-en]
+--
+This menu item allows you to save the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_Graphics View_ as an https://asymptote.sourceforge.io/[Asymptote] picture file.
+--
+
+[.lang-zh]
+--
+此菜单项允许您将 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_图形视图 (Graphics View)_ 保存为 https://asymptote.sourceforge.io/[Asymptote] 图片文件。
+--
+
+== Limits of these export functions / 这些导出功能的限制
+
+[.lang-en]
+--
+Apart from Animated GIF export, these exports work only for the 2D View and the following object types can't be exported
+
+* implicit curves
+* loci
+--
+
+[.lang-zh]
+--
+除动画 GIF 导出外，这些导出功能仅适用于 2D 视图，且以下对象类型无法导出
+
+* 隐式曲线
+* 轨迹
+--

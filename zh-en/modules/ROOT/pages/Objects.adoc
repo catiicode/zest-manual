@@ -1,0 +1,41 @@
+= Objects / 对象
+:page-en: Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Mathematical Objects / 数学对象
+
+[.lang-en]
+--
+GeoGebra supports a number of different mathematical objects and related options:
+
+* xref:/Geometric_Objects.adoc[Geometric Objects]
+* xref:/General_Objects.adoc[General Objects]
+* xref:/Action_Objects.adoc[Action Objects]
+* xref:/Object_Properties.adoc[Object Properties]
+* xref:/Naming_Objects.adoc[Naming Objects]
+* xref:/Labels_and_Captions.adoc[Labels and Captions]
+* xref:/Selecting_objects.adoc[Selecting objects]
+* xref:/Change_Values.adoc[Change Values]
+* xref:/Animation.adoc[Animation]
+* xref:/Tracing.adoc[Tracing]
+* xref:/Advanced_Features.adoc[Advanced Features]
+* xref:/Scripting.adoc[Scripting]
+--
+
+[.lang-zh]
+--
+GeoGebra 支持多种不同的数学对象及相关选项：
+
+* xref:/Geometric_Objects.adoc[几何对象]
+* xref:/General_Objects.adoc[一般对象]
+* xref:/Action_Objects.adoc[操作对象]
+* xref:/Object_Properties.adoc[对象属性]
+* xref:/Naming_Objects.adoc[命名对象]
+* xref:/Labels_and_Captions.adoc[标签与说明]
+* xref:/Selecting_objects.adoc[选择对象]
+* xref:/Change_Values.adoc[更改值]
+* xref:/Animation.adoc[动画]
+* xref:/Tracing.adoc[追踪]
+* xref:/Advanced_Features.adoc[高级功能]
+* xref:/Scripting.adoc[脚本]
+--

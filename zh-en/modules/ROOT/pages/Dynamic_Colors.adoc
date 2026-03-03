@@ -1,0 +1,96 @@
+= Dynamic Colors / 动态颜色
+:page-en: Dynamic_Colors
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In GeoGebra, you can change the objects' colour using the _Colour_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog].
+The colour of an object can also be set to change dynamically: open the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of the object whose colour you
+would like to define, then select the _Advanced_ tab. The _Dynamic Colours_ sections contains three input boxes which
+allow you to enter the main colour's components: _Red_, _Green_, and _Blue_.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，你可以使用 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _颜色 (Colour)_ 选项卡来更改对象的颜色。对象的颜色也可以设置为动态变化：打开你想要定义颜色的对象的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_，然后选择 _高级 (Advanced)_ 选项卡。_动态颜色 (Dynamic Colours)_ 部分包含三个输入框，允许你输入主要颜色的分量：_红色 (Red)_、_绿色 (Green)_ 和 _蓝色 (Blue)_。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The RGB values of the main colours are displayed to the right of the _Preview_ box in the _Colour_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_.
+* Dynamic colours can also be defined entering a function with range [0,1].
+
+[.lang-zh]
+* 主要颜色的 RGB 值显示在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _颜色_ 选项卡中 _预览 (Preview)_ 框的右侧。
+* 动态颜色也可以通过输入范围为 [0,1] 的函数来定义。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* Create three xref:/tools/Slider.adoc[sliders] a, b, and c with an interval from 0 to 1.
+* Create a polygon, whose colour will be dynamically related to the sliders values.
+* Open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ for the polygon,
+then enter the names of the three sliders into the _Red_, _Green_ and _Blue_ input boxes.
+* Close the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ and change the
+values of the sliders in order to find out how each colour component influences the resulting colour of the polygon.
+
+[NOTE]
+=====
+You may also xref:/Animation.adoc[animate] the sliders with different speeds, in order to see the colour of the polygon
+change automatically.
+=====
+
+[.lang-zh]
+* 创建三个区间从 0 到 1 的 xref:/tools/Slider.adoc[滑动条 (sliders)] a、b 和 c。
+* 创建一个多边形，其颜色将与滑动条的值动态关联。
+* 打开该多边形的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_，然后将三个滑动条的名称分别输入到 _红色_、_绿色_ 和 _蓝色_ 输入框中。
+* 关闭 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_，并更改滑动条的值，以了解每个颜色分量如何影响多边形的最终颜色。
+
+[NOTE]
+=====
+你也可以以不同的速度 xref:/Animation.adoc[动画演示 (animate)] 滑动条，以便观察多边形颜色的自动变化。
+=====
+====
+
+[.lang-en]
+--
+The _Dynamic Colours_ section also contains an input box which allows you to change the _Opacity_ of the selected
+object. You can enter a number ranging in [0,1] (where 0 means transparent, and 1 means 100% opaque), as well as a
+slider, in order to obtain a dynamic opacity. Other numbers will be ignored.
+--
+
+[.lang-zh]
+--
+_动态颜色_ 部分还包含一个输入框，允许你更改所选对象的 _不透明度 (Opacity)_。你可以输入一个范围在 [0,1] 内的数字（其中 0 表示透明，1 表示 100% 不透明），也可以使用滑动条来获得动态不透明度。其他数字将被忽略。
+--
+
+== RGB / HSV / HSL
+
+[.lang-en]
+--
+Some dynamic colouring patterns can be obtained using a different colour model. Besides the default
+RGB, GeoGebra offers two more models, HSV
+and HSL, that can be selected in the drop down list displayed at the bottom of
+the _Dynamic Colours_ section of the _Advanced_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_.
+--
+
+[.lang-zh]
+--
+一些动态着色模式可以使用不同的颜色模型来实现。除了默认的 RGB 模型外，GeoGebra 还提供了两种额外的模型：HSV 和 HSL，可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _高级_ 选项卡中 _动态颜色_ 部分底部显示的下拉列表中选择。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+To make a point _A_ go through all the colours of the rainbow when moved left and right, switch to _HSV_ mode, then set
+_Saturation_ and _Value_ to 1, and _Hue_ to `++x(A)++`.
+
+[.lang-zh]
+要使点 _A_ 在左右移动时经历彩虹的所有颜色，切换到 _HSV_ 模式，然后将 _饱和度 (Saturation)_ 和 _明度 (Value)_ 设置为 1，将 _色相 (Hue)_ 设置为 `++x(A)++`。
+====

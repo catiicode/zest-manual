@@ -1,0 +1,142 @@
+= Action Objects / 操作对象
+:page-en: Action_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+For interactive worksheets with xref:/Scripting.adoc[scripting] Action Objects may come handy. There are four types of
+them:
+--
+
+[.lang-zh]
+--
+对于带有 xref:/Scripting.adoc[脚本 (scripting)] 的交互式工作表，操作对象 (Action Objects) 可能非常有用。它们有四种类型：
+--
+
+== Checkboxes / 复选框
+
+[.lang-en]
+--
+Checkboxes are graphical representations of xref:/Boolean_values.adoc[Boolean values]. See
+image:22px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=22,height=22] xref:/tools/Check_Box.adoc[Check Box
+Tool] for details. Checkboxes can be created using the aforementioned tool or the xref:/commands/Checkbox.adoc[Checkbox
+Command].
+--
+
+[.lang-zh]
+--
+复选框是 xref:/Boolean_values.adoc[布尔值 (Boolean values)] 的图形表示。详情参见 image:22px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=22,height=22] xref:/tools/Check_Box.adoc[复选框工具 (Check Box
+Tool)]。复选框可以使用上述工具或 xref:/commands/Checkbox.adoc[Checkbox 命令] 创建。
+--
+
+== Input Boxes / 输入框
+
+[.lang-en]
+--
+Input Boxes work as text inputs for xref:/Scripting.adoc[scripts]. The script is triggered by changing text in the Input
+Box and either pressing enter or leaving the Input Box. The inserted value may be accessed using the %0 variable.
+--
+
+[.lang-zh]
+--
+输入框 (Input Boxes) 用作 xref:/Scripting.adoc[脚本] 的文本输入。通过更改输入框中的文本并按回车键或离开输入框来触发脚本。插入的值可以通过 %0 变量访问。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Input Box with `++a=a+%0++` in its _OnClick_ script will increase number _a_ by the entered value. Works only if _a_ is
+xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free].
+
+[.lang-zh]
+在 _OnClick_ 脚本中包含 `++a=a+%0++` 的输入框将按输入的值增加数字 _a_。仅当 _a_ 是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (free)] 时才有效。
+====
+
+[.lang-en]
+--
+If you want the Input Box to change value of a free object (or redefine dependent object), you may define that object as
+linked. This way you don't have to insert any script. Input Boxes can be created using the
+image:22px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=22,height=22] xref:/tools/Input_Box.adoc[Input
+Box Tool] or the xref:/commands/InputBox.adoc[InputBox Command].
+--
+
+[.lang-zh]
+--
+如果你希望输入框更改自由对象的值（或重新定义从属对象），你可以将该对象定义为关联对象。这样你就不必插入任何脚本。输入框可以使用 image:22px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=22,height=22] xref:/tools/Input_Box.adoc[输入框工具 (Input
+Box Tool)] 或 xref:/commands/InputBox.adoc[InputBox 命令] 创建。
+--
+
+== Buttons / 按钮
+
+[.lang-en]
+--
+Buttons are meant to trigger scripts by being clicked. Although scripts can be triggered by clicking any other object
+(e.g. an xref:/tools/Image.adoc[image]), using buttons for this makes your worksheet more intuitive. Buttons can be
+created using the image:22px-Mode_buttonaction.svg.png[Mode buttonaction.svg,width=22,height=22]
+xref:/tools/Button.adoc[Button Tool] or the xref:/commands/Button.adoc[Button Command].
+--
+
+[.lang-zh]
+--
+按钮用于通过点击来触发脚本。虽然通过点击任何其他对象（例如 xref:/tools/Image.adoc[图片 (image)]）也可以触发脚本，但使用按钮会使你的工作表更加直观。按钮可以使用 image:22px-Mode_buttonaction.svg.png[Mode buttonaction.svg,width=22,height=22]
+xref:/tools/Button.adoc[按钮工具 (Button Tool)] 或 xref:/commands/Button.adoc[Button 命令] 创建。
+--
+
+[NOTE]
+====
+[.lang-en]
+The _Properties_ panel of buttons needs to be closed for scripts to work.
+
+[.lang-zh]
+按钮的 _属性_ 面板需要关闭才能使脚本正常工作。
+====
+
+== Drop-down lists / 下拉列表
+
+[.lang-en]
+--
+If you want to show the contents of a list, organized in a drop-down list:
+
+* in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View]: check the _Draw as drop-down list_ box in the _Basics_ tab of the
+image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] xref:/Properties_Dialog.adoc[Properties Dialog] of
+the list.
+* in the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View]: enter a list into the spreadsheet, then check the _Use Buttons and
+Checkboxes_ box in the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+_Spreadsheet Options_.
+--
+
+[.lang-zh]
+--
+如果你想将列表的内容以下拉列表的形式显示：
+
+* 在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图] 中：在该列表的 image:18px-Menu-options.svg.png[Menu-options.svg,width=18,height=18] xref:/Properties_Dialog.adoc[属性对话框] 的 _基本 (Basics)_ 选项卡中勾选 _绘制为下拉列表 (Draw as drop-down list)_ 选项。
+* 在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[电子表格视图] 中：在电子表格中输入一个列表，然后在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格选项 (Spreadsheet Options)_ 中勾选 _使用按钮和复选框 (Use Buttons and Checkboxes)_ 选项。
+--
+
+[.lang-en]
+--
+The selected element of a drop-down list may be also obtained using xref:/commands/SelectedIndex.adoc[SelectedIndex] and
+xref:/commands/SelectedElement.adoc[SelectedElement] commands.
+--
+
+[.lang-zh]
+--
+下拉列表中选定的元素也可以使用 xref:/commands/SelectedIndex.adoc[SelectedIndex] 和 xref:/commands/SelectedElement.adoc[SelectedElement] 命令获取。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+To create a drop-down list with three functions `++x+1++`, `++x^2++`, `++sqrt(x)++`, first create a list by typing
+`++L={x+1, x^2,sqrt(x)}++` in the input bar. Then right-click the list in _Algebra View_ and select _Object
+Properties..._. Select the _Draw as drop-down list_ option in the appearing dialog window. You can also enter a caption
+that describes the drop-down list. In order to plot in _Graphics View_ the currently selected function, enter the
+command `++SelectedElement(L)++` in the input bar .
+
+[.lang-zh]
+要创建一个包含三个函数 `++x+1++`、`++x^2++`、`++sqrt(x)++` 的下拉列表，首先在输入栏中输入 `++L={x+1, x^2,sqrt(x)}++` 创建一个列表。然后在 _代数视图_ 中右键点击该列表并选择 _对象属性..._。在出现的对话窗口中选择 _绘制为下拉列表_ 选项。你还可以输入描述下拉列表的标题。要在 _图形视图_ 中绘制当前选定的函数，请在输入栏中输入命令 `++SelectedElement(L)++`。
+====

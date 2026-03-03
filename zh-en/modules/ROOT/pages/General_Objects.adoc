@@ -1,0 +1,29 @@
+= General Objects / 一般对象
+:page-en: General_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Besides xref:/Geometric_Objects.adoc[Geometric Objects] GeoGebra can also handle
+
+* xref:/Numbers_and_Angles.adoc[Numbers and Angles]
+* xref:/Complex_Numbers.adoc[Complex Numbers]
+* xref:/Boolean_values.adoc[Boolean values]
+* xref:/Lists.adoc[Lists]
+* xref:/Matrices.adoc[Matrices]
+* xref:/Texts.adoc[Texts]
+* xref:./tools/Image.adoc[Images]
+--
+
+[.lang-zh]
+--
+除了 xref:/Geometric_Objects.adoc[几何对象] 之外，GeoGebra 还可以处理
+
+* xref:/Numbers_and_Angles.adoc[数值与角度]
+* xref:/Complex_Numbers.adoc[复数]
+* xref:/Boolean_values.adoc[布尔值]
+* xref:/Lists.adoc[列表]
+* xref:/Matrices.adoc[矩阵]
+* xref:/Texts.adoc[文本]
+* xref:./tools/Image.adoc[图像]
+--

@@ -1,0 +1,57 @@
+= Change Values / 更改值
+:page-en: Change_Values
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+There are two ways of manipulating a free object's value:
+--
+
+[.lang-zh]
+--
+有两种方法可以操作自由对象的值：
+--
+
+[.lang-en]
+--
+* Change the value of the object by entering its name and the new value in the xref:/Input_Bar.adoc[Input Bar].
+--
+
+[.lang-zh]
+--
+* 在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入对象名称和新值来更改对象的值。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+If you want to change the value of an existing number a = 3, type `++a = 5++` in the Input Bar and press
+[.kcode]#Enter#.
+
+[.lang-zh]
+如果你想更改现有数值 a = 3 的值，在输入栏中输入 `++a = 5++` 并按 [.kcode]#Enter#。
+====
+
+[.lang-en]
+--
+* Edit the algebraic representation: Activate image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]
+xref:/tools/Move.adoc[Move Tool] and double click on the object in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View]. This opens a text box where you can edit the
+object's value. Press [.kcode]#Enter# to apply your changes.
+--
+
+[.lang-zh]
+--
+* 编辑代数表示：激活 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] xref:/tools/Move.adoc[移动工具 (Move Tool)]，然后在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中双击对象。这将打开一个文本框，你可以在其中编辑对象的值。按 [.kcode]#Enter# 应用更改。
+--
+
+[NOTE]
+====
+[.lang-en]
+While free objects' values can be changed directly, the values of dependent objects can only be influenced by changing
+their parent objects or by redefining the dependent object.
+
+[.lang-zh]
+虽然自由对象的值可以直接更改，但从属对象的值只能通过更改其父对象或重新定义从属对象来改变。
+====

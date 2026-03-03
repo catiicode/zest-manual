@@ -1,0 +1,78 @@
+= Printing Options / 打印选项
+:page-en: Printing_Options
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+*The following only applies to the GeoGebra Desktop Version!*
+--
+
+[.lang-zh]
+--
+*以下内容仅适用于 GeoGebra 桌面版！*
+--
+
+== Printing the image:22px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=22,height=22] Graphics View / 打印图形视图
+
+[.lang-en]
+--
+GeoGebra allows you to print the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] of your constructions. You can find the corresponding item _Print Preview_ in
+the image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] xref:/File_Menu.adoc[File Menu]. In the appearing
+_Print Preview Dialog_ window, you can specify the Title, Author, and a Date for the construction. In addition, you can
+set the Scale of your printout (in cm) and change the Orientation of the paper used (portrait or landscape).
+--
+
+[.lang-zh]
+--
+GeoGebra 允许您打印构造的 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图]。您可以在
+image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] xref:/File_Menu.adoc[文件菜单] 中找到相应的 _打印预览 (Print Preview)_ 项。
+在弹出的 _打印预览对话框 (Print Preview Dialog)_ 窗口中，您可以指定构造的标题 (Title)、作者 (Author) 和日期 (Date)。
+此外，您可以设置打印输出的比例 (Scale)（以厘米为单位）并更改所用纸张的方向 (Orientation)（纵向或横向）。
+--
+
+[NOTE]
+====
+[.lang-en]
+In order to update the _Print Preview_ after you made changes to the text or layout of the printout, you need to press
+[.kcode]#Enter#.
+
+[.lang-zh]
+在对打印输出的文本或布局进行更改后，您需要按 [.kcode]#Enter# 键来更新 _打印预览 (Print Preview)_。
+====
+
+== Printing the image:22px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=22,height=22] Construction Protocol / 打印构造步骤
+
+[.lang-en]
+--
+If you want to print the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[Construction Protocol], you first need to open the
+Construction Protocol dialog window by using the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16]
+xref:/View_Menu.adoc[View Menu]. Then, select Print... from the File menu of this new window. The Print dialog window
+allows you to enter the Author or change the paper Margins and Orientation before printing the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] Construction
+Protocol.
+--
+
+[.lang-zh]
+--
+如果您想打印 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[构造步骤]，您首先需要通过
+image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] xref:/View_Menu.adoc[视图菜单] 打开构造步骤对话框窗口。
+然后，从该新窗口的文件菜单中选择 打印... (Print...)。打印对话框窗口允许您在打印
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+构造步骤 (Construction Protocol) 之前输入作者 (Author) 或更改纸张边距 (Margins) 和方向 (Orientation)。
+--
+
+[NOTE]
+====
+[.lang-en]
+You may switch the different columns Name, Definition, Command, Algebra, and Breakpoint of the Construction Protocol on
+and off by using the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] xref:/View_Menu.adoc[View Menu] of
+the Construction Protocol dialog window.
+
+[.lang-zh]
+您可以通过构造步骤对话框窗口的 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] xref:/View_Menu.adoc[视图菜单]
+来开启和关闭构造步骤的不同列：名称 (Name)、定义 (Definition)、命令 (Command)、代数 (Algebra) 和断点 (Breakpoint)。
+====

@@ -1,0 +1,250 @@
+= Scripting / 脚本
+:page-en: Scripting
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Script is a sequence of commands, that are executed one after each other.
+
+GeoGebra supports two scripting languages - GGBScript and Javascript. You can enter scripts in the _Scripting_ tab of
+the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog]
+of the object you want to assign a script to.
+--
+
+[.lang-zh]
+--
+脚本 (Script) 是依次执行的一系列命令。
+
+GeoGebra 支持两种脚本语言——GGBScript 和 Javascript。你可以在要分配脚本的对象的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _脚本 (Scripting)_ 选项卡中输入脚本。
+--
+
+[NOTE]
+====
+[.lang-en]
+The _Properties_ panel needs to be closed for scripts to work.
+
+[.lang-zh]
+_属性_ 面板需要关闭才能使脚本正常工作。
+====
+
+[.lang-en]
+--
+Different objects support different types of scripting; the execution of scripts can be triggered by :
+
+* clicking a particular object (_OnClick_ tab)
+* updating a particular object (when value or properties of the object are changed) (_OnUpdate_ tab)
+* changing the content of an input box (_OnChange_ tab)
+* when the mouse button is released (or finger is removed from the screen for touch devices) after dragging an object
+(_On Drag-end_ tab)
+* loading the file (for JavaScript - _Global Javascript_ tab)
+* Javascript listeners (see the API reference)
+--
+
+[.lang-zh]
+--
+不同的对象支持不同类型的脚本；脚本的执行可以通过以下方式触发：
+
+* 点击特定对象（_OnClick_ 选项卡）
+* 更新特定对象（当对象的值或属性发生更改时）（_OnUpdate_ 选项卡）
+* 更改输入框的内容（_OnChange_ 选项卡）
+* 拖动对象后释放鼠标按钮（或在触摸设备上从屏幕上移开手指）（_On Drag-end_ 选项卡）
+* 加载文件（对于 JavaScript——_Global Javascript_ 选项卡）
+* Javascript 监听器（参见 API 参考文档）
+--
+
+[.lang-en]
+--
+The difference between _OnUpdate_ and _OnChange_ scripting for an input box is that in case the script is entered in the
+_OnUpdate_ tab, it is executed only when the focus is removed from the input box (by e.g. clicking on a button, clicking
+in the _Graphics View_, etc...), whereas scripting entered in the _OnChange tab_ will be executed as soon as the content
+of the input box changes, and the focus is still on the input box itself.
+--
+
+[.lang-zh]
+--
+对于输入框，_OnUpdate_ 和 _OnChange_ 脚本的区别在于：如果脚本输入在 _OnUpdate_ 选项卡中，它仅在焦点从输入框移开时执行（例如点击按钮、点击 _图形视图_ 等）；而输入在 _OnChange_ 选项卡中的脚本会在输入框内容发生更改时立即执行，此时焦点仍在输入框本身。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Check this https://www.geogebra.org/m/bek5uqah demo of _OnChange_ and _OnUpdate_ scripts for an input box.
+* Check this https://www.geogebra.org/m/kxgvyqvj demo of _OnDrag-end_ scripting for a draggable point.
+
+[.lang-zh]
+* 查看此 https://www.geogebra.org/m/bek5uqah 演示，了解输入框的 _OnChange_ 和 _OnUpdate_ 脚本。
+* 查看此 https://www.geogebra.org/m/kxgvyqvj 演示，了解可拖动点的 _OnDrag-end_ 脚本。
+====
+
+== GGBScript
+
+[.lang-en]
+--
+You can create scripts consisting of GeoGebra commands, as you would use them in the xref:/Input_Bar.adoc[Input Bar].
+After triggering the script, every command is executed, in the same order they are written, sequentially.
+--
+
+[.lang-zh]
+--
+你可以创建由 GeoGebra 命令组成的脚本，就像在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中使用它们一样。触发脚本后，每条命令按照书写的顺序依次执行。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* _a_ is an integer-valued xref:/tools/Slider.adoc[slider] ranging from 1 to 3 (therefore Increment equals 1)
+* type in: `++list1 = {"red", "green", "blue"}++`
+* in properties of _a_, set "On Update" script to `++SetColor(a, Element(list1, a))++`
+* by moving the slider you change its color
+
+[.lang-zh]
+* _a_ 是一个取整数值的 xref:/tools/Slider.adoc[滑动条]，范围从 1 到 3（因此增量等于 1）
+* 输入：`++list1 = {"red", "green", "blue"}++`
+* 在 _a_ 的属性中，将"On Update"脚本设置为 `++SetColor(a, Element(list1, a))++`
+* 移动滑动条即可更改其颜色
+====
+
+[.lang-en]
+--
+*Explanation:* Every time the slider is moved, there an update occurs. So, for every move the script is called and the
+value of _a_ is used to get one color from the list and change the color of the slider _a_.
+--
+
+[.lang-zh]
+--
+*说明：* 每次移动滑动条时都会发生更新。因此，每次移动都会调用脚本，并使用 _a_ 的值从列表中获取一种颜色来更改滑动条 _a_ 的颜色。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can use `++#++` to start a comment
+
+[.lang-zh]
+你可以使用 `++#++` 来开始注释
+====
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* Some commands can only be used for scripting. The
+list of these command is available in the xref:/commands/Scripting_Commands.adoc[Scripting_Commands] page.
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 一些命令只能用于脚本。这些命令的列表可在 xref:/commands/Scripting_Commands.adoc[脚本命令 (Scripting_Commands)] 页面中找到。
+====
+
+== JavaScript
+
+[.lang-en]
+--
+JavaScript is a programming language used by many Internet technologies. Unlike GeoGebra Script, in Javascript commands
+don't have to be executed as a simple sequence, but a control flow (`++if++`, `++while++`, `++for++`) can be used. For
+generic JavaScript you can find a nice tutorial on
+https://developer.mozilla.org/en/JavaScript/Guide[developer.mozilla.org]. In GeoGebra, you can use special JavaScript
+methods which allow you to change the construction. These methods belong to ggbApplet object, which means that you call
+them as `++ggbApplet.method_name(parameter,..,parameter)++`. For complete list of these methods see
+the API reference.
+--
+
+[.lang-zh]
+--
+JavaScript 是一种被许多互联网技术使用的编程语言。与 GeoGebra Script 不同，在 Javascript 中命令不必作为简单序列执行，而是可以使用控制流（`++if++`、`++while++`、`++for++`）。关于通用 JavaScript，你可以在 https://developer.mozilla.org/en/JavaScript/Guide[developer.mozilla.org] 上找到一个很好的教程。在 GeoGebra 中，你可以使用特殊的 JavaScript 方法来更改构造。这些方法属于 ggbApplet 对象，这意味着你需要以 `++ggbApplet.method_name(parameter,..,parameter)++` 的方式调用它们。有关这些方法的完整列表，请参阅 API 参考文档。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+....
+for(var i =0;i<10;i++)
+   ggbApplet.evalCommand("A_"+i+"=(random()*10,random()*10)");
+....
+
+This script creates 10 points _A~0~_ to _A~9~_ at random coordinates.
+
+[.lang-zh]
+....
+for(var i =0;i<10;i++)
+   ggbApplet.evalCommand("A_"+i+"=(random()*10,random()*10)");
+....
+
+此脚本在随机坐标处创建 10 个点 _A~0~_ 到 _A~9~_。
+====
+
+[NOTE]
+====
+[.lang-en]
+Scripting with JavaScript is very versatile, but many tasks can also be achieved using the simpler GeoGebraScript.
+
+[.lang-zh]
+使用 JavaScript 编写脚本非常灵活，但许多任务也可以使用更简单的 GeoGebraScript 来完成。
+====
+
+=== Global JavaScript / 全局 JavaScript
+
+[.lang-en]
+--
+In the _Global JavaScript_ part of the _Scripting_ tab in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ you may define *functions* (not
+variables) which will be available from the other scripts. You can also define function _ggbOnInit(name, api)_, which is
+called automatically once the construction is loaded. The _ggbOnInit_ function can be used for registering some
+_listeners_, as shown below.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _脚本_ 选项卡中的 _全局 JavaScript (Global JavaScript)_ 部分，你可以定义**函数**（而非变量），这些函数可从其他脚本中调用。你还可以定义函数 _ggbOnInit(name, api)_，该函数在构造加载完成后会自动调用。_ggbOnInit_ 函数可用于注册一些 _监听器 (listeners)_，如下所示。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+....
+function onAdd(name){
+    alert("Object "+name+" was added.");
+}
+
+function ggbOnInit(name, api){
+    api.registerAddListener("onAdd");
+}
+....
+
+First we defined function _onAdd_ that given a string shows a message depending on that string. After that, using the
+_ggbOnInit_ function, we told GeoGebra to call this function whenever a new object is added. Once we reload our
+construction, function _ggbOnInit_ will be called and since then, when user adds a point named e.g. _A_, message "Object
+A was added" will appear.
+
+[.lang-zh]
+....
+function onAdd(name){
+    alert("Object "+name+" was added.");
+}
+
+function ggbOnInit(name, api){
+    api.registerAddListener("onAdd");
+}
+....
+
+首先我们定义了函数 _onAdd_，该函数接收一个字符串并根据该字符串显示一条消息。之后，通过 _ggbOnInit_ 函数，我们告诉 GeoGebra 每当添加新对象时调用此函数。一旦我们重新加载构造，_ggbOnInit_ 函数将被调用，从那时起，当用户添加一个名为例如 _A_ 的点时，将出现消息"Object A was added"。
+====
+
+[.lang-en]
+--
+You can also use _listeners_ for actions like rename, delete and clear construction. A complete list is available in
+the API reference.
+--
+
+[.lang-zh]
+--
+你还可以使用 _监听器_ 来监听重命名、删除和清除构造等操作。完整列表可在 API 参考文档中找到。
+--
+
+[NOTE]
+====
+[.lang-en]
+Using any ggbApplet methods in _Global JavaScript_ outside of ggbOnInit will not work as intended since they will be
+called before the construction is loaded.
+
+[.lang-zh]
+在 _全局 JavaScript_ 中 ggbOnInit 之外使用任何 ggbApplet 方法将无法按预期工作，因为它们会在构造加载之前被调用。
+====

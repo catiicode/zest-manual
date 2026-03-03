@@ -1,0 +1,134 @@
+= Points and Vectors / 点与向量
+:page-en: Points_and_Vectors
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Points and vectors may be entered via xref:/Input_Bar.adoc[Input Bar] in Cartesian or polar coordinates (see
+xref:/Numbers_and_Angles.adoc[Numbers and Angles]). Points can also be created using image:24px-Mode_point.svg.png[Mode
+point.svg,width=24,height=24] xref:/tools/Point_Tools.adoc[Point tools] and vectors can be created using the
+image:24px-Mode_vectorfrompoint.svg.png[Mode vectorfrompoint.svg,width=24,height=24]
+xref:/tools/Vector_from_Point.adoc[Vector from Point Tool] or the image:24px-Mode_vector.svg.png[Mode
+vector.svg,width=24,height=24] xref:/tools/Vector.adoc[Vector Tool] and a variety of xref:/Commands.adoc[commands].
+--
+
+[.lang-zh]
+--
+点和向量可以通过 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 以笛卡尔坐标或极坐标的形式输入（参见 xref:/Numbers_and_Angles.adoc[数值与角度]）。点也可以使用 image:24px-Mode_point.svg.png[Mode
+point.svg,width=24,height=24] xref:/tools/Point_Tools.adoc[点工具 (Point tools)] 创建，向量可以使用 image:24px-Mode_vectorfrompoint.svg.png[Mode vectorfrompoint.svg,width=24,height=24]
+xref:/tools/Vector_from_Point.adoc[由点出发的向量工具 (Vector from Point Tool)] 或 image:24px-Mode_vector.svg.png[Mode
+vector.svg,width=24,height=24] xref:/tools/Vector.adoc[向量工具 (Vector Tool)] 以及各种 xref:/Commands.adoc[命令] 创建。
+--
+
+[NOTE]
+====
+[.lang-en]
+Upper case labels denote points, whereas lower case labels refer to vectors. This convention is not mandatory.
+
+[.lang-zh]
+大写字母标签表示点，小写字母标签表示向量。此约定并非强制性的。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* To enter a point _P_ or a vector _v_ in 2D in Cartesian coordinates you may use `++P = (1, 0)++` or `++v = (0, 5)++`.
+* To enter a point _P_ or a vector _v_ in 3D in Cartesian coordinates you may use `++P = (1, 0, 2)++` or
+`++v = (0, 5, -1)++`.
+* To enter a point _P_ in 2D in polar coordinates, you may use `++P = (1; 0°)++` or `++v = (5; 90°)++`.
+* To enter a point _P_ in 3D in spherical coordinates, enter three coordinates of the type (ρ, θ, φ) like e.g.
+`++P = (1; 60°; 30°)++`.
+* To enter a point in the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View], name it using its cell address, e.g.: `++A2 = (1, 0)++`
+
+[.lang-zh]
+* 要在二维笛卡尔坐标中输入点 _P_ 或向量 _v_，可以使用 `++P = (1, 0)++` 或 `++v = (0, 5)++`。
+* 要在三维笛卡尔坐标中输入点 _P_ 或向量 _v_，可以使用 `++P = (1, 0, 2)++` 或 `++v = (0, 5, -1)++`。
+* 要在二维极坐标中输入点 _P_，可以使用 `++P = (1; 0°)++` 或 `++v = (5; 90°)++`。
+* 要在三维球坐标中输入点 _P_，输入 (ρ, θ, φ) 类型的三个坐标，例如 `++P = (1; 60°; 30°)++`。
+* 要在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 中输入点，使用其单元格地址命名，例如：`++A2 = (1, 0)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+* You need to use a semicolon to separate polar coordinates. If you don't type the degree symbol, GeoGebra will treat
+the angle as if entered in radians
+* Coordinates of points and vectors can be accessed using xref:/Predefined_Functions_and_Operators.adoc[predefined
+functions] `++x()++` and `++y()++` (and `++z()++` for 3D points).
+* Polar coordinates of point _Q_ can be obtained using `++abs(Q)++` and `++arg(Q)++` (and also `++alt(Q)++` for 3D
+points).
+
+[.lang-zh]
+* 需要使用分号来分隔极坐标。如果不输入角度符号，GeoGebra 会将角度视为以弧度输入
+* 点和向量的坐标可以使用 xref:/Predefined_Functions_and_Operators.adoc[预定义函数] `++x()++` 和 `++y()++`（三维点使用 `++z()++`）来访问。
+* 点 _Q_ 的极坐标可以使用 `++abs(Q)++` 和 `++arg(Q)++`（三维点还可以使用 `++alt(Q)++`）来获取。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* If `++P=(1,2)++` is a point and `++v=(3,4)++` is a vector, `++x(P)++` returns 1 and `++y(v)++` returns 4.
+* `++abs(P)++` returns 2.24 and `++arg(P)++` returns 63.43°.
+
+[.lang-zh]
+* 如果 `++P=(1,2)++` 是一个点，`++v=(3,4)++` 是一个向量，则 `++x(P)++` 返回 1，`++y(v)++` 返回 4。
+* `++abs(P)++` 返回 2.24，`++arg(P)++` 返回 63.43°。
+====
+
+== Calculations / 计算
+
+[.lang-en]
+--
+In GeoGebra, you can also do calculations with points and vectors.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，你还可以对点和向量进行计算。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* You can create the midpoint M of two points A and B by entering `++M = (A + B) / 2++` into the Input Bar.
+* You may calculate the _length_ of a vector _v_ using `++length = sqrt(v * v)++` or `++length = Length(v)++`
+* You can get the coordinates of the _starting and terminal point_ of a vector _v_ using the commands `++Point(v, 0) ++`
+and `++Point(v, 1) ++` respectively.
+* If _A = (a, b)_, then `++A + 1++` returns _(a + 1, b + 1)_. If _A_ is a xref:/Complex_Numbers.adoc[complex number]
+_a+bί_, then `++A+1++` returns _a + 1 + bί_.
+
+[.lang-zh]
+* 你可以通过在输入栏中输入 `++M = (A + B) / 2++` 来创建两点 A 和 B 的中点 M。
+* 你可以使用 `++length = sqrt(v * v)++` 或 `++length = Length(v)++` 计算向量 _v_ 的 _长度_。
+* 你可以分别使用命令 `++Point(v, 0) ++` 和 `++Point(v, 1) ++` 获取向量 _v_ 的 _起点和终点_ 的坐标。
+* 如果 _A = (a, b)_，则 `++A + 1++` 返回 _(a + 1, b + 1)_。如果 _A_ 是 xref:/Complex_Numbers.adoc[复数] _a+bί_，则 `++A+1++` 返回 _a + 1 + bί_。
+====
+
+== Vector Product / 向量积
+
+[.lang-en]
+--
+Let _(a, b)_ and _(c, d)_ be two points or vectors. Then `++(a, b) ⊗ (c, d)++` returns the z-coordinate of vector
+product _(a, b, 0) ⊗ (c, d, 0)_ as single number.
+
+Similar syntax is valid for lists, but the result in such case is a list.
+--
+
+[.lang-zh]
+--
+设 _(a, b)_ 和 _(c, d)_ 为两个点或向量。则 `++(a, b) ⊗ (c, d)++` 返回向量积 _(a, b, 0) ⊗ (c, d, 0)_ 的 z 坐标作为单个数值。
+
+类似的语法也适用于列表，但在这种情况下结果是一个列表。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++{1, 2} ⊗ {4, 5}++` returns _{0, 0, -3}_
+* `++{1, 2, 3} ⊗ {4, 5, 6}++` returns _{3, 6, -3}_.
+
+[.lang-zh]
+* `++{1, 2} ⊗ {4, 5}++` 返回 _{0, 0, -3}_
+* `++{1, 2, 3} ⊗ {4, 5, 6}++` 返回 _{3, 6, -3}_。
+====

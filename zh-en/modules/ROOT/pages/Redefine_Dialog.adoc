@@ -1,0 +1,105 @@
+= Redefine Dialog / 重新定义对话框
+:page-en: Redefine_Dialog
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Redefining objects is a very versatile way to change a construction. Please note that this may also change the order of
+the construction steps in the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[Construction Protocol].
+--
+
+[.lang-zh]
+--
+重新定义对象是更改构造的一种非常灵活的方式。请注意，这也可能改变 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[构造步骤 (Construction Protocol)] 中构造步骤的顺序。
+--
+
+[NOTE]
+====
+[.lang-en]
+The redefined element can only depend on elements defined earlier in the construction order, so you may need to change
+order of the elements in image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[Construction Protocol].
+
+[.lang-zh]
+重新定义的元素只能依赖于在构造顺序中较早定义的元素，因此你可能需要更改 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[构造步骤] 中元素的顺序。
+====
+
+[.lang-en]
+--
+In GeoGebra, an object may be redefined in different ways:
+
+* Select image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool] and double click
+on any object in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+xref:/Algebra_View.adoc[Algebra View].
+** For free objects an editing field is opened allowing you to directly change the algebraic representation of the
+object. Hit the [.kcode]#Enter# key in order to apply these changes.
+** For dependent objects the Redefine dialog is opened allowing you to redefine the object.
+* Select image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool] and double click
+on any object in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View]. This opens the Redefine dialog and allows you to redefine the object.
+* Change any object by entering its name and the new definition into the xref:/Input_Bar.adoc[Input Bar].
+* Open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties
+Dialog] and change the definition of an object on tab _Basic_.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，可以通过不同的方式重新定义对象：
+
+* 选择 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具 (Move Tool)]，然后双击 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中的任意对象。
+** 对于自由对象，会打开一个编辑框，允许你直接更改对象的代数表示。按 [.kcode]#Enter# 键以应用这些更改。
+** 对于从属对象，会打开重新定义对话框，允许你重新定义该对象。
+* 选择 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具]，然后双击 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中的任意对象。这将打开重新定义对话框，允许你重新定义该对象。
+* 在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入对象名称和新定义来更改任意对象。
+* 打开 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties
+Dialog)]，在 _基本 (Basic)_ 选项卡中更改对象的定义。
+--
+
+[NOTE]
+====
+[.lang-en]
+Fixed objects cannot be redefined. In order to redefine a fixed object, you need to free it first using tab _Basic_ of
+the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_.
+
+[.lang-zh]
+固定对象无法被重新定义。要重新定义一个固定对象，你需要先在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本_ 选项卡中将其解除固定。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can also redefine existing objects in the _Input Bar_. For example type `++a:Segment[A, B]++` to redefine `++a++` to
+be a segment.
+
+[.lang-zh]
+你也可以在 _输入栏_ 中重新定义已有对象。例如，输入 `++a:Segment[A, B]++` 可以将 `++a++` 重新定义为一条线段。
+====
+
+== Examples / 示例
+
+[EXAMPLE]
+====
+[.lang-en]
+In order to place an existing free point A onto an existing line h, you first need to double click on the point A to
+open the Redefine dialog window. Then change the definition to `++Point[h]++` in the appearing text field and press
+[.kcode]#Enter#. To remove point A from this line and make it free again, you need to redefine it to some free
+coordinates, e.g. (1, 2).
+
+[.lang-zh]
+要将一个已有的自由点 A 放到一条已有的直线 h 上，首先需要双击点 A 以打开重新定义对话框窗口。然后在出现的文本框中将定义更改为 `++Point[h]++`，并按 [.kcode]#Enter#。要将点 A 从这条直线上移除并使其重新成为自由点，你需要将其重新定义为某个自由坐标，例如 (1, 2)。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Another example is the conversion of a line h through two points A and B into a segment. Open the Redefine dialog for
+line h and change `++Line[A, B]++` into `++Segment[A, B]++`
+
+[.lang-zh]
+另一个例子是将通过两点 A 和 B 的直线 h 转换为线段。打开直线 h 的重新定义对话框，将 `++Line[A, B]++` 更改为 `++Segment[A, B]++`
+====

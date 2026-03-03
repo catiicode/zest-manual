@@ -1,0 +1,242 @@
+= Matrices / 矩阵
+:page-en: Matrices
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra supports real matrices, which are represented as a list of xref:/Lists.adoc[lists] that contain the rows of the
+matrix.
+--
+
+[.lang-zh]
+--
+GeoGebra 支持实矩阵，矩阵以包含矩阵各行的 xref:/Lists.adoc[列表 (lists)] 的列表来表示。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+In GeoGebra, `{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}` represents the 3x3 matrix stem:[\begin{pmatrix}1&2&3\\ 4&5&6\\ 7&8&9
+\end{pmatrix}]
+
+[.lang-zh]
+在 GeoGebra 中，`{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}` 表示 3x3 矩阵 stem:[\begin{pmatrix}1&2&3\\ 4&5&6\\ 7&8&9
+\end{pmatrix}]
+====
+
+[.lang-en]
+--
+To display a matrix using LaTeX formatting in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View], use the xref:./commands/FormulaText.adoc[FormulaText]
+command or drag and drop the matrix definition from _Algebra View_ to _Graphics View_.
+--
+
+[.lang-zh]
+--
+要在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中使用 LaTeX 格式显示矩阵，请使用 xref:./commands/FormulaText.adoc[FormulaText] 命令，或将矩阵定义从 _代数视图 (Algebra View)_ 拖放到 _图形视图_。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+In the xref:/Input_Bar.adoc[Input Bar] type `++FormulaText[{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}]++` to display the matrix
+using LaTeX formatting.
+
+[.lang-zh]
+在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入 `++FormulaText[{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}]++` 以使用 LaTeX 格式显示矩阵。
+====
+
+== Accessing Elements of Matrices / 访问矩阵元素
+
+[.lang-en]
+--
+To access particular elements of a matrix you can use the xref:/commands/Element.adoc[Element Command] or the simplified
+syntax shown in the example below:
+--
+
+[.lang-zh]
+--
+要访问矩阵中的特定元素，可以使用 xref:/commands/Element.adoc[Element 命令] 或下面示例中所示的简化语法：
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++matrix={{1, 2}, {3, 4}}++`, then:
+
+* `++matrix(1, 1) ++` returns the first element in the first line: _1_
+* `++matrix(2, 2)++`, `++matrix(-1,2)++`, `++matrix(2,-1) ++` and `++matrix(-1,-1) ++` all return the second element of
+the second line: _4_.
+* In general, `++matrix(i, j) ++`, where _i_ and _j_ are integers, returns the element of the matrix that occupies the
+_i-th_ row and the _j-th_ column.
+
+[.lang-zh]
+设 `++matrix={{1, 2}, {3, 4}}++`，则：
+
+* `++matrix(1, 1) ++` 返回第一行的第一个元素：_1_
+* `++matrix(2, 2)++`、`++matrix(-1,2)++`、`++matrix(2,-1) ++` 和 `++matrix(-1,-1) ++` 都返回第二行的第二个元素：_4_。
+* 一般地，`++matrix(i, j) ++`（其中 _i_ 和 _j_ 为整数）返回矩阵中第 _i_ 行第 _j_ 列的元素。
+====
+
+== Matrix Operations / 矩阵运算
+
+[.lang-en]
+--
+Matrix operations are _operations with lists_, so the following syntaxes produce the described results.
+--
+
+[.lang-zh]
+--
+矩阵运算就是 _列表运算_，因此以下语法会产生所描述的结果。
+--
+
+[NOTE]
+====
+[.lang-en]
+Some syntaxes can represent operations which are not defined in the same way in the matrices set.
+
+[.lang-zh]
+某些语法可以表示在矩阵集合中定义方式不同的运算。
+====
+
+=== Addition and subtraction / 加法和减法
+
+[.lang-en]
+--
+* `++Matrix1 + Matrix2++`: adds the corresponding elements of two compatible matrices.
+* `++Matrix1 – Matrix2++`: subtracts the corresponding elements of two compatible matrices.
+--
+
+[.lang-zh]
+--
+* `++Matrix1 + Matrix2++`：将两个兼容矩阵的对应元素相加。
+* `++Matrix1 – Matrix2++`：将两个兼容矩阵的对应元素相减。
+--
+
+=== Multiplication and division / 乘法和除法
+
+[.lang-en]
+--
+* `++Matrix * Number++`: multiplies each element of _Matrix_ by the given _Number_.
+* `++Matrix1 * Matrix2++`: uses matrix multiplication to calculate the resulting matrix.
+--
+
+[.lang-zh]
+--
+* `++Matrix * Number++`：将 _Matrix_ 的每个元素乘以给定的 _Number_。
+* `++Matrix1 * Matrix2++`：使用矩阵乘法计算结果矩阵。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+{{1, 2}, {3, 4}, {5, 6}} * {{1, 2, 3}, {4, 5, 6}} yields the matrix {{9, 12, 15}, {19, 26, 33}, {29, 40,
+51}}.
+
+[.lang-zh]
+{{1, 2}, {3, 4}, {5, 6}} * {{1, 2, 3}, {4, 5, 6}} 得到矩阵 {{9, 12, 15}, {19, 26, 33}, {29, 40,
+51}}。
+====
+
+[NOTE]
+====
+[.lang-en]
+The rows of the first and columns of the second matrix need to have the same number of elements.
+
+[.lang-zh]
+第一个矩阵的行数和第二个矩阵的列数需要有相同数量的元素。
+====
+
+[.lang-en]
+--
+* `++2x2 Matrix * Point (or Vector)++`: multiplies the _Matrix_ by the given _Point / Vector_ and yields a point.
+--
+
+[.lang-zh]
+--
+* `++2x2 Matrix * Point (or Vector)++`：将 _Matrix_ 乘以给定的 _Point / Vector_，得到一个点。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`{{1, 2}, {3, 4}} * (3, 4)` yields the point _A_ = (11, 25).
+
+[.lang-zh]
+`{{1, 2}, {3, 4}} * (3, 4)` 得到点 _A_ = (11, 25)。
+====
+
+[.lang-en]
+--
+* `++3x3 Matrix * Point (or Vector)++`: multiplies the _Matrix_ by the given _Point / Vector_ and yields a point.
+--
+
+[.lang-zh]
+--
+* `++3x3 Matrix * Point (or Vector)++`：将 _Matrix_ 乘以给定的 _Point / Vector_，得到一个点。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`{{1, 2, 3}, {4, 5, 6}, {0, 0, 1}} * (1, 2)` gives you the point A = (8, 20).
+
+[.lang-zh]
+`{{1, 2, 3}, {4, 5, 6}, {0, 0, 1}} * (1, 2)` 得到点 A = (8, 20)。
+====
+
+[NOTE]
+====
+[.lang-en]
+This is a special case for affine transformations where homogeneous coordinates are used: (x, y, 1) for a point and (x,
+y, 0) for a vector. This example is therefore equivalent to: `++{{1, 2, 3}, {4, 5, 6}, {0, 0, 1}} * {1, 2, 1}++`.
+
+[.lang-zh]
+这是仿射变换的特殊情况，使用了齐次坐标：点表示为 (x, y, 1)，向量表示为 (x, y, 0)。因此，此示例等价于：`++{{1, 2, 3}, {4, 5, 6}, {0, 0, 1}} * {1, 2, 1}++`。
+====
+
+[.lang-en]
+--
+* `++Matrix1 / Matrix2++`: Divides each element of _Matrix1_ by the corresponding element in _Matrix2_.
+--
+
+[.lang-zh]
+--
+* `++Matrix1 / Matrix2++`：将 _Matrix1_ 的每个元素除以 _Matrix2_ 中的对应元素。
+--
+
+[NOTE]
+====
+[.lang-en]
+However, GeoGebra supports the syntax `++Matrix1 * Matrix2 ^(-1)++` .
+
+[.lang-zh]
+但是，GeoGebra 支持语法 `++Matrix1 * Matrix2 ^(-1)++`。
+====
+
+== Other operations / 其他运算
+
+[.lang-en]
+--
+The section xref:/commands/Vector_and_Matrix_Commands.adoc[Matrix Commands] contains the list of all available commands related to
+matrices, such as:
+
+* xref:/commands/Determinant.adoc[Determinant][Matrix]: calculates the determinant for the given matrix.
+* xref:/commands/Invert.adoc[Invert][Matrix]: inverts the given matrix
+* xref:/commands/Transpose.adoc[Transpose][Matrix]: transposes the given matrix
+* xref:/commands/ApplyMatrix.adoc[ApplyMatrix][Matrix,Object]: apply affine transform given by matrix on object.
+* xref:/commands/ReducedRowEchelonForm.adoc[ReducedRowEchelonForm][Matrix]: converts the matrix to a reduced row-echelon
+form
+--
+
+[.lang-zh]
+--
+xref:/commands/Vector_and_Matrix_Commands.adoc[矩阵命令 (Matrix Commands)] 部分包含与矩阵相关的所有可用命令列表，例如：
+
+* xref:/commands/Determinant.adoc[Determinant][Matrix]：计算给定矩阵的行列式。
+* xref:/commands/Invert.adoc[Invert][Matrix]：对给定矩阵求逆。
+* xref:/commands/Transpose.adoc[Transpose][Matrix]：对给定矩阵求转置。
+* xref:/commands/ApplyMatrix.adoc[ApplyMatrix][Matrix,Object]：对对象应用由矩阵给出的仿射变换。
+* xref:/commands/ReducedRowEchelonForm.adoc[ReducedRowEchelonForm][Matrix]：将矩阵转换为行最简形式。
+--

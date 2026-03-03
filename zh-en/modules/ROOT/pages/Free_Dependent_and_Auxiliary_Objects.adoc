@@ -1,0 +1,59 @@
+= Free, Dependent and Auxiliary Objects / 自由对象、从属对象和辅助对象
+:page-en: Free_Dependent_and_Auxiliary_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+There are two types of objects in GeoGebra: free and dependent. Some of them can be defined to be auxiliary.
+--
+
+[.lang-zh]
+--
+GeoGebra 中有两种类型的对象：自由对象和从属对象。其中一些可以被定义为辅助对象。
+--
+
+== Free Objects / 自由对象
+
+[.lang-en]
+--
+_Free Objects_ are objects whose position or value doesn't depend on any other objects. They are created by
+xref:/Input_Bar.adoc[direct input] or e.g. image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24]
+xref:/tools/Point.adoc[Point Tool]. They can be moved, unless they are xref:/Object_Properties.adoc[fixed].
+--
+
+[.lang-zh]
+--
+_自由对象 (Free Objects)_ 是其位置或值不依赖于任何其他对象的对象。它们通过 xref:/Input_Bar.adoc[直接输入] 或例如 image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24]
+xref:/tools/Point.adoc[点工具 (Point Tool)] 创建。除非被 xref:/Object_Properties.adoc[固定]，否则它们可以被移动。
+--
+
+== Dependent Objects / 从属对象
+
+[.lang-en]
+--
+_Dependent Objects_ are objects that depend on some other objects. They are created using xref:/Tools.adoc[Tools] and
+xref:/Commands.adoc[Commands].
+--
+
+[.lang-zh]
+--
+_从属对象 (Dependent Objects)_ 是依赖于其他对象的对象。它们通过 xref:/Tools.adoc[工具] 和 xref:/Commands.adoc[命令] 创建。
+--
+
+== Auxiliary Objects / 辅助对象
+
+[.lang-en]
+--
+_Auxiliary Objects_ are either objects which are defined to be auxiliary by user, or objects which were created by
+specific tools, e.g. image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]
+xref:/tools/Regular_Polygon.adoc[Regular Polygon Tool]. xref:/Spreadsheet_View.adoc[Spreadsheet] cells are also
+considered to be auxiliary. They have their separate place in image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View].
+--
+
+[.lang-zh]
+--
+_辅助对象 (Auxiliary Objects)_ 是由用户定义为辅助的对象，或由特定工具创建的对象，例如 image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]
+xref:/tools/Regular_Polygon.adoc[正多边形工具 (Regular Polygon Tool)]。xref:/Spreadsheet_View.adoc[电子表格] 单元格也被视为辅助对象。它们在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中有其独立的位置。
+--

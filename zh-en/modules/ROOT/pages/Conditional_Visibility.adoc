@@ -1,0 +1,93 @@
+= Conditional Visibility / 条件可见性
+:page-en: Conditional_Visibility
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Apart from just showing or hiding certain objects you can also have their visibility status depend on a certain
+condition. For example, you would like an object to appear on screen if you check a checkbox positioned in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]
+or if a xref:/tools/Slider.adoc[slider] is changed to a certain value.
+--
+
+[.lang-zh]
+--
+除了简单地显示或隐藏某些对象之外，你还可以让它们的可见性状态取决于特定条件。例如，你希望当勾选位于 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中的复选框时，或者当 xref:/tools/Slider.adoc[滑动条 (slider)] 更改为某个特定值时，某个对象出现在屏幕上。
+--
+
+== Conditionally Show or Hide Existing Objects / 有条件地显示或隐藏已有对象
+
+[.lang-en]
+--
+You can use the image:24px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=24,height=24]
+xref:/tools/Check_Box.adoc[Check Box Tool] in order to create a checkbox that controls the visibility of one or more
+existing objects on screen.
+
+Alternatively, you could also create a xref:/Boolean_values.adoc[Boolean variable] (e.g. `++b = true++`) using the
+xref:/Input_Bar.adoc[Input Bar] and make it visible as a checkbox in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ by changing its visibility status (e.g. use
+image:24px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=24,height=24]
+xref:/tools/Show_Hide_Object.adoc[Show / Hide Object Tool] or the xref:/Context_Menu.adoc[Context Menu]). A checkbox
+therefore is a visible _Boolean variable_. In order to use this Boolean variable as a condition for the visibility of
+certain objects, you need to follow the steps described below.
+--
+
+[.lang-zh]
+--
+你可以使用 image:24px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=24,height=24]
+xref:/tools/Check_Box.adoc[复选框工具 (Check Box Tool)] 来创建一个控制屏幕上一个或多个已有对象可见性的复选框。
+
+或者，你也可以使用 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 创建一个 xref:/Boolean_values.adoc[布尔变量 (Boolean variable)]（例如 `++b = true++`），并通过更改其可见性状态使其在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _图形视图_ 中以复选框的形式显示（例如使用 image:24px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=24,height=24]
+xref:/tools/Show_Hide_Object.adoc[显示/隐藏对象工具 (Show / Hide Object Tool)] 或 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)]）。因此，复选框就是一个可见的 _布尔变量_。要使用此布尔变量作为某些对象可见性的条件，你需要按照下面描述的步骤操作。
+--
+
+== Changing the Visibility of Newly Created Objects / 更改新创建对象的可见性
+
+[.lang-en]
+--
+In the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties
+Dialog], you can enter a condition for the visibility of an object on tab _Advanced_.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties
+Dialog)] 中，你可以在 _高级 (Advanced)_ 选项卡中输入对象可见性的条件。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can select the xref:/Boolean_values.adoc[logic operators] (e.g. ≠, ≥, ˄, ‖) from list to the right of the input
+field in order to create your conditional statements.
+
+[.lang-zh]
+你可以从输入框右侧的列表中选择 xref:/Boolean_values.adoc[逻辑运算符 (logic operators)]（例如 ≠、≥、˄、‖）来创建条件语句。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* If a is a slider, then the conditional statement a < 2 means that the corresponding object is only shown in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ if the slider value is
+less than 2.
+* If b is a Boolean variable, you can use b as a conditional statement. The corresponding object is shown whenever the
+value of b is true and is hidden when the value of b is false.
+* If g and h are two lines and you would like a text to be shown whenever these lines are parallel, then you could use g
+‖ h as a conditional statement for the text.
+
+[.lang-zh]
+* 如果 a 是一个滑动条，那么条件语句 a < 2 表示对应的对象仅在滑动条值小于 2 时才显示在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 中。
+* 如果 b 是一个布尔变量，你可以使用 b 作为条件语句。对应的对象在 b 的值为 true 时显示，在 b 的值为 false 时隐藏。
+* 如果 g 和 h 是两条直线，你希望在这两条直线平行时显示某段文本，那么你可以使用 g ‖ h 作为该文本的条件语句。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SetVisibleInView.adoc[SetVisibleInView] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/SetVisibleInView.adoc[SetVisibleInView] 命令。
+====

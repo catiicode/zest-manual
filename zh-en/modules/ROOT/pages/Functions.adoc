@@ -1,0 +1,104 @@
+= Functions / 函数
+:page-en: Functions
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+To enter a function you can use previously defined variables (e.g. numbers, points, vectors) as well as other functions.
+--
+
+[.lang-zh]
+--
+要输入函数，你可以使用先前定义的变量（如数值、点、向量）以及其他函数。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* Function f: `++f(x) = 3 x^3 – x^2++`
+* Function g: `++g(x) = tan(f(x))++`
+* Nameless function: `++sin(3 x) + tan(x)++`
+
+[.lang-zh]
+* 函数 f：`++f(x) = 3 x^3 – x^2++`
+* 函数 g：`++g(x) = tan(f(x))++`
+* 无名函数：`++sin(3 x) + tan(x)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+All available predefined functions (e.g. sin, cos, tan) are described in section
+xref:/Predefined_Functions_and_Operators.adoc[Predefined Functions and Operators].
+
+[.lang-zh]
+所有可用的预定义函数（如 sin、cos、tan）在 xref:/Predefined_Functions_and_Operators.adoc[预定义函数与运算符] 部分有详细描述。
+====
+
+[.lang-en]
+--
+In GeoGebra you can also use commands to get for example, the xref:/commands/Integral.adoc[integral] and
+xref:/commands/Derivative.adoc[derivative] of a function. You can use xref:/commands/If.adoc[If Command] to get
+conditional functions.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 中，你还可以使用命令来获取函数的 xref:/commands/Integral.adoc[积分] 和 xref:/commands/Derivative.adoc[导数] 等。你可以使用 xref:/commands/If.adoc[If 命令] 来获取条件函数。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can also use the commands f'(x) or f''(x), ... in order to get the derivatives of a previously defined function f(x).
+
+[.lang-zh]
+你也可以使用命令 f'(x) 或 f''(x), ... 来获取先前定义的函数 f(x) 的导数。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Define function _f_ as `++f(x) = 3 x^3 – x^2++`. Then, you can type in `++g(x) = cos(f' (x + 2))++` in order to get
+function _g_.
+
+[.lang-zh]
+将函数 _f_ 定义为 `++f(x) = 3 x^3 – x^2++`。然后，你可以输入 `++g(x) = cos(f' (x + 2))++` 来得到函数 _g_。
+====
+
+[.lang-en]
+--
+Furthermore, functions can be translated by a vector (see xref:/commands/Translate.adoc[Translate Command]) and a free
+function can be moved by using the image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool]. Other
+xref:/commands/Transformation_Commands.adoc[Transformation Commands] can be also applied to functions, but in most cases
+the result is not a function but a curve.
+--
+
+[.lang-zh]
+--
+此外，函数可以通过向量进行平移（参见 xref:/commands/Translate.adoc[Translate 命令]），自由函数可以使用 image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具 (Move Tool)] 来移动。其他 xref:/commands/Transformation_Commands.adoc[变换命令] 也可以应用于函数，但在大多数情况下，结果不是函数而是曲线。
+--
+
+== Limit Function to Interval / 将函数限制在区间内
+
+[.lang-en]
+--
+In order to limit a function to an interval [a, b], you need to use the xref:/commands/Function.adoc[Function Command]
+or the xref:/commands/If.adoc[If Command].
+--
+
+[.lang-zh]
+--
+要将函数限制在区间 [a, b] 内，你需要使用 xref:/commands/Function.adoc[Function 命令] 或 xref:/commands/If.adoc[If 命令]。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++If[3<=x<=5,x^2]++` and `++Function[x^2,3,5]++` both define a function _x^2^_ restricted to interval [3,5]
+
+[.lang-zh]
+`++If[3<=x<=5,x^2]++` 和 `++Function[x^2,3,5]++` 都定义了限制在区间 [3,5] 上的函数 _x^2^_
+====

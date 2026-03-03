@@ -1,0 +1,183 @@
+= Options Menu / 选项菜单
+:page-en: Options_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Global options may be changed in the menu image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+*Options*.
+--
+
+[.lang-zh]
+--
+可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+*选项 (Options)*菜单中更改全局选项。
+--
+
+[NOTE]
+====
+[.lang-en]
+To change object settings, please use the xref:/Context_Menu.adoc[Context Menu] and
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog].
+
+[.lang-zh]
+要更改对象设置，请使用 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 和
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]。
+====
+
+== Algebra Descriptions / 代数描述
+
+[.lang-en]
+--
+You can set how objects will be represented in image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] with this item. There are three possibilities:
+
+* _Value_: show current value of the object.
+* _Definition_: show user-friendly description of the object, e.g. "Intersection of _a_ and _b_."
+* _Command_: show the command that was used to create the object, e.g. "Intersect[a,b]".
+--
+
+[.lang-zh]
+--
+您可以使用此选项设置对象在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中的显示方式。有三种选择：
+
+* __值__：显示对象的当前值。
+* __定义__：显示对象的用户友好描述，例如"_a_ 与 _b_ 的交点"。
+* __命令__：显示用于创建对象的命令，例如"Intersect[a,b]"。
+--
+
+== Rounding / 舍入
+
+[.lang-en]
+--
+This menu item allows you to set the number of decimal places or significant figures displayed on screen.
+--
+
+[.lang-zh]
+--
+此菜单项允许您设置屏幕上显示的小数位数或有效数字位数。
+--
+
+== image:24px-Menu-options-labeling.svg.png[Menu-options-labeling.svg,width=24,height=24] Labeling / 标签设置
+
+[.lang-en]
+--
+You can specify whether the label of a newly created object should be shown or not. You can choose between the settings
+_Automatic_, _All New Objects_, _No New Objects_, _New Points Only_.
+--
+
+[.lang-zh]
+--
+您可以指定新创建对象的标签是否应显示。可以在以下设置之间选择：__自动__、__所有新对象__、__不标注新对象__、__仅标注新点__。
+--
+
+[NOTE]
+====
+[.lang-en]
+The setting Automatic shows the labels of newly created objects if the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ is shown.
+
+[.lang-zh]
+当 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] __代数视图 (Algebra View)__处于显示状态时，__自动__设置会显示新创建对象的标签。
+====
+
+== image:24px-Menu-options-font-size.svg.png[Menu-options-font-size.svg,width=24,height=24] Font Size / 字体大小
+
+[.lang-en]
+--
+This menu item determines the font size for labels and text in points (pt).
+--
+
+[.lang-zh]
+--
+此菜单项以磅值 (pt) 为单位确定标签和文本的字体大小。
+--
+
+[NOTE]
+====
+[.lang-en]
+If you are using GeoGebra as a presentation tool, increasing the font size makes it easier for your audience to read the
+text, labels, and algebraic input you are using.
+
+[.lang-zh]
+如果您将 GeoGebra 用作演示工具，增大字体大小可以使观众更容易阅读您使用的文本、标签和代数输入。
+====
+
+== image:24px-Menu-options-language.svg.png[Menu-options-language.svg,width=24,height=24] Language / 语言
+
+[.lang-en]
+--
+GeoGebra is multilingual and allows you to change the current language setting. This affects all input including command
+names and all output.
+--
+
+[.lang-zh]
+--
+GeoGebra 支持多种语言，允许您更改当前的语言设置。这会影响所有输入（包括命令名称）和所有输出。
+--
+
+[NOTE]
+====
+[.lang-en]
+No matter which language was selected, the globe icon will lead you back to the _Language_ menu. All language names are
+always displayed in English.
+
+[.lang-zh]
+无论选择了哪种语言，地球图标都会将您带回__语言 (Language)__菜单。所有语言名称始终以英文显示。
+====
+
+== image:Menu_Properties_Gear.png[Menu Properties Gear.png,width=24,height=24] Advanced (GeoGebra Desktop Version only) / 高级（仅 GeoGebra 桌面版）
+
+[.lang-en]
+--
+This menu item opens the _Advanced_ section of the xref:/Settings_Dialog.adoc[Preferences Dialog].
+--
+
+[.lang-zh]
+--
+此菜单项打开 xref:/Settings_Dialog.adoc[首选项对话框 (Preferences Dialog)] 的__高级__部分。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can also open this dialog window by right clicking (Mac OS: Ctrl-click) on the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]
+or image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View] and selecting _Graphics ..._ or _Spreadsheet Options_ respectively.
+
+[.lang-zh]
+您也可以通过右键单击（Mac OS：Ctrl-单击）
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)]
+或 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 并分别选择__图形...__ 或__电子表格选项__来打开此对话框窗口。
+====
+
+== image:24px-Menu-file-save.svg.png[Menu-file-save.svg,width=24,height=24] Save Settings / 保存设置
+
+[.lang-en]
+--
+GeoGebra remembers your favorite settings (e.g. settings in the _Options_ menu, current _Toolbar_ and
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ settings) if you select
+Save settings in the Options menu.
+--
+
+[.lang-zh]
+--
+如果您在选项 (Options) 菜单中选择保存设置 (Save Settings)，GeoGebra 会记住您的偏好设置（例如__选项__菜单中的设置、当前__工具栏 (Toolbar)__和
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] __图形视图 (Graphics View)__设置）。
+--
+
+== Restore Default Settings / 恢复默认设置
+
+[.lang-en]
+--
+You can restore the default settings of GeoGebra using this menu item.
+--
+
+[.lang-zh]
+--
+您可以使用此菜单项恢复 GeoGebra 的默认设置。
+--

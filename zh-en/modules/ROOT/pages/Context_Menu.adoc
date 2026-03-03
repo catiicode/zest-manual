@@ -1,0 +1,44 @@
+= Context Menu / 上下文菜单
+:page-en: Context_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The Context Menu provides a quick way to change the behavior or advanced properties of an object. Right click (Mac OS:
+[.kcode]#Ctrl#-click) (or long-tap) on an object in order to open its _Context Menu_. For example, it allows you to
+change the object's algebraic notation (e.g. polar or Cartesian coordinates, implicit or explicit equation) and to
+directly access features like image:20px-Menu-edit-rename.svg.png[Menu-edit-rename.svg,width=20,height=20] Rename,
+image:16px-Menu-edit-delete.svg.png[Menu-edit-delete.svg,width=16,height=16] Delete,
+image:20px-Menu-trace-on.svg.png[Menu-trace-on.svg,width=20,height=20] Trace On and Animation On.
+--
+
+[.lang-zh]
+--
+_上下文菜单 (Context Menu)_ 提供了一种快速更改对象行为或高级属性的方式。右键点击（Mac OS：[.kcode]#Ctrl#-点击）（或长按）对象即可打开其 _上下文菜单_。例如，它允许你更改对象的代数表示法（如极坐标或笛卡尔坐标、隐式或显式方程），并直接访问 image:20px-Menu-edit-rename.svg.png[Menu-edit-rename.svg,width=20,height=20] 重命名 (Rename)、image:16px-Menu-edit-delete.svg.png[Menu-edit-delete.svg,width=16,height=16] 删除 (Delete)、image:20px-Menu-trace-on.svg.png[Menu-trace-on.svg,width=20,height=20] 开启追踪 (Trace On) 和开启动画 (Animation On) 等功能。
+--
+
+[NOTE]
+====
+[.lang-en]
+If you open the Context Menu for a point in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View], it gives you the option
+image:16px-Menu-record-to-spreadsheet.svg.png[Menu-record-to-spreadsheet.svg,width=16,height=16] *Record to Spreadsheet*
+(only if the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View] is opened). Once selected, this feature allows you to record the
+coordinates of the point in the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+Spreadsheet View if it is moved.
+
+[.lang-zh]
+如果你在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中打开某个点的上下文菜单，它会提供 image:16px-Menu-record-to-spreadsheet.svg.png[Menu-record-to-spreadsheet.svg,width=16,height=16] *记录到电子表格 (Record to Spreadsheet)* 选项（仅在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 已打开时可用）。选择后，此功能允许你在移动点时将其坐标记录到 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] 电子表格视图中。
+====
+
+[NOTE]
+====
+[.lang-en]
+Selecting image:17px-Menu-options.svg.png[Menu-options.svg,width=17,height=17] Properties in the _Context Menu_ opens
+the xref:/Properties_Dialog.adoc[Properties Dialog], where you can change the properties of all objects used.
+
+[.lang-zh]
+在 _上下文菜单_ 中选择 image:17px-Menu-options.svg.png[Menu-options.svg,width=17,height=17] 属性 (Properties) 将打开 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]，你可以在其中更改所有已使用对象的属性。
+====

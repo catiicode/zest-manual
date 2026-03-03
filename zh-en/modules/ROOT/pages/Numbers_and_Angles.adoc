@@ -1,0 +1,150 @@
+= Numbers and Angles / 数值与角度
+:page-en: Numbers_and_Angles
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Numbers / 数值
+
+[.lang-en]
+--
+You can create numbers by using the xref:/Input_Bar.adoc[Input Bar]. If you only type in a number (e.g. 3), GeoGebra
+assigns a lower case letter as the name of the number. If you want to give your number a specific name, you can type in
+the name followed by an equal sign and the number (e.g. create a decimal r by typing in r = 5.32).
+--
+
+[.lang-zh]
+--
+你可以使用 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 创建数值。如果你只输入一个数（例如 3），GeoGebra 会自动分配一个小写字母作为该数的名称。如果你想为数指定特定名称，可以输入名称后跟等号和数值（例如输入 r = 5.32 来创建小数 r）。
+--
+
+[NOTE]
+====
+[.lang-en]
+In GeoGebra, numbers and angles use a period (.) as a decimal point.
+
+[.lang-zh]
+在 GeoGebra 中，数值和角度使用句点（.）作为小数点。
+====
+
+[.lang-en]
+--
+You can also use the constant π and the Euler constant e for expressions and calculations by selecting them from the
+drop down list next to the _Input Bar_ or by using xref:/Keyboard_Shortcuts.adoc[Keyboard Shortcuts].
+--
+
+[.lang-zh]
+--
+你还可以通过从 _输入栏_ 旁的下拉列表中选择，或使用 xref:/Keyboard_Shortcuts.adoc[键盘快捷键 (Keyboard Shortcuts)]，在表达式和计算中使用常数 π 和欧拉常数 e。
+--
+
+[NOTE]
+====
+[.lang-en]
+If the variable e is not used as a name of an existing object yet, GeoGebra will recognize it as the Euler constant if
+you use it in new expressions.
+
+[.lang-zh]
+如果变量 e 尚未用作现有对象的名称，GeoGebra 会在新表达式中将其识别为欧拉常数。
+====
+
+== Angles / 角度
+
+[.lang-en]
+--
+Angles can be entered in degrees (°) or radians (rad). The constant π is useful for radian values, and can also be
+entered as _pi_.
+--
+
+[.lang-zh]
+--
+角度可以用度（°）或弧度（rad）输入。常数 π 对于弧度值很有用，也可以输入为 _pi_。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can enter a degree symbol (°) or the pi symbol (π) by using the following keyboard shortcuts:
+
+* [.kcode]#Alt# + [.kcode]#O# (Mac OS: [.kcode]#Option# + [.kcode]#O#) for the degree symbol °
+* [.kcode]#Alt# + [.kcode]#P# (Mac OS: [.kcode]#Option# + [.kcode]#P#) for the pi symbol π
+
+[.lang-zh]
+你可以使用以下键盘快捷键输入度数符号（°）或 π 符号：
+
+* [.kcode]#Alt# + [.kcode]#O#（Mac OS：[.kcode]#Option# + [.kcode]#O#）输入度数符号 °
+* [.kcode]#Alt# + [.kcode]#P#（Mac OS：[.kcode]#Option# + [.kcode]#P#）输入 π 符号
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* Angle α in degree `++α = 60°++`, or using the Degrees/Minutes/Seconds syntax: `++α =1°23′45''++`
+* Angle α in radians `++α = pi/3 ++`.
+
+[.lang-zh]
+* 角 α 以度为单位 `++α = 60°++`，或使用度/分/秒语法：`++α =1°23′45''++`
+* 角 α 以弧度为单位 `++α = pi/3 ++`。
+====
+
+[NOTE]
+====
+[.lang-en]
+GeoGebra does all internal calculations in radians. The degree symbol (°) is nothing but the constant π/180 used to
+convert degree into radians.
+
+[.lang-zh]
+GeoGebra 的所有内部计算都使用弧度。度数符号（°）只是用于将度转换为弧度的常数 π/180。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* If a = 30 is a number, then α = a° converts number a to an angle α = 30°, without changing its value.
+* If you type in b = α / °, the angle α is converted back to the number b = 30, without changing its value.
+
+[.lang-zh]
+* 如果 a = 30 是一个数，则 α = a° 将数 a 转换为角 α = 30°，而不改变其值。
+* 如果输入 b = α / °，则角 α 被转换回数 b = 30，而不改变其值。
+====
+
+[NOTE]
+====
+[.lang-en]
+For dependent angles you can specify whether they may become reflex or not on tab _Basic_ of the
+xref:/Properties_Dialog.adoc[Properties Dialog].
+
+[.lang-zh]
+对于因变角，你可以在 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _基本 (Basic)_ 选项卡中指定它们是否可以变为优角。
+====
+
+== Free Numbers and Angles / 自由数值与角度
+
+[.lang-en]
+--
+xref:/Free_Dependent_and_Auxiliary_Objects.adoc[Free] numbers and angles can be displayed as sliders in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]
+(see image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24] xref:/tools/Slider.adoc[Slider Tool]). Using the
+arrow keys, you may change the value of numbers and angles in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] too (see xref:/Animation.adoc[Manual Animation]
+section).
+--
+
+[.lang-zh]
+--
+xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由] 数值和角度可以在
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中以滑动条的形式显示（参见 image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24] xref:/tools/Slider.adoc[滑动条工具 (Slider Tool)]）。使用方向键，你也可以在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中更改数值和角度的值（参见 xref:/Animation.adoc[手动动画 (Manual Animation)] 部分）。
+--
+
+=== Limit Value to Interval / 将值限制在区间内
+
+[.lang-en]
+--
+Free numbers and angles may be limited to an interval [min, max] by using tab _Slider_ of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog]
+(see also image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24] xref:/tools/Slider.adoc[Slider Tool]).
+--
+
+[.lang-zh]
+--
+自由数值和角度可以通过 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框] 的 _滑动条 (Slider)_ 选项卡限制在区间 [min, max] 内（另请参阅 image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24] xref:/tools/Slider.adoc[滑动条工具]）。
+--

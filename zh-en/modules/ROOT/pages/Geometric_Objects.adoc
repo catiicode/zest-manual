@@ -1,0 +1,82 @@
+= Geometric Objects / 几何对象
+:page-en: Geometric_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Types of Geometric Objects / 几何对象的类型
+
+[.lang-en]
+--
+GeoGebra works with many types of geometric objects
+
+* xref:/Points_and_Vectors.adoc[Points and Vectors]
+* xref:/Lines_and_Axes.adoc[Lines and Axes]
+* xref:/Conic_sections.adoc[Conic sections and Arcs]
+* xref:/Functions.adoc[Functions]
+* xref:/Curves.adoc[Curves]
+* xref:/Inequalities.adoc[Inequalities]
+* xref:/Intervals.adoc[Intervals]
+--
+
+[.lang-zh]
+--
+GeoGebra 可以处理多种类型的几何对象
+
+* xref:/Points_and_Vectors.adoc[点与向量]
+* xref:/Lines_and_Axes.adoc[直线与坐标轴]
+* xref:/Conic_sections.adoc[圆锥曲线与弧]
+* xref:/Functions.adoc[函数]
+* xref:/Curves.adoc[曲线]
+* xref:/Inequalities.adoc[不等式]
+* xref:/Intervals.adoc[区间]
+--
+
+== Paths / 路径
+
+[.lang-en]
+--
+Lists of points, loci, and some of the above mentioned objects (lines, conic sections, arcs, polygons, functions, single
+variable inequalities, intervals) are referred to as _paths_. One can define a xref:/Points_and_Vectors.adoc[point] to
+belong to a path using the xref:/commands/Point.adoc[Point Command]. Each point on a path has a path parameter, which is
+a number ranging from 0 to 1. To get this parameter, you can use the xref:/commands/PathParameter.adoc[PathParameter
+Command].
+--
+
+[.lang-zh]
+--
+点的列表、轨迹以及上述部分对象（直线、圆锥曲线、弧、多边形、函数、一元不等式、区间）被称为 _路径 (path)_。可以使用 xref:/commands/Point.adoc[Point 命令] 定义一个 xref:/Points_and_Vectors.adoc[点] 属于某条路径。路径上的每个点都有一个路径参数，该参数是一个介于 0 到 1 之间的数值。要获取此参数，可以使用 xref:/commands/PathParameter.adoc[PathParameter 命令]。
+--
+
+[NOTE]
+====
+[.lang-en]
+xref:/Lists.adoc[Lists] of other paths are also paths.
+
+[.lang-zh]
+其他路径的 xref:/Lists.adoc[列表] 也是路径。
+====
+
+== Regions / 区域
+
+[.lang-en]
+--
+You can also restrict points to a _region_ (polygon, conic, arc, two variable inequality) using the
+xref:/commands/PointIn.adoc[PointIn Command] or image:24px-Mode_pointonobject.svg.png[Mode
+pointonobject.svg,width=24,height=24] xref:/tools/Point_on_Object.adoc[Point on Object Tool].
+--
+
+[.lang-zh]
+--
+你还可以使用 xref:/commands/PointIn.adoc[PointIn 命令] 或 image:24px-Mode_pointonobject.svg.png[Mode
+pointonobject.svg,width=24,height=24] xref:/tools/Point_on_Object.adoc[对象上的点工具 (Point on Object Tool)] 将点限制在某个 _区域 (region)_（多边形、圆锥曲线、弧、二元不等式）内。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_attachdetachpoint.svg.png[Mode attachdetachpoint.svg,width=24,height=24]
+xref:/tools/Attach_Detach_Point.adoc[Attach / Detach Point Tool].
+
+[.lang-zh]
+另请参见 image:24px-Mode_attachdetachpoint.svg.png[Mode attachdetachpoint.svg,width=24,height=24]
+xref:/tools/Attach_Detach_Point.adoc[附着/分离点工具 (Attach / Detach Point Tool)]。
+====

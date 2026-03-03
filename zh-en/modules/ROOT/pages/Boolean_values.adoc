@@ -1,0 +1,103 @@
+= Boolean values / 布尔值
+:page-en: Boolean_values
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use the Boolean variables _true_ and _false_ in GeoGebra. Just type, for example, `++a = true++` or
+`++b = false++` into the xref:/Input_Bar.adoc[Input Bar] and press the [.kcode]#Enter# key. With Boolean variables you
+can e.g. define the xref:/Conditional_Visibility.adoc[conditional visibility] of an object.
+--
+
+[.lang-zh]
+--
+你可以在 GeoGebra 中使用布尔变量 _true_ 和 _false_。只需在 xref:/Input_Bar.adoc[输入栏 (Input Bar)] 中输入例如 `++a = true++` 或 `++b = false++`，然后按 [.kcode]#Enter# 键。使用布尔变量，你可以定义对象的 xref:/Conditional_Visibility.adoc[条件可见性 (conditional visibility)]。
+--
+
+== Check Box and Arrow Keys / 复选框与方向键
+
+[.lang-en]
+--
+Free Boolean variables can be displayed as check boxes in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View] (see tool
+image:22px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=22,height=22]xref:/tools/Check_Box.adoc[Check Box
+Tool]). After selecting a Boolean variable in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] you can use the arrow keys to change the value of
+the Boolean variable (see xref:/Animation.adoc[Manual Animation]).
+--
+
+[.lang-zh]
+--
+自由布尔变量可以在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中以复选框的形式显示（参见工具
+image:22px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=22,height=22]xref:/tools/Check_Box.adoc[复选框工具 (Check Box
+Tool)]）。在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中选择布尔变量后，你可以使用方向键更改布尔变量的值（参见 xref:/Animation.adoc[手动动画 (Manual Animation)]）。
+--
+
+[NOTE]
+====
+[.lang-en]
+You may also use Boolean variables like numbers (value 0 or 1). This allows you to use a checkbox as the dynamic speed
+of an animated slider allowing you to start and stop the animation. In this case, the animation button is only shown in
+the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ if there is also an
+animated slider with static (i.e. non-dynamic) speed.
+
+[.lang-zh]
+你还可以将布尔变量作为数值使用（值为 0 或 1）。这允许你将复选框用作动画滑动条的动态速度，从而启动和停止动画。在这种情况下，只有当存在具有静态（即非动态）速度的动画滑动条时，动画按钮才会显示在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 中。
+====
+
+== Operations / 运算
+
+[.lang-en]
+--
+You can use the following operations for Boolean variables and conditions in GeoGebra by either selecting them from the
+list next to the Input Bar or by entering them using the keyboard:
+
+[cols=",,,,",options="header",]
+|===
+|Operation |List |Keyboard |Example |Object types
+|Equal |≟ |== |a ≟ b or a == b |numbers, points, lines, conics, functions (needs CAS), planes, a, b
+|Not equal |≠ |!= |a ≠ b or a != b |numbers, points, lines, conics, functions (needs CAS), planes a, b
+|Less than | |< |a < b |numbers a, b
+|Greater than | |> |a > b |numbers a, b
+|Less or equal than |≤ |<= |a ≤ b or a <= b |numbers a, b
+|Greater or equal than |≥ |>= |a ≥ b or a >= b |numbers a, b
+|And |∧ |&& |a ∧ b or a && b |booleans a, b
+|Or |∨ | \|\| |a ∨ b or a \|\| b |booleans a, b
+|Not |¬ |! |¬a or !a |boolean a
+|Exclusive or | |[.kcode]##Alt##[.kcode]##+## |a ⊕ b |booleans a, b
+|Implication |→ |-> |a -> b |booleans a, b
+|Parallel |∥ | |a ∥ b |lines a, b
+|Perpendicular |⊥ | |a ⊥ b |lines a, b
+|Belongs to |∈ | |a ∈ list1 |number a, list of numbers list1
+|Subset |⊆ | |list1 ⊆ list2 |lists list1 and list2
+|Proper subset |⊂ | |list1 ⊂ list2 |lists list1 and list2
+|===
+--
+
+[.lang-zh]
+--
+你可以在 GeoGebra 中使用以下运算来操作布尔变量和条件，可以从输入栏旁的列表中选择，也可以使用键盘输入：
+
+[cols=",,,,",options="header",]
+|===
+|运算 |列表 |键盘 |示例 |对象类型
+|等于 |≟ |== |a ≟ b or a == b |数值、点、直线、圆锥曲线、函数（需要 CAS）、平面 a, b
+|不等于 |≠ |!= |a ≠ b or a != b |数值、点、直线、圆锥曲线、函数（需要 CAS）、平面 a, b
+|小于 | |< |a < b |数值 a, b
+|大于 | |> |a > b |数值 a, b
+|小于或等于 |≤ |<= |a ≤ b or a <= b |数值 a, b
+|大于或等于 |≥ |>= |a ≥ b or a >= b |数值 a, b
+|与 |∧ |&& |a ∧ b or a && b |布尔值 a, b
+|或 |∨ | \|\| |a ∨ b or a \|\| b |布尔值 a, b
+|非 |¬ |! |¬a or !a |布尔值 a
+|异或 | |[.kcode]##Alt##[.kcode]##+## |a ⊕ b |布尔值 a, b
+|蕴含 |→ |-> |a -> b |布尔值 a, b
+|平行 |∥ | |a ∥ b |直线 a, b
+|垂直 |⊥ | |a ⊥ b |直线 a, b
+|属于 |∈ | |a ∈ list1 |数值 a，数值列表 list1
+|子集 |⊆ | |list1 ⊆ list2 |列表 list1 和 list2
+|真子集 |⊂ | |list1 ⊂ list2 |列表 list1 和 list2
+|===
+--

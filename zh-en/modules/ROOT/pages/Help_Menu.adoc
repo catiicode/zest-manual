@@ -1,0 +1,77 @@
+= Help Menu / 帮助菜单
+:page-en: Help_Menu
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+Following four menu items work only provided you have access to the internet. You can download the
+https://www.geogebra.org/m/XUv5mXTm[GeoGebra Tutorials] to work offline.
+
+[.lang-zh]
+以下四个菜单项仅在您可以访问互联网时才有效。您可以下载
+https://www.geogebra.org/m/XUv5mXTm[GeoGebra 教程] 以便离线使用。
+====
+
+== Tutorials / 教程
+
+[.lang-en]
+--
+This menu item opens the https://www.geogebra.org/m/XUv5mXTm[tutorial part] of GeoGebra Wiki
+in your browser.
+--
+
+[.lang-zh]
+--
+此菜单项在您的浏览器中打开 GeoGebra Wiki 的 https://www.geogebra.org/m/XUv5mXTm[教程 (Tutorials) 部分]。
+--
+
+== Manual / 手册
+
+[.lang-en]
+--
+This menu item opens the online xref:index.adoc[GeoGebra Manual] in your browser.
+--
+
+[.lang-zh]
+--
+此菜单项在您的浏览器中打开在线 xref:index.adoc[GeoGebra 手册 (Manual)]。
+--
+
+== image:24px-Menu-help.svg.png[Menu-help.svg,width=24,height=24] Help / 帮助
+
+[.lang-en]
+--
+This menu item opens the online https://help.geogebra.org/hc/en-us[Help Center] in your browser.
+--
+
+[.lang-zh]
+--
+此菜单项在您的浏览器中打开在线 https://help.geogebra.org/hc/en-us[帮助中心 (Help Center)]。
+--
+
+== Report Bug / 报告错误
+
+[.lang-en]
+--
+This menu item opens the http://forum.geogebra.org/bugs/?v=web&lang=en[GeoGebra User Forum] in your default web browser
+and gives you a short instruction on how to report a bug.
+--
+
+[.lang-zh]
+--
+此菜单项在您的默认网页浏览器中打开 http://forum.geogebra.org/bugs/?v=web&lang=en[GeoGebra 用户论坛]，并提供关于如何报告错误 (Report Bug) 的简短说明。
+--
+
+== image:24px-Menu-help-about.svg.png[Menu-help-about.svg,width=24,height=24] About / License / 关于 / 许可证
+
+[.lang-en]
+--
+This menu item opens a dialog window that gives you information about the license of GeoGebra and gives credit to people
+who support the GeoGebra project by contributing in many different ways (e.g. programming, translations).
+--
+
+[.lang-zh]
+--
+此菜单项打开一个对话框窗口，提供有关 GeoGebra 许可证的信息，并感谢通过多种方式（例如编程、翻译）为 GeoGebra 项目做出贡献的人员。
+--

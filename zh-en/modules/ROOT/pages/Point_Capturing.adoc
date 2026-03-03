@@ -1,0 +1,36 @@
+= Point Capturing / 点捕捉
+:page-en: Point_Capturing
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== [#Point_Capturing]#image:24px-Stylingbar_graphicsview_point_capturing.svg.png[Stylingbar graphicsview point capturing.svg,width=24,height=24] Point Capturing / 点捕捉#
+
+[.lang-en]
+--
+The _Point Capturing_ feature is part of the xref:/Style_Bar.adoc[_Graphics View_ and _3D Graphics View Style Bar_] and
+offers four different options for points:
+
+* *Automatic*: turns _Point Capturing_ _On_ when the grid or the coordinate axes are shown, and _Off_ when both are
+hidden.
+* *Snap to Grid*: when a point is close enough to an intersection of lines of the grid, it will align to it.
+* *Fixed to Grid*: a point can be placed only on the intersections of lines of the grid.
+* *Off*: no capturing is applied to the point.
+--
+
+[.lang-zh]
+--
+_点捕捉 (Point Capturing)_ 功能是 xref:/Style_Bar.adoc[_图形视图_ 和 _3D 图形视图样式栏 (Graphics View and 3D Graphics View Style Bar)_] 的一部分，为点提供四种不同的选项：
+
+* *自动 (Automatic)*：当网格或坐标轴显示时开启 _点捕捉_，当两者都隐藏时关闭。
+* *吸附到网格 (Snap to Grid)*：当点足够接近网格线的交叉点时，它将自动对齐到该交叉点。
+* *固定到网格 (Fixed to Grid)*：点只能放置在网格线的交叉点上。
+* *关闭 (Off)*：不对点应用任何捕捉。
+--
+
+[NOTE]
+====
+[.lang-en]
+_Snap to Grid_ and _Fixed to Grid_ options, when selected, remain active even though the grid is hidden.
+
+[.lang-zh]
+_吸附到网格_ 和 _固定到网格_ 选项在选中后，即使网格被隐藏也仍然保持激活状态。
+====
