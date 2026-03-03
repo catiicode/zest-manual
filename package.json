@@ -3,9 +3,7 @@
   "private": true,
   "description": "Zest 中英双语手册",
   "scripts": {
-    "build:ui": "cd antora-ui && pnpm install && pnpm run build && cd ..",
-    "build:site": "antora antora-playbook.yml && node -e \"require('fs').writeFileSync('build/site/index.html','<!DOCTYPE html><meta http-equiv=refresh content=0;url=manual/zh/index.html><a href=manual/zh/index.html>Redirect</a>')\"",
-    "build": "pnpm run build:ui && pnpm run build:site",
+    "build": "antora antora-playbook.yml && node -e \"require('fs').writeFileSync('build/site/index.html','<!DOCTYPE html><meta http-equiv=refresh content=0;url=manual/zh/index.html><a href=manual/zh/index.html>Redirect</a>')\"",
     "preview": "serve build/site"
   },
   "devDependencies": {
