@@ -90,8 +90,45 @@
     })
   }
 
+  function initSearchResultLimit() {
+    var MAX_RESULTS = 30
+    var container = document.querySelector('.search-result-dropdown-menu')
+    if (!container) {
+      var searchField = document.getElementById('search-field')
+      if (!searchField) return
+      var observer = new MutationObserver(function (mutations) {
+        mutations.forEach(function (m) {
+          m.addedNodes.forEach(function (node) {
+            if (node.classList && node.classList.contains('search-result-dropdown-menu')) {
+              observeResults(node, MAX_RESULTS)
+            }
+          })
+        })
+      })
+      observer.observe(searchField, { childList: true })
+    } else {
+      observeResults(container, MAX_RESULTS)
+    }
+  }
+
+  function observeResults(container, max) {
+    var trimming = false
+    var observer = new MutationObserver(function () {
+      if (trimming) return
+      var items = container.querySelectorAll('.search-result-item')
+      if (items.length <= max) return
+      trimming = true
+      for (var i = max; i < items.length; i++) {
+        items[i].remove()
+      }
+      trimming = false
+    })
+    observer.observe(container, { childList: true, subtree: true })
+  }
+
   function init() {
     initDropdown()
+    initSearchResultLimit()
     var preference = getStoredPreference()
     applyLanguageMode(preference)
   }

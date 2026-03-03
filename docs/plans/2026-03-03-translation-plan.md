@@ -14,12 +14,12 @@
 
 | 类别 | 文件数 | 已翻译 | 剩余 |
 |------|--------|--------|------|
-| 根页面（主文档） | 80 | 4 | 76 |
+| 根页面（主文档） | 80 | 17 | 63 |
 | 命令分类页 | 22 | 0 | 22 |
 | 命令详情页 | 502 | 1 | 501 |
 | 工具分类页 | 20 | 0 | 20 |
 | 工具详情页 | 116 | 0 | 116 |
-| **总计** | **740** | **5** | **735** |
+| **总计** | **740** | **18** | **722** |
 
 > 注：`broken.adoc` 和 `missing.adoc` 为系统生成的状态页，不需要翻译。
 
@@ -43,24 +43,24 @@
 
 用户入门最核心的页面，描述 GeoGebra 各个视图和基本界面。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `Views.adoc` | ⬜ |
-| 2 | `3D_Graphics_View.adoc` | ⬜ |
-| 3 | `CAS_View.adoc` | ⬜ |
-| 4 | `Spreadsheet_View.adoc` | ⬜ |
-| 5 | `Probability_Calculator.adoc` | ⬜ |
-| 6 | `Construction_Protocol.adoc` | ⬜ |
-| 7 | `Input_Bar.adoc` | ⬜ |
-| 8 | `Toolbar.adoc` | ⬜ |
-| 9 | `Style_Bar.adoc` | ⬜ |
-| 10 | `Menubar.adoc` | ⬜ |
-| 11 | `Perspectives.adoc` | ⬜ |
-| 12 | `Navigation_Bar.adoc` | ⬜ |
-| 13 | `Sidebar.adoc` | ⬜ |
+| 1 | `Views.adoc` | ✅ |
+| 2 | `3D_Graphics_View.adoc` | ✅ |
+| 3 | `CAS_View.adoc` | ✅ |
+| 4 | `Spreadsheet_View.adoc` | ✅ |
+| 5 | `Probability_Calculator.adoc` | ✅ |
+| 6 | `Construction_Protocol.adoc` | ✅ |
+| 7 | `Input_Bar.adoc` | ✅ |
+| 8 | `Toolbar.adoc` | ✅ |
+| 9 | `Style_Bar.adoc` | ✅ |
+| 10 | `Menubar.adoc` | ✅ |
+| 11 | `Perspectives.adoc` | ✅ |
+| 12 | `Navigation_Bar.adoc` | ✅ |
+| 13 | `Sidebar.adoc` | ✅ |
 
 **Step 1:** 逐个翻译上述文件，参照 `docs/template-page.adoc` 模板格式
 **Step 2:** 更新 `zh-en/modules/ROOT/nav.adoc` 添加新翻译的页面
@@ -478,7 +478,7 @@ pnpm run build
 | 批次 | 描述 | 文件数 | 状态 |
 |------|------|--------|------|
 | 已完成 | 首批翻译样例 | 5 | ✅ 已完成 |
-| Batch 1 | 核心视图与界面基础 | 13 | ⬜ 未开始 |
+| Batch 1 | 核心视图与界面基础 | 13 | ✅ 已完成 |
 | Batch 2 | 菜单系统 | 8 | ⬜ 未开始 |
 | Batch 3 | 对象与数学概念 | 16 | ⬜ 未开始 |
 | Batch 4 | 对象操作与高级功能 | 18 | ⬜ 未开始 |

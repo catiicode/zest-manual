@@ -10,6 +10,11 @@
   </ul>
 {{/with}}
 </nav>
+{{#if env.SITE_SEARCH_PROVIDER}}
+<div class="search-box" id="search-field">
+  <input id="search-input" type="text" placeholder="搜索文档...">
+</div>
+{{/if}}
 <div class="lang-dropdown" id="lang-dropdown">
   <button class="lang-dropdown-btn" id="lang-dropdown-btn">
     <span class="lang-current">双语</span>

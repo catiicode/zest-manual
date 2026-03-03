@@ -1,3 +1,7 @@
+antora:
+  extensions:
+  - require: '@antora/lunr-extension'
+    languages: [en, zh]
 site:
   title: Zest Manual
   start_page: manual::index.adoc
