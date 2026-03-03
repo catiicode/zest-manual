@@ -1,0 +1,189 @@
+= Animation / 动画
+:page-en: Animation
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Automatic Animation / 自动动画
+
+[.lang-en]
+--
+GeoGebra allows you to animate not only free numbers and/or angles at the same time, but also dependent points that are
+constrained on an object (segment, line, function, curve, etc.). In order to be automatically animated, free numbers /
+angles need to be shown as sliders in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+--
+
+[.lang-zh]
+--
+GeoGebra 不仅允许你同时对自由数值和/或角度进行动画演示，还可以对约束在某个对象（线段、直线、函数、曲线等）上的从属点进行动画演示。要进行自动动画，自由数值/角度需要在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中以滑动条的形式显示。
+--
+
+[.lang-en]
+--
+If you want to animate a free number or angle in GeoGebra, as well as a dependent point, you need to select _Animation
+On_ in the xref:/Context_Menu.adoc[Context Menu] of that number, angle or point. In order to stop the animation, you
+need to un-check _Animation On_ in the same context menu.
+--
+
+[.lang-zh]
+--
+如果你想在 GeoGebra 中对自由数值、角度或从属点进行动画演示，你需要在该数值、角度或点的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 _开启动画 (Animation On)_。要停止动画，你需要在同一上下文菜单中取消勾选 _开启动画 (Animation On)_。
+--
+
+[NOTE]
+====
+[.lang-en]
+After animating a free number, a free angle or a dependent point, an animation button appears in the lower left corner
+of the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_. It allows you
+to either image:18px-Nav_pause_circle.svg.png[Nav pause circle.svg,width=18,height=18] pause or
+image:18px-Nav_play_circle.svg.png[Nav play circle.svg,width=18,height=18] continue an animation.
+
+[.lang-zh]
+对自由数值、自由角度或从属点启用动画后，image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 的左下角会出现一个动画按钮。它允许你 image:18px-Nav_pause_circle.svg.png[Nav pause circle.svg,width=18,height=18] 暂停或 image:18px-Nav_play_circle.svg.png[Nav play circle.svg,width=18,height=18] 继续动画。
+====
+
+[.lang-en]
+--
+In the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties
+Dialog] on tab _Slider_ you can change the behavior of the animation:
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _滑动条 (Slider)_ 选项卡中，你可以更改动画的行为：
+--
+
+[.lang-en]
+--
+On the one hand, you may control the _Speed_ of the animation.
+--
+
+[.lang-zh]
+--
+一方面，你可以控制动画的 _速度 (Speed)_。
+--
+
+[NOTE]
+====
+[.lang-en]
+A speed of 1 means that the animation takes about 10 seconds to run once through the interval of the slider.
+
+[.lang-zh]
+速度为 1 意味着动画大约需要 10 秒钟完整运行一次滑动条的区间。
+====
+
+[.lang-en]
+--
+On the other hand, you can decide how the animation cycle is repeated:
+--
+
+[.lang-zh]
+--
+另一方面，你可以决定动画循环的重复方式：
+--
+
+⇔ _Oscillating / 振荡_::
+
+[.lang-en]
+  The animation cycle alternates between Decreasing and Increasing.
+
+[.lang-zh]
+  动画循环在递减和递增之间交替进行。
+
+⇒ _Increasing / 递增_::
+
+[.lang-en]
+  The slider value is always increasing. After reaching the maximum value of the slider, it jumps back to the minimum
+  value and continues the animation.
+
+[.lang-zh]
+  滑动条的值始终递增。到达滑动条的最大值后，它会跳回最小值并继续动画。
+
+⇐ _Decreasing / 递减_::
+
+[.lang-en]
+  The slider value is always decreasing. After reaching the minimum value of the slider, it jumps back to the maximum
+  value and continues the animation.
+
+[.lang-zh]
+  滑动条的值始终递减。到达滑动条的最小值后，它会跳回最大值并继续动画。
+
+⇒ _Increasing (Once) / 递增（单次）_::
+
+[.lang-en]
+  The slider value is always increasing. After reaching the maximum value of the slider, it stops at this value and ends
+  the animation.
+
+[.lang-zh]
+  滑动条的值始终递增。到达滑动条的最大值后，它会停在该值并结束动画。
+
+[NOTE]
+====
+[.lang-en]
+While an automatic animation is activated, GeoGebra remains fully functional. This allows you to make changes to your
+construction while the animation is playing.
+
+[.lang-zh]
+当自动动画处于激活状态时，GeoGebra 仍然完全可用。这允许你在动画播放时对构造进行更改。
+====
+
+== Manual Animation / 手动动画
+
+[.lang-en]
+--
+To manually change a number, angle or point position continuously, select the image:20px-Mode_move.svg.png[Mode
+move.svg,width=20,height=20]xref:/tools/Move.adoc[Move Tool]. Then, click on a free number, angle or a dependent point
+and press either the [.kcode]#+# or [.kcode]#–# key or the arrow keys on you keyboard. Keeping one of these keys pressed
+allows you to produce manual animations.
+--
+
+[.lang-zh]
+--
+要手动连续更改数值、角度或点的位置，请选择 image:20px-Mode_move.svg.png[Mode
+move.svg,width=20,height=20]xref:/tools/Move.adoc[移动工具 (Move Tool)]。然后，点击自由数值、角度或从属点，按下 [.kcode]#+# 或 [.kcode]#–# 键，或者键盘上的方向键。持续按住其中一个键可以产生手动动画。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+If the point coordinates depend on a number _t_ like in P = (2 t, t), the point will move along a straight line when _t_
+is changed continuously.
+
+[.lang-zh]
+如果点的坐标依赖于一个数值 _t_，如 P = (2 t, t)，则当 _t_ 连续变化时，该点将沿直线移动。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can adjust the increment of the slider on tab _Slider_ of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of this object.
+
+[.lang-zh]
+你可以在该对象的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框 (Properties Dialog)_ 的 _滑动条 (Slider)_ 选项卡中调整滑动条的增量。
+====
+
+== Keyboard Shortcuts / 键盘快捷键
+
+[.lang-en]
+--
+* [.kcode]#Shift# + arrow key gives you a step width of 0.1 units
+* [.kcode]#Ctrl# + arrow key gives you a step width of 10 units
+* [.kcode]#Alt# + arrow key gives you a step width of 100 units
+--
+
+[.lang-zh]
+--
+* [.kcode]#Shift# + 方向键的步长为 0.1 个单位
+* [.kcode]#Ctrl# + 方向键的步长为 10 个单位
+* [.kcode]#Alt# + 方向键的步长为 100 个单位
+--
+
+[NOTE]
+====
+[.lang-en]
+A point on a line can also be moved along that line using the [.kcode]#+# or [.kcode]#–# key.
+
+[.lang-zh]
+直线上的点也可以使用 [.kcode]#+# 或 [.kcode]#–# 键沿直线移动。
+====

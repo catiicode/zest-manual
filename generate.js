@@ -26,6 +26,49 @@ function listFilesSync(directory, callback) {
   }
 }
 
+// ============================================================
+// Bilingual validation for zh-en pages
+// ============================================================
+function validateBilingual(lang) {
+  const issues = [];
+  const pagesDir = `${lang}/modules/ROOT/pages`;
+  if (!fs.existsSync(pagesDir)) return issues;
+
+  listFilesSync(pagesDir, (filePath) => {
+    const relPath = filePath.split(/pages./)[1];
+    if (!relPath || relPath === 'missing.adoc' || relPath === 'broken.adoc') return;
+
+    const content = fs.readFileSync(filePath, 'utf8');
+
+    // Count lang-en and lang-zh blocks
+    const enBlocks = (content.match(/\[\.lang-en\]/g) || []).length;
+    const zhBlocks = (content.match(/\[\.lang-zh\]/g) || []).length;
+
+    if (enBlocks === 0 && zhBlocks === 0) {
+      issues.push({ file: relPath, type: 'no-lang-blocks', message: 'No [.lang-en] or [.lang-zh] blocks found' });
+    } else if (enBlocks !== zhBlocks) {
+      issues.push({ file: relPath, type: 'mismatch', message: `Mismatched blocks: ${enBlocks} en vs ${zhBlocks} zh` });
+    }
+
+    // Check title format (should contain " / " for bilingual)
+    const titleMatch = content.match(/^= (.+)$/m);
+    if (titleMatch && !titleMatch[1].includes(' / ')) {
+      issues.push({ file: relPath, type: 'title', message: 'Title missing bilingual format (English / 中文)' });
+    }
+
+    // Check :page-en: exists
+    if (!content.match(/:page-en:/)) {
+      issues.push({ file: relPath, type: 'page-en', message: 'Missing :page-en: attribute' });
+    }
+  });
+
+  return issues;
+}
+
+// ============================================================
+// Original validation logic
+// ============================================================
+
 const simplePath = p => p ? p.split(/pages./)[1].replace('\\', '/') : 'missing.adoc';
 const allEn = [];
 listFilesSync(`en/modules/ROOT/pages`, filePath => allEn.push(simplePath(filePath).replace('.adoc', '')));
@@ -144,3 +187,24 @@ for (const lang of active) {
 
 const readme = fs.readFileSync('README.md', 'utf8').split(/---\|\r?\n/)[0] + "---|\n";
 fs.writeFileSync('README.md', readme + status, 'utf8');
+
+// ============================================================
+// Run bilingual validation for zh-en
+// ============================================================
+if (fs.existsSync('zh-en/modules')) {
+  const bilingualIssues = validateBilingual('zh-en');
+  if (bilingualIssues.length > 0) {
+    console.log('\n=== Bilingual Validation Issues (zh-en) ===');
+    for (const issue of bilingualIssues) {
+      console.log(`  [${issue.type}] ${issue.file}: ${issue.message}`);
+    }
+    console.log(`\nTotal issues: ${bilingualIssues.length}`);
+
+    // Write issues to bilingual-issues.adoc
+    const issueContent = '= Bilingual Validation Issues\n\n'
+      + bilingualIssues.map(i => `* *${i.file}*: [${i.type}] ${i.message}`).join('\n');
+    fs.writeFileSync('zh-en/modules/ROOT/pages/bilingual-issues.adoc', issueContent, 'utf8');
+  } else {
+    console.log('\n=== Bilingual Validation: All pages OK ===');
+  }
+}

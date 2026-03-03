@@ -1,0 +1,43 @@
+= English Title / 中文标题
+:page-en: Original_File_Name
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+First paragraph of the English content.
+--
+
+[.lang-zh]
+--
+第一段中文内容。
+--
+
+== Section Title / 章节标题
+
+[.lang-en]
+--
+Section content in English.
+--
+
+[.lang-zh]
+--
+章节中文内容。
+--
+
+[NOTE]
+====
+[.lang-en]
+Note content in English.
+
+[.lang-zh]
+注释中文内容。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Example content in English.
+
+[.lang-zh]
+示例中文内容。
+====

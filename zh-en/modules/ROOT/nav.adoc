@@ -1,2 +1,5 @@
 * xref:index.adoc[首页 / Home]
 * xref:Algebra_View.adoc[代数视图 / Algebra View]
+* xref:Graphics_View.adoc[图形视图 / Graphics View]
+* xref:Animation.adoc[动画 / Animation]
+* xref:commands/Circle.adoc[Circle 命令 / Circle Command]

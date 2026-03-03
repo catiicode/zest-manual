@@ -15,6 +15,8 @@ pnpm install
 
 ```bash
 pnpm build
+
+pnpm run build && pnpm run preview
 ```
 
 构建完成后，HTML 静态站点输出到 `build/site/` 目录。

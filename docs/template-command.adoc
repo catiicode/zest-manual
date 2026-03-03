@@ -1,0 +1,29 @@
+:page-revisar:
+= Command Name / 命令名称 命令
+:page-en: commands/Command_Name
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CommandName( <Param1>, <Param2> )::
+
+[.lang-en]
+  Description of the command in English.
+
+[.lang-zh]
+  命令的中文描述。
+
+CommandName( <Param1>, <Param2>, <Param3> )::
+
+[.lang-en]
+  Description of the variant in English.
+
+[.lang-zh]
+  变体的中文描述。
+
+[NOTE]
+====
+[.lang-en]
+See also related tools and commands.
+
+[.lang-zh]
+另请参阅相关工具和命令。
+====
