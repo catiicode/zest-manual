@@ -1,0 +1,65 @@
+= Algebra View / 代数视图
+:page-en: Algebra_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The image:16px-Menu_view_algebra.svg.png[Algebra View,width=16,height=16]
+*Algebra View* shows algebraic representations of objects and is one of the
+primary views in GeoGebra.
+--
+
+[.lang-zh]
+--
+image:16px-Menu_view_algebra.svg.png[代数视图,width=16,height=16]
+*代数视图 (Algebra View)* 显示对象的代数表示，是 GeoGebra 的主要视图之一。
+--
+
+== Opening the Algebra View / 打开代数视图
+
+[.lang-en]
+--
+By default, the _Algebra View_ is opened next to the
+xref:Graphics_View.adoc[Graphics View]. You can open it via the
+_View Menu_ or by pressing [.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#A#.
+--
+
+[.lang-zh]
+--
+默认情况下，_代数视图_ 与 xref:Graphics_View.adoc[图形视图 (Graphics View)]
+并排打开。你可以通过 _视图菜单 (View Menu)_ 或按
+[.kcode]#Ctrl# + [.kcode]#Shift# + [.kcode]#A# 来打开它。
+--
+
+== Creating Objects / 创建对象
+
+[.lang-en]
+--
+In the _Algebra View_ you can directly enter algebraic expressions using the
+integrated _Input Field_.
+--
+
+[.lang-zh]
+--
+在 _代数视图_ 中，你可以使用集成的 _输入栏 (Input Field)_ 直接输入代数表达式。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+The input `y = 2 x + 3` gives you the linear equation in the _Algebra View_
+and the corresponding line in the _Graphics View_.
+
+[.lang-zh]
+输入 `y = 2 x + 3` 会在 _代数视图_ 中显示线性方程，
+并在 _图形视图_ 中显示对应的直线。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can use the [.kcode]#Enter# key to execute the command.
+
+[.lang-zh]
+你可以使用 [.kcode]#Enter# 键执行命令。
+====

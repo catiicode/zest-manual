@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Bilingual Toggle Styles for Zest Manual
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Language Block Base Styles
+   -------------------------------------------------------------------------- */
+
+.lang-en,
+.lang-zh {
+  margin-bottom: 1rem;
+}
+
+.lang-zh {
+  border-left: 3px solid #4a90d9;
+  padding-left: 1em;
+  margin-left: 0.5em;
+}
+
+/* Nested content within language blocks */
+.lang-en > *:last-child,
+.lang-zh > *:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Language Toggle Button Group
+   -------------------------------------------------------------------------- */
+
+.lang-toggle {
+  display: flex;
+  gap: 0.25rem;
+  margin-left: auto;
+  align-items: center;
+}
+
+.lang-toggle-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.lang-toggle-btn:hover {
+  background: #e5e5e5;
+}
+
+.lang-toggle-btn.active {
+  background: #4a90d9;
+  color: white;
+  border-color: #4a90d9;
+}
+
+/* --------------------------------------------------------------------------
+   Language Visibility Control
+   -------------------------------------------------------------------------- */
+
+/* Chinese only mode */
+body.lang-zh-only .lang-en {
+  display: none !important;
+}
+
+/* English only mode */
+body.lang-en-only .lang-zh {
+  display: none !important;
+}
+
+/* Bilingual mode (default) - both visible */
+body.lang-bilingual .lang-en,
+body.lang-bilingual .lang-zh {
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Adjustments
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .lang-toggle {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+
+  .lang-toggle-btn {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .lang-zh {
+    margin-left: 0;
+    padding-left: 0.75em;
+  }
+}

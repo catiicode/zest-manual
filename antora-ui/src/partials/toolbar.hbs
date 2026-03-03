@@ -1,0 +1,20 @@
+<aside class="toc sidebar">
+  {{#if page.toc.length}}
+  <div class="toc-menu">
+    <h3>On this page</h3>
+    <ul class="sectlevel1">
+      {{#each page.toc}}
+      <li><a href="#{{./id}}">{{./text}}</a>
+        {{#if ./items}}
+        <ul class="sectlevel2">
+          {{#each ./items}}
+          <li><a href="#{{./id}}">{{./text}}</a></li>
+          {{/each}}
+        </ul>
+        {{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+  {{/if}}
+</aside>

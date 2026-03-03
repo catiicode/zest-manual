@@ -1,0 +1,31 @@
+<header class="header" role="banner">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="{{or site.url (or siteRootPath '/')}}">{{site.title}}</a>
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        {{#if site.components}}
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">{{page.component.title}}</a>
+          <div class="navbar-dropdown">
+            {{#each site.components}}
+            <a class="navbar-item" href="{{./url}}">{{./title}}</a>
+            {{/each}}
+          </div>
+        </div>
+        {{/if}}
+        <div class="lang-toggle navbar-item">
+          <button class="lang-toggle-btn" data-lang-mode="bilingual">双语</button>
+          <button class="lang-toggle-btn" data-lang-mode="zh">中文</button>
+          <button class="lang-toggle-btn" data-lang-mode="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

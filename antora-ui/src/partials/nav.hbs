@@ -1,0 +1,12 @@
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    {{#if navigation}}
+    {{#each navigation}}
+    <h3 class="title">{{./root.content}}</h3>
+    <ul class="nav-list">
+      {{> nav-tree items=./root.items}}
+    </ul>
+    {{/each}}
+    {{/if}}
+  </nav>
+</div>

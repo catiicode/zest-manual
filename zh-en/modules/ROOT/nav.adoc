@@ -1,0 +1,2 @@
+* xref:index.adoc[首页 / Home]
+* xref:Algebra_View.adoc[代数视图 / Algebra View]

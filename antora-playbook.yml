@@ -11,7 +11,7 @@ content:
         - zh-en
 ui:
   bundle:
-    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
-    snapshot: true
+    url: ./antora-ui/ui-bundle.zip
+  supplemental_files: ./antora-ui/build
 output:
   dir: ./build/site

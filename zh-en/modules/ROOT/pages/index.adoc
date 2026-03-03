@@ -1,0 +1,49 @@
+= GeoGebra Manual / GeoGebra 手册
+:page-en: Manual
+
+[.lang-en]
+--
+Welcome to the official *GeoGebra Manual*. Here you can find help for using
+the free dynamic mathematics software GeoGebra.
+--
+
+[.lang-zh]
+--
+欢迎使用官方 *GeoGebra 手册*。在这里你可以找到使用免费动态数学软件
+GeoGebra 的帮助信息。
+--
+
+== Getting Started / 入门指南
+
+[.lang-en]
+--
+GeoGebra is dynamic mathematics software for all levels of education that
+brings together geometry, algebra, spreadsheets, graphing, statistics and
+calculus in one easy-to-use package.
+--
+
+[.lang-zh]
+--
+GeoGebra 是一款适用于各级教育的动态数学软件，它将几何、代数、电子表格、
+图形、统计和微积分集成在一个易于使用的软件包中。
+--
+
+== Key Features / 主要功能
+
+[.lang-en]
+--
+* Interactive geometry environment
+* Algebraic input and visualization
+* Spreadsheet view with statistical tools
+* 3D graphics capabilities
+* CAS (Computer Algebra System)
+--
+
+[.lang-zh]
+--
+* 交互式几何环境
+* 代数输入和可视化
+* 带统计工具的电子表格视图
+* 3D 图形功能
+* CAS（计算机代数系统）
+--
