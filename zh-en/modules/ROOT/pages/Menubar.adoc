@@ -1,0 +1,32 @@
+= Menubar / 菜单栏
+:page-en: Menubar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The Menubar is always situated in the top part of GeoGebra window. For applets it can be switched on and off during
+xref:/Export_Worksheet_Dialog.adoc[export]. It contains following menus:
+
+* xref:/File_Menu.adoc[File Menu]
+* xref:/Edit_Menu.adoc[Edit Menu]
+* xref:/View_Menu.adoc[View Menu]
+* xref:/Perspectives_Menu.adoc[Perspectives Menu] (Web and Tablet App Version only)
+* xref:/Options_Menu.adoc[Options Menu]
+* xref:/Tools_Menu.adoc[Tools Menu]
+* xref:/Window_Menu.adoc[Window Menu] (Desktop Version only)
+* xref:/Help_Menu.adoc[Help Menu]
+--
+
+[.lang-zh]
+--
+菜单栏 (Menubar) 始终位于 GeoGebra 窗口的顶部。对于小程序，可以在 xref:/Export_Worksheet_Dialog.adoc[导出] 时开启或关闭菜单栏。它包含以下菜单：
+
+* xref:/File_Menu.adoc[文件菜单 (File Menu)]
+* xref:/Edit_Menu.adoc[编辑菜单 (Edit Menu)]
+* xref:/View_Menu.adoc[视图菜单 (View Menu)]
+* xref:/Perspectives_Menu.adoc[视角布局菜单 (Perspectives Menu)]（仅限网页版和平板版）
+* xref:/Options_Menu.adoc[选项菜单 (Options Menu)]
+* xref:/Tools_Menu.adoc[工具菜单 (Tools Menu)]
+* xref:/Window_Menu.adoc[窗口菜单 (Window Menu)]（仅限桌面版）
+* xref:/Help_Menu.adoc[帮助菜单 (Help Menu)]
+--

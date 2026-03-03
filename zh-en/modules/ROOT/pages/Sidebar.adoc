@@ -1,0 +1,73 @@
+= Sidebar / 侧边栏
+:page-en: Sidebar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In the _Sidebar_ of the GeoGebra Desktop Version you can easily switch between different views, without selecting each
+individually.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 桌面版的 _侧边栏 (Sidebar)_ 中，你可以轻松切换不同的视图，无需逐个选择。
+--
+
+[.lang-en]
+--
+Six different standard _perspectives_ are available:
+
+[cols=",,",]
+|===
+|image:24px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=24,height=24] |_Algebra_:
+|xref:/Algebra_View.adoc[Algebra View] and xref:/Graphics_View.adoc[Graphics View] (with axes) are displayed.
+
+|image:24px-Perspectives_geometry.svg.png[Perspectives geometry.svg,width=24,height=24] |_Geometry_: |Just
+xref:/Graphics_View.adoc[Graphics View] (with grid) is displayed.
+
+|image:24px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=24,height=24] |_Spreadsheet_:
+|xref:/Spreadsheet_View.adoc[Spreadsheet View] and xref:/Graphics_View.adoc[Graphics View] are displayed.
+
+|image:24px-Menu_view_cas.svg.png[Menu view cas.svg,width=24,height=24] |_CAS_: |xref:/CAS_View.adoc[CAS View] and
+xref:/Graphics_View.adoc[Graphics View] are displayed.
+
+|image:24px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=24,height=24] |_3D
+Graphics_: |xref:/Algebra_View.adoc[Algebra View] and xref:/3D_Graphics_View.adoc[3D Graphics View] (with axes) are
+displayed.
+
+|image:24px-Menu_view_probability.svg.png[Menu view probability.svg,width=24,height=24] |_Probability_: |The
+xref:/Probability_Calculator.adoc[Probability Calculator] is displayed.
+|===
+--
+
+[.lang-zh]
+--
+六种不同的标准 _视角布局 (Perspectives)_ 可供选择：
+
+[cols=",,",]
+|===
+|image:24px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=24,height=24] |_代数_：
+|显示 xref:/Algebra_View.adoc[代数视图 (Algebra View)] 和 xref:/Graphics_View.adoc[图形视图 (Graphics View)]（带坐标轴）。
+
+|image:24px-Perspectives_geometry.svg.png[Perspectives geometry.svg,width=24,height=24] |_几何_：|仅显示 xref:/Graphics_View.adoc[图形视图]（带网格）。
+
+|image:24px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=24,height=24] |_电子表格_：
+|显示 xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 和 xref:/Graphics_View.adoc[图形视图]。
+
+|image:24px-Menu_view_cas.svg.png[Menu view cas.svg,width=24,height=24] |_CAS_：|显示 xref:/CAS_View.adoc[CAS 视图 (CAS View)] 和 xref:/Graphics_View.adoc[图形视图]。
+
+|image:24px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=24,height=24] |_3D 图形_：|显示 xref:/Algebra_View.adoc[代数视图] 和 xref:/3D_Graphics_View.adoc[3D 图形视图 (3D Graphics View)]（带坐标轴）。
+
+|image:24px-Menu_view_probability.svg.png[Menu view probability.svg,width=24,height=24] |_概率_：|显示 xref:/Probability_Calculator.adoc[概率计算器 (Probability Calculator)]。
+|===
+--
+
+[NOTE]
+====
+[.lang-en]
+In the GeoGebra Web and Tablet App the xref:/Perspectives.adoc[Perspectives] can be switched via the
+xref:/Perspectives_Menu.adoc[Perspectives Menu] in the xref:/Menubar.adoc[Menubar].
+
+[.lang-zh]
+在 GeoGebra 网页版和平板版中，可以通过 xref:/Menubar.adoc[菜单栏 (Menubar)] 中的 xref:/Perspectives_Menu.adoc[视角布局菜单 (Perspectives Menu)] 切换 xref:/Perspectives.adoc[视角布局 (Perspectives)]。
+====

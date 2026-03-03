@@ -1,5 +1,22 @@
 * xref:index.adoc[首页 / Home]
-* xref:Algebra_View.adoc[代数视图 / Algebra View]
-* xref:Graphics_View.adoc[图形视图 / Graphics View]
-* xref:Animation.adoc[动画 / Animation]
-* xref:commands/Circle.adoc[Circle 命令 / Circle Command]
+* 视图 / Views
+** xref:Views.adoc[视图 / Views]
+** xref:Algebra_View.adoc[代数视图 / Algebra View]
+** xref:Graphics_View.adoc[图形视图 / Graphics View]
+** xref:3D_Graphics_View.adoc[3D 图形视图 / 3D Graphics View]
+** xref:CAS_View.adoc[CAS 视图 / CAS View]
+** xref:Spreadsheet_View.adoc[电子表格视图 / Spreadsheet View]
+** xref:Probability_Calculator.adoc[概率计算器 / Probability Calculator]
+** xref:Construction_Protocol.adoc[构造步骤 / Construction Protocol]
+* 界面 / Interface
+** xref:Input_Bar.adoc[输入栏 / Input Bar]
+** xref:Toolbar.adoc[工具栏 / Toolbar]
+** xref:Style_Bar.adoc[样式栏 / Style Bar]
+** xref:Menubar.adoc[菜单栏 / Menubar]
+** xref:Perspectives.adoc[视角布局 / Perspectives]
+** xref:Navigation_Bar.adoc[导航栏 / Navigation Bar]
+** xref:Sidebar.adoc[侧边栏 / Sidebar]
+* 其他 / Other
+** xref:Animation.adoc[动画 / Animation]
+* 命令 / Commands
+** xref:commands/Circle.adoc[Circle 命令 / Circle Command]

@@ -1,0 +1,418 @@
+= CAS View / CAS 视图
+:page-en: CAS_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== [#CAS_View_User_Interface]#image:24px-Menu_view_cas.svg.png[Menu view cas.svg,width=24,height=24] CAS View User Interface / CAS 视图用户界面#
+
+[.lang-en]
+--
+By default, the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_ is opened next to the
+image:16px-Menu_view_graphics.svg.png[Graphics View,title="Graphics View",width=16,height=16]
+_xref:/Graphics_View.adoc[Graphics View]_. Depending on which one of these two _Views_ is active, either the
+xref:/tools/CAS_Tools.adoc[_CAS View Toolbar_] or the xref:/tools/Graphics_Tools.adoc[_Graphics View Toolbar_] is
+displayed at the top of the GeoGebra window, with the
+image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16]
+_Undo / Redo_ buttons in the top right corner.
+--
+
+[.lang-zh]
+--
+默认情况下，image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图 (CAS View)_ 与 image:16px-Menu_view_graphics.svg.png[Graphics View,title="Graphics View",width=16,height=16] _xref:/Graphics_View.adoc[图形视图 (Graphics View)]_ 并排打开。根据这两个 _视图_ 中哪一个处于活动状态，GeoGebra 窗口顶部会显示 xref:/tools/CAS_Tools.adoc[_CAS 视图工具栏 (CAS View Toolbar)_] 或 xref:/tools/Graphics_Tools.adoc[_图形视图工具栏 (Graphics View Toolbar)_]，image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16] _撤销 / 重做 (Undo / Redo)_ 按钮位于右上角。
+--
+
+[width="100%",cols="100%",]
+|===
+a|
+image:314px-CAS-View.png[CAS-View.png,width=314,height=220]
+
+CAS View
+
+|===
+
+[.lang-en]
+--
+The image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_ is part of the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/Perspectives.adoc[_CAS Perspective_],
+although you may xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[change the layout] of GeoGebra's user interface
+according to your needs.
+--
+
+[.lang-zh]
+--
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 是 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/Perspectives.adoc[_CAS 视角布局 (CAS Perspective)_] 的一部分，但你可以根据需要 xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[更改布局]。
+--
+
+== [#Creating_Mathematical_Objects]#Creating Mathematical Objects / 创建数学对象#
+
+=== Direct Input / 直接输入
+
+[.lang-en]
+--
+The image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_ allows you to use GeoGebra's CAS
+(Computer Algebra System) for symbolic computations. It consists of cells with an _Input Field_ at the top and output
+display at the bottom. You can use these _Input Fields_ in the same way as the normal _xref:/Input_Bar.adoc[Input Bar]_,
+with the following differences:
+
+* You can use variables that were not assigned any value.
+* `++=++` is used for equations and `++:=++` for assignments. This means that the input `++a=2++` will not assign value
+2 to _a_. See the xref:/.adoc[section about assignments] for details.
+* Multiplication needs to be marked explicitly. While in the _xref:/Input_Bar.adoc[Input Bar]_ you can use both
+`++a(b+c)++` and `++a*(b+c)++` for multiplication, in the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] _CAS View_ only `++a*(b+c)++` is valid.
+--
+
+[.lang-zh]
+--
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 允许你使用 GeoGebra 的 CAS（计算机代数系统）进行符号计算。它由包含顶部 _输入框 (Input Field)_ 和底部输出显示的单元格组成。你可以像使用普通 _xref:/Input_Bar.adoc[输入栏 (Input Bar)]_ 一样使用这些 _输入框_，但有以下区别：
+
+* 你可以使用未赋值的变量。
+* `++=++` 用于方程，`++:=++` 用于赋值。这意味着输入 `++a=2++` 不会将值 2 赋给 _a_。详情参见 xref:/.adoc[关于赋值的章节]。
+* 乘法需要显式标记。在 _xref:/Input_Bar.adoc[输入栏]_ 中，你可以使用 `++a(b+c)++` 和 `++a*(b+c)++` 表示乘法，但在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] _CAS 视图_ 中只有 `++a*(b+c)++` 是有效的。
+--
+
+=== Keyboard Shortcuts for Direct Input / 直接输入的键盘快捷键
+
+[.lang-en]
+--
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_ of GeoGebra's Desktop Version
+the following keyboard shortcuts help you to evaluate or check your input.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 桌面版的 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中，以下键盘快捷键可帮助你计算或检查输入。
+--
+
+[NOTE]
+====
+[.lang-en]
+Instead of using these keyboard shortcuts, you may also use the corresponding xref:/tools/CAS_Tools.adoc[_Tools_] of the
+xref:/.adoc[_CAS View Toolbar_].
+
+[.lang-zh]
+除了使用这些键盘快捷键之外，你也可以使用 xref:/.adoc[_CAS 视图工具栏_] 中对应的 xref:/tools/CAS_Tools.adoc[_工具_]。
+====
+
+[.lang-en]
+--
+* [.kcode]#Enter#: Evaluates your input.
+--
+
+[.lang-zh]
+--
+* [.kcode]#Enter#：计算你的输入。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Assignments are always evaluated, e.g. `++a := 5++`
+* You may suppress any output with a semicolon at the end of your input, e.g. `++a := 5;++`
+
+[.lang-zh]
+* 赋值语句始终会被计算，例如 `++a := 5++`
+* 你可以在输入末尾加分号来抑制输出，例如 `++a := 5;++`
+====
+
+.
+
+=== Variable Assignments and Connection with other Views / 变量赋值及与其他视图的关联
+
+[.lang-en]
+--
+You may use the `++:=++` notation for assignments, e.g. `++b := 5++`, `++a(n) := 2n + 3++`.
+
+* _Free up a name_: Use `++Delete[b]++` in order to free up a variable name again.
+* _Redefine a variable or function_: You may redefine a variable or function, but you must do so *in the same cell*,
+otherwise it will be treated as a new variable and automatically renamed.
+--
+
+[.lang-zh]
+--
+你可以使用 `++:=++` 符号进行赋值，例如 `++b := 5++`、`++a(n) := 2n + 3++`。
+
+* _释放名称_：使用 `++Delete[b]++` 来释放变量名。
+* _重新定义变量或函数_：你可以重新定义变量或函数，但必须在*同一个单元格*中进行，否则它会被视为新变量并自动重命名。
+--
+
+[.lang-en]
+--
+Variables and functions are always shared between the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] _CAS View_ and the other _Views_ if possible. For example:
+
+* If you define `++b:=5++` in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_,
+then you can use _b_ in all the other _Views_ of GeoGebra.
+* If you define a function `++f(x)=x^2++` in another _View_, you can also use this function in the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_.
+--
+
+[.lang-zh]
+--
+变量和函数在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] _CAS 视图_ 和其他 _视图_ 之间尽可能共享。例如：
+
+* 如果你在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中定义了 `++b:=5++`，那么你可以在 GeoGebra 的所有其他 _视图_ 中使用 _b_。
+* 如果你在另一个 _视图_ 中定义了函数 `++f(x)=x^2++`，你也可以在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中使用该函数。
+--
+
+[NOTE]
+====
+[.lang-en]
+The output will always be just the expression *after* the `++:=++`, e.g. if you type `++b:=5++` the output will be _5_.
+Please also note, that for clarification actually _b := 5_ will be displayed.
+
+[.lang-zh]
+输出始终只是 `++:=++` *之后*的表达式，例如如果你输入 `++b:=5++`，输出将是 _5_。另请注意，为了清晰起见，实际显示的是 _b := 5_。
+====
+
+=== Equations / 方程
+
+[.lang-en]
+--
+* You may write equations using the simple _Equals_ sign, e.g. `++3x + 5 = 7++`.
+* _Arithmetic operations_: You can perform arithmetic operations on equations, which is useful for manual equation
+solving.
+--
+
+[.lang-zh]
+--
+* 你可以使用简单的 _等号_ 来书写方程，例如 `++3x + 5 = 7++`。
+* _算术运算_：你可以对方程执行算术运算，这对手动解方程很有用。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++(3x + 5 = 7) - 5++` subtracts 5 from both sides of the equation.
+
+[.lang-zh]
+`++(3x + 5 = 7) - 5++` 从方程的两边减去 5。
+====
+
+[.lang-en]
+--
+* _Extracting one Side_: You may extract either the left or right side of an equation by using the commands
+`++LeftSide[]++` and `++RightSide[]++`.
+--
+
+[.lang-zh]
+--
+* _提取一边_：你可以使用命令 `++LeftSide[]++` 和 `++RightSide[]++` 提取方程的左边或右边。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSide[3x + 5 = 7]++` returns _3 x + 5_ and `++RightSide[3x + 5 = 7]++` returns _7_
+
+[.lang-zh]
+`++LeftSide[3x + 5 = 7]++` 返回 _3 x + 5_，`++RightSide[3x + 5 = 7]++` 返回 _7_
+====
+
+=== Row References / 行引用
+
+[.lang-en]
+--
+You can refer to other rows in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_ in
+two ways:
+
+* *Static row references* copy the output and *won't be updated* if the _referenced_ row is subsequently changed
+** `++#++`: Copies the previous output.
+** `++#5++`: Copies the output of row 5.
+* *Dynamic row references* insert a reference to another row instead of the actual output and therefore *will be
+updated* if the _referenced_ row is subsequently changed
+** `++$++`: Inserts a reference to the previous output.
+** `++$5++`: Inserts a reference to the output of row 5
+--
+
+[.lang-zh]
+--
+你可以通过两种方式引用 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中的其他行：
+
+* *静态行引用*复制输出，如果被引用的行随后发生更改，*不会更新*
+** `++#++`：复制上一行的输出。
+** `++#5++`：复制第 5 行的输出。
+* *动态行引用*插入对另一行的引用而非实际输出，因此如果被引用的行随后发生更改，*会更新*
+** `++$++`：插入对上一行输出的引用。
+** `++$5++`：插入对第 5 行输出的引用。
+--
+
+== [#CAS_Commands]#CAS Commands / CAS 命令#
+
+[.lang-en]
+--
+GeoGebra also offers a wide range of _xref:/commands/CAS_Specific_Commands.adoc[CAS Commands]_ that can be used to create objects
+in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_. Just start typing the name of
+a _Command_ into the _Input Field_ and GeoGebra will offer you a list of _Commands_ that match your input.
+--
+
+[.lang-zh]
+--
+GeoGebra 还提供了丰富的 _xref:/commands/CAS_Specific_Commands.adoc[CAS 命令 (CAS Commands)]_，可用于在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中创建对象。只需在 _输入框_ 中开始输入 _命令_ 名称，GeoGebra 就会提供与你输入匹配的 _命令_ 列表。
+--
+
+[NOTE]
+====
+[.lang-en]
+For a complete list of _Commands_ see section xref:/commands/CAS_Specific_Commands.adoc[CAS Commands].
+
+[.lang-zh]
+有关 _命令_ 的完整列表，请参见 xref:/commands/CAS_Specific_Commands.adoc[CAS 命令] 部分。
+====
+
+[NOTE]
+====
+[.lang-en]
+From GeoGebra 5.0 onwards, the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_
+supports exact versions of xref:/commands/CAS_View_Supported_Geometry_Commands.adoc[some _Geometry Commands_]
+
+[.lang-zh]
+从 GeoGebra 5.0 开始，image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 支持 xref:/commands/CAS_View_Supported_Geometry_Commands.adoc[部分 _几何命令 (Geometry Commands)_] 的精确版本
+====
+
+.
+
+== [#CAS_View_Toolbar]#CAS View Toolbar / CAS 视图工具栏#
+
+[.lang-en]
+--
+The xref:/tools/CAS_Tools.adoc[_CAS View Toolbar_] provides a range of _xref:/tools/CAS_Tools.adoc[CAS Tools]_ that
+allow you to evaluate input and perform calculations. Just enter your input and select the corresponding _CAS Tool_
+afterwards in order to apply it to your input.
+--
+
+[.lang-zh]
+--
+xref:/tools/CAS_Tools.adoc[_CAS 视图工具栏_] 提供了一系列 _xref:/tools/CAS_Tools.adoc[CAS 工具 (CAS Tools)]_，允许你计算输入并执行运算。只需输入你的内容，然后选择相应的 _CAS 工具_ 即可将其应用于你的输入。
+--
+
+xref:/tools/CAS_Tools.adoc[image:315px-Toolbar-CAS.png[Toolbar-CAS.png,width=315,height=32]]
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* In GeoGebra Classic 5 you may select part of the
+input text to only apply the operation to this selected part. This feature is not available in Classic 6 at the moment.
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 在 GeoGebra Classic 5 中，你可以选择部分输入文本，仅对选中部分应用操作。此功能目前在 Classic 6 中不可用。
+====
+
+[NOTE]
+====
+[.lang-en]
+For a complete list of _Tools_ see _xref:/tools/CAS_Tools.adoc[CAS Tools]_.
+
+[.lang-zh]
+有关 _工具_ 的完整列表，请参见 _xref:/tools/CAS_Tools.adoc[CAS 工具]_。
+====
+
+== [#Context_Menus]#Context Menus / 上下文菜单#
+
+=== Row Header Context Menu / 行标题上下文菜单
+
+[.lang-en]
+--
+In the GeoGebra Desktop Version you can right click (MacOS: [.kcode]#Ctrl#-click) on a row header in order to show a
+_Context Menu_ with the following options:
+
+* *Insert Above*: Inserts an empty row above the current one.
+* *Insert Below*: Inserts an empty row below the current one.
+* *Delete Row*: Deletes the contents of the current row.
+* *Text*: Toggles between the current result and a text showing the current result contained in the row, which allows
+the user to insert comments.
+* *Copy as LaTeX* (GeoGebra Desktop): Copies the contents of the current row to your computer's clipboard, allowing you
+to paste the contents e.g. in a xref:/Texts.adoc[Text] object.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 桌面版中，你可以右键点击（MacOS：[.kcode]#Ctrl#-点击）行标题来显示包含以下选项的 _上下文菜单 (Context Menu)_：
+
+* *在上方插入 (Insert Above)*：在当前行上方插入一个空行。
+* *在下方插入 (Insert Below)*：在当前行下方插入一个空行。
+* *删除行 (Delete Row)*：删除当前行的内容。
+* *文本 (Text)*：在当前结果和显示当前结果文本之间切换，允许用户插入注释。
+* *复制为 LaTeX (Copy as LaTeX)*（GeoGebra 桌面版）：将当前行的内容复制到计算机剪贴板，允许你将内容粘贴到例如 xref:/Texts.adoc[文本 (Text)] 对象中。
+--
+
+[NOTE]
+====
+[.lang-en]
+To copy the contents of more than one CAS row as LaTeX, select the rows you want with [.kcode]#Ctrl#-click (MacOS:
+[.kcode]#Cmd#-click), then right-click (MacOS: [.kcode]#Ctrl#-click) on the row header and select _Copy as LaTeX_.
+
+[.lang-zh]
+要将多个 CAS 行的内容复制为 LaTeX，请使用 [.kcode]#Ctrl#-点击（MacOS：[.kcode]#Cmd#-点击）选择所需的行，然后右键点击（MacOS：[.kcode]#Ctrl#-点击）行标题并选择 _复制为 LaTeX (Copy as LaTeX)_。
+====
+
+=== Cell Context Menu / 单元格上下文菜单
+
+[.lang-en]
+--
+In the GeoGebra Desktop Version you can right click (MacOS: [.kcode]#Ctrl#-click) on a CAS output cell in order to show
+a _Context Menu_ with the following options:
+
+* *Copy*: Copies the cell contents to the your computer's clipboard. Then, right click on a new cell in order to show
+the *Paste* option.
+* *Copy as LaTeX*: Copies the cell contents in LaTeX format to the your computer's clipboard, so it can be pasted into a
+xref:/Texts.adoc[Text] object or a LaTeX editor.
+* *Copy as LibreOffice Formula*: Copies the cell contents in LibreOffice formula format to your computer's clipboard, so
+it can be pasted in a word processing document.
+* *Copy as Image*: Copies the cell contents in PNG format to your computer's clipboard, so it can be pasted into an
+xref:/tools/Image.adoc[Image] object or in a word processing document.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 桌面版中，你可以右键点击（MacOS：[.kcode]#Ctrl#-点击）CAS 输出单元格来显示包含以下选项的 _上下文菜单_：
+
+* *复制 (Copy)*：将单元格内容复制到计算机剪贴板。然后，右键点击新单元格即可显示 *粘贴 (Paste)* 选项。
+* *复制为 LaTeX (Copy as LaTeX)*：将单元格内容以 LaTeX 格式复制到计算机剪贴板，以便粘贴到 xref:/Texts.adoc[文本 (Text)] 对象或 LaTeX 编辑器中。
+* *复制为 LibreOffice 公式 (Copy as LibreOffice Formula)*：将单元格内容以 LibreOffice 公式格式复制到计算机剪贴板，以便粘贴到文字处理文档中。
+* *复制为图片 (Copy as Image)*：将单元格内容以 PNG 格式复制到计算机剪贴板，以便粘贴到 xref:/tools/Image.adoc[图片 (Image)] 对象或文字处理文档中。
+--
+
+== [#Display_of_Mathematical_Objects]#Display of Mathematical Objects / 数学对象的显示#
+
+=== xref:/Style_Bar.adoc[CAS View Style Bar] / CAS 视图样式栏
+
+[.lang-en]
+--
+The xref:/Style_Bar.adoc[_CAS View Style Bar_] provides buttons to
+
+* image:16px-Stylingbar_text.svg.png[Stylingbar text.svg,width=16,height=16] change the text style
+(image:16px-Stylingbar_text_bold.svg.png[Stylingbar text bold.svg,width=16,height=16] *bold* and
+image:16px-Stylingbar_text_italic.svg.png[Stylingbar text italic.svg,width=16,height=16] _italics_) and
+image:16px-Stylingbar_color_white.svg.png[Stylingbar color white.svg,width=16,height=16] color
+* display a image:16px-Cas-keyboard.png[Cas-keyboard.png,width=16,height=16] virtual keyboard (GeoGebra Desktop)
+* display additional image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16]
+xref:/Views.adoc[_Views_] in the GeoGebra window (GeoGebra Web and Tablet Apps)
+--
+
+[.lang-zh]
+--
+xref:/Style_Bar.adoc[_CAS 视图样式栏_] 提供以下按钮：
+
+* image:16px-Stylingbar_text.svg.png[Stylingbar text.svg,width=16,height=16] 更改文本样式（image:16px-Stylingbar_text_bold.svg.png[Stylingbar text bold.svg,width=16,height=16] *粗体* 和 image:16px-Stylingbar_text_italic.svg.png[Stylingbar text italic.svg,width=16,height=16] _斜体_）和 image:16px-Stylingbar_color_white.svg.png[Stylingbar color white.svg,width=16,height=16] 颜色
+* 显示 image:16px-Cas-keyboard.png[Cas-keyboard.png,width=16,height=16] 虚拟键盘（GeoGebra 桌面版）
+* 在 GeoGebra 窗口中显示额外的 image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16] xref:/Views.adoc[_视图_]（GeoGebra 网页版和平板应用）
+--
+
+=== Showing CAS Objects in the image:20px-Menu_view_graphics.svg.png[Graphics View,title="Graphics View",width=20,height=20] _Graphics View_ / 在图形视图中显示 CAS 对象
+
+[.lang-en]
+--
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS View_, the icon to the left of every
+row shows the current visibility state (shown or hidden) of the object defined in it (when possible). You may directly
+click on the little image:16px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=16,height=16] _Show / Hide
+Object_ icon in order to change the visibility status of the object in the
+image:16px-Menu_view_graphics.svg.png[Graphics View,title="Graphics View",width=16,height=16]
+_xref:/Graphics_View.adoc[Graphics View]_.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] _CAS 视图_ 中，每行左侧的图标显示其中定义的对象的当前可见性状态（显示或隐藏，如果可能的话）。你可以直接点击 image:16px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=16,height=16] _显示 / 隐藏对象 (Show / Hide Object)_ 小图标来更改对象在 image:16px-Menu_view_graphics.svg.png[Graphics View,title="Graphics View",width=16,height=16] _xref:/Graphics_View.adoc[图形视图]_ 中的可见性状态。
+--

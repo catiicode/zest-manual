@@ -1,0 +1,137 @@
+= Probability Calculator / 概率计算器
+:page-en: Probability_Calculator
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The image:18px-Menu_view_probability.svg.png[Menu view probability.svg,width=18,height=18] _Probability Calculator_ is
+one of GeoGebra's main perspectives. You may use it in order to calculate and graph probability distributions, as well
+as to conduct statistical tests.
+--
+
+[.lang-zh]
+--
+image:18px-Menu_view_probability.svg.png[Menu view probability.svg,width=18,height=18] _概率计算器 (Probability Calculator)_ 是 GeoGebra 的主要布局之一。你可以使用它来计算和绘制概率分布图，以及进行统计检验。
+--
+
+== Distributions / 分布
+
+[.lang-en]
+--
+Tab _Distribution_ allows you to graph a variety of probability distributions. Just select the distribution you want to
+work with from the list available in the drop down menu (e.g. Normal, Binomial) and GeoGebra will graph it for you.
+Then, you may adjust the parameters of the distribution in the adjacent text boxes.
+--
+
+[.lang-zh]
+--
+_分布 (Distribution)_ 选项卡允许你绘制各种概率分布图。只需从下拉菜单中的列表中选择你要使用的分布（例如 Normal、Binomial），GeoGebra 就会为你绘制图形。然后，你可以在相邻的文本框中调整分布的参数。
+--
+
+[.lang-en]
+--
+You may also use the buttons provided in order to change the appearance of the distribution:
+
+* image:Cumulative_distribution.png[Cumulative distribution.png,width=16,height=16] Toggle between the probability
+density function and the cumulative distribution function of the distribution
+* image:Interval-left.png[Interval-left.png,width=16,height=16]
+image:Interval-between.png[Interval-between.png,width=16,height=16]
+image:Interval-right.png[Interval-right.png,width=16,height=16] Modify your graph in order calculate a cumulative
+probability (e.g. _P(x ≤ X)_, _P(x ≥ X)_). To calculate a probability select the interval type using the buttons
+provided. Then adjust the interval in the adjacent text boxes or drag the corresponding markers along the _x_-axis in
+the graph.
+--
+
+[.lang-zh]
+--
+你还可以使用提供的按钮来更改分布的外观：
+
+* image:Cumulative_distribution.png[Cumulative distribution.png,width=16,height=16] 在分布的概率密度函数和累积分布函数之间切换
+* image:Interval-left.png[Interval-left.png,width=16,height=16]
+image:Interval-between.png[Interval-between.png,width=16,height=16]
+image:Interval-right.png[Interval-right.png,width=16,height=16] 修改图形以计算累积概率（例如 _P(x ≤ X)_、_P(x ≥ X)_）。要计算概率，请使用提供的按钮选择区间类型。然后在相邻的文本框中调整区间，或在图形中沿 _x_ 轴拖动相应的标记。
+--
+
+[width="100%",cols="100%",]
+|===
+a|
+image:Probability-Calculator-View-Distribution.png[Probability-Calculator-View-Distribution.png,width=858,height=705]
+
+[.lang-en]
+_Probability Calculator_: Tab _Distribution_
+
+[.lang-zh]
+_概率计算器_：_分布_ 选项卡
+
+|===
+
+== Probability Calculator Style Bar / 概率计算器样式栏
+
+[.lang-en]
+--
+The _Probability Calculator Stylebar_ provides options to
+image:Normal-overlay.png[Normal-overlay.png,width=16,height=16] overlay your distribution with the _Normal Curve_ and to
+image:Export16.png[Export16.png,width=16,height=16] export the graph.
+--
+
+[.lang-zh]
+--
+_概率计算器样式栏 (Probability Calculator Stylebar)_ 提供了以下选项：
+image:Normal-overlay.png[Normal-overlay.png,width=16,height=16] 用 _正态曲线 (Normal Curve)_ 叠加你的分布，以及
+image:Export16.png[Export16.png,width=16,height=16] 导出图形。
+--
+
+[NOTE]
+====
+[.lang-en]
+You may export your distribution as a picture file (.png), copy it to your computer's clipboard (GeoGebra Desktop) or
+copy it to the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+你可以将分布导出为图片文件（.png），复制到计算机的剪贴板（GeoGebra 桌面版），或复制到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)]。
+====
+
+[.lang-en]
+--
+*Drag and Drop*: In the GeoGebra Desktop Version, you may use _Drag and Drop_ in order to transfer the plot of your
+distribution either to the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics
+View_ or to another application that will accept images. Just position the mouse at the top of the
+image:18px-Menu_view_probability.svg.png[Menu view probability.svg,width=18,height=18] _Probability Calculator_ screen
+and the cursor will change to a hand cursor. This new cursor allows you to drag the plot into
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View 1_ or _2_ to create a
+new plot or to drag an image of the plot into another application.
+--
+
+[.lang-zh]
+--
+*拖放 (Drag and Drop)*：在 GeoGebra 桌面版中，你可以使用 _拖放_ 将分布的图形传输到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 或其他接受图片的应用程序。只需将鼠标放在 image:18px-Menu_view_probability.svg.png[Menu view probability.svg,width=18,height=18] _概率计算器_ 屏幕的顶部，光标就会变成手形光标。这个新光标允许你将图形拖入 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图 1_ 或 _2_ 以创建新图形，或将图形的图像拖入其他应用程序。
+--
+
+== Statistics / 统计
+
+[.lang-en]
+--
+Tab _Statistics_ allows you to conduct a variety of statistical tests. Just select the test you want to work with from
+the list available in the drop down menu (e.g. _Z Test of a Mean_) and specify your _Null Hypothesis_, as well as your
+_Alternative Hypothesis_. Then, adjust the parameters of your test in the provided text boxes and GeoGebra will
+automatically provide the results of your statistical test.
+--
+
+[.lang-zh]
+--
+_统计 (Statistics)_ 选项卡允许你进行各种统计检验。只需从下拉菜单中的列表中选择你要使用的检验（例如 _Z Test of a Mean_），并指定你的 _零假设 (Null Hypothesis)_ 和 _备择假设 (Alternative Hypothesis)_。然后，在提供的文本框中调整检验的参数，GeoGebra 将自动提供统计检验的结果。
+--
+
+[width="100%",cols="100%",]
+|===
+a|
+image:Probability-Calculator-View-Statistics.png[Probability-Calculator-View-Statistics.png,width=406,height=705]
+
+[.lang-en]
+_Probability Calculator_: Tab _Statistics_
+
+[.lang-zh]
+_概率计算器_：_统计_ 选项卡
+
+|===

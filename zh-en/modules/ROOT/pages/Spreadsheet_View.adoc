@@ -1,0 +1,451 @@
+= Spreadsheet View / 电子表格视图
+:page-en: Spreadsheet_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== [#Spreadsheet_View_User_Interface]#Spreadsheet View User Interface / 电子表格视图用户界面#
+
+[.lang-en]
+--
+By default, the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet
+View_ is opened next to the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_xref:/Graphics_View.adoc[Graphics View]_. The xref:/tools/Spreadsheet_Tools.adoc[_Spreadsheet View Toolbar_] is
+displayed at the top of the GeoGebra window, with the
+image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16]
+_Undo / Redo_ buttons in the top right corner.
+--
+
+[.lang-zh]
+--
+默认情况下，image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图 (Spreadsheet View)_ 与 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _xref:/Graphics_View.adoc[图形视图 (Graphics View)]_ 并排打开。xref:/tools/Spreadsheet_Tools.adoc[_电子表格视图工具栏 (Spreadsheet View Toolbar)_] 显示在 GeoGebra 窗口顶部，image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16] _撤销 / 重做 (Undo / Redo)_ 按钮位于右上角。
+--
+
+[width="100%",cols="100%",]
+|===
+a|
+image:314px-Spreadsheet-View.png[Spreadsheet-View.png,width=314,height=220]
+
+Spreadsheet View
+
+|===
+
+[.lang-en]
+--
+The image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_ is part of
+the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Perspectives.adoc[_Spreadsheet Perspective_], although you may
+xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[change the layout] of GeoGebra's user interface according to your
+needs.
+--
+
+[.lang-zh]
+--
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_ 是 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] xref:/Perspectives.adoc[_电子表格视角布局 (Spreadsheet Perspective)_] 的一部分，但你可以根据需要 xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[更改布局]。
+--
+
+=== Customizing the image:24px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=24,height=24] Spreadsheet View / 自定义电子表格视图
+
+[.lang-en]
+--
+The image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_ can be
+customized according to your preferences by
+
+* opening the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+_xref:/Settings_Dialog.adoc[Preferences Dialog]_ and selecting the option
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet_ (GeoGebra Desktop)
+* opening the image:16px-Stylingbar_icon_spreadsheet.svg.png[Stylingbar icon spreadsheet.svg,width=16,height=12]
+xref:/Style_Bar.adoc[_Spreadsheet View Style Bar_] and selecting
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Preferences_ (GeoGebra Web and Tablet Apps)
+--
+
+[.lang-zh]
+--
+你可以通过以下方式根据个人偏好自定义 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_：
+
+* 打开 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _xref:/Settings_Dialog.adoc[首选项对话框 (Preferences Dialog)]_ 并选择 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格 (Spreadsheet)_ 选项（GeoGebra 桌面版）
+* 打开 image:16px-Stylingbar_icon_spreadsheet.svg.png[Stylingbar icon spreadsheet.svg,width=16,height=12] xref:/Style_Bar.adoc[_电子表格视图样式栏 (Spreadsheet View Style Bar)_] 并选择 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _首选项 (Preferences)_（GeoGebra 网页版和平板应用）
+--
+
+[.lang-en]
+--
+In the appearing dialog window you may change the layout by choosing whether to
+
+* Show the _xref:/Input_Bar.adoc[Input Bar]_
+* Show _Gridlines_
+* Show the _Column_ or _Row Header_
+* Show _Vertical_ or _Horizontal Scrollbars_
+--
+
+[.lang-zh]
+--
+在出现的对话窗口中，你可以通过选择以下选项来更改布局：
+
+* 显示 _xref:/Input_Bar.adoc[输入栏 (Input Bar)]_
+* 显示 _网格线 (Gridlines)_
+* 显示 _列标题 (Column Header)_ 或 _行标题 (Row Header)_
+* 显示 _垂直滚动条 (Vertical Scrollbars)_ 或 _水平滚动条 (Horizontal Scrollbars)_
+--
+
+[.lang-en]
+--
+In addition, you may change the behavior of the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_ by
+
+* allowing _Use of Buttons and Checkboxes_ or _Tooltips_
+* requiring _"=" before Commands_
+* using _Auto-complete_
+--
+
+[.lang-zh]
+--
+此外，你可以通过以下选项更改 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_ 的行为：
+
+* 允许 _使用按钮和复选框 (Use of Buttons and Checkboxes)_ 或 _工具提示 (Tooltips)_
+* 要求 _命令前加 "=" ("=" before Commands)_
+* 使用 _自动补全 (Auto-complete)_
+--
+
+== [#Creating_Mathematical_Objects]#Creating Mathematical Objects / 创建数学对象#
+
+[.lang-en]
+--
+In GeoGebra's image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_
+every cell has a specific name that allows you to directly address each cell.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 的 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_ 中，每个单元格都有一个特定名称，允许你直接寻址每个单元格。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+The cell in column _A_ and row _1_ is named _A1_.
+
+[.lang-zh]
+列 _A_ 和行 _1_ 中的单元格命名为 _A1_。
+====
+
+[NOTE]
+====
+[.lang-en]
+These cell names can be used in expressions and _xref:/Commands.adoc[Commands]_ in order to address the content of the
+corresponding cell.
+
+[.lang-zh]
+这些单元格名称可以在表达式和 _xref:/Commands.adoc[命令 (Commands)]_ 中使用，以引用对应单元格的内容。
+====
+
+=== Direct Input, Selection and Commands / 直接输入、选择和命令
+
+[.lang-en]
+--
+In the _Spreadsheet Cells_ you can enter not only numbers, but all types of xref:/General_Objects.adoc[General Objects]
+and xref:/Geometric_Objects.adoc[Geometric Objects] that are supported by GeoGebra (e.g. coordinates of points,
+xref:/Functions.adoc[Functions], xref:/Commands.adoc[Commands]).
+--
+
+[.lang-zh]
+--
+在 _电子表格单元格_ 中，你不仅可以输入数字，还可以输入 GeoGebra 支持的所有类型的 xref:/General_Objects.adoc[一般对象 (General Objects)] 和 xref:/Geometric_Objects.adoc[几何对象 (Geometric Objects)]（如点的坐标、xref:/Functions.adoc[函数 (Functions)]、xref:/Commands.adoc[命令 (Commands)]）。
+--
+
+[.lang-en]
+--
+To select non adjacent columns or cells in the spreadsheet, use the shortcut [.kcode]#Ctrl# + [.kcode]#Click#.
+--
+
+[.lang-zh]
+--
+要选择电子表格中不相邻的列或单元格，请使用快捷键 [.kcode]#Ctrl# + [.kcode]#Click#。
+--
+
+=== Relative Cell Names / 相对单元格名称
+
+[.lang-en]
+--
+If you copy content from one cell to another, by default all references are changed accordingly to the target position.
+--
+
+[.lang-zh]
+--
+如果你将内容从一个单元格复制到另一个单元格，默认情况下所有引用都会根据目标位置相应更改。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++A1=1++`, `++A2=2++`. In _B1_ put `++(A1, A1)++`. By copying _B1_ to _B2_ (either via [.kcode]#Ctrl# +
+[.kcode]#C#, [.kcode]#Ctrl# + [.kcode]#V# or by dragging the cell corner) you get _(A2, A2)_ in _B2_.
+
+[.lang-zh]
+设 `++A1=1++`、`++A2=2++`。在 _B1_ 中输入 `++(A1, A1)++`。将 _B1_ 复制到 _B2_（通过 [.kcode]#Ctrl# + [.kcode]#C#、[.kcode]#Ctrl# + [.kcode]#V# 或拖动单元格角），你将在 _B2_ 中得到 _(A2, A2)_。
+====
+
+[.lang-en]
+--
+To prevent this behavior, you can insert `++$++` before the column and/or row of the referenced cell.
+--
+
+[.lang-zh]
+--
+要防止此行为，你可以在引用单元格的列和/或行前插入 `++$++`。
+--
+
+[NOTE]
+====
+[.lang-en]
+On Mac OS the Copy & Paste xref:/Keyboard_Shortcuts.adoc[shortcuts] are [.kcode]#Cmd# + [.kcode]#C# and [.kcode]#Cmd# +
+[.kcode]#V#
+
+[.lang-zh]
+在 Mac OS 上，复制和粘贴 xref:/Keyboard_Shortcuts.adoc[快捷键] 为 [.kcode]#Cmd# + [.kcode]#C# 和 [.kcode]#Cmd# + [.kcode]#V#
+====
+
+== [#Input_Data_into_the_Spreadsheet_View]#Input Data into the image:24px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=24,height=24] Spreadsheet View / 向电子表格视图输入数据#
+
+=== Manual Entry, Commands, and Tracing / 手动输入、命令和追踪
+
+[.lang-en]
+--
+Besides manually adding entries into the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_ cells, you may use the commands
+xref:/commands/FillColumn.adoc[_FillColumn_], xref:/commands/FillRow.adoc[_FillRow_] or
+xref:/commands/FillCells.adoc[_FillCells_]. You can also enter data by using the feature xref:/Tracing.adoc[_Tracing to
+Spreadsheet_].
+--
+
+[.lang-zh]
+--
+除了手动向 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_ 单元格添加条目之外，你还可以使用命令 xref:/commands/FillColumn.adoc[_FillColumn_]、xref:/commands/FillRow.adoc[_FillRow_] 或 xref:/commands/FillCells.adoc[_FillCells_]。你也可以使用 xref:/Tracing.adoc[_追踪到电子表格 (Tracing to Spreadsheet)_] 功能输入数据。
+--
+
+=== Copy Data from the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] Algebra View / 从代数视图复制数据
+
+[.lang-en]
+--
+With a simple drag and drop operation it is also possible to copy objects from the
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _xref:/Algebra_View.adoc[Algebra View]_
+to the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_. If you
+drag a list, its elements will be pasted horizontally, starting from the cell in which you release the left mouse button
+or touchscreen. Pressing the [.kcode]#Shift# key while dragging opens a dialog window when the mouse button is released,
+allowing you to choose whether the pasted objects will be xref:/Free_Dependent_and_Auxiliary_Objects.adoc[Free or
+Dependent], as well as to choose the vertical placement of the copied objects (check option _Transpose_).
+--
+
+[.lang-zh]
+--
+通过简单的拖放操作，你也可以将对象从 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 复制到 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_。如果你拖动一个列表，其元素将从你释放鼠标左键或触摸屏的单元格开始水平粘贴。拖动时按住 [.kcode]#Shift# 键，释放鼠标按钮时会打开一个对话窗口，允许你选择粘贴的对象是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由的还是从属的 (Free or Dependent)]，以及选择复制对象的垂直放置方式（勾选 _转置 (Transpose)_ 选项）。
+--
+
+=== Copy Data from Other Spreadsheet Software / 从其他电子表格软件复制数据
+
+[.lang-en]
+--
+GeoGebra allows you to import data from other spreadsheet software into the
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_.
+
+* Select and copy the data you want to import. For example, you may use the keyboard shortcut [.kcode]#Ctrl# +
+[.kcode]#C# (Mac OS: [.kcode]#Cmd# + [.kcode]#C#) in order to copy the data to your computer's clipboard.
+* Open a GeoGebra window and show the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_.
+* Click on the spreadsheet cell that should contain the first data value (e.g. cell _A1_)
+* Paste the data from your computer's clipboard into GeoGebra's image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_. For example, you may select a cell and use the keyboard shortcut
+[.kcode]#Ctrl# + [.kcode]#V# (Mac OS: [.kcode]#Cmd# + [.kcode]#V#) in order to paste the data into the highlighted
+spreadsheet cell.
+--
+
+[.lang-zh]
+--
+GeoGebra 允许你从其他电子表格软件将数据导入到 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_。
+
+* 选择并复制要导入的数据。例如，你可以使用键盘快捷键 [.kcode]#Ctrl# + [.kcode]#C#（Mac OS：[.kcode]#Cmd# + [.kcode]#C#）将数据复制到计算机剪贴板。
+* 打开 GeoGebra 窗口并显示 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_。
+* 点击应包含第一个数据值的电子表格单元格（例如单元格 _A1_）
+* 将数据从计算机剪贴板粘贴到 GeoGebra 的 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_ 中。例如，你可以选择一个单元格并使用键盘快捷键 [.kcode]#Ctrl# + [.kcode]#V#（Mac OS：[.kcode]#Cmd# + [.kcode]#V#）将数据粘贴到高亮的电子表格单元格中。
+--
+
+.
+
+=== Import Data Files from other Applications / 从其他应用程序导入数据文件
+
+[.lang-en]
+--
+You can also import data from other applications, if stored using ._txt_, ._csv_ and ._dat_ formats. Simply right click
+on a free cell of the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+_Spreadsheet View_, then choose the _Import Data File..._ option.
+--
+
+[.lang-zh]
+--
+你也可以从其他应用程序导入数据，前提是数据以 ._txt_、._csv_ 和 ._dat_ 格式存储。只需右键点击 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_ 的空闲单元格，然后选择 _导入数据文件... (Import Data File...)_ 选项。
+--
+
+[NOTE]
+====
+[.lang-en]
+GeoGebra uses the dot [.kcode]#.# as decimal separator, and the comma [.kcode]#,# as field separator. Ensure to check if
+your data file matches these settings before importing.
+
+[.lang-zh]
+GeoGebra 使用点 [.kcode]#.# 作为小数分隔符，逗号 [.kcode]#,# 作为字段分隔符。导入前请确认你的数据文件是否符合这些设置。
+====
+
+=== Spreadsheet View Toolbar / 电子表格视图工具栏
+
+[.lang-en]
+--
+The xref:/tools/Spreadsheet_Tools.adoc[_Spreadsheet View Toolbar_] provides a range of _xref:/Tools.adoc[Tools]_ that
+allow you to create objects in the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_. Every icon in the _xref:/Toolbar.adoc[Toolbar]_ represents a
+xref:/Tools.adoc[_Toolbox_] that contains a selection of related _xref:/Tools.adoc[Tools]_. In order to open a
+_Toolbox_, you need to click on the corresponding default _Tool_ shown in the _Spreadsheet View Toolbar_ (GeoGebra Web
+and Tablet Apps) or on the small arrow in the lower right corner of the _Toolbar_ icon (GeoGebra Desktop).
+--
+
+[.lang-zh]
+--
+xref:/tools/Spreadsheet_Tools.adoc[_电子表格视图工具栏_] 提供了一系列 _xref:/Tools.adoc[工具]_，允许你在 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_ 中创建对象。_xref:/Toolbar.adoc[工具栏]_ 中的每个图标代表一个 xref:/Tools.adoc[_工具箱 (Toolbox)_]，包含一组相关的 _xref:/Tools.adoc[工具]_。要打开一个 _工具箱_，你需要点击 _电子表格视图工具栏_ 中显示的对应默认 _工具_（GeoGebra 网页版和平板应用），或点击 _工具栏_ 图标右下角的小箭头（GeoGebra 桌面版）。
+--
+
+image:146px-Toolbar-Spreadsheet.png[Spreadsheet Tools,title="Spreadsheet Tools",width=146,height=32]
+
+[NOTE]
+====
+[.lang-en]
+The _Tools_ of the _Spreadsheet View Toolbar_ are organized by the nature of resulting objects or their functionality.
+For example, you will find _Tools_ that analyze data in the image:16px-Mode_onevarstats.svg.png[One Variable Analysis
+Tool,title="One Variable Analysis Tool",width=16,height=16] xref:/tools/Spreadsheet_Tools.adoc[_Data Analysis Toolbox_].
+
+[.lang-zh]
+_电子表格视图工具栏_ 中的 _工具_ 按生成对象的类型或其功能进行组织。例如，你可以在 image:16px-Mode_onevarstats.svg.png[One Variable Analysis
+Tool,title="One Variable Analysis Tool",width=16,height=16] xref:/tools/Spreadsheet_Tools.adoc[_数据分析工具箱 (Data Analysis Toolbox)_] 中找到分析数据的 _工具_。
+====
+
+== [#Display_of_Mathematical_Objects]#Display of Mathematical Objects / 数学对象的显示#
+
+=== Display of Spreadsheet Objects in other Views / 在其他视图中显示电子表格对象
+
+[.lang-en]
+--
+If possible, GeoGebra immediately displays the graphical representation of the object you entered in a _Spreadsheet
+Cell_ in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_xref:/Graphics_View.adoc[Graphics View]_ as well. Thereby, the name of the object matches the name of the _Spreadsheet
+Cell_ used to initially create it (e.g. _A5_, _C1_).
+--
+
+[.lang-zh]
+--
+如果可能，GeoGebra 会立即在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _xref:/Graphics_View.adoc[图形视图]_ 中显示你在 _电子表格单元格_ 中输入的对象的图形表示。对象的名称与最初用于创建它的 _电子表格单元格_ 名称一致（例如 _A5_、_C1_）。
+--
+
+[NOTE]
+====
+[.lang-en]
+By default, _Spreadsheet Objects_ are classified as xref:/Free_Dependent_and_Auxiliary_Objects.adoc[_Auxiliary Objects_]
+in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _xref:/Algebra_View.adoc[Algebra
+View]_. You can show or hide these _Auxiliary Objects_ by selecting _Auxiliary Objects_ from the
+_xref:/Context_Menu.adoc[Context Menu]_ or by clicking on the
+image:16px-Stylingbar_algebraview_auxiliary_objects.svg.png[Stylingbar algebraview auxiliary
+objects.svg,width=16,height=16] icon in the xref:/Algebra_View.adoc[_Algebra View Style Bar_]
+
+[.lang-zh]
+默认情况下，_电子表格对象_ 在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 中被归类为 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[_辅助对象 (Auxiliary Objects)_]。你可以通过从 _xref:/Context_Menu.adoc[上下文菜单 (Context Menu)]_ 中选择 _辅助对象_，或点击 xref:/Algebra_View.adoc[_代数视图样式栏_] 中的 image:16px-Stylingbar_algebraview_auxiliary_objects.svg.png[Stylingbar algebraview auxiliary
+objects.svg,width=16,height=16] 图标来显示或隐藏这些 _辅助对象_
+====
+
+=== Using Spreadsheet Data in other _Views_ / 在其他视图中使用电子表格数据
+
+[.lang-en]
+--
+You may process the _Spreadsheet Data_ by selecting multiple cells and right-clicking (Mac OS: [.kcode]#Cmd#-clicking)
+on the selection. In the appearing _xref:/Context_Menu.adoc[Context Menu]_, choose the submenu _Create_ and select the
+appropriate option (_List_, _List of points_, _Matrix_, _Table_, _Polyline_ and _Operation table_).
+--
+
+[.lang-zh]
+--
+你可以通过选择多个单元格并右键点击（Mac OS：[.kcode]#Cmd#-点击）所选内容来处理 _电子表格数据_。在出现的 _xref:/Context_Menu.adoc[上下文菜单]_ 中，选择 _创建 (Create)_ 子菜单并选择适当的选项（_列表 (List)_、_点列表 (List of points)_、_矩阵 (Matrix)_、_表格 (Table)_、_折线 (Polyline)_ 和 _运算表 (Operation table)_）。
+--
+
+=== Operation Table / 运算表
+
+[.lang-en]
+--
+For a function with two parameters you can create an _Operation Table_ with values of the first parameter written in the
+top row and values of second parameter written in the left column. The function itself must be entered in the top left
+cell.
+--
+
+[.lang-zh]
+--
+对于有两个参数的函数，你可以创建一个 _运算表 (Operation Table)_，第一个参数的值写在顶行，第二个参数的值写在左列。函数本身必须输入在左上角的单元格中。
+--
+
+[.lang-en]
+--
+After entering the function and the parameter values in the appropriate cells, select the rectangular area of the
+desired _Operation Table_ with the mouse. Then, right click (Mac OS: [.kcode]#Cmd#-click) on the selection and choose
+option _Create > Operation Table_ of the appearing _xref:/Context_Menu.adoc[Context Menu]_.
+--
+
+[.lang-zh]
+--
+在适当的单元格中输入函数和参数值后，用鼠标选择所需 _运算表_ 的矩形区域。然后，右键点击（Mac OS：[.kcode]#Cmd#-点击）所选内容，并在出现的 _xref:/Context_Menu.adoc[上下文菜单]_ 中选择 _创建 > 运算表 (Create > Operation Table)_ 选项。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++A1 = x y++`, `++A2 = 1++`, `++A3 = 2++`, `++A4 = 3++`, `++B1 = 1++`, `++C1 = 2++` and `++D1 = 3++`. Select cells
+_A1:D4_ with the mouse. Then, right click (Mac OS: [.kcode]#Cmd#-click) on the selection and choose _Create > Operation
+Table_ in the _xref:/Context_Menu.adoc[Context Menu]_ to create a table containing the results of substitution of the
+inserted values in the given function.
+
+[.lang-zh]
+设 `++A1 = x y++`、`++A2 = 1++`、`++A3 = 2++`、`++A4 = 3++`、`++B1 = 1++`、`++C1 = 2++` 和 `++D1 = 3++`。用鼠标选择单元格 _A1:D4_。然后，右键点击（Mac OS：[.kcode]#Cmd#-点击）所选内容，并在 _xref:/Context_Menu.adoc[上下文菜单]_ 中选择 _创建 > 运算表 (Create > Operation Table)_ 来创建一个包含给定函数中代入值的计算结果的表格。
+====
+
+=== Spreadsheet View Style Bar / 电子表格视图样式栏
+
+[.lang-en]
+--
+The xref:/Style_Bar.adoc[_Spreadsheed View Style Bar_] provides buttons to
+
+* show / hide the _xref:/Input_Bar.adoc[Input Bar]_ (GeoGebra Desktop)
+* change the text style to image:16px-Stylingbar_text_bold.svg.png[Stylingbar text bold.svg,width=16,height=16] *bold*
+or image:16px-Stylingbar_text_italic.svg.png[Stylingbar text italic.svg,width=16,height=16] _italic_
+* set the text alignment to image:16px-Stylingbar_spreadsheet_align_left.svg.png[Stylingbar spreadsheet align
+left.svg,width=16,height=16] _left_, image:16px-Stylingbar_spreadsheet_align_center.svg.png[Stylingbar spreadsheet align
+center.svg,width=16,height=16] _center_, or image:16px-Stylingbar_spreadsheet_align_right.svg.png[Stylingbar spreadsheet
+align right.svg,width=16,height=16] _right_
+* change the image:16px-Stylingbar_color_white.svg.png[Stylingbar color white.svg,width=16,height=16] background color
+of a cell
+* change the cell borders (GeoGebra Desktop)
+* open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _xref:/Properties_Dialog.adoc[Properties
+Dialog]_ (GeoGebra Web and Tablet Apps)
+* display additional image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16]
+xref:/Views.adoc[_Views_] in the GeoGebra window (GeoGebra Web and Tablet Apps)
+--
+
+[.lang-zh]
+--
+xref:/Style_Bar.adoc[_电子表格视图样式栏_] 提供以下按钮：
+
+* 显示 / 隐藏 _xref:/Input_Bar.adoc[输入栏]_（GeoGebra 桌面版）
+* 将文本样式更改为 image:16px-Stylingbar_text_bold.svg.png[Stylingbar text bold.svg,width=16,height=16] *粗体* 或 image:16px-Stylingbar_text_italic.svg.png[Stylingbar text italic.svg,width=16,height=16] _斜体_
+* 设置文本对齐方式为 image:16px-Stylingbar_spreadsheet_align_left.svg.png[Stylingbar spreadsheet align
+left.svg,width=16,height=16] _左对齐 (left)_、image:16px-Stylingbar_spreadsheet_align_center.svg.png[Stylingbar spreadsheet align
+center.svg,width=16,height=16] _居中 (center)_ 或 image:16px-Stylingbar_spreadsheet_align_right.svg.png[Stylingbar spreadsheet
+align right.svg,width=16,height=16] _右对齐 (right)_
+* 更改单元格的 image:16px-Stylingbar_color_white.svg.png[Stylingbar color white.svg,width=16,height=16] 背景颜色
+* 更改单元格边框（GeoGebra 桌面版）
+* 打开 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]_（GeoGebra 网页版和平板应用）
+* 在 GeoGebra 窗口中显示额外的 image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16] xref:/Views.adoc[_视图_]（GeoGebra 网页版和平板应用）
+--

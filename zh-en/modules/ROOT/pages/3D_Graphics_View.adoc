@@ -1,0 +1,488 @@
+= 3D Graphics View / 3D 图形视图
+:page-en: 3D_Graphics_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== [#3D_Graphics_View_User_Interface]#image:24px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=24,height=24] 3D Graphics View User Interface / 3D 图形视图用户界面#
+
+[.lang-en]
+--
+By default, the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_ is opened next to the image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[Algebra View]_. In addition, either the
+_xref:/Input_Bar.adoc[Input Bar]_ is displayed at the bottom of the GeoGebra window (GeoGebra Desktop), or an
+_xref:/Input_Bar.adoc[Input Field]_ is integrated directly in the image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[Algebra View]_ (GeoGebra Web and Tablet Apps).
+The xref:/tools/3D_Graphics_Tools.adoc[_3D Graphics View Toolbar_] is displayed at the top of the GeoGebra window, with
+the
+image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16]
+_Undo / Redo_ buttons in the top right corner.
+--
+
+[.lang-zh]
+--
+默认情况下，image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图 (3D Graphics View)_ 与 image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[代数视图 (Algebra View)]_ 并排打开。此外，_xref:/Input_Bar.adoc[输入栏 (Input Bar)]_ 显示在 GeoGebra 窗口底部（GeoGebra 桌面版），或者 _xref:/Input_Bar.adoc[输入框 (Input Field)]_ 直接集成在 image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 中（GeoGebra 网页版和平板应用）。xref:/tools/3D_Graphics_Tools.adoc[_3D 图形视图工具栏 (3D Graphics View Toolbar)_] 显示在 GeoGebra 窗口顶部，
+image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16]image:16px-Menu-edit-redo.svg.png[Menu-edit-redo.svg,width=16,height=16]
+_撤销 / 重做 (Undo / Redo)_ 按钮位于右上角。
+--
+
+[width="100%",cols="100%",]
+|===
+a|
+image:314px-3D-Graphics-View.png[3D-Graphics-View.png,width=314,height=220]
+
+3D Graphics View
+
+|===
+
+[.lang-en]
+--
+The image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D
+Graphics View_ is part of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/Perspectives.adoc[_3D Graphics Perspective_], although you may add a
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_ window to any xref:/Perspectives.adoc[_Perspective_] at any time by using the
+image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _xref:/View_Menu.adoc[View Menu]_ or the
+image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16] _Views button_ in the
+xref:/Style_Bar.adoc[_Style Bar_].
+--
+
+[.lang-zh]
+--
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 是 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/Perspectives.adoc[_3D 图形视角布局 (3D Graphics Perspective)_] 的一部分，但你可以随时通过 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _xref:/View_Menu.adoc[视图菜单 (View Menu)]_ 或 xref:/Style_Bar.adoc[_样式栏 (Style Bar)_] 中的 image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16] _视图按钮_ 将 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 窗口添加到任何 xref:/Perspectives.adoc[_视角布局 (Perspective)_] 中。
+--
+
+=== Customizing the 3D Graphics View / 自定义 3D 图形视图
+
+[.lang-en]
+--
+You can customize the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_ according to the mathematical topic you want to work with. The
+basic setup can be changed using the xref:/Style_Bar.adoc[_3D Graphics View Style Bar_] (e.g. display of coordinate
+axes, _xOy_-plane, grid). In addition, the _xref:/Settings_Dialog.adoc[Preferences Dialog]_ provides more options to
+customize the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16]
+_3D Graphics View_. You may also xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[change the layout] of GeoGebra's
+user interface according to your needs.
+--
+
+[.lang-zh]
+--
+你可以根据要处理的数学主题自定义 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_。可以使用 xref:/Style_Bar.adoc[_3D 图形视图样式栏 (3D Graphics View Style Bar)_] 更改基本设置（如坐标轴显示、_xOy_ 平面、网格）。此外，_xref:/Settings_Dialog.adoc[首选项对话框 (Preferences Dialog)]_ 提供了更多自定义 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的选项。你也可以根据需要 xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[更改布局]。
+--
+
+== [#Creating_Mathematical_Objects]#Creating Mathematical Objects / 创建数学对象#
+
+=== Constructions with the Mouse / 使用鼠标构建
+
+[.lang-en]
+--
+Using the xref:/tools/3D_Graphics_Tools.adoc[construction _Tools_] available in the xref:/3D_Graphics_View.adoc[_3D
+Graphics View Toolbar_] you can create geometric constructions in the
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_ with the mouse. Select any construction tool from the _3D Graphics View Toolbar_ and read the tooltip provided in
+the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D
+Graphics View_ in order to find out how to use the selected xref:/tools/3D_Graphics_Tools.adoc[_Tool_].
+--
+
+[.lang-zh]
+--
+使用 xref:/3D_Graphics_View.adoc[_3D 图形视图工具栏_] 中提供的 xref:/tools/3D_Graphics_Tools.adoc[构造 _工具 (Tools)_]，你可以用鼠标在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中创建几何构造。从 _3D 图形视图工具栏_ 中选择任意构造工具，并阅读 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中提供的工具提示，以了解如何使用所选的 xref:/tools/3D_Graphics_Tools.adoc[_工具_]。
+--
+
+[NOTE]
+====
+[.lang-en]
+Any object you create in the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_ also has an algebraic representation in the
+image:16px-Menu_view_algebra.svg.png[Algebra View,title="Algebra View",width=16,height=16]
+_xref:/Algebra_View.adoc[Algebra View]_.
+
+[.lang-zh]
+在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中创建的任何对象，在 image:16px-Menu_view_algebra.svg.png[Algebra View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 中也有对应的代数表示。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Select the image:16px-Mode_sphere2.svg.png[Mode sphere2.svg,width=16,height=16]
+_xref:/tools/Sphere_with_Center_through_Point.adoc[Sphere with Center through Point Tool]_ and click in the _3D Graphics
+View_ twice. The first click creates the center point while the second click creates a sphere and a point on the sphere.
+
+[.lang-zh]
+选择 image:16px-Mode_sphere2.svg.png[Mode sphere2.svg,width=16,height=16]
+_xref:/tools/Sphere_with_Center_through_Point.adoc[过圆心和点的球面工具 (Sphere with Center through Point Tool)]_，然后在 _3D 图形视图_ 中点击两次。第一次点击创建圆心，第二次点击创建球面和球面上的一个点。
+====
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* In order to create a new point in the
+3-dimensional space, you need to...
+
+* click and hold the mouse key (tap and hold) in order to define it's _x_- and _y_-coordinate, then
+* drag the point up or down in order to change the _z_-coordinate and
+* release the click (tap) once you reached the desired coordinates.
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 要在三维空间中创建一个新点，你需要……
+
+* 点击并按住鼠标键（点按并按住）以定义其 _x_ 和 _y_ 坐标，然后
+* 向上或向下拖动该点以更改 _z_ 坐标，
+* 到达所需坐标后释放点击（点按）。
+====
+
+=== 3D Graphics View Toolbar / 3D 图形视图工具栏
+
+[.lang-en]
+--
+The xref:/tools/3D_Graphics_Tools.adoc[_3D Graphics View Toolbar_] provides a wide range of _xref:/Tools.adoc[Tools]_
+that can be operated with the mouse and allow you to create the three-dimensional graphical representations of objects
+directly in the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_. Every icon in the _xref:/Toolbar.adoc[Toolbar]_ represents a
+xref:/Tools.adoc[_Toolbox_] that contains a selection of related xref:/Tools.adoc[construction _Tools_]. In order to
+open a _Toolbox_, you need to click on the corresponding default _Tool_ shown in the _3D Graphics View Toolbar_
+(GeoGebra Web and Tablet Apps) or on the small arrow in the lower right corner of the _Toolbar_ icon (GeoGebra Desktop).
+--
+
+[.lang-zh]
+--
+xref:/tools/3D_Graphics_Tools.adoc[_3D 图形视图工具栏_] 提供了丰富的 _xref:/Tools.adoc[工具 (Tools)]_，可以用鼠标操作，允许你直接在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中创建对象的三维图形表示。_xref:/Toolbar.adoc[工具栏 (Toolbar)]_ 中的每个图标代表一个 xref:/Tools.adoc[_工具箱 (Toolbox)_]，包含一组相关的 xref:/Tools.adoc[构造 _工具_]。要打开一个 _工具箱_，你需要点击 _3D 图形视图工具栏_ 中显示的对应默认 _工具_（GeoGebra 网页版和平板应用），或点击 _工具栏_ 图标右下角的小箭头（GeoGebra 桌面版）。
+--
+
+image:398px-Toolbar-3D-Graphics.png[3D Graphics Tools,title="3D Graphics Tools",width=398,height=32]
+
+[NOTE]
+====
+[.lang-en]
+The _Tools_ of the _3D Graphics View Toolbar_ are organized by the nature of resulting objects or the functionality of
+the _Tools_. You will find _Tools_ that create different types of planes in the
+image:16px-Mode_planethreepoint.svg.png[Mode planethreepoint.svg,width=16,height=16]
+_xref:/tools/3D_Graphics_Tools.adoc[Planes Toolbox]_ or _Tools_ that allow you to create geometric solids in the
+image:16px-Mode_pyramid.svg.png[Mode pyramid.svg,width=16,height=16] xref:/tools/3D_Graphics_Tools.adoc[Geometric Solids
+Toolbox].
+
+[.lang-zh]
+_3D 图形视图工具栏_ 中的 _工具_ 按生成对象的类型或 _工具_ 的功能进行组织。你可以在 image:16px-Mode_planethreepoint.svg.png[Mode planethreepoint.svg,width=16,height=16] _xref:/tools/3D_Graphics_Tools.adoc[平面工具箱 (Planes Toolbox)]_ 中找到创建不同类型平面的 _工具_，或在 image:16px-Mode_pyramid.svg.png[Mode pyramid.svg,width=16,height=16] xref:/tools/3D_Graphics_Tools.adoc[几何体工具箱 (Geometric Solids Toolbox)] 中找到创建几何体的 _工具_。
+====
+
+=== Direct Input using the Input Bar / 使用输入栏直接输入
+
+[.lang-en]
+--
+GeoGebra's image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16]
+_3D Graphics View_ supports points, vectors, lines, segments, rays, polygons, and circles in a three-dimensional
+coordinate system. You may either use the _xref:/Tools.adoc[Tools]_ provided in the xref:/3D_Graphics_View.adoc[_3D
+Graphics View Toolbar_], or directly enter the algebraic representation of these objects in the
+_xref:/Input_Bar.adoc[Input Bar]_ or xref:/Input_Bar.adoc[_Input Field_] of the
+image:16px-Menu_view_algebra.svg.png[Algebra View,title="Algebra View",width=16,height=16]
+_xref:/Algebra_View.adoc[Algebra View]_ (GeoGebra Web and Tablet Apps).
+--
+
+[.lang-zh]
+--
+GeoGebra 的 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 支持在三维坐标系中使用点、向量、直线、线段、射线、多边形和圆。你可以使用 xref:/3D_Graphics_View.adoc[_3D 图形视图工具栏_] 中提供的 _xref:/Tools.adoc[工具]_，或者直接在 _xref:/Input_Bar.adoc[输入栏]_ 或 image:16px-Menu_view_algebra.svg.png[Algebra View,title="Algebra View",width=16,height=16] _xref:/Algebra_View.adoc[代数视图]_ 的 xref:/Input_Bar.adoc[_输入框_] 中输入这些对象的代数表示（GeoGebra 网页版和平板应用）。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Enter `++A=(5, -2, 1)++` into the _Input Bar_ or _Input Field_ of the image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _Algebra View_ in order to create a point in the three-dimensional
+coordinate system.
+
+[.lang-zh]
+在 _输入栏_ 或 image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] _代数视图_ 的 _输入框_ 中输入 `++A=(5, -2, 1)++`，即可在三维坐标系中创建一个点。
+====
+
+[.lang-en]
+--
+Furthermore, you may now create surfaces, planes, as well as geometric solids (pyramids, prisms, spheres, cylinders, and
+cones).
+--
+
+[.lang-zh]
+--
+此外，你现在可以创建曲面、平面以及几何体（棱锥、棱柱、球、圆柱和圆锥）。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Enter `++f(x, y)=sin(x*y)++` in order to create the corresponding surface.
+
+[.lang-zh]
+输入 `++f(x, y)=sin(x*y)++` 即可创建对应的曲面。
+====
+
+=== Commands / 命令
+
+[.lang-en]
+--
+In addition to the wide range of /Category:Commands.adoc[_Commands_] available for the other _xref:/Views.adoc[Views]_
+of GeoGebra, there also is a selection of _3D Commands_ specifically for the _3D Graphics View_.
+--
+
+[.lang-zh]
+--
+除了 GeoGebra 其他 _xref:/Views.adoc[视图]_ 中可用的大量 /Category:Commands.adoc[_命令 (Commands)_] 之外，还有一组专门用于 _3D 图形视图_ 的 _3D 命令_。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++A=(2, 2, 0)++`, `++B=(-2, 2, 0)++`, `++C=(0, -2, 0)++`, and `++D=(0, 0, 3)++`. Input the command
+`++Pyramid[A, B, C, D]++` and hit the [.kcode]#Enter# key in order to create the pyramid with base _ABC_ and apex _D_.
+
+[.lang-zh]
+设 `++A=(2, 2, 0)++`、`++B=(-2, 2, 0)++`、`++C=(0, -2, 0)++` 和 `++D=(0, 0, 3)++`。输入命令 `++Pyramid[A, B, C, D]++` 并按 [.kcode]#Enter# 键，即可创建以 _ABC_ 为底面、_D_ 为顶点的棱锥。
+====
+
+== [#Moving_Mathematical_Objects_in_3D]#Moving Mathematical Objects in 3D / 在 3D 中移动数学对象#
+
+=== Move Tool / 移动工具
+
+[.lang-en]
+--
+Using the image:16px-Mode_move.svg.png[Move Tool,title="Move Tool",width=16,height=16] _xref:/tools/Move.adoc[Move
+Tool]_ you may drag and drop xref:/Free_Dependent_and_Auxiliary_Objects.adoc[_Free Points_] in the
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_. In order to move a point in the three-dimensional coordinate system, you can switch between two modes by clicking
+on the point:
+
+* *Mode _xOy_-plane*: You may move the point parallel to the _xOy_-plane without changing the _z_-coordinate.
+* *Mode _z_-axis*: You may move the point parallel to the _z_-axis without changing the _x_- and _y_-coordinates.
+--
+
+[.lang-zh]
+--
+使用 image:16px-Mode_move.svg.png[Move Tool,title="Move Tool",width=16,height=16] _xref:/tools/Move.adoc[移动工具 (Move Tool)]_，你可以在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中拖放 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[_自由点 (Free Points)_]。要在三维坐标系中移动一个点，你可以通过点击该点在两种模式之间切换：
+
+* *_xOy_ 平面模式*：可以在不改变 _z_ 坐标的情况下平行于 _xOy_ 平面移动该点。
+* *_z_ 轴模式*：可以在不改变 _x_ 和 _y_ 坐标的情况下平行于 _z_ 轴移动该点。
+--
+
+=== Moving Objects using Keyboard Shortcuts / 使用键盘快捷键移动对象
+
+[.lang-en]
+--
+In the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D
+Graphics View_, you may use the [.kcode]#Page Up# key in order to move a selected object up and the [.kcode]#Page Down#
+key in order to move a selected object down.
+--
+
+[.lang-zh]
+--
+在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中，你可以使用 [.kcode]#Page Up# 键将选中的对象向上移动，使用 [.kcode]#Page Down# 键将选中的对象向下移动。
+--
+
+== [#Display_of_Mathematical_Objects]#Display of Mathematical Objects / 数学对象的显示#
+
+=== Translation of the Coordinate System / 坐标系平移
+
+[.lang-en]
+--
+You may translate the coordinate system by using the image:16px-Mode_translateview.svg.png[Mode
+translateview.svg,width=16,height=16] _xref:/tools/Move_Graphics_View.adoc[Move Graphics View Tool]_ and dragging the
+background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_ with your pointing device. Thereby, you can switch between two
+modes by clicking on the background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_:
+
+* *Mode _xOy_-plane*: You may translate the scene parallel to the _xOy_-plane.
+* *Mode _z_-axis*: You may translate the scene parallel to the _z_-axis.
+--
+
+[.lang-zh]
+--
+你可以使用 image:16px-Mode_translateview.svg.png[Mode
+translateview.svg,width=16,height=16] _xref:/tools/Move_Graphics_View.adoc[移动图形视图工具 (Move Graphics View Tool)]_，通过拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景来平移坐标系。你可以通过点击 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景在两种模式之间切换：
+
+* *_xOy_ 平面模式*：可以平行于 _xOy_ 平面平移场景。
+* *_z_ 轴模式*：可以平行于 _z_ 轴平移场景。
+--
+
+[.lang-en]
+--
+Alternatively you can hold the [.kcode]#Shift# key and drag the background of the
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_ in order to translate the coordinate system. Again, you need to click in order to switch between the two modes
+while holding the [.kcode]#Shift# key.
+--
+
+[.lang-zh]
+--
+或者，你可以按住 [.kcode]#Shift# 键并拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景来平移坐标系。同样，按住 [.kcode]#Shift# 键时，你需要点击来在两种模式之间切换。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can go back to the default view by selecting the button
+image:16px-Stylingbar_graphicsview_standardview.svg.png[Stylingbar graphicsview standardview.svg,width=16,height=16]
+_Back to Default View_ in the xref:/Style_Bar.adoc[_3D Graphics View Style Bar_].
+
+[.lang-zh]
+你可以通过选择 xref:/Style_Bar.adoc[_3D 图形视图样式栏_] 中的 image:16px-Stylingbar_graphicsview_standardview.svg.png[Stylingbar graphicsview standardview.svg,width=16,height=16] _回到默认视图 (Back to Default View)_ 按钮回到默认视图。
+====
+
+=== Rotation of the Coordinate System / 坐标系旋转
+
+[.lang-en]
+--
+You may rotate the coordinate system by using the image:16px-Mode_rotateview.svg.png[Rotate 3D Graphics View
+Tool,title="Rotate 3D Graphics View Tool",width=16,height=16] _xref:/tools/Rotate_3D_Graphics_View.adoc[Rotate 3D
+Graphics View Tool]_ and dragging the background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives
+algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics View_ with your pointing device.
+--
+
+[.lang-zh]
+--
+你可以使用 image:16px-Mode_rotateview.svg.png[Rotate 3D Graphics View
+Tool,title="Rotate 3D Graphics View Tool",width=16,height=16] _xref:/tools/Rotate_3D_Graphics_View.adoc[旋转 3D 图形视图工具 (Rotate 3D Graphics View Tool)]_，通过拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives
+algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景来旋转坐标系。
+--
+
+[.lang-en]
+--
+Alternatively you can right-drag the background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives
+algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics View_ in order to rotate the coordinate system.
+--
+
+[.lang-zh]
+--
+或者，你可以右键拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives
+algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景来旋转坐标系。
+--
+
+[.lang-en]
+--
+If you want to continue the rotation of the coordinate system when the mouse is released, you may use the option
+image:16px-Stylingbar_graphics3D_rotateview_play.svg.png[Stylingbar graphics3D rotateview play.svg,width=16,height=16]
+_Start Rotating the View_ and image:16px-Stylingbar_graphics3D_rotateview_pause.svg.png[Stylingbar graphics3D rotateview
+pause.svg,width=16,height=16] _Stop Rotating the View_ in the xref:/Style_Bar.adoc[_3D Graphics View Style Bar_].
+--
+
+[.lang-zh]
+--
+如果你希望在释放鼠标后坐标系继续旋转，可以使用 xref:/Style_Bar.adoc[_3D 图形视图样式栏_] 中的 image:16px-Stylingbar_graphics3D_rotateview_play.svg.png[Stylingbar graphics3D rotateview play.svg,width=16,height=16] _开始旋转视图 (Start Rotating the View)_ 和 image:16px-Stylingbar_graphics3D_rotateview_pause.svg.png[Stylingbar graphics3D rotateview
+pause.svg,width=16,height=16] _停止旋转视图 (Stop Rotating the View)_ 选项。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can go back to the default rotation by selecting the button
+image:16px-Stylingbar_graphics3D_standardview_rotate.svg.png[Stylingbar graphics3D standardview
+rotate.svg,width=16,height=16] _Rotate back to default view_ in the xref:/Style_Bar.adoc[_3D Graphics View Style Bar_].
+
+[.lang-zh]
+你可以通过选择 xref:/Style_Bar.adoc[_3D 图形视图样式栏_] 中的 image:16px-Stylingbar_graphics3D_standardview_rotate.svg.png[Stylingbar graphics3D standardview
+rotate.svg,width=16,height=16] _旋转回默认视图 (Rotate back to default view)_ 按钮回到默认旋转状态。
+====
+
+=== Viewpoint in front of an Object / 对象正面视角
+
+[.lang-en]
+--
+You may use the image:16px-Mode_viewinfrontof.svg.png[Mode viewinfrontof.svg,width=16,height=16]
+_xref:/tools/View_in_front_of.adoc[View in front of Tool]_ in order to view the coordinate system from a viewpoint in
+front of the selected object.
+--
+
+[.lang-zh]
+--
+你可以使用 image:16px-Mode_viewinfrontof.svg.png[Mode viewinfrontof.svg,width=16,height=16] _xref:/tools/View_in_front_of.adoc[正面观察工具 (View in front of Tool)]_ 从选定对象的正面视角查看坐标系。
+--
+
+=== Zoom / 缩放
+
+[.lang-en]
+--
+You may use the image:16px-Mode_zoomin.svg.png[Mode zoomin.svg,width=16,height=16] _xref:/tools/Zoom_In.adoc[Zoom In
+Tool]_ and image:16px-Mode_zoomout.svg.png[Mode zoomout.svg,width=16,height=16] _xref:/tools/Zoom_Out.adoc[Zoom Out
+Tool]_ in order to zoom in the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D Graphics View_.
+--
+
+[.lang-zh]
+--
+你可以使用 image:16px-Mode_zoomin.svg.png[Mode zoomin.svg,width=16,height=16] _xref:/tools/Zoom_In.adoc[放大工具 (Zoom In Tool)]_ 和 image:16px-Mode_zoomout.svg.png[Mode zoomout.svg,width=16,height=16] _xref:/tools/Zoom_Out.adoc[缩小工具 (Zoom Out Tool)]_ 在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 中进行缩放。
+--
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* You may also use the wheel of your mouse to zoom.
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 你也可以使用鼠标滚轮进行缩放。
+====
+
+=== 3D Graphics View Style Bar / 3D 图形视图样式栏
+
+[.lang-en]
+--
+The xref:/Style_Bar.adoc[_3D Graphics View Style Bar_] contains buttons to
+
+* image:16px-Stylingbar_graphics3D_axes_plane.svg.png[Stylingbar graphics3D axes plane.svg,width=16,height=16] show /
+hide the coordinate axes, image:16px-Stylingbar_graphics3D_plane.svg.png[Stylingbar graphics3D
+plane.svg,width=16,height=16] the _xOy_-plane, and a
+image:16px-Stylingbar_graphicsview_show_or_hide_the_grid.svg.png[Stylingbar graphicsview show or hide the
+grid.svg,width=16,height=16] grid in the _xOy_-plane
+* go image:16px-Stylingbar_graphicsview_standardview.svg.png[Stylingbar graphicsview
+standardview.svg,width=16,height=16] back to default view
+* change the image:16px-Stylingbar_graphicsview_point_capturing.svg.png[Stylingbar graphicsview point
+capturing.svg,width=16,height=16] _xref:/Point_Capturing.adoc[Point Capturing]_ settings
+* image:16px-Stylingbar_graphics3D_rotateview_play.svg.png[Stylingbar graphics3D rotateview play.svg,width=16,height=16]
+start / stop rotating the view automatically
+* adjust the image:16px-Stylingbar_graphics3D_view_xy.svg.png[Stylingbar graphics3D view xy.svg,width=16,height=16] view
+direction
+* image:16px-Stylingbar_graphics3D_view_orthographic.svg.png[Stylingbar graphics3D view
+orthographic.svg,width=16,height=16] choose the type of projection
+* open the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _xref:/Properties_Dialog.adoc[Properties
+Dialog]_ (GeoGebra Web and Tablet Apps)
+* display additional image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16]
+_xref:/Views.adoc[Views]_ in the GeoGebra window (GeoGebra Web and Tablet Apps)
+--
+
+[.lang-zh]
+--
+xref:/Style_Bar.adoc[_3D 图形视图样式栏_] 包含以下按钮：
+
+* image:16px-Stylingbar_graphics3D_axes_plane.svg.png[Stylingbar graphics3D axes plane.svg,width=16,height=16] 显示 / 隐藏坐标轴、image:16px-Stylingbar_graphics3D_plane.svg.png[Stylingbar graphics3D
+plane.svg,width=16,height=16] _xOy_ 平面和 image:16px-Stylingbar_graphicsview_show_or_hide_the_grid.svg.png[Stylingbar graphicsview show or hide the
+grid.svg,width=16,height=16] _xOy_ 平面中的网格
+* image:16px-Stylingbar_graphicsview_standardview.svg.png[Stylingbar graphicsview
+standardview.svg,width=16,height=16] 回到默认视图
+* 更改 image:16px-Stylingbar_graphicsview_point_capturing.svg.png[Stylingbar graphicsview point
+capturing.svg,width=16,height=16] _xref:/Point_Capturing.adoc[点捕获 (Point Capturing)]_ 设置
+* image:16px-Stylingbar_graphics3D_rotateview_play.svg.png[Stylingbar graphics3D rotateview play.svg,width=16,height=16] 自动开始 / 停止旋转视图
+* 调整 image:16px-Stylingbar_graphics3D_view_xy.svg.png[Stylingbar graphics3D view xy.svg,width=16,height=16] 视图方向
+* image:16px-Stylingbar_graphics3D_view_orthographic.svg.png[Stylingbar graphics3D view
+orthographic.svg,width=16,height=16] 选择投影类型
+* 打开 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)]_（GeoGebra 网页版和平板应用）
+* 在 GeoGebra 窗口中显示额外的 image:16px-Stylingbar_dots.svg.png[Stylingbar dots.svg,width=16,height=16] _xref:/Views.adoc[视图]_（GeoGebra 网页版和平板应用）
+--
+
+=== Style Bar for Tools and Objects / 工具和对象的样式栏
+
+[.lang-en]
+--
+Depending on the xref:/Tools.adoc[_Tool_] or object you select, the buttons in the _xref:/Style_Bar.adoc[Style Bar]_
+adapt to your selection. Please see xref:/Style_Bar.adoc[Style Bar Options for Tools and Objects] for more information.
+--
+
+[.lang-zh]
+--
+根据你选择的 xref:/Tools.adoc[_工具_] 或对象，_xref:/Style_Bar.adoc[样式栏]_ 中的按钮会适应你的选择。请参阅 xref:/Style_Bar.adoc[工具和对象的样式栏选项] 了解更多信息。
+--

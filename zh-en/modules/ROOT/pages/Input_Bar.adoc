@@ -1,0 +1,239 @@
+= Input Bar / 输入栏
+:page-en: Input_Bar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Input Bar and Algebra Input / 输入栏和代数输入
+
+[.lang-en]
+--
+In GeoGebra Desktop, the _Input Bar_ is by default located in the bottom of GeoGebra window. You can show it or hide it
+using the xref:/View_Menu.adoc[View Menu] or can xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[change it's
+position] within the GeoGebra window.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 桌面版中，_输入栏 (Input Bar)_ 默认位于 GeoGebra 窗口的底部。你可以使用 xref:/View_Menu.adoc[视图菜单 (View Menu)] 来显示或隐藏它，也可以 xref:/GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[更改其位置]。
+--
+
+[.lang-en]
+--
+In the GeoGebra Web and Tablet Apps an _Algebra Input_ is integrated directly into the
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View].
+Therefore, the _Input Bar_ is not displayed by default if the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ is part of the GeoGebra window. However, the _Input Bar_ can be shown
+using the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _View Menu_, replacing the _Input Field_.
+--
+
+[.lang-zh]
+--
+在 GeoGebra 网页版和平板版中，_代数输入 (Algebra Input)_ 直接集成在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中。因此，如果 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _代数视图_ 是 GeoGebra 窗口的一部分，则默认不显示 _输入栏_。但是，可以使用 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _视图菜单_ 来显示 _输入栏_，替换 _输入框 (Input Field)_。
+--
+
+[.lang-en]
+--
+Both, the _Input Bar_ and _Algebra Input_ are providing the same functionalities in GeoGebra. However, the _Algebra
+Input_ additionally features an _Equation Editor_, which makes it easier for you to enter equations and expressions.
+--
+
+[.lang-zh]
+--
+_输入栏_ 和 _代数输入_ 在 GeoGebra 中提供相同的功能。但是，_代数输入_ 还额外提供了 _公式编辑器 (Equation Editor)_，使你更容易输入方程和表达式。
+--
+
+[.lang-en]
+--
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:323px-Algebra-View.png[Algebra-View.png,width=323,height=210]
+
+GeoGebra Web and Tablet Apps
+
+a|
+image:325px-Algebra-View-Desktop.png[Algebra-View-Desktop.png,width=325,height=210]
+
+GeoGebra Desktop
+
+|===
+--
+
+[.lang-zh]
+--
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:323px-Algebra-View.png[Algebra-View.png,width=323,height=210]
+
+GeoGebra 网页版和平板版
+
+a|
+image:325px-Algebra-View-Desktop.png[Algebra-View-Desktop.png,width=325,height=210]
+
+GeoGebra 桌面版
+
+|===
+--
+
+== Algebraic Input and Commands / 代数输入和命令
+
+[.lang-en]
+--
+The _Input Bar_ allows you to directly create and xref:/Redefine_Dialog.adoc[redefine] mathematical objects in the
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _Algebra View_ by entering or modifying
+their algebraic representations (e.g. values, coordinates, equations).
+--
+
+[.lang-zh]
+--
+_输入栏_ 允许你通过输入或修改数学对象的代数表示（例如值、坐标、方程），在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _代数视图_ 中直接创建和 xref:/Redefine_Dialog.adoc[重新定义] 数学对象。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+The input `++f(x) = x^2++` gives you the function _f_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ and its function graph in the image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+输入 `++f(x) = x^2++` 会在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _代数视图_ 中创建函数 _f_，并在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示其函数图形。
+====
+
+[NOTE]
+====
+[.lang-en]
+Always press [.kcode]#Enter# after typing algebraic input into the _Input Bar_.
+
+[.lang-zh]
+在 _输入栏_ 中输入代数表达式后，请始终按 [.kcode]#Enter# 键。
+====
+
+[.lang-en]
+--
+Additionally, you may input xref:/Commands.adoc[Commands] in order to easily create new or work with existing objects.
+For more information, please see xref:/Geometric_Objects.adoc[Geometric Objects] and xref:/General_Objects.adoc[General
+Objects].
+--
+
+[.lang-zh]
+--
+此外，你可以输入 xref:/Commands.adoc[命令 (Commands)] 来方便地创建新对象或处理现有对象。有关更多信息，请参阅 xref:/Geometric_Objects.adoc[几何对象 (Geometric Objects)] 和 xref:/General_Objects.adoc[常规对象 (General Objects)]。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Typing `++A=(1,1)++` and hitting the [.kcode]#Enter# key creates a xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free]
+point _A_ with coordinates (1, 1). Create another free point `++B=(3,4)++` in the same way. Then, type in
+`++Line(A, B)++` in order to create a xref:/Free_Dependent_and_Auxiliary_Objects.adoc[dependent] line through both
+points _A_ and _B_.
+
+[.lang-zh]
+输入 `++A=(1,1)++` 并按下 [.kcode]#Enter# 键，可创建一个坐标为 (1, 1) 的 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由] 点 _A_。以同样的方式创建另一个自由点 `++B=(3,4)++`。然后，输入 `++Line(A, B)++` 以创建一条经过 _A_ 和 _B_ 两点的 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[从属] 直线。
+====
+
+[.lang-en]
+--
+You can toggle the focus between the _Input Bar_ and the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ at any time by pressing the [.kcode]#Enter# key. This allows you to
+enter expressions and commands into the _Input Bar_ without having to click on it first.
+--
+
+[.lang-zh]
+--
+你可以随时按 [.kcode]#Enter# 键在 _输入栏_ 和 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 之间切换焦点。这使你无需先点击 _输入栏_ 就可以输入表达式和命令。
+--
+
+== Displaying Input History / 显示输入历史
+
+[.lang-en]
+--
+After placing the cursor in the _Input Bar_ you can use the [.kcode]#↑# up and [.kcode]#↓# down arrow keys on your
+keyboard in order to navigate through prior input step by step. Hit the [.kcode]#Enter# key in order to transfer the
+selected prior input back into the _Input Bar_.
+--
+
+[.lang-zh]
+--
+将光标放在 _输入栏_ 中后，你可以使用键盘上的 [.kcode]#↑# 上箭头和 [.kcode]#↓# 下箭头键逐步浏览之前的输入。按 [.kcode]#Enter# 键可将选定的历史输入重新填入 _输入栏_。
+--
+
+== Insert Name, Value, or Definition of an Object into the Input Bar of the GeoGebra Desktop Version / 在 GeoGebra 桌面版的输入栏中插入对象的名称、值或定义
+
+[.lang-en]
+--
+*Insert the name of an object*: Activate the image:20px-Mode_move.svg.png[Mode
+move.svg,width=20,height=20]xref:/tools/Move.adoc[Move Tool] and select the object whose name you want to insert into
+the _Input Bar_. Then, press [.kcode]#F5# on your keyboard.
+--
+
+[.lang-zh]
+--
+*插入对象的名称*：激活 image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20]xref:/tools/Move.adoc[移动工具 (Move Tool)]，并选择你要将其名称插入 _输入栏_ 的对象。然后，按键盘上的 [.kcode]#F5# 键。
+--
+
+[NOTE]
+====
+[.lang-en]
+The name of the object is appended to any expression you typed into the _Input Bar_ before pressing [.kcode]#F5#.
+
+[.lang-zh]
+对象的名称会附加到你在按 [.kcode]#F5# 之前在 _输入栏_ 中输入的任何表达式之后。
+====
+
+[.lang-en]
+--
+*Insert the value of an object*: To insert an object's value (e.g. coordinates of a point `++(1, 3)++`, equation
+`++3x – 5y = 12++`) into the _Input Bar_, select the image:20px-Mode_move.svg.png[Mode
+move.svg,width=20,height=20] __Move Tool__ and click on the object whose value you want to insert into the _Input Bar_.
+Then, press [.kcode]#F4# on your keyboard.
+--
+
+[.lang-zh]
+--
+*插入对象的值*：要将对象的值（例如点的坐标 `++(1, 3)++`、方程 `++3x – 5y = 12++`）插入 _输入栏_，请选择 image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20] _移动工具_，并点击你要将其值插入 _输入栏_ 的对象。然后，按键盘上的 [.kcode]#F4# 键。
+--
+
+[NOTE]
+====
+[.lang-en]
+The value of the object is appended to any expression you typed into the _Input Bar_ before pressing [.kcode]#F4#.
+
+[.lang-zh]
+对象的值会附加到你在按 [.kcode]#F4# 之前在 _输入栏_ 中输入的任何表达式之后。
+====
+
+[.lang-en]
+--
+*Insert the definition of an object*: There are two ways of inserting an object's definition (e.g. `++A = (4, 2)++`,
+`++c = Circle(A, B)++`) into the _Input Bar_.
+--
+
+[.lang-zh]
+--
+*插入对象的定义*：有两种方法可以将对象的定义（例如 `++A = (4, 2)++`、`++c = Circle(A, B)++`）插入 _输入栏_。
+--
+
+[.lang-en]
+--
+* Hold the [.kcode]#Alt# key and select the object to insert the object's definition and delete whatever input might
+have been in the _Input Bar_ before.
+* Activate the image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20] _xref:/tools/Move.adoc[Move Tool]_ and
+select the object whose definition you want to insert into the _Input Bar_. Then, press [.kcode]#F3# on your keyboard.
+--
+
+[.lang-zh]
+--
+* 按住 [.kcode]#Alt# 键并选择对象，即可插入对象的定义并删除 _输入栏_ 中之前的所有输入。
+* 激活 image:20px-Mode_move.svg.png[Mode move.svg,width=20,height=20] _xref:/tools/Move.adoc[移动工具]_，并选择你要将其定义插入 _输入栏_ 的对象。然后，按键盘上的 [.kcode]#F3# 键。
+--
+
+[NOTE]
+====
+[.lang-en]
+The definition of the object replaces any expression you typed into the _Input Bar_ before pressing [.kcode]#F3#.
+
+[.lang-zh]
+对象的定义会替换你在按 [.kcode]#F3# 之前在 _输入栏_ 中输入的任何表达式。
+====

@@ -1,0 +1,102 @@
+= Navigation Bar / 导航栏
+:page-en: Navigation_Bar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra offers a *Navigation Bar* that allows you to navigate through the construction steps of your GeoGebra file. The
+_Navigation Bar_ is shown at the bottom of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+--
+
+[.lang-zh]
+--
+GeoGebra 提供了一个 *导航栏 (Navigation Bar)*，允许你浏览 GeoGebra 文件的构造步骤。_导航栏_ 显示在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的底部。
+--
+
+[.lang-en]
+--
+To display it: Right click (Mac OS: [.kcode]#Ctrl#-click) on an empty spot on the drawing pad, then select the option
+_Navigation Bar_ in the appearing xref:/Context_Menu.adoc[context menu] or activate the option _Navigation Bar for
+Construction Steps_ in the _Basic_ tab of the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[Properties Dialog] of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_.
+--
+
+[.lang-zh]
+--
+要显示导航栏：在绘图区的空白处右键点击（Mac OS：[.kcode]#Ctrl#-点击），然后在弹出的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 _导航栏 (Navigation Bar)_ 选项，或者在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _基本 (Basic)_ 选项卡中激活 _构造步骤导航栏 (Navigation Bar for Construction Steps)_ 选项。
+--
+
+[.lang-en]
+--
+The _Navigation Bar_ provides a set of navigation buttons, and displays the number of construction steps (e.g. 2 / 7
+means that the second step of a total of 7 construction steps is currently displayed):
+
+* image:Navigation_Skip_Back.png[Navigation Skip Back.png,width=16,height=16] button: go back to step 1
+* image:Navigation_Rewind.png[Navigation Rewind.png,width=16,height=16] button: go back step by step
+* image:Navigation_Fast_Forward.png[Navigation Fast Forward.png,width=16,height=16] button: go forward step by step
+* image:Navigation_Skip_Forward.png[Navigation Skip Forward.png,width=16,height=16] button: go to the last step
+* image:Animate_Play.png[Animate Play.png,width=16,height=16] Play: automatically play the construction, step by step
+--
+
+[.lang-zh]
+--
+_导航栏_ 提供了一组导航按钮，并显示构造步骤的编号（例如 2 / 7 表示当前显示的是总共 7 个构造步骤中的第 2 步）：
+
+* image:Navigation_Skip_Back.png[Navigation Skip Back.png,width=16,height=16] 按钮：回到第 1 步
+* image:Navigation_Rewind.png[Navigation Rewind.png,width=16,height=16] 按钮：逐步后退
+* image:Navigation_Fast_Forward.png[Navigation Fast Forward.png,width=16,height=16] 按钮：逐步前进
+* image:Navigation_Skip_Forward.png[Navigation Skip Forward.png,width=16,height=16] 按钮：跳到最后一步
+* image:Animate_Play.png[Animate Play.png,width=16,height=16] 播放：自动逐步播放构造过程
+--
+
+[NOTE]
+====
+[.lang-en]
+You may change the speed of this automatic play feature using the text box to the right of the
+image:Animate_Play.png[Animate Play.png,width=16,height=16] Play button.
+
+[.lang-zh]
+你可以使用 image:Animate_Play.png[Animate Play.png,width=16,height=16] 播放按钮右侧的文本框来更改自动播放功能的速度。
+====
+
+[.lang-en]
+--
+* image:Animate_Pause.png[Animate Pause.png,width=16,height=16] Pause: pause the automatic play feature
+--
+
+[.lang-zh]
+--
+* image:Animate_Pause.png[Animate Pause.png,width=16,height=16] 暂停：暂停自动播放功能
+--
+
+[NOTE]
+====
+[.lang-en]
+This button only appears after activating the Play button.
+
+[.lang-zh]
+此按钮仅在激活播放按钮后出现。
+====
+
+[.lang-en]
+--
+* image:Table.gif[Table.gif,width=16,height=16] button: This button opens the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[Construction Protocol]
+--
+
+[.lang-zh]
+--
+* image:Table.gif[Table.gif,width=16,height=16] 按钮：此按钮打开 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[构造步骤 (Construction Protocol)]
+--
+
+[NOTE]
+====
+[.lang-en]
+This button only appears if option _Button to open construction protocol_ is enabled.
+
+[.lang-zh]
+此按钮仅在启用 _打开构造步骤的按钮 (Button to open construction protocol)_ 选项时出现。
+====

@@ -1,0 +1,190 @@
+= Construction Protocol / 构造步骤
+:page-en: Construction_Protocol
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== *GeoGebra Web and Tablet Apps / GeoGebra 网页版和平板版*
+
+[.lang-en]
+--
+You can access the interactive image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] *Construction Protocol* by selecting the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_ option in the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] xref:/View_Menu.adoc[View Menu].
+The image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+_Construction Protocol_ is a table that shows all construction steps. Using the xref:/Navigation_Bar.adoc[Navigation
+Bar] you can also animate the construction steps. To show the _Navigation Bar_ at the bottom of the GeoGebra window,
+select the _Navigation Bar_ option in the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _View Menu_.
+--
+
+[.lang-zh]
+--
+你可以通过在 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] xref:/View_Menu.adoc[视图菜单 (View Menu)] 中选择 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤 (Construction Protocol)_ 选项来访问交互式 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] *构造步骤*。image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 是一个显示所有构造步骤的表格。使用 xref:/Navigation_Bar.adoc[导航栏 (Navigation Bar)]，你还可以对构造步骤进行动画演示。要在 GeoGebra 窗口底部显示 _导航栏_，请在 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _视图菜单_ 中选择 _导航栏_ 选项。
+--
+
+== *GeoGebra Desktop / GeoGebra 桌面版*
+
+[.lang-en]
+--
+You can access the interactive image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] *Construction Protocol* by selecting the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_ option in the _View Menu_. The image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] _Construction Protocol_ is a table that shows all construction steps, allowing you to
+redo a construction step by step. Using the xref:/Navigation_Bar.adoc[Navigation Bar] you can also animate the
+construction steps. To show the _Navigation Bar_ at the bottom of the GeoGebra window, right click in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View], then select the _Navigation bar_ option in the xref:/Context_Menu.adoc[Context Menu] displayed.
+--
+
+[.lang-zh]
+--
+你可以通过在 _视图菜单 (View Menu)_ 中选择 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤 (Construction Protocol)_ 选项来访问交互式 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] *构造步骤*。image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 是一个显示所有构造步骤的表格，允许你逐步重做构造过程。使用 xref:/Navigation_Bar.adoc[导航栏 (Navigation Bar)]，你还可以对构造步骤进行动画演示。要在 GeoGebra 窗口底部显示 _导航栏_，请在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中右键点击，然后在显示的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 _导航栏_ 选项。
+--
+
+== Navigating and Modifying the Construction Protocol / 浏览和修改构造步骤
+
+[.lang-en]
+--
+You may use the keyboard to navigate in the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] _Construction Protocol_:
+
+* Press the [.kcode]#↑# up arrow on your keyboard to go to the previous construction step.
+* Press the [.kcode]#↓# down arrow on your keyboard to go to the next construction step.
+* Press the [.kcode]#Home# key to return to the beginning of the image:16px-Menu_view_construction_protocol.svg.png[Menu
+view construction protocol.svg,width=16,height=16] _Construction Protocol_.
+* Press the [.kcode]#End# key to move to the end of the image:16px-Menu_view_construction_protocol.svg.png[Menu view
+construction protocol.svg,width=16,height=16] _Construction Protocol_.
+* Press the [.kcode]#Delete# key to delete the selected construction step.
+--
+
+[.lang-zh]
+--
+你可以使用键盘在 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 中进行浏览：
+
+* 按键盘上的 [.kcode]#↑# 上箭头键可转到上一个构造步骤。
+* 按键盘上的 [.kcode]#↓# 下箭头键可转到下一个构造步骤。
+* 按 [.kcode]#Home# 键可返回 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 的开头。
+* 按 [.kcode]#End# 键可移动到 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 的末尾。
+* 按 [.kcode]#Delete# 键可删除所选的构造步骤。
+--
+
+[NOTE]
+====
+[.lang-en]
+Deleting also affects other objects that depend on the selected object/construction step.
+
+[.lang-zh]
+删除操作也会影响依赖于所选对象/构造步骤的其他对象。
+====
+
+[.lang-en]
+--
+You may also use the mouse in order to navigate in the image:16px-Menu_view_construction_protocol.svg.png[Menu view
+construction protocol.svg,width=16,height=16] _Construction Protocol_:
+
+* Double click a row to select a construction step.
+* Double click the header of any column to go to the beginning of the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_.
+* Drag and drop a row to move a construction step to another position in the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_.
+--
+
+[.lang-zh]
+--
+你还可以使用鼠标在 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 中进行浏览：
+
+* 双击一行可选择一个构造步骤。
+* 双击任意列的标题可转到 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 的开头。
+* 拖放一行可将构造步骤移动到 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 中的另一个位置。
+--
+
+[NOTE]
+====
+[.lang-en]
+This is not always possible due to the dependencies between different objects.
+
+[.lang-zh]
+由于不同对象之间的依赖关系，这并不总是可行的。
+====
+
+[.lang-en]
+--
+* Right click on a row to open the context menu related to the currently selected object.
+--
+
+[.lang-zh]
+--
+* 右键点击一行可打开与当前所选对象相关的上下文菜单。
+--
+
+[NOTE]
+====
+[.lang-en]
+You can insert construction steps at any position. Select the construction step below the one you would like to insert a
+new construction step. Leave the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] _Construction Protocol_ window open while you create a new object. This new
+construction step is immediately inserted into the selected position of the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_.
+
+[.lang-zh]
+你可以在任意位置插入构造步骤。选择你想在其上方插入新构造步骤的那个步骤。在创建新对象时保持 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 窗口打开。新的构造步骤会立即插入到 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 的所选位置。
+====
+
+[.lang-en]
+--
+Select the options listed when you select the first left icon of the Construction Protocol toolbar, to decide which
+informations related to the construction will be shown. The _Breakpoint_ option allows you to define certain
+construction steps as breakpoints, i.e. group several objects together. When navigating through your construction using
+the xref:/Navigation_Bar.adoc[Navigation Bar], selected groups of objects are shown at the same time.
+--
+
+[.lang-zh]
+--
+选择构造步骤工具栏最左侧图标时列出的选项，可以决定显示哪些与构造相关的信息。_断点 (Breakpoint)_ 选项允许你将某些构造步骤定义为断点，即将多个对象分组。当使用 xref:/Navigation_Bar.adoc[导航栏] 浏览构造时，选定的对象组会同时显示。
+--
+
+== Exporting the Construction Protocol as a Webpage / 将构造步骤导出为网页
+
+[.lang-en]
+--
+GeoGebra Desktop allows you to export the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] _Construction Protocol_ as a Webpage. Open the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _Construction
+Protocol_ using the related option in the _View Menu_, then select the third icon of the __Construction Protocol'__s
+toolbar (_Export as Webpage_).
+--
+
+[.lang-zh]
+--
+GeoGebra 桌面版允许你将 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 导出为网页。使用 _视图菜单_ 中的相关选项打开 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_，然后选择 _构造步骤_ 工具栏的第三个图标（_导出为网页 (Export as Webpage)_）。
+--
+
+[.lang-en]
+--
+In the export window of the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction
+protocol.svg,width=16,height=16] _Construction Protocol_ you can enter _Title_, _Author_, and a _Date_ for the
+construction and choose whether or not you want to include a picture of the image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] _Graphics View_ and the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View]. In addition, you can also choose to export a
+_Colorful Construction Protocol_. This means that objects in the image:16px-Menu_view_construction_protocol.svg.png[Menu
+view construction protocol.svg,width=16,height=16] _Construction Protocol_ will match the color of the corresponding
+objects in the construction.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 的导出窗口中，你可以输入构造的 _标题 (Title)_、_作者 (Author)_ 和 _日期 (Date)_，并选择是否包含 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 和 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 的图片。此外，你还可以选择导出 _彩色构造步骤 (Colorful Construction Protocol)_。这意味着 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] _构造步骤_ 中的对象将与构造中相应对象的颜色一致。
+--
+
+[NOTE]
+====
+[.lang-en]
+The exported HTML file can be viewed with any Internet browser (e.g. Firefox, Internet Explorer, Safari) and edited with
+many text processing systems (e.g. OpenOffice Writer).
+
+[.lang-zh]
+导出的 HTML 文件可以用任何互联网浏览器（如 Firefox、Internet Explorer、Safari）查看，也可以用许多文字处理系统（如 OpenOffice Writer）编辑。
+====
