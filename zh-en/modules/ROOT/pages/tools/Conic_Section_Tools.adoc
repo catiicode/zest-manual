@@ -1,0 +1,29 @@
+= Conic Section Tools / 圆锥曲线工具
+:page-en: tools/Conic_Section_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Conic section xref:/Tools.adoc[tools] are by default grouped under image:Tool_Ellipse.gif[Tool
+Ellipse.gif,width=32,height=32] icon (the sixth from the right) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Conics_ category (select _More_ at the bottom of the _Tools_ panel to find the _Conics_ category).
+
+Currently the following conic section tools are available:
+
+* xref:/tools/Ellipse.adoc[Ellipse]
+* xref:/tools/Hyperbola.adoc[Hyperbola]
+* xref:/tools/Parabola.adoc[Parabola]
+* xref:/tools/Conic_through_5_Points.adoc[Conic through 5 Points]
+--
+
+[.lang-zh]
+--
+圆锥曲线 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:Tool_Ellipse.gif[Tool
+Ellipse.gif,width=32,height=32] 图标（右起第六个）下方，而在应用程序中则归类于 _圆锥曲线 (Conics)_ 类别中（在 _工具_ 面板底部选择 _更多_ 可找到 _圆锥曲线_ 类别）。
+
+目前有以下圆锥曲线工具：
+
+* xref:/tools/Ellipse.adoc[椭圆]
+* xref:/tools/Hyperbola.adoc[双曲线]
+* xref:/tools/Parabola.adoc[抛物线]
+* xref:/tools/Conic_through_5_Points.adoc[过五点的圆锥曲线]
+--

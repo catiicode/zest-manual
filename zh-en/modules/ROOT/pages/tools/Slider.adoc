@@ -1,0 +1,94 @@
+= Slider Tool / 滑动条工具
+:page-en: tools/Slider
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then click or tap in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to create a slider for a number or an angle. The appearing dialog window allows to specify the _Name_, _Interval_ [_min_, _max_], and _Increment_ of the number or angle, as well as the _Alignment_, and its _Speed_ and _Animation_ mode.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中点击或轻触，以创建一个数值或角度的滑动条。弹出的对话窗口允许你指定数值或角度的 _名称_、_区间_ [_最小值_, _最大值_] 和 _增量_，以及 _对齐方式_、_速度_ 和 _动画_ 模式。
+--
+
+[NOTE]
+====
+[.lang-en]
+* In GeoGebra, a slider is the graphical representation of a xref:/Numbers_and_Angles.adoc[free number or free angle].
+You can easily create a slider for any existing xref:/Numbers_and_Angles.adoc[free number or angle] by showing this
+object in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View]: just click the visibility circle to the left of the number.
+* In the apps, any time you create a xref:/Numbers_and_Angles.adoc[free number or free angle] in _Algebra View_, the corresponding slider is displayed in the same _View_. Toggle the visibility circle on the left of the slider in _Algebra View_ to display or hide it in the _Graphics View_.
+
+[.lang-zh]
+* 在 GeoGebra 中，滑动条是 xref:/Numbers_and_Angles.adoc[自由数或自由角 (free number or free angle)] 的图形表示。你可以通过在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示任何已有的 xref:/Numbers_and_Angles.adoc[自由数或自由角]，轻松为其创建滑动条：只需点击数值左侧的可见性圆圈即可。
+* 在应用程序中，每当你在 _代数视图 (Algebra View)_ 中创建一个 xref:/Numbers_and_Angles.adoc[自由数或自由角] 时，对应的滑动条会显示在同一 _视图_ 中。切换 _代数视图_ 中滑动条左侧的可见性圆圈，可在 _图形视图_ 中显示或隐藏它。
+====
+
+[.lang-en]
+--
+The position of a slider can be absolute in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ (this means that the slider is not affected by zooming, but always
+remains in the visible part of the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_Graphics View_) or relative to the coordinate system. This setting can be changed afterwards in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog] of
+the corresponding number or angle.
+--
+
+[.lang-zh]
+--
+滑动条的位置可以是 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _图形视图_ 中的绝对位置（这意味着滑动条不受缩放影响，但始终保留在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+_图形视图_ 的可见部分），也可以是相对于坐标系的位置。此设置可以之后在对应数值或角度的
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 中更改。
+--
+
+[NOTE]
+====
+[.lang-en]
+Use the following shortcuts to enter a degree symbol ° or _pi (π)_ for the _interval_ and _increment_ of a slider:
+
+* [.kcode]#Alt# + [.kcode]#O# (Mac OS: [.kcode]#Ctrl# + [.kcode]#O#) for the degree symbol °
+* [.kcode]#Alt# + [.kcode]#P# (Mac OS: [.kcode]#Ctrl# + [.kcode]#P#) for the pi symbol _π_
+
+[.lang-zh]
+使用以下快捷键为滑动条的 _区间_ 和 _增量_ 输入度数符号 ° 或 _pi (π)_：
+
+* [.kcode]#Alt# + [.kcode]#O#（Mac OS：[.kcode]#Ctrl# + [.kcode]#O#）输入度数符号 °
+* [.kcode]#Alt# + [.kcode]#P#（Mac OS：[.kcode]#Ctrl# + [.kcode]#P#）输入 pi 符号 _π_
+====
+
+== Fixed sliders / 固定滑动条
+
+[.lang-en]
+--
+Sliders created with the image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] _Slider Tool_ are not fixed by default.
+Like other GeoGebra objects, sliders can be xref:/Object_Properties.adoc[fixed].
+Select the xref:/Context_Menu.adoc[context menu] or the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[Properties dialog] to change the setting and fix the slider. Once a slider is fixed, it can still be moved.
+Activate the image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] _Slider Tool_ and drag the slider.
+On non-touch devices, hold the right mouse button and drag to move the slider.
+--
+
+[.lang-zh]
+--
+使用 image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] _滑动条工具_ 创建的滑动条默认情况下不是固定的。
+与其他 GeoGebra 对象一样，滑动条可以被 xref:/Object_Properties.adoc[固定 (fixed)]。
+选择 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 或 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 来更改设置并固定滑动条。滑动条被固定后，仍然可以移动。
+激活 image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] _滑动条工具_ 并拖动滑动条。
+在非触摸设备上，按住鼠标右键并拖动即可移动滑动条。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Slider.adoc[Slider] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Slider.adoc[Slider] 命令。
+====

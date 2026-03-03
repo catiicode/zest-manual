@@ -1,0 +1,34 @@
+= Line Tools / 线工具
+:page-en: tools/Line_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Line xref:/Tools.adoc[tools] are by default grouped under image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24]
+icon (the third from left) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Lines_ category.
+
+Currently there are seven line tools:
+
+* xref:/tools/Line.adoc[Line]
+* xref:/tools/Segment.adoc[Segment]
+* xref:/tools/Segment_with_Given_Length.adoc[Segment with Given Length]
+* xref:/tools/Ray.adoc[Ray]
+* xref:/tools/Polyline.adoc[Polyline]
+* xref:/tools/Vector.adoc[Vector]
+* xref:/tools/Vector_from_Point.adoc[Vector from Point]
+--
+
+[.lang-zh]
+--
+线 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24] 图标（左起第三个）下方，而在应用程序中则归类于 _线 (Lines)_ 类别中。
+
+目前有七个线工具：
+
+* xref:/tools/Line.adoc[直线]
+* xref:/tools/Segment.adoc[线段]
+* xref:/tools/Segment_with_Given_Length.adoc[定长线段]
+* xref:/tools/Ray.adoc[射线]
+* xref:/tools/Polyline.adoc[折线]
+* xref:/tools/Vector.adoc[向量]
+* xref:/tools/Vector_from_Point.adoc[由点出发的向量]
+--

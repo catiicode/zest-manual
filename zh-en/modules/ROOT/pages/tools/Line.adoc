@@ -1,0 +1,24 @@
+= Line Tool / 直线工具
+:page-en: tools/Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click/tap two distinct positions in the _Graphics View_ to create the straight line through these points.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点，或在 _图形视图 (Graphics View)_ 中点击/轻触两个不同的位置，以创建通过这两点的直线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* If points are _A_ and _B_, the line's direction vector is _(B - A)_
+* See also xref:/commands/Line.adoc[Line] command.
+
+[.lang-zh]
+* 如果两点为 _A_ 和 _B_，则直线的方向向量为 _(B - A)_
+* 另请参阅 xref:/commands/Line.adoc[Line] 命令。
+====

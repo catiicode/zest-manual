@@ -1,0 +1,29 @@
+= Polygon Tools / 多边形工具
+:page-en: tools/Polygon_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Polygon xref:/Tools.adoc[tools] are by default grouped under image:24px-Mode_polygon.svg.png[Mode
+polygon.svg,width=24,height=24] icon (the fifth from the left) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Polygons_ category.
+
+Currently the following polygon tools are available:
+
+* xref:/tools/Polygon.adoc[Polygon]
+* xref:/tools/Regular_Polygon.adoc[Regular Polygon]
+* xref:/tools/Rigid_Polygon.adoc[Rigid Polygon]
+* xref:/tools/Vector_Polygon.adoc[Vector Polygon]
+--
+
+[.lang-zh]
+--
+多边形 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:24px-Mode_polygon.svg.png[Mode
+polygon.svg,width=24,height=24] 图标（左起第五个）下方，而在应用程序中则归类于 _多边形 (Polygons)_ 类别中。
+
+目前有以下多边形工具：
+
+* xref:/tools/Polygon.adoc[多边形]
+* xref:/tools/Regular_Polygon.adoc[正多边形]
+* xref:/tools/Rigid_Polygon.adoc[刚性多边形]
+* xref:/tools/Vector_Polygon.adoc[向量多边形]
+--

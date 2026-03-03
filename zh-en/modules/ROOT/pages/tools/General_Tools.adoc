@@ -1,0 +1,36 @@
+= General Tools / 通用工具
+:page-en: tools/General_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+General xref:/Tools.adoc[tools] are by default grouped under image:24px-Mode_translateview.svg.png[Mode
+translateview.svg,width=24,height=24] icon (the first from the right) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Edit_ category.
+
+Currently
+there are seven general tools:
+
+* xref:/tools/Move_Graphics_View.adoc[Move Graphics View]
+* xref:/tools/Zoom_In.adoc[Zoom In]
+* xref:/tools/Zoom_Out.adoc[Zoom Out]
+* xref:/tools/Show_Hide_Object.adoc[Show / Hide Object]
+* xref:/tools/Show_Hide_Label.adoc[Show / Hide Label]
+* xref:/tools/Copy_Visual_Style.adoc[Copy Visual Style]
+* xref:/tools/Delete.adoc[Delete]
+--
+
+[.lang-zh]
+--
+通用 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:24px-Mode_translateview.svg.png[Mode
+translateview.svg,width=24,height=24] 图标（右起第一个）下方，而在应用程序中则归类于 _编辑 (Edit)_ 类别中。
+
+目前有七个通用工具：
+
+* xref:/tools/Move_Graphics_View.adoc[平移绘图区]
+* xref:/tools/Zoom_In.adoc[放大]
+* xref:/tools/Zoom_Out.adoc[缩小]
+* xref:/tools/Show_Hide_Object.adoc[显示 / 隐藏对象]
+* xref:/tools/Show_Hide_Label.adoc[显示 / 隐藏标签]
+* xref:/tools/Copy_Visual_Style.adoc[复制视觉样式]
+* xref:/tools/Delete.adoc[删除]
+--

@@ -1,0 +1,34 @@
+= Transformation Tools / 变换工具
+:page-en: tools/Transformation_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Transformation xref:/Tools.adoc[tools] are by default grouped under image:Tool_Reflect_Object_in_Line.gif[Tool Reflect
+Object in Line.gif,width=32,height=32] icon (the third from the right) in the xref:/Toolbar.adoc[toolbar]
+of GeoGebra Classic, while in the apps they are grouped under the _Transform_ category.
+
+Currently the following transformation tools are available:
+
+* xref:/tools/Dilate_from_Point.adoc[Dilate from Point]
+* xref:/tools/Reflect_about_Circle.adoc[Reflect about Circle]
+* xref:/tools/Reflect_about_Line.adoc[Reflect about Line]
+* xref:/tools/Reflect_about_Point.adoc[Reflect about Point]
+* xref:/tools/Rotate_around_Point.adoc[Rotate around Point]
+* xref:/tools/Translate_by_Vector.adoc[Translate by Vector]
+--
+
+[.lang-zh]
+--
+变换 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:Tool_Reflect_Object_in_Line.gif[Tool Reflect
+Object in Line.gif,width=32,height=32] 图标（右起第三个）下方，而在应用程序中则归类于 _变换 (Transform)_ 类别中。
+
+目前有以下变换工具：
+
+* xref:/tools/Dilate_from_Point.adoc[关于点的缩放]
+* xref:/tools/Reflect_about_Circle.adoc[关于圆的反演]
+* xref:/tools/Reflect_about_Line.adoc[关于线的对称]
+* xref:/tools/Reflect_about_Point.adoc[关于点的对称]
+* xref:/tools/Rotate_around_Point.adoc[绕点旋转]
+* xref:/tools/Translate_by_Vector.adoc[按向量平移]
+--

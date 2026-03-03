@@ -1,0 +1,42 @@
+= Segment Tool / 线段工具
+:page-en: tools/Segment
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+[.lang-en]
+This tool has different names in different variants of English:
+
+* Interval between Two Points (Aus)
+* Segment between Two Points (UK + US)
+
+[.lang-zh]
+此工具在不同英语变体中有不同的名称：
+
+* Interval between Two Points（澳大利亚）
+* Segment between Two Points（英国 + 美国）
+====
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click/tap two distinct positions in the _Graphics View_ to create the line segment bounded by these end points.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点，或在 _图形视图 (Graphics View)_ 中点击/轻触两个不同的位置，以创建以这两个端点为界的线段。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The segment length is displayed in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra
+View].
+* See also xref:/commands/Segment.adoc[Segment] command.
+
+[.lang-zh]
+* 线段的长度显示在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中。
+* 另请参阅 xref:/commands/Segment.adoc[Segment] 命令。
+====

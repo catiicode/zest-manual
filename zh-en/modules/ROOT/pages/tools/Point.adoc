@@ -1,0 +1,33 @@
+= Point Tool / 点工具
+:page-en: tools/Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Click (or tap in the mobile app) in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to create a new point. The coordinates of the point are fixed when the
+mouse button is released or the finger is lifted from the touch screen in the mobile app.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中点击（或在移动应用中轻触）以创建一个新点。当松开鼠标按钮或在移动应用中从触摸屏上抬起手指时，点的坐标即被固定。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Click (or tap in the mobile app) on a segment (or interval), straight line, polygon, conic section, function, or curve to create a point on the object.
+* Click (or tap in the mobile app) on the intersection of two objects to create their intersection point (see also
+image:20px-Mode_intersect.svg.png[Mode intersect.svg,width=20,height=20] xref:/tools/Intersect.adoc[Intersect] tool and
+xref:/commands/Intersect.adoc[Intersect] command).
+* See also xref:/commands/Point.adoc[Point] command.
+
+[.lang-zh]
+* 点击（或在移动应用中轻触）线段（或区间）、直线、多边形、圆锥曲线、函数或曲线，可在该对象上创建一个点。
+* 点击（或在移动应用中轻触）两个对象的交点，可创建它们的交点（另请参阅
+image:20px-Mode_intersect.svg.png[Mode intersect.svg,width=20,height=20] xref:/tools/Intersect.adoc[交点工具 (Intersect)] 和
+xref:/commands/Intersect.adoc[Intersect] 命令）。
+* 另请参阅 xref:/commands/Point.adoc[Point] 命令。
+====

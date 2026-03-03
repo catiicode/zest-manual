@@ -1,0 +1,33 @@
+= Perpendicular Line Tool / 垂线工具
+:page-en: tools/Perpendicular_Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a line (or a segment) and a point to create the straight line through the point and perpendicular to the selected line (or
+segment).
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一条直线（或线段）和一个点，以创建通过该点且垂直于所选直线（或线段）的直线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The line (or segment) must be already existing in the construction. The point can also be created on the fly with a click (or a tap) in the _Graphics View_.
+* The created perpendicular line has the same direction as the perpendicular vector to the selected line or segment. (See also the
+xref:/commands/PerpendicularVector.adoc[PerpendicularVector] command).
+* This tool has also a 3D version: image:24px-Mode_orthogonalthreed.svg.png[Mode
+orthogonalthreed.svg,width=24,height=24] select a point and a perpendicular line or plane.
+* See also the xref:/commands/PerpendicularLine.adoc[PerpendicularLine] command.
+
+[.lang-zh]
+* 直线（或线段）必须是作图中已存在的对象。点也可以在 _图形视图 (Graphics View)_ 中通过点击（或轻触）即时创建。
+* 所创建的垂线与所选直线或线段的垂直向量方向相同。（另请参阅
+xref:/commands/PerpendicularVector.adoc[PerpendicularVector] 命令）。
+* 此工具还有 3D 版本：image:24px-Mode_orthogonalthreed.svg.png[Mode
+orthogonalthreed.svg,width=24,height=24] 选择一个点和一条垂直的直线或平面。
+* 另请参阅 xref:/commands/PerpendicularLine.adoc[PerpendicularLine] 命令。
+====

@@ -1,0 +1,429 @@
+= Graphics Tools / 图形工具
+:page-en: tools/Graphics_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The xref:/Graphics_View.adoc[_Graphics View Toolbar_] is available if either the
+xref:/Graphics_View.adoc[image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]]
+_xref:/Graphics_View.adoc[Graphics View]_ or the xref:/Algebra_View.adoc[image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16]] _xref:/Algebra_View.adoc[Algebra View]_ is active.
+--
+
+[.lang-zh]
+--
+当 xref:/Graphics_View.adoc[image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]]
+_xref:/Graphics_View.adoc[绘图区]_ 或 xref:/Algebra_View.adoc[image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16]] _xref:/Algebra_View.adoc[代数视图]_ 激活时，xref:/Graphics_View.adoc[_绘图区工具栏_] 可用。
+--
+
+[NOTE]
+====
+[.lang-en]
+With most construction _Tools_ you can easily create new points by clicking on empty spaces in the
+xref:/Graphics_View.adoc[image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]]
+_xref:/Graphics_View.adoc[Graphics View]_.
+
+[.lang-zh]
+使用大多数构造 _工具_ 时，您可以通过点击 xref:/Graphics_View.adoc[image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]] _xref:/Graphics_View.adoc[绘图区]_ 中的空白处轻松创建新点。
+====
+
+[.lang-en]
+--
+For more information please check xref:Tools.adoc[the article about _Tools_] as well as
+the general information about xref:/Toolbar.adoc[_Toolbars_], creating _xref:/tools/Custom_Tools.adoc[Custom Tools]_ and
+xref:/Toolbar.adoc[Customizing the Toolbar].
+--
+
+[.lang-zh]
+--
+如需更多信息，请查看 xref:Tools.adoc[关于 _工具_ 的文章]，以及关于 xref:/Toolbar.adoc[_工具栏_]、创建 _xref:/tools/Custom_Tools.adoc[自定义工具]_ 和 xref:/Toolbar.adoc[自定义工具栏] 的一般信息。
+--
+
+== Movement Tools / 移动工具
+
+[.lang-en]
+--
+* xref:/tools/Move.adoc[image:24px-Mode_move.svg.png[Mode move.svg,width=24,height=24]] xref:/tools/Move.adoc[Move Tool]
+* xref:/tools/Move_around_Point.adoc[image:24px-Mode_moverotate.svg.png[Mode moverotate.svg,width=24,height=24]]
+xref:/tools/Move_around_Point.adoc[Move around Point Tool] (GeoGebra Desktop)
+--
+
+[.lang-zh]
+--
+* xref:/tools/Move.adoc[image:24px-Mode_move.svg.png[Mode move.svg,width=24,height=24]] xref:/tools/Move.adoc[移动工具]
+* xref:/tools/Move_around_Point.adoc[image:24px-Mode_moverotate.svg.png[Mode moverotate.svg,width=24,height=24]]
+xref:/tools/Move_around_Point.adoc[绕点旋转工具]（GeoGebra 桌面版）
+--
+
+== Point Tools / 点工具
+
+[.lang-en]
+--
+* xref:/tools/Point.adoc[image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24]] xref:/tools/Point.adoc[Point
+Tool]
+* xref:/tools/Point_on_Object.adoc[image:24px-Mode_pointonobject.svg.png[Mode pointonobject.svg,width=24,height=24]]
+xref:/tools/Point_on_Object.adoc[Point on Object Tool]
+* xref:/tools/Attach_Detach_Point.adoc[image:24px-Mode_attachdetachpoint.svg.png[Mode
+attachdetachpoint.svg,width=24,height=24]] xref:/tools/Attach_Detach_Point.adoc[Attach / Detach Point Tool]
+* xref:/tools/Intersect.adoc[image:24px-Mode_intersect.svg.png[Mode intersect.svg,width=24,height=24]]
+xref:/tools/Intersect.adoc[Intersect Tool]
+* xref:/tools/Midpoint_or_Center.adoc[image:24px-Mode_midpoint.svg.png[Mode midpoint.svg,width=24,height=24]]
+xref:/tools/Midpoint_or_Center.adoc[Midpoint or Center Tool]
+* xref:/tools/Complex_Number.adoc[image:24px-Mode_complexnumber.svg.png[Mode complexnumber.svg,width=24,height=24]]
+xref:/tools/Complex_Number.adoc[Complex Number Tool]
+* xref:/tools/Extremum.adoc[image:24px-Mode_extremum.svg.png[Mode extremum.svg,width=24,height=24]]
+xref:/tools/Extremum.adoc[Extremum Tool]
+* xref:/tools/Roots.adoc[image:24px-Mode_roots.svg.png[Mode roots.svg,width=24,height=24]] xref:/tools/Roots.adoc[Roots
+Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Point.adoc[image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24]] xref:/tools/Point.adoc[点工具]
+* xref:/tools/Point_on_Object.adoc[image:24px-Mode_pointonobject.svg.png[Mode pointonobject.svg,width=24,height=24]]
+xref:/tools/Point_on_Object.adoc[对象上的点工具]
+* xref:/tools/Attach_Detach_Point.adoc[image:24px-Mode_attachdetachpoint.svg.png[Mode
+attachdetachpoint.svg,width=24,height=24]] xref:/tools/Attach_Detach_Point.adoc[附着 / 分离点工具]
+* xref:/tools/Intersect.adoc[image:24px-Mode_intersect.svg.png[Mode intersect.svg,width=24,height=24]]
+xref:/tools/Intersect.adoc[交点工具]
+* xref:/tools/Midpoint_or_Center.adoc[image:24px-Mode_midpoint.svg.png[Mode midpoint.svg,width=24,height=24]]
+xref:/tools/Midpoint_or_Center.adoc[中点或中心工具]
+* xref:/tools/Complex_Number.adoc[image:24px-Mode_complexnumber.svg.png[Mode complexnumber.svg,width=24,height=24]]
+xref:/tools/Complex_Number.adoc[复数工具]
+* xref:/tools/Extremum.adoc[image:24px-Mode_extremum.svg.png[Mode extremum.svg,width=24,height=24]]
+xref:/tools/Extremum.adoc[极值点工具]
+* xref:/tools/Roots.adoc[image:24px-Mode_roots.svg.png[Mode roots.svg,width=24,height=24]] xref:/tools/Roots.adoc[零点工具]
+--
+
+== Line Tools / 线工具
+
+[.lang-en]
+--
+* xref:/tools/Line.adoc[image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24]] xref:/tools/Line.adoc[Line Tool]
+* xref:/tools/Segment.adoc[image:24px-Mode_segment.svg.png[Mode segment.svg,width=24,height=24]]
+xref:/tools/Segment.adoc[Segment Tool]
+* xref:/tools/Segment_with_Given_Length.adoc[image:24px-Mode_segmentfixed.svg.png[Mode
+segmentfixed.svg,width=24,height=24]] xref:/tools/Segment_with_Given_Length.adoc[Segment with Given Length Tool]
+* xref:/tools/Ray.adoc[image:24px-Mode_ray.svg.png[Mode ray.svg,width=24,height=24]] xref:/tools/Ray.adoc[Ray Tool]
+* xref:/tools/Polyline.adoc[image:24px-Mode_polyline.svg.png[Mode polyline.svg,width=24,height=24]]
+xref:/tools/Polyline.adoc[Polyline Tool]
+* xref:/tools/Vector.adoc[image:24px-Mode_vector.svg.png[Mode vector.svg,width=24,height=24]]
+xref:/tools/Vector.adoc[Vector Tool]
+* xref:/tools/Vector_from_Point.adoc[image:24px-Mode_vectorfrompoint.svg.png[Mode
+vectorfrompoint.svg,width=24,height=24]] xref:/tools/Vector_from_Point.adoc[Vector from Point Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Line.adoc[image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24]] xref:/tools/Line.adoc[直线工具]
+* xref:/tools/Segment.adoc[image:24px-Mode_segment.svg.png[Mode segment.svg,width=24,height=24]]
+xref:/tools/Segment.adoc[线段工具]
+* xref:/tools/Segment_with_Given_Length.adoc[image:24px-Mode_segmentfixed.svg.png[Mode
+segmentfixed.svg,width=24,height=24]] xref:/tools/Segment_with_Given_Length.adoc[定长线段工具]
+* xref:/tools/Ray.adoc[image:24px-Mode_ray.svg.png[Mode ray.svg,width=24,height=24]] xref:/tools/Ray.adoc[射线工具]
+* xref:/tools/Polyline.adoc[image:24px-Mode_polyline.svg.png[Mode polyline.svg,width=24,height=24]]
+xref:/tools/Polyline.adoc[折线工具]
+* xref:/tools/Vector.adoc[image:24px-Mode_vector.svg.png[Mode vector.svg,width=24,height=24]]
+xref:/tools/Vector.adoc[向量工具]
+* xref:/tools/Vector_from_Point.adoc[image:24px-Mode_vectorfrompoint.svg.png[Mode
+vectorfrompoint.svg,width=24,height=24]] xref:/tools/Vector_from_Point.adoc[由点出发的向量工具]
+--
+
+== Special Line Tools / 特殊线工具
+
+[.lang-en]
+--
+* xref:/tools/Perpendicular_Line.adoc[image:24px-Mode_orthogonal.svg.png[Mode orthogonal.svg,width=24,height=24]]
+xref:/tools/Perpendicular_Line.adoc[Perpendicular Line Tool]
+* xref:/tools/Parallel_Line.adoc[image:24px-Mode_parallel.svg.png[Mode parallel.svg,width=24,height=24]]
+xref:/tools/Parallel_Line.adoc[Parallel Line Tool]
+* xref:/tools/Perpendicular_Bisector.adoc[image:24px-Mode_linebisector.svg.png[Mode
+linebisector.svg,width=24,height=24]] xref:/tools/Perpendicular_Bisector.adoc[Perpendicular Bisector Tool]
+* xref:/tools/Angle_Bisector.adoc[image:24px-Mode_angularbisector.svg.png[Mode angularbisector.svg,width=24,height=24]]
+xref:/tools/Angle_Bisector.adoc[Angle Bisector Tool]
+* xref:/tools/Tangents.adoc[image:24px-Mode_tangent.svg.png[Mode tangent.svg,width=24,height=24]]
+xref:/tools/Tangents.adoc[Tangents Tool]
+* xref:/tools/Polar_or_Diameter_Line.adoc[image:24px-Mode_polardiameter.svg.png[Mode
+polardiameter.svg,width=24,height=24]] xref:/tools/Polar_or_Diameter_Line.adoc[Polar or Diameter Line Tool]
+* xref:/tools/Best_Fit_Line.adoc[image:24px-Mode_fitline.svg.png[Mode fitline.svg,width=24,height=24]]
+xref:/tools/Best_Fit_Line.adoc[Best Fit Line Tool]
+* xref:/tools/Locus.adoc[image:24px-Mode_locus.svg.png[Mode locus.svg,width=24,height=24]] xref:/tools/Locus.adoc[Locus
+Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Perpendicular_Line.adoc[image:24px-Mode_orthogonal.svg.png[Mode orthogonal.svg,width=24,height=24]]
+xref:/tools/Perpendicular_Line.adoc[垂线工具]
+* xref:/tools/Parallel_Line.adoc[image:24px-Mode_parallel.svg.png[Mode parallel.svg,width=24,height=24]]
+xref:/tools/Parallel_Line.adoc[平行线工具]
+* xref:/tools/Perpendicular_Bisector.adoc[image:24px-Mode_linebisector.svg.png[Mode
+linebisector.svg,width=24,height=24]] xref:/tools/Perpendicular_Bisector.adoc[垂直平分线工具]
+* xref:/tools/Angle_Bisector.adoc[image:24px-Mode_angularbisector.svg.png[Mode angularbisector.svg,width=24,height=24]]
+xref:/tools/Angle_Bisector.adoc[角平分线工具]
+* xref:/tools/Tangents.adoc[image:24px-Mode_tangent.svg.png[Mode tangent.svg,width=24,height=24]]
+xref:/tools/Tangents.adoc[切线工具]
+* xref:/tools/Polar_or_Diameter_Line.adoc[image:24px-Mode_polardiameter.svg.png[Mode
+polardiameter.svg,width=24,height=24]] xref:/tools/Polar_or_Diameter_Line.adoc[极线或共轭直径工具]
+* xref:/tools/Best_Fit_Line.adoc[image:24px-Mode_fitline.svg.png[Mode fitline.svg,width=24,height=24]]
+xref:/tools/Best_Fit_Line.adoc[最佳拟合线工具]
+* xref:/tools/Locus.adoc[image:24px-Mode_locus.svg.png[Mode locus.svg,width=24,height=24]] xref:/tools/Locus.adoc[轨迹工具]
+--
+
+== Polygon Tools / 多边形工具
+
+[.lang-en]
+--
+* xref:/tools/Polygon.adoc[image:24px-Mode_polygon.svg.png[Mode polygon.svg,width=24,height=24]]
+xref:/tools/Polygon.adoc[Polygon Tool]
+* xref:/tools/Regular_Polygon.adoc[image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]]
+xref:/tools/Regular_Polygon.adoc[Regular Polygon Tool]
+* xref:/tools/Rigid_Polygon.adoc[image:24px-Mode_rigidpolygon.svg.png[Mode rigidpolygon.svg,width=24,height=24]]
+xref:/tools/Rigid_Polygon.adoc[Rigid Polygon Tool]
+* xref:/tools/Vector_Polygon.adoc[image:24px-Mode_vectorpolygon.svg.png[Mode vectorpolygon.svg,width=24,height=24]]
+xref:/tools/Vector_Polygon.adoc[Vector Polygon Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Polygon.adoc[image:24px-Mode_polygon.svg.png[Mode polygon.svg,width=24,height=24]]
+xref:/tools/Polygon.adoc[多边形工具]
+* xref:/tools/Regular_Polygon.adoc[image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]]
+xref:/tools/Regular_Polygon.adoc[正多边形工具]
+* xref:/tools/Rigid_Polygon.adoc[image:24px-Mode_rigidpolygon.svg.png[Mode rigidpolygon.svg,width=24,height=24]]
+xref:/tools/Rigid_Polygon.adoc[刚性多边形工具]
+* xref:/tools/Vector_Polygon.adoc[image:24px-Mode_vectorpolygon.svg.png[Mode vectorpolygon.svg,width=24,height=24]]
+xref:/tools/Vector_Polygon.adoc[向量多边形工具]
+--
+
+== Circle and Arc Tools / 圆和弧工具
+
+[.lang-en]
+--
+* xref:/tools/Circle_with_Center_through_Point.adoc[image:24px-Mode_circle2.svg.png[Mode
+circle2.svg,width=24,height=24]] xref:/tools/Circle_with_Center_through_Point.adoc[Circle with Center through Point
+Tool]
+* xref:/tools/Circle_with_Center_and_Radius.adoc[image:24px-Mode_circlepointradius.svg.png[Mode
+circlepointradius.svg,width=24,height=24]] xref:/tools/Circle_with_Center_and_Radius.adoc[Circle with Center and Radius
+Tool]
+* xref:/tools/Compass.adoc[image:24px-Mode_compasses.svg.png[Mode compasses.svg,width=24,height=24]]
+xref:/tools/Compass.adoc[Compass Tool]
+* xref:/tools/Circle_through_3_Points.adoc[image:24px-Mode_circle3.svg.png[Mode circle3.svg,width=24,height=24]]
+xref:/tools/Circle_through_3_Points.adoc[Circle through 3 Points Tool]
+* xref:/tools/Semicircle_through_2_Points.adoc[image:24px-Mode_semicircle.svg.png[Mode
+semicircle.svg,width=24,height=24]] xref:/tools/Semicircle_through_2_Points.adoc[Semicircle through 2 Points Tool]
+* xref:/tools/Circular_Arc.adoc[image:24px-Mode_circlearc3.svg.png[Mode circlearc3.svg,width=24,height=24]]
+xref:/tools/Circular_Arc.adoc[Circular Arc Tool]
+* xref:/tools/Circumcircular_Arc.adoc[image:24px-Mode_circumcirclearc3.svg.png[Mode
+circumcirclearc3.svg,width=24,height=24]] xref:/tools/Circumcircular_Arc.adoc[Circumcircular Arc Tool]
+* xref:/tools/Circular_Sector.adoc[image:24px-Mode_circlesector3.svg.png[Mode circlesector3.svg,width=24,height=24]]
+xref:/tools/Circular_Sector.adoc[Circular Sector Tool]
+* xref:/tools/Circumcircular_Sector.adoc[image:24px-Mode_circumcirclesector3.svg.png[Mode
+circumcirclesector3.svg,width=24,height=24]] xref:/tools/Circumcircular_Sector.adoc[Circumcircular Sector Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Circle_with_Center_through_Point.adoc[image:24px-Mode_circle2.svg.png[Mode
+circle2.svg,width=24,height=24]] xref:/tools/Circle_with_Center_through_Point.adoc[过点的圆（圆心和圆上点）工具]
+* xref:/tools/Circle_with_Center_and_Radius.adoc[image:24px-Mode_circlepointradius.svg.png[Mode
+circlepointradius.svg,width=24,height=24]] xref:/tools/Circle_with_Center_and_Radius.adoc[已知圆心和半径的圆工具]
+* xref:/tools/Compass.adoc[image:24px-Mode_compasses.svg.png[Mode compasses.svg,width=24,height=24]]
+xref:/tools/Compass.adoc[圆规工具]
+* xref:/tools/Circle_through_3_Points.adoc[image:24px-Mode_circle3.svg.png[Mode circle3.svg,width=24,height=24]]
+xref:/tools/Circle_through_3_Points.adoc[过三点的圆工具]
+* xref:/tools/Semicircle_through_2_Points.adoc[image:24px-Mode_semicircle.svg.png[Mode
+semicircle.svg,width=24,height=24]] xref:/tools/Semicircle_through_2_Points.adoc[过两点的半圆工具]
+* xref:/tools/Circular_Arc.adoc[image:24px-Mode_circlearc3.svg.png[Mode circlearc3.svg,width=24,height=24]]
+xref:/tools/Circular_Arc.adoc[圆弧工具]
+* xref:/tools/Circumcircular_Arc.adoc[image:24px-Mode_circumcirclearc3.svg.png[Mode
+circumcirclearc3.svg,width=24,height=24]] xref:/tools/Circumcircular_Arc.adoc[过三点的圆弧工具]
+* xref:/tools/Circular_Sector.adoc[image:24px-Mode_circlesector3.svg.png[Mode circlesector3.svg,width=24,height=24]]
+xref:/tools/Circular_Sector.adoc[扇形工具]
+* xref:/tools/Circumcircular_Sector.adoc[image:24px-Mode_circumcirclesector3.svg.png[Mode
+circumcirclesector3.svg,width=24,height=24]] xref:/tools/Circumcircular_Sector.adoc[过三点的扇形工具]
+--
+
+== Conic Section Tools / 圆锥曲线工具
+
+[.lang-en]
+--
+* xref:/tools/Ellipse.adoc[image:24px-Mode_ellipse3.svg.png[Mode ellipse3.svg,width=24,height=24]]
+xref:/tools/Ellipse.adoc[Ellipse Tool]
+* xref:/tools/Hyperbola.adoc[image:24px-Mode_hyperbola3.svg.png[Mode hyperbola3.svg,width=24,height=24]]
+xref:/tools/Hyperbola.adoc[Hyperbola Tool]
+* xref:/tools/Parabola.adoc[image:24px-Mode_parabola.svg.png[Mode parabola.svg,width=24,height=24]]
+xref:/tools/Parabola.adoc[Parabola Tool]
+* xref:/tools/Conic_through_5_Points.adoc[image:24px-Mode_conic5.svg.png[Mode conic5.svg,width=24,height=24]]
+xref:/tools/Conic_through_5_Points.adoc[Conic through 5 Points Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Ellipse.adoc[image:24px-Mode_ellipse3.svg.png[Mode ellipse3.svg,width=24,height=24]]
+xref:/tools/Ellipse.adoc[椭圆工具]
+* xref:/tools/Hyperbola.adoc[image:24px-Mode_hyperbola3.svg.png[Mode hyperbola3.svg,width=24,height=24]]
+xref:/tools/Hyperbola.adoc[双曲线工具]
+* xref:/tools/Parabola.adoc[image:24px-Mode_parabola.svg.png[Mode parabola.svg,width=24,height=24]]
+xref:/tools/Parabola.adoc[抛物线工具]
+* xref:/tools/Conic_through_5_Points.adoc[image:24px-Mode_conic5.svg.png[Mode conic5.svg,width=24,height=24]]
+xref:/tools/Conic_through_5_Points.adoc[过五点的圆锥曲线工具]
+--
+
+== Measurement Tools / 测量工具
+
+[.lang-en]
+--
+* xref:/tools/Angle.adoc[image:24px-Mode_angle.svg.png[Mode angle.svg,width=24,height=24]] xref:/tools/Angle.adoc[Angle
+Tool]
+* xref:/tools/Angle_with_Given_Size.adoc[image:24px-Mode_anglefixed.svg.png[Mode anglefixed.svg,width=24,height=24]]
+xref:/tools/Angle_with_Given_Size.adoc[Angle with Given Size Tool]
+* xref:/tools/Distance_or_Length.adoc[image:24px-Mode_distance.svg.png[Mode distance.svg,width=24,height=24]]
+xref:/tools/Distance_or_Length.adoc[Distance or Length Tool]
+* xref:/tools/Area.adoc[image:24px-Mode_area.svg.png[Mode area.svg,width=24,height=24]] xref:/tools/Area.adoc[Area Tool]
+* xref:/tools/Slope.adoc[image:24px-Mode_slope.svg.png[Mode slope.svg,width=24,height=24]] xref:/tools/Slope.adoc[Slope
+Tool]
+* xref:/tools/List.adoc[image:24px-Mode_createlist.svg.png[Mode createlist.svg,width=24,height=24]]
+xref:/tools/List.adoc[Create List Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Angle.adoc[image:24px-Mode_angle.svg.png[Mode angle.svg,width=24,height=24]] xref:/tools/Angle.adoc[角工具]
+* xref:/tools/Angle_with_Given_Size.adoc[image:24px-Mode_anglefixed.svg.png[Mode anglefixed.svg,width=24,height=24]]
+xref:/tools/Angle_with_Given_Size.adoc[定大小的角工具]
+* xref:/tools/Distance_or_Length.adoc[image:24px-Mode_distance.svg.png[Mode distance.svg,width=24,height=24]]
+xref:/tools/Distance_or_Length.adoc[距离或长度工具]
+* xref:/tools/Area.adoc[image:24px-Mode_area.svg.png[Mode area.svg,width=24,height=24]] xref:/tools/Area.adoc[面积工具]
+* xref:/tools/Slope.adoc[image:24px-Mode_slope.svg.png[Mode slope.svg,width=24,height=24]] xref:/tools/Slope.adoc[斜率工具]
+* xref:/tools/List.adoc[image:24px-Mode_createlist.svg.png[Mode createlist.svg,width=24,height=24]]
+xref:/tools/List.adoc[创建列表工具]
+--
+
+== Transformation Tools / 变换工具
+
+[.lang-en]
+--
+* xref:/tools/Reflect_about_Line.adoc[image:24px-Mode_mirroratline.svg.png[Mode mirroratline.svg,width=24,height=24]]
+xref:/tools/Reflect_about_Line.adoc[Reflect about Line Tool]
+* xref:/tools/Reflect_about_Point.adoc[image:24px-Mode_mirroratpoint.svg.png[Mode mirroratpoint.svg,width=24,height=24]]
+xref:/tools/Reflect_about_Point.adoc[Reflect about Point Tool]
+* xref:/tools/Reflect_about_Circle.adoc[image:24px-Mode_mirroratcircle.svg.png[Mode
+mirroratcircle.svg,width=24,height=24]] xref:/tools/Reflect_about_Circle.adoc[Reflect about Circle Tool]
+* xref:/tools/Rotate_around_Point.adoc[image:24px-Mode_rotatebyangle.svg.png[Mode rotatebyangle.svg,width=24,height=24]]
+xref:/tools/Rotate_around_Point.adoc[Rotate around Point Tool]
+* xref:/tools/Translate_by_Vector.adoc[image:24px-Mode_translatebyvector.svg.png[Mode
+translatebyvector.svg,width=24,height=24]] xref:/tools/Translate_by_Vector.adoc[Translate by Vector Tool]
+* xref:/tools/Dilate_from_Point.adoc[image:24px-Mode_dilatefrompoint.svg.png[Mode
+dilatefrompoint.svg,width=24,height=24]] xref:/tools/Dilate_from_Point.adoc[Dilate from Point Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Reflect_about_Line.adoc[image:24px-Mode_mirroratline.svg.png[Mode mirroratline.svg,width=24,height=24]]
+xref:/tools/Reflect_about_Line.adoc[关于线的对称工具]
+* xref:/tools/Reflect_about_Point.adoc[image:24px-Mode_mirroratpoint.svg.png[Mode mirroratpoint.svg,width=24,height=24]]
+xref:/tools/Reflect_about_Point.adoc[关于点的对称工具]
+* xref:/tools/Reflect_about_Circle.adoc[image:24px-Mode_mirroratcircle.svg.png[Mode
+mirroratcircle.svg,width=24,height=24]] xref:/tools/Reflect_about_Circle.adoc[关于圆的反演工具]
+* xref:/tools/Rotate_around_Point.adoc[image:24px-Mode_rotatebyangle.svg.png[Mode rotatebyangle.svg,width=24,height=24]]
+xref:/tools/Rotate_around_Point.adoc[绕点旋转工具]
+* xref:/tools/Translate_by_Vector.adoc[image:24px-Mode_translatebyvector.svg.png[Mode
+translatebyvector.svg,width=24,height=24]] xref:/tools/Translate_by_Vector.adoc[按向量平移工具]
+* xref:/tools/Dilate_from_Point.adoc[image:24px-Mode_dilatefrompoint.svg.png[Mode
+dilatefrompoint.svg,width=24,height=24]] xref:/tools/Dilate_from_Point.adoc[关于点的缩放工具]
+--
+
+== Special Objects Tools / 特殊对象工具
+
+[.lang-en]
+--
+* xref:/tools/Text.adoc[image:24px-Mode_text.svg.png[Mode text.svg,width=24,height=24]] xref:/tools/Text.adoc[Text Tool]
+* xref:/tools/Image.adoc[image:24px-Mode_image.svg.png[Mode image.svg,width=24,height=24]] xref:/tools/Image.adoc[Image
+Tool]
+* xref:/tools/Pen.adoc[image:24px-Mode_pen.svg.png[Mode pen.svg,width=24,height=24]] xref:/tools/Pen.adoc[Pen Tool]
+* xref:/tools/Freehand_Shape.adoc[image:24px-Mode_freehandshape.svg.png[Mode freehandshape.svg,width=24,height=24]]
+xref:/tools/Freehand_Shape.adoc[Freehand Shape Tool]
+* xref:/tools/Relation.adoc[image:24px-Mode_relation.svg.png[Mode relation.svg,width=24,height=24]]
+xref:/tools/Relation.adoc[Relation Tool]
+* xref:/tools/Function_Inspector.adoc[image:24px-Mode_functioninspector.svg.png[Mode
+functioninspector.svg,width=24,height=24]] xref:/tools/Function_Inspector.adoc[Function Inspector Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Text.adoc[image:24px-Mode_text.svg.png[Mode text.svg,width=24,height=24]] xref:/tools/Text.adoc[文本工具]
+* xref:/tools/Image.adoc[image:24px-Mode_image.svg.png[Mode image.svg,width=24,height=24]] xref:/tools/Image.adoc[图片工具]
+* xref:/tools/Pen.adoc[image:24px-Mode_pen.svg.png[Mode pen.svg,width=24,height=24]] xref:/tools/Pen.adoc[笔工具]
+* xref:/tools/Freehand_Shape.adoc[image:24px-Mode_freehandshape.svg.png[Mode freehandshape.svg,width=24,height=24]]
+xref:/tools/Freehand_Shape.adoc[手绘图形工具]
+* xref:/tools/Relation.adoc[image:24px-Mode_relation.svg.png[Mode relation.svg,width=24,height=24]]
+xref:/tools/Relation.adoc[关系工具]
+* xref:/tools/Function_Inspector.adoc[image:24px-Mode_functioninspector.svg.png[Mode
+functioninspector.svg,width=24,height=24]] xref:/tools/Function_Inspector.adoc[函数检查器工具]
+--
+
+== Action Object Tools / 操作对象工具
+
+[.lang-en]
+--
+* xref:/tools/Slider.adoc[image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24]]
+xref:/tools/Slider.adoc[Slider Tool]
+* xref:/tools/Check_Box.adoc[image:24px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=24,height=24]]
+xref:/tools/Check_Box.adoc[Check Box Tool]
+* xref:/tools/Button.adoc[image:24px-Mode_buttonaction.svg.png[Mode buttonaction.svg,width=24,height=24]]
+xref:/tools/Button.adoc[Button Tool]
+* xref:/tools/Input_Box.adoc[image:24px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=24,height=24]]
+xref:/tools/Input_Box.adoc[Input Box Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Slider.adoc[image:24px-Mode_slider.svg.png[Mode slider.svg,width=24,height=24]]
+xref:/tools/Slider.adoc[滑动条工具]
+* xref:/tools/Check_Box.adoc[image:24px-Mode_showcheckbox.svg.png[Mode showcheckbox.svg,width=24,height=24]]
+xref:/tools/Check_Box.adoc[复选框工具]
+* xref:/tools/Button.adoc[image:24px-Mode_buttonaction.svg.png[Mode buttonaction.svg,width=24,height=24]]
+xref:/tools/Button.adoc[按钮工具]
+* xref:/tools/Input_Box.adoc[image:24px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=24,height=24]]
+xref:/tools/Input_Box.adoc[输入框工具]
+--
+
+== General Tools / 通用工具
+
+[.lang-en]
+--
+* xref:/tools/Move_Graphics_View.adoc[image:24px-Mode_translateview.svg.png[Mode translateview.svg,width=24,height=24]]
+xref:/tools/Move_Graphics_View.adoc[Move Graphics View Tool]
+* xref:/tools/Zoom_In.adoc[image:24px-Mode_zoomin.svg.png[Mode zoomin.svg,width=24,height=24]]
+xref:/tools/Zoom_In.adoc[Zoom In Tool]
+* xref:/tools/Zoom_Out.adoc[image:24px-Mode_zoomout.svg.png[Mode zoomout.svg,width=24,height=24]]
+xref:/tools/Zoom_Out.adoc[Zoom Out Tool]
+* xref:/tools/Show_Hide_Object.adoc[image:24px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=24,height=24]]
+xref:/tools/Show_Hide_Object.adoc[Show / Hide Object Tool]
+* xref:/tools/Show_Hide_Label.adoc[image:24px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=24,height=24]]
+xref:/tools/Show_Hide_Label.adoc[Show / Hide Label Tool]
+* xref:/tools/Copy_Visual_Style.adoc[image:24px-Mode_copyvisualstyle.svg.png[Mode
+copyvisualstyle.svg,width=24,height=24]] xref:/tools/Copy_Visual_Style.adoc[Copy Visual Style Tool]
+* xref:/tools/Delete.adoc[image:24px-Mode_delete.svg.png[Mode delete.svg,width=24,height=24]]
+xref:/tools/Delete.adoc[Delete Tool]
+--
+
+[.lang-zh]
+--
+* xref:/tools/Move_Graphics_View.adoc[image:24px-Mode_translateview.svg.png[Mode translateview.svg,width=24,height=24]]
+xref:/tools/Move_Graphics_View.adoc[平移绘图区工具]
+* xref:/tools/Zoom_In.adoc[image:24px-Mode_zoomin.svg.png[Mode zoomin.svg,width=24,height=24]]
+xref:/tools/Zoom_In.adoc[放大工具]
+* xref:/tools/Zoom_Out.adoc[image:24px-Mode_zoomout.svg.png[Mode zoomout.svg,width=24,height=24]]
+xref:/tools/Zoom_Out.adoc[缩小工具]
+* xref:/tools/Show_Hide_Object.adoc[image:24px-Mode_showhideobject.svg.png[Mode showhideobject.svg,width=24,height=24]]
+xref:/tools/Show_Hide_Object.adoc[显示 / 隐藏对象工具]
+* xref:/tools/Show_Hide_Label.adoc[image:24px-Mode_showhidelabel.svg.png[Mode showhidelabel.svg,width=24,height=24]]
+xref:/tools/Show_Hide_Label.adoc[显示 / 隐藏标签工具]
+* xref:/tools/Copy_Visual_Style.adoc[image:24px-Mode_copyvisualstyle.svg.png[Mode
+copyvisualstyle.svg,width=24,height=24]] xref:/tools/Copy_Visual_Style.adoc[复制视觉样式工具]
+* xref:/tools/Delete.adoc[image:24px-Mode_delete.svg.png[Mode delete.svg,width=24,height=24]]
+xref:/tools/Delete.adoc[删除工具]
+--

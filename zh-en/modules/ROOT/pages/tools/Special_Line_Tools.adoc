@@ -1,0 +1,37 @@
+= Special Line Tools / 特殊线工具
+:page-en: tools/Special_Line_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Special line xref:/Tools.adoc[tools] are by default grouped under image:Tool_Perpendicular_Line.gif[Tool Perpendicular
+Line.gif,width=32,height=32] icon (the fourth from the left) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Basic Tools_ and _Construct_ categories.
+
+Currently there are eight line tools:
+
+* xref:/tools/Perpendicular_Line.adoc[Perpendicular Line]
+* xref:/tools/Parallel_Line.adoc[Parallel Line]
+* xref:/tools/Perpendicular_Bisector.adoc[Perpendicular Bisector]
+* xref:/tools/Angle_Bisector.adoc[Angle Bisector]
+* xref:/tools/Tangents.adoc[Tangents]
+* xref:/tools/Polar_or_Diameter_Line.adoc[Polar or Diameter Line]
+* xref:/tools/Best_Fit_Line.adoc[Best Fit Line]
+* xref:/tools/Locus.adoc[Locus]
+--
+
+[.lang-zh]
+--
+特殊线 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:Tool_Perpendicular_Line.gif[Tool Perpendicular
+Line.gif,width=32,height=32] 图标（左起第四个）下方，而在应用程序中则归类于 _基本工具 (Basic Tools)_ 和 _构造 (Construct)_ 类别中。
+
+目前有八个特殊线工具：
+
+* xref:/tools/Perpendicular_Line.adoc[垂线]
+* xref:/tools/Parallel_Line.adoc[平行线]
+* xref:/tools/Perpendicular_Bisector.adoc[垂直平分线]
+* xref:/tools/Angle_Bisector.adoc[角平分线]
+* xref:/tools/Tangents.adoc[切线]
+* xref:/tools/Polar_or_Diameter_Line.adoc[极线或共轭直径]
+* xref:/tools/Best_Fit_Line.adoc[最佳拟合线]
+* xref:/tools/Locus.adoc[轨迹]
+--

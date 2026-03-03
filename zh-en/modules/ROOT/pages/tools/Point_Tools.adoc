@@ -1,0 +1,37 @@
+= Point Tools / 点工具
+:page-en: tools/Point_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Point xref:/Tools.adoc[tools] are grouped by default under the image:Tool_New_Point.gif[Tool New
+Point.gif,width=32,height=32] icon (the second from the left) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Basic Tools_, _Construct_ and _Others_ categories.
+
+Currently there are eight point tools:
+
+* xref:/tools/Point.adoc[Point]
+* xref:/tools/Point_on_Object.adoc[Point on Object]
+* xref:/tools/Attach_Detach_Point.adoc[Attach / Detach Point]
+* xref:/tools/Intersect.adoc[Intersect]
+* xref:/tools/Midpoint_or_Center.adoc[Midpoint or Center] (Midpoint or Centre in UK/Aus version)
+* xref:/tools/Complex_Number.adoc[Complex Number]
+* xref:/tools/Extremum.adoc[Extremum]
+* xref:/tools/Roots.adoc[Roots]
+--
+
+[.lang-zh]
+--
+点 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:Tool_New_Point.gif[Tool New
+Point.gif,width=32,height=32] 图标（左起第二个）下方，而在应用程序中则归类于 _基本工具 (Basic Tools)_、_构造 (Construct)_ 和 _其他 (Others)_ 类别中。
+
+目前有八个点工具：
+
+* xref:/tools/Point.adoc[点]
+* xref:/tools/Point_on_Object.adoc[对象上的点]
+* xref:/tools/Attach_Detach_Point.adoc[附着 / 分离点]
+* xref:/tools/Intersect.adoc[交点]
+* xref:/tools/Midpoint_or_Center.adoc[中点或中心]
+* xref:/tools/Complex_Number.adoc[复数]
+* xref:/tools/Extremum.adoc[极值点]
+* xref:/tools/Roots.adoc[零点]
+--

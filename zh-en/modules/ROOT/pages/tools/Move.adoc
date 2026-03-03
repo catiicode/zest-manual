@@ -1,0 +1,70 @@
+= Move Tool / 移动工具
+:page-en: tools/Move
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Move Tool in the image:22px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=22,height=22] Graphics View / 图形视图中的移动工具
+
+[.lang-en]
+--
+Drag and drop xref:/Free_Dependent_and_Auxiliary_Objects.adoc[Free Objects].
+
+If you select an object by selecting it in _Move_ mode, you may…
+
+* … delete the object by pressing the [.kcode]#Delete# key
+* … move the object by using the arrow keys (see section xref:/Animation.adoc[Manual Animation])
+
+You can also pan the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ by
+dragging the view's background, while the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _Move_ tool is
+activated.
+--
+
+[.lang-zh]
+--
+拖放 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (Free Objects)]。
+
+如果你在 _移动_ 模式下选择了一个对象，你可以……
+
+* ……按 [.kcode]#Delete# 键删除该对象
+* ……使用方向键移动该对象（参见 xref:/Animation.adoc[手动动画 (Manual Animation)] 章节）
+
+你也可以在 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _移动工具 (Move Tool)_ 激活时，通过拖动 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图 (Graphics View)_ 的背景来平移视图。
+--
+
+[NOTE]
+====
+[.lang-en]
+* If you are using the GeoGebra Desktop Version, then you can quickly activate the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __Move Tool__ by pressing the [.kcode]#Esc# key of your keyboard.
+* To move a xref:/tools/Slider.adoc[Slider] when image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __Move
+Tool__ is selected, you need to drag it with your right mouse button.
+* See also image:20px-Mode_translateview.svg.png[Mode translateview.svg,width=20,height=20]
+xref:/tools/Move_Graphics_View.adoc[Move Graphics View] tool.
+
+[.lang-zh]
+* 如果你使用的是 GeoGebra 桌面版，可以通过按键盘上的 [.kcode]#Esc# 键快速激活 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __移动工具__。
+* 当 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __移动工具__ 被选中时，要移动 xref:/tools/Slider.adoc[滑动条 (Slider)]，需要用鼠标右键拖动它。
+* 另请参阅 image:20px-Mode_translateview.svg.png[Mode translateview.svg,width=20,height=20]
+xref:/tools/Move_Graphics_View.adoc[移动图形视图 (Move Graphics View)] 工具。
+====
+
+== Move Tool in the image:22px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=22,height=22] 3D Graphics View / 3D 图形视图中的移动工具
+
+[.lang-en]
+--
+Using the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __Move Tool__ in the
+image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16]
+_xref:/3D_Graphics_View.adoc[3D Graphics View]_ you may drag and drop
+xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free points]. In order to move a point in the three-dimensional
+coordinate system, you can switch between two modes by clicking on the point:
+
+* *Mode _x_-_y_-plane*: You may move the point parallel to the _x_-_y_-plane without changing the _z_-coordinate.
+* *Mode _z_-axis*: You may move the point parallel to the _z_-axis without changing the _x_- and _y_-coordinates.
+--
+
+[.lang-zh]
+--
+在 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16]
+_xref:/3D_Graphics_View.adoc[3D 图形视图 (3D Graphics View)]_ 中使用 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] __移动工具__，你可以拖放 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由点 (free points)]。要在三维坐标系中移动一个点，你可以通过点击该点在两种模式之间切换：
+
+* *_x_-_y_ 平面模式*：可以平行于 _x_-_y_ 平面移动该点，而不改变 _z_ 坐标。
+* *_z_ 轴模式*：可以平行于 _z_ 轴移动该点，而不改变 _x_ 和 _y_ 坐标。
+--

@@ -1,0 +1,29 @@
+= Movement Tools / 移动工具
+:page-en: tools/Movement_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Movement xref:/Tools.adoc[tools] are grouped by default under image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22]icon (the first from left) in the toolbar of GeoGebra Classic, while in the apps they are grouped under the _Basic Tools_ and _Others_ categories.
+
+Four movement tools are currently available:
+
+* xref:/tools/Move.adoc[Move]
+* xref:/tools/Move_around_Point.adoc[Move around Point]
+* xref:/tools/Freehand_Shape.adoc[Freehand Shape]
+* xref:/tools/Pen.adoc[Pen]
+--
+
+[.lang-zh]
+--
+移动 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版工具栏中 image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22] 图标（左起第一个）下方，而在应用程序中则归类于 _基本工具 (Basic Tools)_ 和 _其他 (Others)_ 类别中。
+
+目前有四个移动工具：
+
+* xref:/tools/Move.adoc[移动]
+* xref:/tools/Move_around_Point.adoc[绕点旋转]
+* xref:/tools/Freehand_Shape.adoc[手绘图形]
+* xref:/tools/Pen.adoc[笔]
+--

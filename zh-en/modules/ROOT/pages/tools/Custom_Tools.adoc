@@ -1,0 +1,148 @@
+= Custom Tools / 自定义工具
+:page-en: tools/Custom_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+GeoGebra Classic allows you to create your own construction tools based on an existing construction.
+
+Once created, your custom
+tool can be activated by clicking on the related icon or using the related a command in the xref:/Input_Bar.adoc[Input Bar].
+
+All tools are
+automatically saved in the GeoGebra file in which they have been created.
+--
+
+[.lang-zh]
+--
+GeoGebra 经典版允许您基于现有构造创建自己的构造工具。
+
+创建后，您可以通过点击相关图标或在 xref:/Input_Bar.adoc[输入栏] 中使用相关命令来激活自定义工具。
+
+所有工具都会自动保存在创建它们的 GeoGebra 文件中。
+--
+
+[NOTE]
+====
+[.lang-en]
+The outputs of a tool are not movable, therefore they cannot be dragged with the mouse even if they are defined as
+objects on a path. In case you need a movable output, define instead a list of commands and use it with the
+xref:/commands/Execute.adoc[Execute Command].
+
+[.lang-zh]
+工具的输出对象是不可移动的，因此即使它们被定义为路径上的对象，也不能用鼠标拖动。如果您需要可移动的输出，请改为定义一组命令并使用 xref:/commands/Execute.adoc[Execute 命令] 来执行。
+====
+
+== Creating custom tools / 创建自定义工具
+
+[.lang-en]
+--
+Create the construction that you want to save as a tool, then select image:16px-Menu-tools-new.svg.png[Menu-tools-new.svg,width=16,height=16]
+xref:/Tool_Creation_Dialog.adoc[Create new tool] in the image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16]
+xref:/Tools_Menu.adoc[Tools Menu].
+
+In the appearing dialog window, select the _Output objects_ and the _Input Objects_ from the available drop down lists, then assign a _Name_ to the tool.
+
+GeoGebra will automatically assign the same name to the _Command_ that will allow you to use the tool in the input bar. The command name can be customized.
+
+Enter a brief set of instructions in the _Tool help_ box (optional) and upload an image file for the tool's icon (optional).
+
+Select _Finish_ to complete the creation of your custom tool.
+--
+
+[.lang-zh]
+--
+创建您想要保存为工具的构造，然后在 image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16]
+xref:/Tools_Menu.adoc[工具菜单] 中选择 image:16px-Menu-tools-new.svg.png[Menu-tools-new.svg,width=16,height=16]
+xref:/Tool_Creation_Dialog.adoc[创建新工具]。
+
+在弹出的对话框中，从可用的下拉列表中选择 _输出对象 (Output objects)_ 和 _输入对象 (Input Objects)_，然后为工具分配一个 _名称 (Name)_。
+
+GeoGebra 将自动为 _命令 (Command)_ 分配相同的名称，以便您在输入栏中使用该工具。命令名称可以自定义。
+
+在 _工具帮助 (Tool help)_ 框中输入简短的操作说明（可选），并上传一个图像文件作为工具的图标（可选）。
+
+选择 _完成 (Finish)_ 以完成自定义工具的创建。
+--
+
+== Saving custom tools / 保存自定义工具
+
+[.lang-en]
+--
+When you save a construction as .ggb file, all the custom tools created in the construction are stored in it. To save the tools in separate file(s) use
+the xref:/Tool_Manager_Dialog.adoc[Tool Manager Dialog] by selecting image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] _Manage Tools_ in the
+image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] xref:/Tools_Menu.adoc[Tools Menu].
+--
+
+[.lang-zh]
+--
+当您将构造保存为 .ggb 文件时，构造中创建的所有自定义工具都将存储在该文件中。要将工具保存到单独的文件中，请在 image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] xref:/Tools_Menu.adoc[工具菜单] 中选择 image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] _管理工具 (Manage Tools)_，使用 xref:/Tool_Manager_Dialog.adoc[工具管理器对话框]。
+--
+
+[NOTE]
+====
+[.lang-en]
+Custom tools will be saved as .ggt files, to distinguish them from standard GeoGebra files (.ggb).
+
+[.lang-zh]
+自定义工具将保存为 .ggt 文件，以区别于标准的 GeoGebra 文件 (.ggb)。
+====
+
+== Accessing custom tools / 访问自定义工具
+
+[.lang-en]
+--
+After creating a custom tool, when opening a new GeoGebra file by selecting image:16px-Menu-file-new.svg.png[Menu-file-new.svg,width=16,height=16]
+_New_ in the image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] xref:/File_Menu.adoc[File Menu], the tool's icon will be visible in the GeoGebra toolbar. However, if you open a new GeoGebra window by selecting image:Menu_New.png[Menu New.png,width=16,height=16] _New Window_ in the
+image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] _File Menu_, or open GeoGebra after a computer restart, your
+custom tool won't be part of the toolbar any longer.
+
+In order to have a custom tool always displayed in the GeoGebra toolbar, save your current settings by selecting
+image:16px-Menu-file-save.svg.png[Menu-file-save.svg,width=16,height=16] _Save Settings_ in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Options_Menu.adoc[Options Menu].
+--
+
+[.lang-zh]
+--
+创建自定义工具后，当您通过在 image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] xref:/File_Menu.adoc[文件菜单] 中选择 image:16px-Menu-file-new.svg.png[Menu-file-new.svg,width=16,height=16] _新建 (New)_ 来打开新的 GeoGebra 文件时，工具的图标将在 GeoGebra 工具栏中可见。但是，如果您通过在 image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] _文件菜单_ 中选择 image:Menu_New.png[Menu New.png,width=16,height=16] _新建窗口 (New Window)_ 来打开新的 GeoGebra 窗口，或在计算机重启后打开 GeoGebra，您的自定义工具将不再出现在工具栏中。
+
+为了让自定义工具始终显示在 GeoGebra 工具栏中，请通过在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Options_Menu.adoc[选项菜单] 中选择 image:16px-Menu-file-save.svg.png[Menu-file-save.svg,width=16,height=16] _保存设置 (Save Settings)_ 来保存当前设置。
+--
+
+[NOTE]
+====
+[.lang-en]
+To remove a custom tool from the toolbar, select image:16px-Menu-tools-customize.svg.png[Menu-tools-customize.svg,width=16,height=16] _Customize Toolbar_ in the
+image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] _Tools Menu_. Then select the custom tool to remove from the
+list shown on the left and press the _Remove_ button (GeoGebra desktop) or drag and drop it to the right side (GeoGebra Web and apps). Don't forget to save your
+settings after removing the custom tool.
+
+[.lang-zh]
+要从工具栏中移除自定义工具，请在 image:16px-Menu-tools.svg.png[Menu-tools.svg,width=16,height=16] _工具菜单_ 中选择 image:16px-Menu-tools-customize.svg.png[Menu-tools-customize.svg,width=16,height=16] _自定义工具栏 (Customize Toolbar)_。然后从左侧显示的列表中选择要移除的自定义工具，并按 _移除 (Remove)_ 按钮（GeoGebra 桌面版）或将其拖放到右侧（GeoGebra 网页版和应用版）。移除自定义工具后，不要忘记保存您的设置。
+====
+
+== Importing custom tools / 导入自定义工具
+
+[.lang-en]
+--
+When a custom tool is saved on your computer (as a .ggt file), you can import it into any GeoGebra file at any
+time by selecting image:16px-Menu-file-open.svg.png[Menu-file-open.svg,width=16,height=16] _Open_ in the
+image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] _File Menu_, and selecting the custom tool file.
+--
+
+[.lang-zh]
+--
+当自定义工具保存在您的计算机上（作为 .ggt 文件）时，您可以随时通过在 image:16px-Menu-file.svg.png[Menu-file.svg,width=16,height=16] _文件菜单_ 中选择 image:16px-Menu-file-open.svg.png[Menu-file-open.svg,width=16,height=16] _打开 (Open)_ 并选择自定义工具文件，将其导入到任何 GeoGebra 文件中。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Opening a GeoGebra tool file (.ggt) in GeoGebra doesn't affect your construction: it only makes this tool part
+of the current GeoGebra toolbar.
+* You can also load the .ggt file by dragging it from the computer's File Manager and dropping it into the GeoGebra window.
+
+[.lang-zh]
+* 在 GeoGebra 中打开 GeoGebra 工具文件 (.ggt) 不会影响您的构造：它只会使该工具成为当前 GeoGebra 工具栏的一部分。
+* 您也可以从计算机的文件管理器中将 .ggt 文件拖放到 GeoGebra 窗口中来加载它。
+====

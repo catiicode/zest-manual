@@ -1,0 +1,26 @@
+= Parallel Line Tool / 平行线工具
+:page-en: tools/Parallel_Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a line (or a segment) and a point to create the straight line through the point and parallel to the selected line (or segment).
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一条直线（或线段）和一个点，以创建通过该点且平行于所选直线（或线段）的直线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The line (or segment) must be already existing in the construction. The point can also be created on the fly with a click (or a tap) in the _Graphics View_.
+* The created parallel line has the same direction as the selected line or segment.
+* See also the xref:/commands/Line.adoc[Line] command.
+
+[.lang-zh]
+* 直线（或线段）必须是作图中已存在的对象。点也可以在 _图形视图 (Graphics View)_ 中通过点击（或轻触）即时创建。
+* 所创建的平行线与所选直线或线段的方向相同。
+* 另请参阅 xref:/commands/Line.adoc[Line] 命令。
+====

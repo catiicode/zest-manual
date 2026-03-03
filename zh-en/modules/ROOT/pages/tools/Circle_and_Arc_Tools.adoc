@@ -1,0 +1,39 @@
+= Circle and Arc Tools / 圆和弧工具
+:page-en: tools/Circle_and_Arc_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Circle and arc xref:/Tools.adoc[tools] are by default grouped under image:Tool_Circle_Center_Point.gif[Tool Circle
+Center Point.gif,width=32,height=32] icon (the sixth from the left) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic, while in the apps they are grouped under the _Circles_ category.
+
+Currently the following circle and arc tools are available:
+
+* xref:/tools/Circle_with_Center_through_Point.adoc[Circle with Centre through Point]
+* xref:/tools/Circle_with_Center_and_Radius.adoc[Circle with Centre and Radius]
+* xref:/tools/Compass.adoc[Compass]
+* xref:/tools/Circle_through_3_Points.adoc[Circle through 3 Points]
+* xref:/tools/Semicircle_through_2_Points.adoc[Semicircle through 2 Points]
+* xref:/tools/Circular_Arc.adoc[Circular Arc]
+* xref:/tools/Circumcircular_Arc.adoc[Circumcircular Arc]
+* xref:/tools/Circular_Sector.adoc[Circular Sector]
+* xref:/tools/Circumcircular_Sector.adoc[Circumcircular Sector]
+--
+
+[.lang-zh]
+--
+圆和弧 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:Tool_Circle_Center_Point.gif[Tool Circle
+Center Point.gif,width=32,height=32] 图标（左起第六个）下方，而在应用程序中则归类于 _圆 (Circles)_ 类别中。
+
+目前有以下圆和弧工具：
+
+* xref:/tools/Circle_with_Center_through_Point.adoc[过点的圆（圆心和圆上点）]
+* xref:/tools/Circle_with_Center_and_Radius.adoc[已知圆心和半径的圆]
+* xref:/tools/Compass.adoc[圆规]
+* xref:/tools/Circle_through_3_Points.adoc[过三点的圆]
+* xref:/tools/Semicircle_through_2_Points.adoc[过两点的半圆]
+* xref:/tools/Circular_Arc.adoc[圆弧]
+* xref:/tools/Circumcircular_Arc.adoc[过三点的圆弧]
+* xref:/tools/Circular_Sector.adoc[扇形]
+* xref:/tools/Circumcircular_Sector.adoc[过三点的扇形]
+--

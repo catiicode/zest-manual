@@ -1,0 +1,41 @@
+= Reflect about Line Tool / 关于线的反射工具
+:page-en: tools/Reflect_about_Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+[.lang-en]
+This tool has different names in different variants of English:
+
+* Reflect Object about Line (US)
+* Reflect Object in Line (UK + Aus)
+
+[.lang-zh]
+此工具在不同英语变体中有不同的名称：
+
+* Reflect Object about Line（美国）
+* Reflect Object in Line（英国 + 澳大利亚）
+====
+
+[.lang-en]
+--
+Activate the tool, select the object to be reflected, then select a line to specify the mirror/line of reflection.
+--
+
+[.lang-zh]
+--
+激活该工具，选择要反射的对象，然后选择一条直线作为反射的镜面/对称轴。
+--
+
+[NOTE]
+====
+[.lang-en]
+* If the object to be reflected is not a line, the selection order can be reversed.
+* See also the xref:/commands/Reflect.adoc[Reflect] command.
+
+[.lang-zh]
+* 如果要反射的对象不是直线，则选择顺序可以颠倒。
+* 另请参阅 xref:/commands/Reflect.adoc[Reflect] 命令。
+====

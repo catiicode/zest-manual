@@ -1,0 +1,51 @@
+= Pen Tool / 画笔工具
+:page-en: tools/Pen
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+The _Pen Tool_ creates freehand notes and drawings in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]. This makes the _Pen Tool_ particularly useful
+when using GeoGebra for presentations or with multimedia interactive whiteboards. To add a freehand note onto a region
+of the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_, activate the
+tool and draw using your finger or a pen (touch devices), or use a mouse while pressing and holding the left button and releasing it when done (non-touch devices).
+
+GeoGebra stores the note you traced in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphic View_ as a _stroke_ object, to which it is possible to apply some actions and geometric transformations (e.g. move, rotate, reflect,...).
+
+The default colour of the pen is black, but the pen properties (colour, style, and thickness) can be changed using the
+xref:/Style_Bar.adoc[Styling Bar].
+--
+
+[.lang-zh]
+--
+_画笔工具 (Pen Tool)_ 在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中创建手写笔记和绘图。这使得 _画笔工具_ 在使用 GeoGebra 进行演示或与多媒体交互式白板配合使用时特别有用。要在
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _图形视图_ 的某个区域添加手写笔记，请激活该工具并使用手指或触控笔（触摸设备）绘图，或在按住鼠标左键的同时使用鼠标绘图，完成后松开鼠标（非触摸设备）。
+
+GeoGebra 将你在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _图形视图_ 中描绘的笔记存储为 _笔画_ 对象，可以对其应用某些操作和几何变换（例如移动、旋转、反射等）。
+
+画笔的默认颜色为黑色，但可以使用
+xref:/Style_Bar.adoc[样式栏 (Style Bar)] 更改画笔属性（颜色、样式和粗细）。
+--
+
+== Erasing / 擦除
+
+[.lang-en]
+--
+To erase a portion of your note created with the _Pen Tool_ in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_, select the xref:/tools/Delete.adoc[Delete Tool] and move your finger (touch devices) or the mouse pointer while pressing and holding the left button over the part you want to erase.
+For non-touch devices it is also possible to erase part of a note by pressing and holding the right mouse button while moving the cursor over it and releasing the button when done.
+
+To delete a pen _stroke_ completely, select _Delete_ in the xref:/Context_Menu.adoc[Context Menu] of the object in _Algebra View_ or _Graphics View_.
+--
+
+[.lang-zh]
+--
+要擦除在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _图形视图_ 中使用 _画笔工具_ 创建的笔记的一部分，请选择 xref:/tools/Delete.adoc[删除工具 (Delete Tool)]，然后在触摸设备上移动手指，或在按住鼠标左键的同时将鼠标指针移动到要擦除的部分上。
+对于非触摸设备，也可以通过按住鼠标右键并将光标移动到要擦除的部分上，完成后松开按钮来擦除笔记的一部分。
+
+要完全删除一个画笔 _笔画_，请在 _代数视图 (Algebra View)_ 或 _图形视图 (Graphics View)_ 中该对象的 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择 _删除_。
+--

@@ -1,0 +1,31 @@
+= Special Object Tools / 特殊对象工具
+:page-en: tools/Special_Object_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Special object xref:/Tools.adoc[tools] are no longer a category of objects in GeoGebra Classic. However, these tools are still available even if distributed in different toolboxes.
+
+In previous versions the following tools were classified as _Special Object Tools_:
+
+* xref:/tools/Function_Inspector.adoc[Function Inspector]
+* xref:/tools/Image.adoc[Image]
+* xref:/tools/Pen.adoc[Pen]
+* xref:/Probability_Calculator.adoc[Probability Calculator]
+* xref:/tools/Relation.adoc[Relation]
+* xref:/tools/Text.adoc[Text]
+--
+
+[.lang-zh]
+--
+特殊对象 xref:/Tools.adoc[工具] 在 GeoGebra 经典版中已不再作为单独的工具类别。但这些工具仍然可用，只是分布在不同的工具箱中。
+
+在早期版本中，以下工具被归类为 _特殊对象工具 (Special Object Tools)_：
+
+* xref:/tools/Function_Inspector.adoc[函数检查器]
+* xref:/tools/Image.adoc[图片]
+* xref:/tools/Pen.adoc[笔]
+* xref:/Probability_Calculator.adoc[概率计算器]
+* xref:/tools/Relation.adoc[关系]
+* xref:/tools/Text.adoc[文本]
+--

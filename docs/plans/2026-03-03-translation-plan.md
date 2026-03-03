@@ -17,9 +17,9 @@
 | 根页面（主文档） | 80 | 72 | 8 |
 | 命令分类页 | 22 | 0 | 22 |
 | 命令详情页 | 502 | 1 | 501 |
-| 工具分类页 | 20 | 0 | 20 |
-| 工具详情页 | 116 | 0 | 116 |
-| **总计** | **740** | **73** | **667** |
+| 工具分类页 | 20 | 20 | 0 |
+| 工具详情页 | 116 | 16 | 100 |
+| **总计** | **740** | **109** | **631** |
 
 > 注：`broken.adoc` 和 `missing.adoc` 为系统生成的状态页，不需要翻译。
 
@@ -198,51 +198,51 @@ GeoGebra 中各类数学对象的概念说明。
 
 20 个工具分类页 + 16 个最常用的工具详情页。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files — 工具分类页（20 个）:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `tools/Movement_Tools.adoc` | ⬜ |
-| 2 | `tools/Point_Tools.adoc` | ⬜ |
-| 3 | `tools/Line_Tools.adoc` | ⬜ |
-| 4 | `tools/Special_Line_Tools.adoc` | ⬜ |
-| 5 | `tools/Polygon_Tools.adoc` | ⬜ |
-| 6 | `tools/Circle_and_Arc_Tools.adoc` | ⬜ |
-| 7 | `tools/Conic_Section_Tools.adoc` | ⬜ |
-| 8 | `tools/Measurement_Tools.adoc` | ⬜ |
-| 9 | `tools/Transformation_Tools.adoc` | ⬜ |
-| 10 | `tools/Special_Object_Tools.adoc` | ⬜ |
-| 11 | `tools/Action_Object_Tools.adoc` | ⬜ |
-| 12 | `tools/General_Tools.adoc` | ⬜ |
-| 13 | `tools/CAS_Tools.adoc` | ⬜ |
-| 14 | `tools/Spreadsheet_Tools.adoc` | ⬜ |
-| 15 | `tools/3D_Graphics_Tools.adoc` | ⬜ |
-| 16 | `tools/Custom_Tools.adoc` | ⬜ |
-| 17 | `tools/Graphics_Tools.adoc` | ⬜ |
-| 18 | `tools/Multiple_Variable_Analysis.adoc` | ⬜ |
-| 19 | `tools/One_Variable_Analysis.adoc` | ⬜ |
-| 20 | `tools/Two_Variable_Regression_Analysis.adoc` | ⬜ |
+| 1 | `tools/Movement_Tools.adoc` | ✅ |
+| 2 | `tools/Point_Tools.adoc` | ✅ |
+| 3 | `tools/Line_Tools.adoc` | ✅ |
+| 4 | `tools/Special_Line_Tools.adoc` | ✅ |
+| 5 | `tools/Polygon_Tools.adoc` | ✅ |
+| 6 | `tools/Circle_and_Arc_Tools.adoc` | ✅ |
+| 7 | `tools/Conic_Section_Tools.adoc` | ✅ |
+| 8 | `tools/Measurement_Tools.adoc` | ✅ |
+| 9 | `tools/Transformation_Tools.adoc` | ✅ |
+| 10 | `tools/Special_Object_Tools.adoc` | ✅ |
+| 11 | `tools/Action_Object_Tools.adoc` | ✅ |
+| 12 | `tools/General_Tools.adoc` | ✅ |
+| 13 | `tools/CAS_Tools.adoc` | ✅ |
+| 14 | `tools/Spreadsheet_Tools.adoc` | ✅ |
+| 15 | `tools/3D_Graphics_Tools.adoc` | ✅ |
+| 16 | `tools/Custom_Tools.adoc` | ✅ |
+| 17 | `tools/Graphics_Tools.adoc` | ✅ |
+| 18 | `tools/Multiple_Variable_Analysis.adoc` | ✅ |
+| 19 | `tools/One_Variable_Analysis.adoc` | ✅ |
+| 20 | `tools/Two_Variable_Regression_Analysis.adoc` | ✅ |
 
 **Files — 常用工具详情（16 个）:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 21 | `tools/Move.adoc` | ⬜ |
-| 22 | `tools/Point.adoc` | ⬜ |
-| 23 | `tools/Line.adoc` | ⬜ |
-| 24 | `tools/Segment.adoc` | ⬜ |
-| 25 | `tools/Ray.adoc` | ⬜ |
-| 26 | `tools/Polygon.adoc` | ⬜ |
-| 27 | `tools/Circle_with_Center_through_Point.adoc` | ⬜ |
-| 28 | `tools/Perpendicular_Line.adoc` | ⬜ |
-| 29 | `tools/Parallel_Line.adoc` | ⬜ |
-| 30 | `tools/Angle.adoc` | ⬜ |
-| 31 | `tools/Reflect_about_Line.adoc` | ⬜ |
-| 32 | `tools/Translate_by_Vector.adoc` | ⬜ |
-| 33 | `tools/Slider.adoc` | ⬜ |
-| 34 | `tools/Text.adoc` | ⬜ |
-| 35 | `tools/Image.adoc` | ⬜ |
-| 36 | `tools/Pen.adoc` | ⬜ |
+| 21 | `tools/Move.adoc` | ✅ |
+| 22 | `tools/Point.adoc` | ✅ |
+| 23 | `tools/Line.adoc` | ✅ |
+| 24 | `tools/Segment.adoc` | ✅ |
+| 25 | `tools/Ray.adoc` | ✅ |
+| 26 | `tools/Polygon.adoc` | ✅ |
+| 27 | `tools/Circle_with_Center_through_Point.adoc` | ✅ |
+| 28 | `tools/Perpendicular_Line.adoc` | ✅ |
+| 29 | `tools/Parallel_Line.adoc` | ✅ |
+| 30 | `tools/Angle.adoc` | ✅ |
+| 31 | `tools/Reflect_about_Line.adoc` | ✅ |
+| 32 | `tools/Translate_by_Vector.adoc` | ✅ |
+| 33 | `tools/Slider.adoc` | ✅ |
+| 34 | `tools/Text.adoc` | ✅ |
+| 35 | `tools/Image.adoc` | ✅ |
+| 36 | `tools/Pen.adoc` | ✅ |
 
 **Step 1:** 翻译工具分类页（参照 `docs/template-page.adoc`）
 **Step 2:** 翻译常用工具详情页
@@ -483,7 +483,7 @@ pnpm run build
 | Batch 3 | 对象与数学概念 | 16 | ✅ 已完成 |
 | Batch 4 | 对象操作与高级功能 | 18 | ✅ 已完成 |
 | Batch 5 | 其他根页面与索引 | 13 | ✅ 已完成 |
-| Batch 6 | 工具分类页 + 常用工具 | 36 | ⬜ 未开始 |
+| Batch 6 | 工具分类页 + 常用工具 | 36 | ✅ 已完成 |
 | Batch 7 | 剩余工具详情页 | 100 | ⬜ 未开始 |
 | Batch 8 | 命令分类页 + 核心命令 | 62 | ⬜ 未开始 |
 | Batch 9 | 几何/代数/函数命令 | 170 | ⬜ 未开始 |

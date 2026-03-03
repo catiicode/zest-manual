@@ -1,0 +1,167 @@
+= Image Tool / 图片工具
+:page-en: tools/Image
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the image:20px-Mode_image.svg.png[Mode image.svg,width=20,height=20] _Image_ tool to open a dialog window that allows to browse the content of your device and select the image file that will be inserted in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]. On mobile and Web versions it is also possible to import live images from the camera.
+--
+
+[.lang-zh]
+--
+激活 image:20px-Mode_image.svg.png[Mode image.svg,width=20,height=20] _图片工具 (Image Tool)_ 以打开一个对话窗口，允许你浏览设备上的内容并选择要插入到 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中的图片文件。在移动版和网页版中，还可以从相机导入实时图像。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Transparent https://en.wikipedia.org/wiki/GIF[GIF] and https://en.wikipedia.org/wiki/Portable_Network_Graphics[PNG]
+files are supported, but for PNGs it is necessary to make sure that they have an alpha channel (for example if editing is made using
+http://www.irfanview.com/[IrfanView], save using the PNGOUT plugin and choose *RGB+Alpha*)
+* Inserted images will be auxiliary objects by default.
+
+[.lang-zh]
+* 支持透明的 https://en.wikipedia.org/wiki/GIF[GIF] 和 https://en.wikipedia.org/wiki/Portable_Network_Graphics[PNG]
+文件，但对于 PNG 文件，需要确保它们具有 alpha 通道（例如，如果使用
+http://www.irfanview.com/[IrfanView] 编辑，请使用 PNGOUT 插件保存并选择 *RGB+Alpha*）
+* 插入的图片默认为辅助对象。
+====
+
+== Position and Properties of Images / 图片的位置和属性
+
+[.lang-en]
+--
+The position of an image can be absolute on screen or relative to the coordinate system: this setting can be specified in the _Position_ tab of the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[Properties Dialog] of the image.
+
+GeoGebra creates automatically 2 points at the bottom corners of the image, that can be used to place and resize the image. These points are defined in the settings as:
+
+* _Corner 1_: position of the bottom left corner of the image
+* _Corner 2_: position of the bottom right corner of the image
+
+You can specify up to three corner points of the image in the _Position_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of the image. This gives you the flexibility
+to scale, rotate, and distort images (see also the xref:/commands/Corner.adoc[Corner] command). Besides the previous ones, it is possible to define the
+
+* _Corner 4_: position of the upper left corner of the image
+--
+
+[.lang-zh]
+--
+图片的位置可以是屏幕上的绝对位置或相对于坐标系的位置：此设置可以在图片的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16]
+xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _位置_ 选项卡中指定。
+
+GeoGebra 会自动在图片的底部角落创建 2 个点，可用于放置和调整图片大小。这些点在设置中定义为：
+
+* _角点 1_：图片左下角的位置
+* _角点 2_：图片右下角的位置
+
+你可以在图片的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _位置_ 选项卡中指定最多三个角点。这使你可以灵活地缩放、旋转和扭曲图片（另请参阅 xref:/commands/Corner.adoc[Corner] 命令）。除了以上两个角点外，还可以定义
+
+* _角点 4_：图片左上角的位置
+--
+
+[NOTE]
+====
+[.lang-en]
+_Corner 2_ controls the width of the image, and _Corner 4_ controls the height of the image. Both of them can be set only if _Corner 1_ has been set before.
+
+[.lang-zh]
+_角点 2_ 控制图片的宽度，_角点 4_ 控制图片的高度。两者都只能在 _角点 1_ 已设置之后才能设置。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Create three points _A_, _B_, and _C_ and insert an image into the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ to explore the effects of the corner points.
+
+* Set point _A_ as the first and point _B_ as the second corner of your image. Activate the
+image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _Move_ tool and drag points _A_ and _B_ to change the width of the image.
+* Now, remove point _B_ as the second corner of the image. Set point _A_ as the first and point _C_ as the fourth corner
+and explore how dragging the points now influences the height of the image.
+* Finally, set all three corner points and see how dragging the points distorts your image.
+
+[.lang-zh]
+创建三个点 _A_、_B_ 和 _C_，然后在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _图形视图_ 中插入一张图片，以探索角点的效果。
+
+* 将点 _A_ 设为图片的第一个角点，点 _B_ 设为第二个角点。激活
+image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _移动工具_ 并拖动点 _A_ 和 _B_ 来改变图片的宽度。
+* 现在，移除点 _B_ 作为图片的第二个角点。将点 _A_ 设为第一个角点，点 _C_ 设为第四个角点，
+探索拖动这些点如何影响图片的高度。
+* 最后，设置所有三个角点，看看拖动这些点如何扭曲你的图片。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+In order to attach your image to a point _A_, and set its size (e.g. width = 3 and height = 4 units):
+
+* Set _Corner 1_ to _A_
+* Set _Corner 2_ to _A + (3, 0)_
+* Set _Corner 4_ to _A + (0, 4)_
+
+[.lang-zh]
+要将图片附加到点 _A_，并设置其大小（例如宽度 = 3，高度 = 4 个单位）：
+
+* 将 _角点 1_ 设为 _A_
+* 将 _角点 2_ 设为 _A + (3, 0)_
+* 将 _角点 4_ 设为 _A + (0, 4)_
+====
+
+[NOTE]
+====
+[.lang-en]
+If you activate the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _Move_ tool and drag point _A_, the size of your image does not change.
+
+[.lang-zh]
+如果你激活 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22] _移动工具_ 并拖动点 _A_，图片的大小不会改变。
+====
+
+[.lang-en]
+--
+You may specify an image as a _Background_ image in the _Basic_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of the image. A background image lies behind
+the coordinate axes and becomes non selectable.
+--
+
+[.lang-zh]
+--
+你可以在图片的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _基本_ 选项卡中将图片指定为 _背景_ 图片。背景图片位于坐标轴之后，并且不可选择。
+--
+
+[NOTE]
+====
+[.lang-en]
+In order to change the background setting of an image, open the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of the image by selecting
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Object Properties_ from the
+image:16px-Menu-edit.svg.png[Menu-edit.svg,width=16,height=16] xref:/Edit_Menu.adoc[Edit Menu].
+In the Web version and the apps, it is necessary to check the _Show Auxiliary Objects_ option in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ properties first, so the image is displayed in the list of objects in the _Algebra View_, then select the image in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] Algebra View, and open its _Properties_ dialog.
+
+[.lang-zh]
+要更改图片的背景设置，请通过从
+image:16px-Menu-edit.svg.png[Menu-edit.svg,width=16,height=16] xref:/Edit_Menu.adoc[编辑菜单 (Edit Menu)] 中选择
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _对象属性 (Object Properties)_ 来打开图片的
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_。
+在网页版和应用程序中，需要先在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _代数视图_ 的属性中勾选 _显示辅助对象_ 选项，使图片显示在 _代数视图_ 的对象列表中，然后在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _代数视图_ 中选择图片，并打开其 _属性_ 对话框。
+====
+
+[.lang-en]
+--
+The _Opacity_ of an image can be changed in order to see objects or axes that lie behind the image: use the slider to specify an _Opacity_ value between 0 and 100 in the _Color_ tab of the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Properties Dialog_ of the image.
+--
+
+[.lang-zh]
+--
+可以更改图片的 _不透明度_，以便查看图片背后的对象或坐标轴：在图片的
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _属性对话框_ 的 _颜色_ 选项卡中，使用滑动条指定一个 0 到 100 之间的 _不透明度_ 值。
+--

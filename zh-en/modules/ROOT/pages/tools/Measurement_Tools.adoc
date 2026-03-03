@@ -1,0 +1,38 @@
+= Measurement Tools / 测量工具
+:page-en: tools/Measurement_Tools
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Measurement xref:/Tools.adoc[tools] are by default grouped under image:24px-Mode_angle.svg.png[Mode
+angle.svg,width=24,height=24] icon (the fourth from the right) in the xref:/Toolbar.adoc[toolbar] of GeoGebra Classic,
+while in the apps they are grouped under the _Measure_, _Points_ and _Others_ categories.
+
+Currently there are eight measurement tools:
+
+* xref:/tools/Angle.adoc[Angle]
+* xref:/tools/Angle_with_Given_Size.adoc[Angle with Given Size]
+* xref:/tools/Distance_or_Length.adoc[Distance or Length]
+* xref:/tools/Area.adoc[Area]
+* xref:/tools/Slope.adoc[Slope]
+* xref:/tools/List.adoc[List]
+* xref:/tools/Relation.adoc[Relation]
+* xref:/tools/Function_Inspector.adoc[Function Inspector]
+--
+
+[.lang-zh]
+--
+测量 xref:/Tools.adoc[工具] 默认分组在 GeoGebra 经典版 xref:/Toolbar.adoc[工具栏] 中 image:24px-Mode_angle.svg.png[Mode
+angle.svg,width=24,height=24] 图标（右起第四个）下方，而在应用程序中则归类于 _测量 (Measure)_、_点 (Points)_ 和 _其他 (Others)_ 类别中。
+
+目前有八个测量工具：
+
+* xref:/tools/Angle.adoc[角]
+* xref:/tools/Angle_with_Given_Size.adoc[定大小的角]
+* xref:/tools/Distance_or_Length.adoc[距离或长度]
+* xref:/tools/Area.adoc[面积]
+* xref:/tools/Slope.adoc[斜率]
+* xref:/tools/List.adoc[列表]
+* xref:/tools/Relation.adoc[关系]
+* xref:/tools/Function_Inspector.adoc[函数检查器]
+--

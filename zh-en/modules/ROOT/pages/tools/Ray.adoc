@@ -1,0 +1,25 @@
+= Ray Tool / 射线工具
+:page-en: tools/Ray
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click/tap two distinct positions in the _Graphics View_ to create the ray with the first selected point as initial point, and passing through the second point.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点，或在 _图形视图 (Graphics View)_ 中点击/轻触两个不同的位置，以创建一条以第一个选定点为起点、通过第二个点的射线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The equation of the corresponding line is displayed in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra
+View]
+* See also the xref:/commands/Ray.adoc[Ray] command.
+
+[.lang-zh]
+* 对应直线的方程显示在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中
+* 另请参阅 xref:/commands/Ray.adoc[Ray] 命令。
+====

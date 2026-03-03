@@ -1,0 +1,96 @@
+= Two Variable Regression Analysis Tool / 双变量回归分析工具
+:page-en: tools/Two_Variable_Regression_Analysis
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Select a set of cells in the spreadsheet, then click the tool to open the Data Source dialog window. Use the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] icon on top right of the dialog to refine the description of the type of selected data, then press the _Analyze_ button to start the data analysis and display relevant data and graphs.
+In the dropdown menu below the graph, select a regression model for the data. The selected model's graph will be drawn on the plot, and its equation will be displayed beneath.
+--
+
+[.lang-zh]
+--
+在电子表格中选择一组单元格，然后点击该工具以打开数据源 (Data Source) 对话框窗口。使用对话框右上角的 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] 图标来细化所选数据类型的描述，然后按 _分析 (Analyze)_ 按钮开始数据分析并显示相关数据和图形。
+在图形下方的下拉菜单中，选择数据的回归模型。所选模型的图形将绘制在绘图上，其方程将显示在下方。
+--
+
+[NOTE]
+====
+[.lang-en]
+In the web version, the graph is displayed without pressing the Analyze button.
+
+[.lang-zh]
+在网页版中，图形会自动显示，无需按分析按钮。
+====
+
+== Data Analysis Dialog panels / 数据分析对话框面板
+
+[.lang-en]
+--
+* *Opens the Data Source dialog*
+
+* *Show Statics* +
+Shows a table of basic statistics, such as the mean and standard deviation.
+
+* *Show Data Source* +
+Allows to select / deselect analyzed data
+
+* *Show 2nd Plot* +
+Shows another plot of the same data.
+
+* Swaps the data on the vertical axis (Y-axis) and the horizontal axis (X-axis).
+--
+
+[.lang-zh]
+--
+* *打开数据源对话框*
+
+* *显示统计量 (Show Statistics)* +
+显示基本统计量表格，如均值和标准差。
+
+* *显示数据源 (Show Data Source)* +
+允许选择 / 取消选择分析的数据。
+
+* *显示第二图表 (Show 2nd Plot)* +
+显示同一数据的另一个图表。
+
+* 交换纵轴 (Y 轴) 和横轴 (X 轴) 上的数据。
+--
+
+
+== Graph Options / 图形选项
+
+[.lang-en]
+--
+* Use the dropdown list above the displayed plot to switch between the Scatter plot and the Residual Plot of current data.
+* Select the image:Export16.png[Export16.png,width=16,height=16] icon to access the following further options:
+ ** Copy to  image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]Graphics View
+ ** Copy to Clipboard (GeoGebra Desktop only)
+ ** Export as Picture (In the Desktop version, a dialog opens to choose the picture format. In the Web version, the graph is exported as a .png image file).
+* Change the graph settings and display depending on the desired analysis by selecting the  Options icon (Desktop version) or the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] icon (web apps).
+--
+
+[.lang-zh]
+--
+* 使用显示图表上方的下拉列表在当前数据的散点图 (Scatter plot) 和残差图 (Residual Plot) 之间切换。
+* 选择 image:Export16.png[Export16.png,width=16,height=16] 图标以访问以下更多选项：
+ ** 复制到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] 绘图区
+ ** 复制到剪贴板（仅限 GeoGebra 桌面版）
+ ** 导出为图片（在桌面版中，会打开一个对话框来选择图片格式。在网页版中，图形将导出为 .png 图像文件）。
+* 根据所需的分析，通过选择选项图标（桌面版）或 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] 图标（网页应用）来更改图形设置和显示。
+--
+
+
+[NOTE]
+====
+[.lang-en]
+In the GeoGebra desktop version, use drag-and-drop to create a dynamic copy of a plot in the Graphics View or transfer a picture of the current plot to other applications that accept images.
+When hovering the mouse near the top of the plot window, the cursor changes to a hand icon. Drag the mouse pointer to image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View] 1 or 2 to create a dynamic copy of the current plot. Any change in the analyzed data will be applied to both the original and copied plots.
+If the plot is dragged into an application other than GeoGebra, the exported plot will be static--a snapshot of the GeoGebra plot--and will not be updated when GeoGebra data are updated or modified.
+
+[.lang-zh]
+在 GeoGebra 桌面版中，使用拖放操作可在绘图区中创建图表的动态副本，或将当前图表的图片传输到其他接受图像的应用程序。
+当鼠标悬停在绘图窗口顶部附近时，光标会变为手形图标。将鼠标指针拖动到 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 1 或 2 以创建当前图表的动态副本。对分析数据的任何更改都将应用于原始图表和复制的图表。
+如果将图表拖到 GeoGebra 以外的应用程序中，导出的图表将是静态的（GeoGebra 图表的快照），当 GeoGebra 数据更新或修改时不会更新。
+====
