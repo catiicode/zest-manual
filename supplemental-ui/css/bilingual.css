@@ -181,10 +181,10 @@ body {
   cursor: not-allowed;
 }
 
-/* Search results dropdown - spans rightward to align with doc content edge */
+/* Search results dropdown - align right edge with search box, extend leftward */
 .toolbar .search-box .search-result-dropdown-menu {
-  left: 0;
-  right: auto;
+  right: 0;
+  left: auto;
   top: calc(100% + 4px);
   width: 500px;
   max-height: 480px;
