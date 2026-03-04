@@ -1,0 +1,13 @@
+:page-revisar:
+= SetConstructionStep Command / SetConstructionStep 命令
+:page-en: commands/SetConstructionStep
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetConstructionStep( <Number> )::
+
+[.lang-en]
+  Changes the xref:/commands/ConstructionStep.adoc[construction step] to given value. You can use this command to create
+  buttons that replace or enhance the xref:/Navigation_Bar.adoc[Navigation Bar].
+
+[.lang-zh]
+  将 xref:/commands/ConstructionStep.adoc[作图步骤] 更改为给定值。可以使用此命令创建按钮来替代或增强 xref:/Navigation_Bar.adoc[导航栏]。

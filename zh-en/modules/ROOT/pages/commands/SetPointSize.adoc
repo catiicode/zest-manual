@@ -1,0 +1,29 @@
+:page-revisar:
+= SetPointSize Command / SetPointSize 命令
+:page-en: commands/SetPointSize
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetPointSize( <Point>, <Number> )::
+
+[.lang-en]
+  Changes the size of the given point to the given number.
+
+[.lang-zh]
+  将给定点的大小更改为给定数字。
+
+SetPointSize( <Object>, <Number> )::
+
+[.lang-en]
+  Changes the size of the vertices of an object. The object can be any 2D or 3D one with vertices, e.g. a polygon, a polyhedron, a net...
+
+[.lang-zh]
+  更改对象顶点的大小。该对象可以是任何具有顶点的二维或三维对象，例如多边形、多面体、展开图等。
+
+[NOTE]
+====
+[.lang-en]
+The command is also applicable to lists of (unlabeled) points, e.g. if _++list={(1, 2), (3, 4)}++_, then `++SetPointSize(list,5)++` changes the size of the listed points.
+
+[.lang-zh]
+该命令也适用于（未标记的）点的列表，例如，如果 _++list={(1, 2), (3, 4)}++_，则 `++SetPointSize(list,5)++` 会更改列表中点的大小。
+====

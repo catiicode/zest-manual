@@ -1,0 +1,35 @@
+:page-revisar:
+= RandomNormal Command / RandomNormal 命令
+:page-en: commands/RandomNormal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomNormal( <Mean>, <Standard Deviation> )::
+
+[.lang-en]
+  Generates a random number from a normal distribution with given mean and standard deviation.
+
+[.lang-zh]
+  从具有给定均值和标准差的正态分布中生成一个随机数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomNormal(3, 0.1)++` yields a random value from a normal distribution with a mean of _3_ and standard deviation of
+_0.1_.
+
+[.lang-zh]
+`++RandomNormal(3, 0.1)++` 得到一个来自均值为 _3_、标准差为 _0.1_ 的正态分布的随机值。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SetSeed.adoc[SetSeed command], xref:/commands/RandomBetween.adoc[RandomBetween command],
+xref:/commands/RandomElement.adoc[RandomElement command], xref:/commands/RandomBinomial.adoc[RandomBinomial command],
+xref:/commands/RandomPoisson.adoc[RandomPoisson command], xref:/commands/RandomUniform.adoc[RandomUniform command].
+
+[.lang-zh]
+另请参阅 xref:/commands/SetSeed.adoc[SetSeed 命令]、xref:/commands/RandomBetween.adoc[RandomBetween 命令]、
+xref:/commands/RandomElement.adoc[RandomElement 命令]、xref:/commands/RandomBinomial.adoc[RandomBinomial 命令]、
+xref:/commands/RandomPoisson.adoc[RandomPoisson 命令]、xref:/commands/RandomUniform.adoc[RandomUniform 命令]。
+====

@@ -1,0 +1,57 @@
+:page-revisar:
+= Sample Command / Sample 命令
+:page-en: commands/Sample
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Sample( <List>, <Size> )::
+
+[.lang-en]
+  Returns list of _n_ randomly chosen elements of a list; elements can be chosen several times.
+
+[.lang-zh]
+  返回从列表中随机选取的 _n_ 个元素组成的列表；元素可以被重复选取。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Sample({1, 2, 3, 4, 5}, 5)++` yields for example _list1 = {1, 2, 1, 5, 4}_.
+
+[.lang-zh]
+`++Sample({1, 2, 3, 4, 5}, 5)++` 例如得到 _list1 = {1, 2, 1, 5, 4}_。
+====
+
+Sample( <List>, <Size>, <With Replacement> )::
+
+[.lang-en]
+  Returns list of _n_ randomly chosen elements of a list. Elements can be chosen several times if and only if the last
+  parameter is true.
+
+[.lang-zh]
+  返回从列表中随机选取的 _n_ 个元素组成的列表。当且仅当最后一个参数为 true 时，元素可以被重复选取。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Sample({1, 2, 3, 4, 5}, 5, true)++` yields for example _list1 = {2, 3, 3, 4, 5}_.
+
+[.lang-zh]
+`++Sample({1, 2, 3, 4, 5}, 5, true)++` 例如得到 _list1 = {2, 3, 3, 4, 5}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] the input list can contain different types of objects:
+
+* `++Sample({-5, 2, a, 7, c}, 3)++` yields for example _{a, 7, -5}_.
+* The list can include lists as well: Let _List1_ be _{1, 2, 3}_: `++Sample({List1, 4, 5, 6, 7, 8}, 3, false)++` yields
+for example _{6, {1, 2, 3}, 4}_.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，输入列表可以包含不同类型的对象：
+
+* `++Sample({-5, 2, a, 7, c}, 3)++` 例如得到 _{a, 7, -5}_。
+* 列表也可以包含列表：设 _List1_ 为 _{1, 2, 3}_：`++Sample({List1, 4, 5, 6, 7, 8}, 3, false)++` 例如得到 _{6, {1, 2, 3}, 4}_。
+====

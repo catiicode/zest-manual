@@ -1,0 +1,99 @@
+:page-revisar:
+= IterationList Command / IterationList 命令
+:page-en: commands/IterationList
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IterationList( <Function>, <Start Value>, <Number of Iterations> )::
+
+[.lang-en]
+  Gives you a list of length _n+1_ (_n_ = number of iterations) whose elements are iterations of the function starting
+  with the start value.
+
+[.lang-zh]
+  返回一个长度为 _n+1_（_n_ = 迭代次数）的列表，其元素为从初始值开始对函数进行迭代的结果。
+
+[EXAMPLE]
+====
+[.lang-en]
+After defining `++f(x) = x^2++` the command `++IterationList(f, 3, 2)++` gives you the list _{3, 9, 81}_.
+
+[.lang-zh]
+定义 `++f(x) = x^2++` 后，命令 `++IterationList(f, 3, 2)++` 得到列表 _{3, 9, 81}_。
+====
+
+[.lang-en]
+You can also use this command to define a sequence where _a~k+1~_ depends on _a~k~_ and _k_. If the input function _f_
+is a function of two variables and start value is a list of two numbers _{s, a~s~}_, then the output list consists of
+numbers _a~s~_,_a~s+1~_,....,_a~s+n~_ where for _k>s_ we have _a~k+1~=f(k, a~k~)_.
+
+[.lang-zh]
+您还可以使用此命令定义一个数列，其中 _a~k+1~_ 依赖于 _a~k~_ 和 _k_。如果输入函数 _f_
+是一个二元函数，且初始值是一个包含两个数的列表 _{s, a~s~}_，则输出列表由
+数 _a~s~_、_a~s+1~_、……、_a~s+n~_ 组成，其中当 _k>s_ 时有 _a~k+1~=f(k, a~k~)_。
+
+[EXAMPLE]
+====
+[.lang-en]
+Define `++f(k,a)=(k+1)*a++`, which corresponds to the recursive definition of factorial. The command
+`++IterationList(f, {3, 6}, 4)++` gives you the list _{6, 24, 120, 720, 5040}_.
+
+[.lang-zh]
+定义 `++f(k,a)=(k+1)*a++`，这对应于阶乘的递归定义。命令
+`++IterationList(f, {3, 6}, 4)++` 得到列表 _{6, 24, 120, 720, 5040}_。
+====
+
+IterationList( <Expression>, <Variable Name>, ..., <Start Values>, <Number of Iterations> )::
+
+[.lang-en]
+  Gives you a list of length _n+1_ (_n_ = number of iterations) whose elements are iterations of the expression starting
+  with the given start value. In each iteration the variables in the expression are substituted by last elements of the
+  list. There should be at least as many start values as there are variables, otherwise the result is _undefined_.
+
+[.lang-zh]
+  返回一个长度为 _n+1_（_n_ = 迭代次数）的列表，其元素为从给定初始值开始对表达式进行迭代的结果。在每次迭代中，表达式中的变量会被列表的最后几个元素替换。初始值的个数应至少与变量个数相同，否则结果为 _undefined_。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _A_, _B_ be points. The command `++IterationList(Midpoint(A, C), C, {B}, 3)++` internally computes values __C__~0~ =
+_B_,   __C__~1~ = _Midpoint_(_A_, __C__~0~),   __C__~2~ = _Midpoint_(_A_, __C__~1~),   __C__~3~ = _Midpoint_(_A_,
+__C__~2~) and yields {__C__~0~, __C__~1~, __C__~2~, __C__~3~}. Hence for _A_ = (0,0) and _B_ = (8,0) the result will be
+{(8,0), (4,0), (2,0), (1,0)}.
+
+[.lang-zh]
+设 _A_、_B_ 为点。命令 `++IterationList(Midpoint(A, C), C, {B}, 3)++` 在内部计算值 __C__~0~ =
+_B_，__C__~1~ = _Midpoint_(_A_, __C__~0~)，__C__~2~ = _Midpoint_(_A_, __C__~1~)，__C__~3~ = _Midpoint_(_A_,
+__C__~2~)，并得到 {__C__~0~, __C__~1~, __C__~2~, __C__~3~}。因此当 _A_ = (0,0) 且 _B_ = (8,0) 时，结果为
+{(8,0), (4,0), (2,0), (1,0)}。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _f_~0~, _f_~1~ be numbers. `++IterationList(a + b, a, b, {f_0, f_1}, 5)++` fills the first 2 values of the resulting
+list from the start values. Afterwards the values are computed as __f__~2~ = __f__~0~ + __f__~1~,   __f__~3~ = __f__~1~
++ __f__~2~,   __f__~4~ = __f__~2~ + __f__~3~,   __f__~5~ = __f__~3~ + __f__~4~. Hence for _f_~0~ = _f_~1~ = 1 the result
+will be {1, 1, 2, 3, 5, 8}.
+
+[.lang-zh]
+设 _f_~0~、_f_~1~ 为数。`++IterationList(a + b, a, b, {f_0, f_1}, 5)++` 用初始值填充结果列表的前 2 个值。之后的值按如下方式计算：__f__~2~ = __f__~0~ + __f__~1~，__f__~3~ = __f__~1~
++ __f__~2~，__f__~4~ = __f__~2~ + __f__~3~，__f__~5~ = __f__~3~ + __f__~4~。因此当 _f_~0~ = _f_~1~ = 1 时，结果为 {1, 1, 2, 3, 5, 8}。
+====
+
+[NOTE]
+====
+[.lang-en]
+Only the first syntax is supported in the CAS currently
+
+[.lang-zh]
+目前 CAS 中仅支持第一种语法
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Iteration.adoc[Iteration Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Iteration.adoc[Iteration 命令]。
+====

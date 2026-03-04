@@ -1,0 +1,18 @@
+:page-revisar:
+= InverseFDistribution Command / InverseFDistribution 命令
+:page-en: commands/InverseFDistribution
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseFDistribution( <Numerator Degrees of Freedom>, <Denominator Degrees of Freedom>, <Probability> )::
+
+[.lang-en]
+  Computes the inverse of the cumulative distribution function of an
+  https://en.wikipedia.org/wiki/F-distribution[F-distribution] at probability _p_, where the F-distribution is defined by
+  the given _degrees of freedom_.
+  In other words, it finds _t_ such that _P(X ≤ t) = p_, where _X_ is a random variable with an F-distribution.
+  Probability _p_ must be a value in the closed interval [0,1].
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/F-distribution[F 分布] 在概率 _p_ 处的累积分布函数的逆函数值，其中 F 分布由给定的__自由度__定义。
+  换言之，它求出满足 _P(X ≤ t) = p_ 的 _t_，其中 _X_ 是服从 F 分布的随机变量。
+  概率 _p_ 必须是闭区间 [0,1] 内的值。

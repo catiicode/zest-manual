@@ -1,0 +1,15 @@
+:page-revisar:
+= ZProportion2Estimate Command / ZProportion2Estimate 命令
+:page-en: commands/ZProportion2Estimate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZProportion2Estimate( <Sample Proportion 1 >, <Sample Size 1>, <Sample Proportion 2 >, <Sample Size 2>, <Confidence Level> )::
+
+[.lang-en]
+  Calculates a Z confidence interval estimate of the difference between two proportions using the given sample
+  statistics and _confidence level_.
+  Results are returned in list form as _{lower confidence limit, upper confidence limit}_.
+
+[.lang-zh]
+  使用给定的样本统计量和 _confidence level_（置信水平），计算两个比例之差的 Z 置信区间估计。
+  结果以列表形式返回：_{置信下限, 置信上限}_。

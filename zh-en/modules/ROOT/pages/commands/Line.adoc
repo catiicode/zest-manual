@@ -1,0 +1,52 @@
+:page-revisar:
+= Line Command / Line 命令
+:page-en: commands/Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Line( <Point>, <Point> )::
+
+[.lang-en]
+  Creates a line through two points _A_ and _B_.
+
+[.lang-zh]
+  创建过两点 _A_ 和 _B_ 的直线。
+
+Line( <Point>, <Parallel Line> )::
+
+[.lang-en]
+  Creates a line through the given point parallel to the given line.
+
+[.lang-zh]
+  创建过给定点且平行于给定直线的直线。
+
+Line( <Point>, <Direction Vector> )::
+
+[.lang-en]
+  Creates a line through the given point with direction vector _v_.
+
+[.lang-zh]
+  创建过给定点且方向向量为 _v_ 的直线。
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24] xref:/tools/Line.adoc[Line] and
+image:24px-Mode_parallel.svg.png[Mode parallel.svg,width=24,height=24] xref:/tools/Parallel_Line.adoc[Parallel Line]
+tools.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_join.svg.png[Mode join.svg,width=24,height=24] xref:/tools/Line.adoc[直线 (Line)] 和
+image:24px-Mode_parallel.svg.png[Mode parallel.svg,width=24,height=24] xref:/tools/Parallel_Line.adoc[平行线 (Parallel Line)]
+工具。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can also use a parametric syntax to create a line eg `++X = (1, 2) + r (2, 3)++` or
+`++X = (1, 2, 3) + r (2, 3, 4)++`
+
+[.lang-zh]
+您也可以使用参数化语法来创建直线，例如 `++X = (1, 2) + r (2, 3)++` 或
+`++X = (1, 2, 3) + r (2, 3, 4)++`
+====

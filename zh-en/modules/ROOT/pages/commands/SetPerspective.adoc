@@ -1,0 +1,143 @@
+:page-revisar:
+= SetPerspective Command / SetPerspective 命令
+:page-en: commands/SetPerspective
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetPerspective( <Text> )::
+
+[.lang-en]
+  Changes the layout and visibility of _Views_. The text parameter is either the full description of the layout,
+  description of a single view you want to change or ID of one of the standard perspectives.
+
+[.lang-zh]
+  更改_视图_的布局和可见性。文本参数可以是布局的完整描述、要更改的单个视图的描述，或标准透视图之一的 ID。
+
+== Full layout description / 完整布局描述
+
+[.lang-en]
+To change the whole layout you can describe the view positions using an expression. _Views_ are represented by variables
+(letters): the horizontal arrangement of _Views_ is represented by the related letters juxtaposition, and their vertical
+arrangement by a division symbol `++ /++`.
+
+[.lang-zh]
+要更改整个布局，您可以使用表达式描述视图位置。_视图_由变量（字母）表示：_视图_的水平排列由相关字母的并列表示，垂直排列由除号 `++ /++` 表示。
+
+[cols=",",options="header",]
+|===
+|Letter / 字母 |View / 视图
+|A |image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra / 代数区]
+
+|B |image:18px-Menu_view_probability.svg.png[Menu view probability.svg,width=18,height=18]
+xref:/Probability_Calculator.adoc[Probability Calculator / 概率计算器]
+
+|C |image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS / CAS 视图]
+
+|D |image:16px-Menu_view_graphics2.svg.png[Menu view graphics2.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+2 / 绘图区 2]
+
+|G |image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics / 绘图区]
+
+|L |image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[Construction Protocol / 作图步骤]
+
+|P |image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties / 属性]
+
+|R |Data analysis (Desktop only) / 数据分析（仅桌面版）
+
+|S |image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet / 电子表格]
+
+|T |image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16]
+xref:/3D_Graphics_View.adoc[3D Graphics / 三维绘图区]
+|===
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SetPerspective("G")++` makes only the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ visible
+* `++SetPerspective("AGS")++` makes image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+_Algebra_, image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics_ and
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _Spreadsheet View_ visible,
+aligned horizontally
+* `++SetPerspective("S/G")++` makes image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet_ and image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_ visible with _Spreadsheet_ on top and _Graphics View_ below
+* `++SetPerspective("S/(GA)")++` is similar as above, the bottom part of the screen consists of
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics View_ on the left and
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _Algebra View_ on the right
+
+[.lang-zh]
+* `++SetPerspective("G")++` 仅显示 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_
+* `++SetPerspective("AGS")++` 使 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+_代数区_、image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 和
+image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16] _电子表格视图_ 可见，水平排列
+* `++SetPerspective("S/G")++` 使 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格_ 和 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 可见，_电子表格_在上方，_绘图区_在下方
+* `++SetPerspective("S/(GA)")++` 与上述类似，屏幕下半部分由左侧的 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 和右侧的 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] _代数区_ 组成
+====
+
+== Single view change / 单个视图更改
+
+[.lang-en]
+To open or close individual _Views_, add the symbols `+++++` or `++-++` before the _View_ name (letter), respectively.
+In apps other than GeoGebra Classic (e.g. the Graphing Calculator) you can also use `++Tools++` and `++Table++`for the
+tools and table of values.
+
+[.lang-zh]
+要打开或关闭单个_视图_，分别在_视图_名称（字母）前添加符号 `+++++` 或 `++-++`。
+在 GeoGebra Classic 以外的应用中（例如图形计算器），您还可以使用 `++Tools++` 和 `++Table++` 来控制工具和数值表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SetPerspective("+D")++` adds _Graphics View_ 2 to the currently displayed ones, on the right
+* `++SetPerspective("-D")++` removes _Graphics View_ 2 from the currently displayed ones
+* `++SetPerspective("+Tools")++` opens the sidebar in Graphing Calculator and switches it to tools tab
+* `++SetPerspective("+Table")++` opens the sidebar in Graphing Calculator and switches it to table of values
+* `++SetPerspective("-Tools")++` closes the sidebar in Graphing Calculater, no matter which tab is selected
+
+[.lang-zh]
+* `++SetPerspective("+D")++` 将_绘图区 2_ 添加到当前显示的视图中，显示在右侧
+* `++SetPerspective("-D")++` 从当前显示的视图中移除_绘图区 2_
+* `++SetPerspective("+Tools")++` 在图形计算器中打开侧边栏并切换到工具选项卡
+* `++SetPerspective("+Table")++` 在图形计算器中打开侧边栏并切换到数值表
+* `++SetPerspective("-Tools")++` 关闭图形计算器中的侧边栏，无论当前选中的是哪个选项卡
+====
+
+== Standard perspectives / 标准透视图
+
+[.lang-en]
+You may also use a text containing a single digit to use a predefined perspective:
+
+[.lang-zh]
+您也可以使用包含单个数字的文本来使用预定义的透视图：
+
+[cols=",",options="header",]
+|===
+|Text / 文本 |Perspective / 透视图
+|"1" |Algebra And Graphics / 代数和绘图
+|"2" |Geometry / 几何
+|"3" |Spreadsheet / 电子表格
+|"4" |CAS
+|"5" |3D Graphics / 三维绘图
+|"6" |Probability / 概率
+|===
+
+[.lang-en]
+These roughly correspond to "AG", "G", "SG", "CG", "AT" and "B" respectively, but may also affect the display of
+xref:/Input_Bar.adoc[Input Bar] and content of xref:/Toolbar.adoc[Toolbar].
+
+[.lang-zh]
+这些分别大致对应于 "AG"、"G"、"SG"、"CG"、"AT" 和 "B"，但也可能影响 xref:/Input_Bar.adoc[输入栏] 的显示和 xref:/Toolbar.adoc[工具栏] 的内容。
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/SetActiveView.adoc[SetActiveView] command.
+
+[.lang-zh]
+* 另请参阅 xref:/commands/SetActiveView.adoc[SetActiveView] 命令。
+====

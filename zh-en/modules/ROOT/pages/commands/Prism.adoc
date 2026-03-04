@@ -1,0 +1,68 @@
+:page-revisar:
+= Prism Command / Prism 命令
+:page-en: commands/Prism
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Prism( <Point>, <Point>, ... )::
+
+[.lang-en]
+  Returns a prism defined by the given points.
+
+[.lang-zh]
+  返回由给定点定义的棱柱。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Prism(A, B, C, D)++` creates the prism with base ABC and top DEF. The vectors AD, BE, CF are equal.
+
+[.lang-zh]
+`++Prism(A, B, C, D)++` 创建底面为 ABC、顶面为 DEF 的棱柱。向量 AD、BE、CF 相等。
+====
+
+Prism( <Polygon>, <Point> )::
+
+[.lang-en]
+  Creates a prism with the given polygon as base and the point as first top point.
+
+[.lang-zh]
+  创建以给定多边形为底面、给定点为第一个顶面点的棱柱。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Prism(poly1, A)++` creates a prism with base _poly1_ and top point _A_.
+
+[.lang-zh]
+`++Prism(poly1, A)++` 创建底面为 _poly1_、顶面点为 _A_ 的棱柱。
+====
+
+Prism( <Polygon>, <Height value> )::
+
+[.lang-en]
+  Creates a right prism with the polygon as base and given height.
+
+[.lang-zh]
+  创建以多边形为底面、给定高度的直棱柱。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Prism(poly1, 3)++` creates a prism with base _poly1_ and height 3.
+
+[.lang-zh]
+`++Prism(poly1, 3)++` 创建底面为 _poly1_、高度为 3 的棱柱。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_prism.svg.png[Mode prism.svg,width=24,height=24] xref:/tools/Prism.adoc[Prism] and
+image:24px-Mode_extrusion.svg.png[Mode extrusion.svg,width=24,height=24]
+xref:/tools/Extrude_to_Prism_or_Cylinder.adoc[Extrude to Prism] tools.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_prism.svg.png[Mode prism.svg,width=24,height=24] xref:/tools/Prism.adoc[棱柱 (Prism)] 和
+image:24px-Mode_extrusion.svg.png[Mode extrusion.svg,width=24,height=24]
+xref:/tools/Extrude_to_Prism_or_Cylinder.adoc[拉伸为棱柱 (Extrude to Prism)] 工具。
+====

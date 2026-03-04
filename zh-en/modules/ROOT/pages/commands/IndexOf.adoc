@@ -1,0 +1,85 @@
+:page-revisar:
+= IndexOf Command / IndexOf 命令
+:page-en: commands/IndexOf
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IndexOf( <Object>, <List> )::
+
+[.lang-en]
+  Returns position of first occurrence of Object in List.
+
+[.lang-zh]
+  返回对象在列表中首次出现的位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IndexOf(5, {1, 3, 5, 2, 5, 4})++` returns _3_.
+
+[.lang-zh]
+`++IndexOf(5, {1, 3, 5, 2, 5, 4})++` 返回 _3_。
+====
+
+[NOTE]
+====
+[.lang-en]
+When the object is not found, result is _undefined_.
+
+[.lang-zh]
+当未找到对象时，结果为 _undefined_。
+====
+
+IndexOf( <Object>, <List>, <Start Index> )::
+
+[.lang-en]
+  Same as above, but the search starts at given index.
+
+[.lang-zh]
+  与上述相同，但搜索从给定索引处开始。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 3)++` returns _3_.
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 4)++` returns _5_.
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 6)++` returns _undefined_.
+
+[.lang-zh]
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 3)++` 返回 _3_。
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 4)++` 返回 _5_。
+* `++IndexOf(5, {1, 3, 5, 2, 5, 4}, 6)++` 返回 _undefined_。
+====
+
+IndexOf( <Text>, <Text> )::
+
+[.lang-en]
+  Specifies the position at which the short text appears for the first time in the whole text.
+
+[.lang-zh]
+  返回短文本在整个文本中首次出现的位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IndexOf("Ge", "GeoGebra")++` returns _1_.
+
+[.lang-zh]
+`++IndexOf("Ge", "GeoGebra")++` 返回 _1_。
+====
+
+IndexOf( <Text>, <Text>, <Start Index> )::
+
+[.lang-en]
+  Same as above, but the search starts at given index.
+
+[.lang-zh]
+  与上述相同，但搜索从给定索引处开始。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IndexOf("Ge", "GeoGebra",2)++` returns _4_.
+
+[.lang-zh]
+`++IndexOf("Ge", "GeoGebra",2)++` 返回 _4_。
+====

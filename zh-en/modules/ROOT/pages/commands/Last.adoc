@@ -1,0 +1,91 @@
+:page-revisar:
+= Last Command / Last 命令
+:page-en: commands/Last
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Last( <List> )::
+
+[.lang-en]
+  Gives a new list that contains the last element of the initial list.
+
+[.lang-zh]
+  返回一个包含初始列表最后一个元素的新列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Last({1, 4, 3})++` yields _{3}_.
+
+[.lang-zh]
+`++Last({1, 4, 3})++` 返回 _{3}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+To get the last element use `++Element({1, 4, 3}, 3)++`.
+
+[.lang-zh]
+要获取最后一个元素，请使用 `++Element({1, 4, 3}, 3)++`。
+====
+
+Last( <List>, <Number of elements> )::
+
+[.lang-en]
+  Gives a new list that contains just the last _n_ elements of the initial list.
+
+[.lang-zh]
+  返回一个仅包含初始列表最后 _n_ 个元素的新列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Last({1, 4, 3}, 2)++` yields _{4, 3}_.
+
+[.lang-zh]
+`++Last({1, 4, 3}, 2)++` 返回 _{4, 3}_。
+====
+
+
+Last( <Text> )::
+
+[.lang-en]
+  Gives last character of the text.
+
+[.lang-zh]
+  返回文本的最后一个字符。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Last("Hello")++` yields _"o"_.
+
+[.lang-zh]
+`++Last("Hello")++` 返回 _"o"_。
+====
+
+Last( <Text> , <Number of elements> )::
+
+[.lang-en]
+  Gives the last _n_ characters of the text.
+
+[.lang-zh]
+  返回文本的最后 _n_ 个字符。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Last("Hello", 2)++` yields _"lo"_.
+
+[.lang-zh]
+`++Last("Hello", 2)++` 返回 _"lo"_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/First.adoc[First Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/First.adoc[First 命令]。
+====

@@ -1,0 +1,68 @@
+:page-revisar:
+= CFactor Command / CFactor 命令
+:page-en: commands/CFactor
+:page-aliases: commands/CFactorise.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] This command differs among variants of English:
+
+* CFactor (US)
+* CFactorise (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] 此命令在不同英语变体中有所不同：
+
+* CFactor（美式英语）
+* CFactorise（英式英语 + 澳大利亚英语）
+====
+
+== CAS Syntax
+
+CFactor( <Expression> )::
+
+[.lang-en]
+  Factorizes a given expression, allowing for complex factors.
+
+[.lang-zh]
+  对给定表达式进行因式分解，允许复数因子。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CFactor(x^2 + 4)++` yields _(x + 2 ί) (x - 2 ί)_, the factorization of _x^2^ + 4_.
+
+[.lang-zh]
+`++CFactor(x^2 + 4)++` 得到 _(x + 2 ί) (x - 2 ί)_，即 _x^2^ + 4_ 的因式分解。
+====
+
+CFactor( <Expression>, <Variable> )::
+
+[.lang-en]
+  Factorizes an expression with respect to a given variable, allowing for complex factors.
+
+[.lang-zh]
+  对给定变量进行表达式的因式分解，允许复数因子。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++CFactor(a^2 + x^2, a)++` yields _(ί x + a) (- ί x + a)_, the factorization of _a^2^ + x^2^_ with respect to _a_.
+* `++CFactor(a^2 + x^2, x)++` yields _(x + ί a) (x - ί a)_, the factorization of _a^2^ + x^2^_ with respect to _x_.
+
+[.lang-zh]
+* `++CFactor(a^2 + x^2, a)++` 得到 _(ί x + a) (- ί x + a)_，即 _a^2^ + x^2^_ 关于 _a_ 的因式分解。
+* `++CFactor(a^2 + x^2, x)++` 得到 _(x + ί a) (x - ί a)_，即 _a^2^ + x^2^_ 关于 _x_ 的因式分解。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command factors expressions over the https://en.wikipedia.org/wiki/Gaussian_rational[Complex Rational Numbers]. To
+factor over rational numbers, see the xref:/commands/Factor.adoc[Factor Command].
+
+[.lang-zh]
+此命令在 https://en.wikipedia.org/wiki/Gaussian_rational[复有理数] 范围内进行因式分解。若要在有理数范围内分解，请参阅 xref:/commands/Factor.adoc[Factor 命令]。
+====

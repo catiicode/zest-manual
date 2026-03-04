@@ -1,0 +1,32 @@
+:page-revisar:
+= SelectedIndex Command / SelectedIndex 命令
+:page-en: commands/SelectedIndex
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SelectedIndex( <List> )::
+
+[.lang-en]
+  Returns the index of the selected element of a xref:/Action_Objects.adoc[drop-down list].
+
+[.lang-zh]
+  返回 xref:/Action_Objects.adoc[下拉列表] 中选中元素的索引。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SelectedElement.adoc[SelectedElement] command
+
+[.lang-zh]
+另请参阅 xref:/commands/SelectedElement.adoc[SelectedElement] 命令
+====
+
+[NOTE]
+====
+[.lang-en]
+SetValue( <xref:/Action_Objects.adoc[drop-down list]>, <Number n > )::
+  Set _n_ as [.mw-selflink .selflink]#the index of the selected element# in the drop-down list.
+
+[.lang-zh]
+SetValue( <xref:/Action_Objects.adoc[下拉列表]>, <Number n > )::
+  将 _n_ 设为下拉列表中 [.mw-selflink .selflink]#选中元素的索引#。
+====

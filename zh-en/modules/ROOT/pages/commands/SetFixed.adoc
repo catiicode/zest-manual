@@ -1,0 +1,21 @@
+:page-revisar:
+= SetFixed Command / SetFixed 命令
+:page-en: commands/SetFixed
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetFixed( <Object>, <true | false> )::
+
+[.lang-en]
+  Makes the object xref:/Object_Properties.adoc[fixed] (for true) or not fixed (for false).
+
+[.lang-zh]
+  使对象 xref:/Object_Properties.adoc[固定]（true 时）或取消固定（false 时）。
+
+SetFixed( <Object>, <true | false>, <true | false> )::
+
+[.lang-en]
+  Makes the object xref:/Object_Properties.adoc[fixed] (for true) or not fixed (for false) and the second parameter
+  determines "Selection Allowed"
+
+[.lang-zh]
+  使对象 xref:/Object_Properties.adoc[固定]（true 时）或取消固定（false 时），第二个参数决定是否"允许选择"。

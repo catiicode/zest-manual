@@ -1,0 +1,125 @@
+:page-revisar:
+= Integral Command / Integral 命令
+:page-en: commands/Integral
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Integral( <Function> )::
+
+[.lang-en]
+  Gives the indefinite integral with respect to the main variable.
+
+[.lang-zh]
+  求关于主变量的不定积分。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Integral(x³)++` gives _stem:[\frac{1}{4}x^4]_ .
+
+[.lang-zh]
+`++Integral(x³)++` 得到 _stem:[\frac{1}{4}x^4]_ 。
+====
+
+Integral( <Function>, <Variable> )::
+
+[.lang-en]
+  Gives the partial integral with respect to the given variable.
+
+[.lang-zh]
+  求关于给定变量的偏积分。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Integral(x³+3x y, x)++` gives _stem:[\frac{1}{4}x^4+\frac{3}{2}x^2 y]_ .
+
+[.lang-zh]
+`++Integral(x³+3x y, x)++` 得到 _stem:[\frac{1}{4}x^4+\frac{3}{2}x^2 y]_ 。
+====
+
+Integral( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Gives the definite integral over the interval _[Start x-Value , End x-Value]_ with respect to the main variable.
+
+[.lang-zh]
+  求关于主变量在区间 _[Start x-Value , End x-Value]_ 上的定积分。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Integral(x³, 1, 2)++` yields 3.75.
+
+[.lang-zh]
+`++Integral(x³, 1, 2)++` 得到 3.75。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command also shades the area between the function graph of _f_ and the _x_-axis.
+
+[.lang-zh]
+此命令还会对函数 _f_ 的图像与 _x_ 轴之间的区域进行着色。
+====
+
+Integral( <Function>, <Start x-Value>, <End x-Value>, <Boolean Evaluate> )::
+
+[.lang-en]
+  Gives the definite integral of the function over the interval _[Start x-Value , End x-Value]_ with respect to the main
+  variable and shades the related area if _Evaluate_ is _true_. In case _Evaluate_ is _false_ the related area is shaded
+  but the integral value is not calculated.
+
+[.lang-zh]
+  求函数关于主变量在区间 _[Start x-Value , End x-Value]_ 上的定积分，当 _Evaluate_ 为 _true_ 时对相关区域进行着色。当 _Evaluate_ 为 _false_ 时，相关区域会被着色但不计算积分值。
+
+
+== CAS Syntax
+
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] undefined
+variables are allowed as input as well.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，也允许将未定义的变量作为输入。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Integral(cos(a t), t)++` yields stem:[\frac{sin(a t)}{a} + c_1].
+
+[.lang-zh]
+`++Integral(cos(a t), t)++` 得到 stem:[\frac{sin(a t)}{a} + c_1]。
+====
+
+Integral( <Function>, <Variable>, <Start Value>, <End Value> )::
+
+[.lang-en]
+  Gives the definite integral over the interval [_Start Value_ , _End Value_] of the given variable.
+
+[.lang-zh]
+  求给定变量在区间 [_Start Value_ , _End Value_] 上的定积分。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Integral(cos(t), t, a, b)++` yields stem:[- sin(a) + sin(b)].
+
+[.lang-zh]
+`++Integral(cos(t), t, a, b)++` 得到 stem:[- sin(a) + sin(b)]。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The answer isn't guaranteed to be continuous, eg `++Integral(floor(x))++`, that is the integral of the function ⌊x⌋ -
+in that case you can define your own function to use eg `++F(x)=(floor(x)² - floor(x))/2 + x floor(x) - floor(x)²++`,
+i.e. the function stem:[\frac{⌊x⌋² - ⌊x⌋}{2} + x \cdot⌊x⌋ - ⌊x⌋²]
+* in some versions of GeoGebra, a numerical algorithm is used so integrating up to an asypmtote or similar eg
+`++Integral(ln(x), 0, 1)++` won't work. In this case try `++Integral(ln(x), 0, 1, false)++`
+
+[.lang-zh]
+* 结果不保证是连续的，例如 `++Integral(floor(x))++`，即函数 ⌊x⌋ 的积分——在这种情况下，您可以定义自己的函数，例如 `++F(x)=(floor(x)² - floor(x))/2 + x floor(x) - floor(x)²++`，
+即函数 stem:[\frac{⌊x⌋² - ⌊x⌋}{2} + x \cdot⌊x⌋ - ⌊x⌋²]
+* 在某些版本的 GeoGebra 中，使用的是数值算法，因此积分到渐近线或类似情况（例如 `++Integral(ln(x), 0, 1)++`）将无法工作。在这种情况下，请尝试 `++Integral(ln(x), 0, 1, false)++`
+====

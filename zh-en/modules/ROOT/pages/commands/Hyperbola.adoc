@@ -1,0 +1,75 @@
+:page-revisar:
+= Hyperbola Command / Hyperbola 命令
+:page-en: commands/Hyperbola
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Hyperbola( <Focus>, <Focus>, <Semimajor Axis Length> )::
+
+[.lang-en]
+  Creates a hyperbola with given focus points and semimajor axis length.
+
+[.lang-zh]
+  创建具有给定焦点和半实轴长度的双曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Hyperbola((0, -4), (2, 4), 1)++` yields _-8xy - 15y² + 8y = -16_.
+
+[.lang-zh]
+`++Hyperbola((0, -4), (2, 4), 1)++` 得到 _-8xy - 15y² + 8y = -16_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the condition: _0 < 2*semimajor axis length < Distance between the focus points_ isn't met, you will get an ellipse.
+
+[.lang-zh]
+如果不满足条件：_0 < 2*半实轴长度 < 两焦点之间的距离_，则会得到椭圆。
+====
+
+Hyperbola( <Focus>, <Focus>, <Segment> )::
+
+[.lang-en]
+  Creates a hyperbola with given focus points where the length of the semimajor axis equals the length of the segment.
+
+[.lang-zh]
+  创建具有给定焦点的双曲线，其半实轴长度等于给定线段的长度。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++a = Segment((0,1), (2,1))++`. `++Hyperbola((4, 1), (-2, 1), a)++` yields _-5x² + 4y² + 10x - 8y = -19_ .
+
+[.lang-zh]
+设 `++a = Segment((0,1), (2,1))++`。`++Hyperbola((4, 1), (-2, 1), a)++` 得到 _-5x² + 4y² + 10x - 8y = -19_。
+====
+
+Hyperbola( <Focus>, <Focus>, <Point> )::
+
+[.lang-en]
+  Creates a hyperbola with given focus points passing through a given point.
+
+[.lang-zh]
+  创建过给定点且具有给定焦点的双曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Hyperbola((1, 1), (2, 1), (-2,-4))++` yields _-2.69x² + 1.30y² + 8.07x - 2.62y = 4.52_ .
+
+[.lang-zh]
+`++Hyperbola((1, 1), (2, 1), (-2,-4))++` 得到 _-2.69x² + 1.30y² + 8.07x - 2.62y = 4.52_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_hyperbola3.svg.png[Mode hyperbola3.svg,width=24,height=24]
+xref:/tools/Hyperbola.adoc[Hyperbola] tool .
+
+[.lang-zh]
+另请参阅 image:24px-Mode_hyperbola3.svg.png[Mode hyperbola3.svg,width=24,height=24]
+xref:/tools/Hyperbola.adoc[双曲线 (Hyperbola)] 工具。
+====

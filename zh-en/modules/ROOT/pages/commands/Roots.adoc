@@ -1,0 +1,33 @@
+:page-revisar:
+= Roots Command / Roots 命令
+:page-en: commands/Roots
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Roots( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Calculates the roots for function in the given interval. The function must be continuous on that interval. Because
+  this algorithm is numeric, it may not find all the roots in some cases.
+
+[.lang-zh]
+  计算函数在给定区间内的根。函数在该区间上必须连续。由于该算法是数值方法，在某些情况下可能无法找到所有的根。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Roots(f, -2, 1)++` with the function `++f(x) = 3x³ + 3x² - x++` yields
+`++A = (-1.264, 0), B = (0, 0), C = (0.264, 0)++`
+
+[.lang-zh]
+对于函数 `++f(x) = 3x³ + 3x² - x++`，`++Roots(f, -2, 1)++` 得到
+`++A = (-1.264, 0), B = (0, 0), C = (0.264, 0)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Root.adoc[Root] command
+
+[.lang-zh]
+另请参阅 xref:/commands/Root.adoc[Root] 命令
+====

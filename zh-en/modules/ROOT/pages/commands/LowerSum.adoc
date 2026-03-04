@@ -1,0 +1,36 @@
+:page-revisar:
+= LowerSum Command / LowerSum 命令
+:page-en: commands/LowerSum
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LowerSum( <Function>, <Start x-Value>, <End x-Value>, <Number of Rectangles> )::
+
+[.lang-en]
+  Calculates the _lower sum_ of the given function on the interval [_Start x-Value, End x-Value_], using _n_ rectangles.
+
+[.lang-zh]
+  使用 _n_ 个矩形计算给定函数在区间 [_Start x-Value, End x-Value_] 上的_下和 (lower sum)_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LowerSum(x^2, -2, 4, 6)++` yields _15_.
+
+[.lang-zh]
+`++LowerSum(x^2, -2, 4, 6)++` 得到 _15_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* This command draws the rectangles for the lower sum as well.
+* This command is designed as a visual aid so won't give accurate answers if the number of rectangles is too large.
+* See also the commands: xref:/commands/UpperSum.adoc[UpperSum], xref:/commands/LeftSum.adoc[LeftSum],
+xref:/commands/RectangleSum.adoc[RectangleSum], and xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum].
+
+[.lang-zh]
+* 此命令还会绘制下和的矩形。
+* 此命令设计为可视化辅助工具，因此当矩形数量过多时不会给出精确结果。
+* 另请参阅命令：xref:/commands/UpperSum.adoc[UpperSum]、xref:/commands/LeftSum.adoc[LeftSum]、
+xref:/commands/RectangleSum.adoc[RectangleSum] 和 xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum]。
+====

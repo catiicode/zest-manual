@@ -1,0 +1,33 @@
+:page-revisar:
+= Pan Command / Pan 命令
+:page-en: commands/Pan
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Pan( <x>, <y> )::
+
+[.lang-en]
+  Shifts the active view by _x_ pixels to the right and _y_ pixels upwards.
+
+[.lang-zh]
+  将活动视图向右移动 _x_ 个像素，向上移动 _y_ 个像素。
+
+Pan( <x>, <y>, <z> )::
+
+[.lang-en]
+  Shifts the active view by (_x_, _y_, _z_) pixels if it is a 3D View, or by (_x_, _y_) pixels if it is 2D View
+
+[.lang-zh]
+  如果活动视图是 3D 视图，则按 (_x_, _y_, _z_) 像素移动视图；如果是 2D 视图，则按 (_x_, _y_) 像素移动视图
+
+[NOTE]
+====
+[.lang-en]
+* If multiple xref:/Graphics_View.adoc[Graphics Views] are visible, the command is applied to the active one.
+* See also xref:/commands/ZoomIn.adoc[ZoomIn], xref:/commands/ZoomOut.adoc[ZoomOut],
+xref:/commands/SetActiveView.adoc[SetActiveView] commands.
+
+[.lang-zh]
+* 如果多个 xref:/Graphics_View.adoc[图形视图 (Graphics View)] 可见，该命令将应用于当前活动的视图。
+* 另请参阅 xref:/commands/ZoomIn.adoc[ZoomIn]、xref:/commands/ZoomOut.adoc[ZoomOut]、
+xref:/commands/SetActiveView.adoc[SetActiveView] 命令。
+====

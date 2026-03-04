@@ -1,0 +1,26 @@
+:page-revisar:
+= ZMeanEstimate Command / ZMeanEstimate 命令
+:page-en: commands/ZMeanEstimate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZMeanEstimate( <List of Sample Data>, <σ>, <Confidence Level> )::
+
+[.lang-en]
+  Calculates a _Z_ confidence interval estimate of a population mean using the given sample data, the population standard
+  deviation and _confidence level_.
+  Results are returned in list form as {lower confidence limit, upper confidence limit}.
+
+[.lang-zh]
+  使用给定的样本数据、总体标准差和 _confidence level_（置信水平），计算总体均值的 _Z_ 置信区间估计。
+  结果以列表形式返回：{置信下限, 置信上限}。
+
+ZMeanEstimate( <Sample Mean>, <σ>, <Sample Size>, <Confidence Level> )::
+
+[.lang-en]
+  Calculates a _Z_ confidence interval estimate of a population mean using the given sample statistics, the population
+  standard deviation and _confidence level_.
+  Results are returned in list form as {lower confidence limit, upper confidence limit}.
+
+[.lang-zh]
+  使用给定的样本统计量、总体标准差和 _confidence level_（置信水平），计算总体均值的 _Z_ 置信区间估计。
+  结果以列表形式返回：{置信下限, 置信上限}。

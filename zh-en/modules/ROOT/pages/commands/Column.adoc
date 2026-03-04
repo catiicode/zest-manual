@@ -1,0 +1,22 @@
+:page-revisar:
+= Column Command / Column 命令
+:page-en: commands/Column
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Column( <Spreadsheet Cell> )::
+
+[.lang-en]
+  Returns the column of the cell as a number (starting at 1).
+
+[.lang-zh]
+  以数字形式返回单元格所在的列号（从 1 开始）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++q = Column(B3)++` returns _q = 2_ since column _B_ is the second column of the
+xref:/Spreadsheet_View.adoc[spreadsheet].
+
+[.lang-zh]
+`++q = Column(B3)++` 返回 _q = 2_，因为列 _B_ 是 xref:/Spreadsheet_View.adoc[电子表格 (spreadsheet)] 的第二列。
+====

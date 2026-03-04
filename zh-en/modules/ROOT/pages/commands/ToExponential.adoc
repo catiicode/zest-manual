@@ -1,0 +1,35 @@
+:page-revisar:
+= ToExponential Command / ToExponential 命令
+:page-en: commands/ToExponential
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+ToExponential( <Complex Number> )::
+
+[.lang-en]
+  Transforms a complex number into its exponential form.
+
+[.lang-zh]
+  将复数转换为指数形式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToExponential(1 + ί)++` yields stem:[\sqrt{2}e^{\frac{i\pi}{4}}].
+
+[.lang-zh]
+`++ToExponential(1 + ί)++` 得到 stem:[\sqrt{2}e^{\frac{i\pi}{4}}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/commands/ToPoint.adoc[ToPoint Command], xref:/commands/ToComplex.adoc[ToComplex Command] and
+xref:/commands/ToPolar.adoc[ToPolar Command].
+
+[.lang-zh]
+* 复数 ί 通过按 [.kcode]#ALT# + [.kcode]#i# 获得。
+* 另请参阅 xref:/commands/ToPoint.adoc[ToPoint 命令]、xref:/commands/ToComplex.adoc[ToComplex 命令] 和 xref:/commands/ToPolar.adoc[ToPolar 命令]。
+====

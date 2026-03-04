@@ -1,0 +1,23 @@
+:page-revisar:
+= Radius Command / Radius 命令
+:page-en: commands/Radius
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Radius( <Conic> )::
+
+[.lang-en]
+  Returns the radius of a conic.
+
+[.lang-zh]
+  返回圆锥曲线的半径。
+
+[EXAMPLE]
+====
+[.lang-en]
+* Returns the radius of a circle c (e.g. c:(x - 1)² + (y - 1)² = 9) `++Radius(c)++` yields _a = 3_.
+* Returns the radius of a circle formula `++Radius((x - 2)² + (y - 2)² = 16)++` yields _a = 4_.
+
+[.lang-zh]
+* 返回圆 c 的半径（例如 c:(x - 1)² + (y - 1)² = 9），`++Radius(c)++` 得到 _a = 3_。
+* 返回圆的公式的半径，`++Radius((x - 2)² + (y - 2)² = 16)++` 得到 _a = 4_。
+====

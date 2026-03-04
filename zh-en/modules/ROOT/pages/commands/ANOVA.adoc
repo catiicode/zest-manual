@@ -1,0 +1,14 @@
+:page-revisar:
+= ANOVA Command / ANOVA 命令
+:page-en: commands/ANOVA
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ANOVA( <List>, <List>, ...)::
+
+[.lang-en]
+  Performs a one-way https://en.wikipedia.org/wiki/Anova[ANOVA] test on the given lists of numbers.
+  Results are returned in list form as {P value, F test statistic}.
+
+[.lang-zh]
+  对给定的数值列表执行单因素 https://en.wikipedia.org/wiki/Anova[ANOVA]（方差分析）检验。
+  结果以列表形式返回：{P 值, F 检验统计量}。

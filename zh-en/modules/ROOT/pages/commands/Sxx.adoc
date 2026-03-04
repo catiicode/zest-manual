@@ -1,0 +1,20 @@
+:page-revisar:
+= Sxx Command / Sxx 命令
+:page-en: commands/Sxx
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Sxx( <List of Numbers> )::
+
+[.lang-en]
+  Calculates the statistic stem:[\sum x^2 - \frac{(\sum x)^2}{n}].
+
+[.lang-zh]
+  计算统计量 stem:[\sum x^2 - \frac{(\sum x)^2}{n}]。
+
+Sxx( <List of Points> )::
+
+[.lang-en]
+  Calculates the statistic stem:[\sum x^2 - \frac{(\sum x)^2}{n}] using the _x_-coordinates of the given points.
+
+[.lang-zh]
+  利用给定点的 _x_ 坐标计算统计量 stem:[\sum x^2 - \frac{(\sum x)^2}{n}]。

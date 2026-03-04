@@ -1,0 +1,27 @@
+:page-revisar:
+= CircularSector Command / CircularSector 命令
+:page-en: commands/CircularSector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CircularSector( <Midpoint>, <Point A>, <Point B> )::
+
+[.lang-en]
+  Creates a circular sector with midpoint between the two points.
+
+[.lang-zh]
+  创建以给定点为圆心、经过两个点之间的扇形。
+
+[NOTE]
+====
+[.lang-en]
+* The sector area is displayed in _Algebra View_
+* Point _B_ does not have to lie on the arc of the sector.
+* See also image:24px-Mode_circlesector3.svg.png[Mode circlesector3.svg,width=24,height=24]
+xref:/tools/Circular_Sector.adoc[Circular Sector] tool.
+
+[.lang-zh]
+* 扇形面积显示在__代数区 (Algebra View)__中。
+* 点 _B_ 不必在扇形的弧上。
+* 另请参阅 image:24px-Mode_circlesector3.svg.png[Mode circlesector3.svg,width=24,height=24]
+xref:/tools/Circular_Sector.adoc[扇形 (Circular Sector)] 工具。
+====

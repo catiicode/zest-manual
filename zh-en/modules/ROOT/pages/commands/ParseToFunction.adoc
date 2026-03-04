@@ -1,0 +1,68 @@
+:page-revisar:
+= ParseToFunction Command / ParseToFunction 命令
+:page-en: commands/ParseToFunction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ParseToFunction( <Text> )::
+
+[.lang-en]
+  Parses the text containing the function definition and creates the corresponding xref:/Functions.adoc[function].
+
+[.lang-zh]
+  解析包含函数定义的文本，并创建相应的 xref:/Functions.adoc[函数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ ParseToFunction("x^2")++` creates the function _f_(_x_) = __x__^2^_._
+* `++ ParseToFunction("t+2/t")++` creates the function _f_(_t_) = _t_ + 2/_t_.
+
+[.lang-zh]
+* `++ ParseToFunction("x^2")++` 创建函数 _f_(_x_) = __x__^2^_._
+* `++ ParseToFunction("t+2/t")++` 创建函数 _f_(_t_) = _t_ + 2/_t_。
+====
+
+ParseToFunction( <Function>, <Text> )::
+
+[.lang-en]
+  Parses the string and stores the result to a xref:/Functions.adoc[function] _f_, which must be defined and
+  xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] before the command is used.
+
+[.lang-zh]
+  解析字符串并将结果存储到 xref:/Functions.adoc[函数] _f_ 中，该函数必须在使用命令之前已被定义且为 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象]。
+
+[EXAMPLE]
+====
+[.lang-en]
+Define `++ f(x) = 3x² + 2++` and `++ text1 = "f(x) = 3x + 1"++`. `++ ParseToFunction(f, text1)++` returns _f(x) = 3x +1_.
+
+[.lang-zh]
+定义 `++ f(x) = 3x² + 2++` 和 `++ text1 = "f(x) = 3x + 1"++`。`++ ParseToFunction(f, text1)++` 返回 _f(x) = 3x +1_。
+====
+
+ParseToFunction( <Text>, <List of variables> )::
+
+[.lang-en]
+  Parses the text containing the function definition and creates the corresponding xref:/Functions.adoc[function] of the
+  variables defined in the list.
+
+[.lang-zh]
+  解析包含函数定义的文本，并创建以列表中定义的变量为自变量的相应 xref:/Functions.adoc[函数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ ParseToFunction("2u+3v",{"u", "v"})++` creates the function _a(u,v) = 2u + 3v_.
+
+[.lang-zh]
+`++ ParseToFunction("2u+3v",{"u", "v"})++` 创建函数 _a(u,v) = 2u + 3v_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ParseToNumber.adoc[ParseToNumber] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/ParseToNumber.adoc[ParseToNumber] 命令。
+====

@@ -1,0 +1,45 @@
+:page-revisar:
+= Object Command / Object 命令
+:page-en: commands/Object
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+*This command is deprecated - use in new files is unsupported*
+
+[.lang-zh]
+*此命令已弃用 - 不支持在新文件中使用*
+
+Object( <Name of Object as Text> )::
+
+[.lang-en]
+  Returns the object for a given name. The result is always a dependent object.
+
+[.lang-zh]
+  返回给定名称对应的对象。结果始终是一个从属对象。
+
+[EXAMPLE]
+====
+[.lang-en]
+If points _A1_, _A2_, ... , _A20_ exist and also a slider _n = 2_, then `++Object("A" + n)++` creates a copy of point
+_A2_.
+
+[.lang-zh]
+如果存在点 _A1_、_A2_、...、_A20_ 以及滑动条 _n = 2_，则 `++Object("A" + n)++` 创建点 _A2_ 的副本。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The *Object* command is the opposite of the xref:/commands/Name.adoc[Name] command.
+
+* Object command cannot be used in xref:/tools/Custom_Tools.adoc[Custom Tools]
+
+* Make sure that the objects you refer to are *earlier* in the image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[Construction_Protocol] than this command
+
+[.lang-zh]
+* *Object* 命令与 xref:/commands/Name.adoc[Name] 命令相反。
+
+* Object 命令不能在 xref:/tools/Custom_Tools.adoc[自定义工具 (Custom Tools)] 中使用
+
+* 请确保您引用的对象在 image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16] xref:/Construction_Protocol.adoc[作图过程 (Construction Protocol)] 中位于此命令*之前*
+====

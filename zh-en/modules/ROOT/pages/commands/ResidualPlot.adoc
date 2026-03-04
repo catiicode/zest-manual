@@ -1,0 +1,32 @@
+:page-revisar:
+= ResidualPlot Command / ResidualPlot 命令
+:page-en: commands/ResidualPlot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ResidualPlot( <List of Points>, <Function> )::
+
+[.lang-en]
+  Returns a list of points whose x-coordinates are equal to the x-coordinates of the elements of the given list, and
+  y-coordinates are the residuals with respect to _f_.
+  If the _i_-th element of the given list is a point _(a,b)_ then _i_-th element of the result is _(a,b-f(a))_.
+
+[.lang-zh]
+  返回一个点的列表，其 x 坐标等于给定列表中元素的 x 坐标，y 坐标为相对于 _f_ 的残差。
+  如果给定列表的第 _i_ 个元素是点 _(a,b)_，则结果的第 _i_ 个元素为 _(a,b-f(a))_。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let
+`++list = {(-1, 1), (-0.51, 2), (0, 0.61), (0.51, -1.41), (0.54, 1.97), (1.11, 0.42), (1.21, 2.53), (-0.8, -0.12)}++` be
+the list of points and `++f(x) = x^5 + x^4 - x - 1++` the function. The `++ResidualPlot(list, f )++` command yields
+_list1 = {(-1, 1), (-0.51, 2.46), (0, 1.61), (0.51, 0), (0.54, 3.38), (1.11, -0.66), (1.21, 0), (-0.8, 0)}_ and creates
+the corresponding points in image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+设
+`++list = {(-1, 1), (-0.51, 2), (0, 0.61), (0.51, -1.41), (0.54, 1.97), (1.11, 0.42), (1.21, 2.53), (-0.8, -0.12)}++` 为点的列表，`++f(x) = x^5 + x^4 - x - 1++` 为函数。命令 `++ResidualPlot(list, f )++` 得到
+_list1 = {(-1, 1), (-0.51, 2.46), (0, 1.61), (0.51, 0), (0.54, 3.38), (1.11, -0.66), (1.21, 0), (-0.8, 0)}_，并在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图] 中创建对应的点。
+====

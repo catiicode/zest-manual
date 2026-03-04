@@ -1,0 +1,61 @@
+:page-revisar:
+= Area Command / Area 命令
+:page-en: commands/Area
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Area( <Point>, ..., <Point> )::
+
+[.lang-en]
+  Calculates the area of the polygon defined by the given points.
+
+[.lang-zh]
+  计算由给定点定义的多边形的面积。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Area((0, 0), (3, 0), (3, 2), (0, 2))++` yields _6_.
+
+[.lang-zh]
+`++Area((0, 0), (3, 0), (3, 2), (0, 2))++` 得到 _6_。
+====
+
+Area( <Conic> )::
+
+[.lang-en]
+  Calculates the area of a conic section (circle or ellipse).
+
+[.lang-zh]
+  计算圆锥曲线（圆或椭圆）的面积。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Area(x^2 + y^2 = 2)++` yields _6.28_.
+
+[.lang-zh]
+`++Area(x^2 + y^2 = 2)++` 得到 _6.28_。
+====
+
+Area( <Polygon> )::
+
+[.lang-en]
+  Calculates the area of the polygon.
+
+[.lang-zh]
+  计算多边形的面积。
+
+[NOTE]
+====
+[.lang-en]
+* for Polygons, the absolute value of the Algebraic Area is calculated (which gives unexpected answers for
+self-intersecting polygons)
+* In order to calculate the area between two function graphs, you need to use the command
+xref:/commands/IntegralBetween.adoc[IntegralBetween].
+* See also the image:24px-Mode_area.svg.png[Mode area.svg,width=24,height=24] xref:/tools/Area.adoc[Area] tool.
+
+[.lang-zh]
+* 对于多边形，计算的是代数面积的绝对值（对于自相交多边形会给出意外的结果）。
+* 要计算两个函数图像之间的面积，需要使用 xref:/commands/IntegralBetween.adoc[IntegralBetween] 命令。
+* 另请参阅 image:24px-Mode_area.svg.png[Mode area.svg,width=24,height=24] xref:/tools/Area.adoc[面积 (Area)] 工具。
+====

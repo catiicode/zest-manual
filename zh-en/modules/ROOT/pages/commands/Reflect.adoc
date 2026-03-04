@@ -1,0 +1,73 @@
+:page-revisar:
+= Reflect Command / Reflect 命令
+:page-en: commands/Reflect
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Reflect( <xref:/Geometric_Objects.adoc[Object]>, <Point> )::
+
+[.lang-en]
+  Reflects the geometric object through a given point.
+
+[.lang-zh]
+  将几何对象关于给定点进行反射。
+
+[NOTE]
+====
+[.lang-en]
+When reflecting polygons through a point, the transformed vertices and segments are created as well.
+
+[.lang-zh]
+在关于点反射多边形时，也会创建变换后的顶点和线段。
+====
+
+Reflect( <xref:/Geometric_Objects.adoc[Object]>, <Line> )::
+
+[.lang-en]
+  Reflects an object (e.g. an image) across a given line.
+
+[.lang-zh]
+  将对象（例如图像）关于给定直线进行反射。
+
+[NOTE]
+====
+[.lang-en]
+When reflecting polygons across a line, the transformed vertices and segments are created as well.
+
+[.lang-zh]
+在关于直线反射多边形时，也会创建变换后的顶点和线段。
+====
+
+Reflect( <xref:/Geometric_Objects.adoc[Object]>, <Circle> )::
+
+[.lang-en]
+  Inverts the geometric object with respect to a circle.
+
+[.lang-zh]
+  将几何对象关于圆进行反演。
+
+Reflect( <xref:/Geometric_Objects.adoc[Object]>, <Plane> )::
+
+[.lang-en]
+  Reflects an object about a plane.
+
+[.lang-zh]
+  将对象关于平面进行反射。
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_mirroratpoint.svg.png[Mode mirroratpoint.svg,width=24,height=24]
+xref:/tools/Reflect_about_Point.adoc[Reflect about Point], image:24px-Mode_mirroratline.svg.png[Mode
+mirroratline.svg,width=24,height=24] xref:/tools/Reflect_about_Line.adoc[Reflect about Line],
+image:24px-Mode_mirroratplane.svg.png[Mode mirroratplane.svg,width=24,height=24]
+xref:/tools/Reflect_about_Plane.adoc[Reflect about Plane], and image:24px-Mode_mirroratcircle.svg.png[Mode
+mirroratcircle.svg,width=24,height=24] xref:/tools/Reflect_about_Circle.adoc[Reflect about Circle] tools.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_mirroratpoint.svg.png[Mode mirroratpoint.svg,width=24,height=24]
+xref:/tools/Reflect_about_Point.adoc[关于点对称 (Reflect about Point)]、image:24px-Mode_mirroratline.svg.png[Mode
+mirroratline.svg,width=24,height=24] xref:/tools/Reflect_about_Line.adoc[关于线对称 (Reflect about Line)]、
+image:24px-Mode_mirroratplane.svg.png[Mode mirroratplane.svg,width=24,height=24]
+xref:/tools/Reflect_about_Plane.adoc[关于平面对称 (Reflect about Plane)] 和 image:24px-Mode_mirroratcircle.svg.png[Mode
+mirroratcircle.svg,width=24,height=24] xref:/tools/Reflect_about_Circle.adoc[关于圆反演 (Reflect about Circle)] 工具。
+====

@@ -1,0 +1,72 @@
+:page-revisar:
+= Cube Command / Cube 命令
+:page-en: commands/Cube
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cube( <Square> )::
+
+[.lang-en]
+  Creates a cube having as base the given square.
+
+[.lang-zh]
+  创建以给定正方形为底面的正方体。
+
+Cube( <Point>, <Point>, <Direction> )::
+
+[.lang-en]
+  Creates a cube having the segment between the two points as an edge.
+  The other vertices are uniquely determined by the given direction, that should be one of:
+  * a vector, a segment, a line, a ray *orthogonal* to the segment, or
+  * a polygon, a plane *parallel* to the segment.
++
+The created cube will have:
+  * a face with the segment as an edge in a plane orthogonal to the given vector/segment/line/ray, or
+  * a face with the segment as an edge in a plane parallel to the polygon/plane.
+
+[.lang-zh]
+  创建以两点之间的线段为棱的正方体。
+  其余顶点由给定方向唯一确定，该方向应为以下之一：
+  * 与该线段__正交__的向量、线段、直线或射线，或
+  * 与该线段__平行__的多边形或平面。
++
+创建的正方体将具有：
+  * 以该线段为棱的面位于垂直于给定向量/线段/直线/射线的平面内，或
+  * 以该线段为棱的面位于平行于给定多边形/平面的平面内。
+
+Cube( <Point>, <Point>, <Point>)::
+
+[.lang-en]
+  Creates a cube with three (adjacent) points of the first face. The points have to start a square for the cube to be
+  defined.
+
+[.lang-zh]
+  创建以第一个面的三个（相邻）点为基础的正方体。这些点必须构成一个正方形，正方体才能被定义。
+
+Cube( <Point>, <Point>)::
+
+[.lang-en]
+  Creates a cube with two (adjacent) points of the first face, and the third point automatically created on a circle, so
+  that the cube can rotate around its first edge.
+
+[.lang-zh]
+  创建以第一个面的两个（相邻）点为基础的正方体，第三个点自动在圆上创建，使正方体可以绕其第一条棱旋转。
+
+[NOTE]
+====
+[.lang-en]
+`Cube(A, B)` is a shortcut for `Cube(A, B, C)` with `C = Point(Circle(B, Distance(A, B), Segment(A, B)))`.
+
+[.lang-zh]
+`Cube(A, B)` 是 `Cube(A, B, C)` 的简写，其中 `C = Point(Circle(B, Distance(A, B), Segment(A, B)))`。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Tetrahedron.adoc[Tetrahedron], xref:/commands/Octahedron.adoc[Octahedron],
+xref:/commands/Icosahedron.adoc[Icosahedron], xref:/commands/Dodecahedron.adoc[Dodecahedron] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Tetrahedron.adoc[Tetrahedron]、xref:/commands/Octahedron.adoc[Octahedron]、
+xref:/commands/Icosahedron.adoc[Icosahedron]、xref:/commands/Dodecahedron.adoc[Dodecahedron] 命令。
+====

@@ -1,0 +1,82 @@
+:page-revisar:
+= LocusEquation Command / LocusEquation 命令
+:page-en: commands/LocusEquation
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LocusEquation( <Locus> )::
+
+[.lang-en]
+  Calculates the equation of a Locus and plots this as an Implicit Curve.
+
+[.lang-zh]
+  计算轨迹的方程，并将其绘制为隐式曲线。
+
+LocusEquation( <Point Creating Locus Line Q>, <Point P> )::
+
+[.lang-en]
+  Calculates the equation of a Locus by using inputs tracer point _Q_ and mover point _P_, and plots this as an Implicit
+  Curve.
+
+[.lang-zh]
+  通过输入追踪点 _Q_ 和移动点 _P_ 来计算轨迹方程，并将其绘制为隐式曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let us construct a parabola as a locus: Create free Points _A_ and _B_, and Line _d_ lying through them (this will be
+the directrix of the parabola). Create free point _F_ for the focus. Now create _P_ on Line _d_ (the mover point), then
+create line _p_ as a perpendicular line to _d_ through _P_. Also create line _b_ as perpendicular bisector of Line
+Segment _FP_. Finally, point _Q_ (the point creating locus line) is to be created as intersection of Lines _p_ and _b_.
+Now `++LocusEquation(Q,P)++` will find and plot the exact equation of the locus.
+
+[.lang-zh]
+让我们将抛物线构造为轨迹：创建自由点 _A_ 和 _B_，以及过这两点的直线 _d_（这将是抛物线的准线）。创建自由点 _F_ 作为焦点。然后在直线 _d_ 上创建点 _P_（移动点），
+再创建直线 _p_ 作为过 _P_ 且垂直于 _d_ 的直线。同时创建直线 _b_ 作为线段 _FP_ 的垂直平分线。最后，将点 _Q_（创建轨迹线的点）创建为直线 _p_ 和 _b_ 的交点。
+现在 `++LocusEquation(Q,P)++` 将求出并绘制轨迹的精确方程。
+====
+
+LocusEquation( <Boolean Expression>, <Free Point> )::
+
+[.lang-en]
+  Calculates the locus of the free point such that the boolean condition is satisified.
+
+[.lang-zh]
+  计算使布尔条件满足的自由点的轨迹。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LocusEquation(AreCollinear(A, B, C), A)++` for free points _A_, _B_, _C_ calculates the set of positions of _A_ that
+make _A_, _B_ and _C_ collinear--i.e. a line through _B_ and C__.__
+
+[.lang-zh]
+对于自由点 _A_、_B_、_C_，`++LocusEquation(AreCollinear(A, B, C), A)++` 计算使 _A_、_B_ 和 _C_ 共线的 _A_ 的位置集合——即过 _B_ 和 _C_ 的直线。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The Locus must be made from a Point (not from a Slider)
+* Works only for a restricted set of geometric loci, i.e. using points, lines, circles, conics. (Rays and line segments
+will be treated as (infinite) lines.)
+* If the locus is too complicated then it will return 'undefined'.
+* If there is no locus then the implicit curve is the empty set 0=1.
+* If the locus is the whole plane then the implicit curve is the equation 0=0.
+* The calculation is done using https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis[Gröbner bases], so sometimes extra
+branches of the curve will appear that were not in the original locus.
+* Further informations and examples on https://www.geogebra.org/m/KZVzqVEM[geogebra.org]. A
+https://www.geogebra.org/m/mbXQuvUV[collection of implicit locus examples] is also available.
+* See also xref:/commands/Locus.adoc[Locus] command and
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra Automated Reasoning Tools: A Tutorial].
+
+[.lang-zh]
+* 轨迹必须由点（而非滑动条）生成
+* 仅适用于有限的几何轨迹集合，即使用点、直线、圆、圆锥曲线。（射线和线段将被视为（无限）直线。）
+* 如果轨迹过于复杂，则返回"undefined"。
+* 如果不存在轨迹，则隐式曲线为空集 0=1。
+* 如果轨迹是整个平面，则隐式曲线的方程为 0=0。
+* 计算使用 https://en.wikipedia.org/wiki/Gr%C3%B6bner_basis[Gröbner 基] 完成，因此有时会出现原始轨迹中不存在的额外分支。
+* 更多信息和示例请参阅 https://www.geogebra.org/m/KZVzqVEM[geogebra.org]。还提供了一个 https://www.geogebra.org/m/mbXQuvUV[隐式轨迹示例集合]。
+* 另请参阅 xref:/commands/Locus.adoc[Locus] 命令和
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra 自动推理工具：教程]。
+====

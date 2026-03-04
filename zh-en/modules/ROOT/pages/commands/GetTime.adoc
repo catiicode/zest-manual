@@ -1,0 +1,46 @@
+:page-revisar:
+= GetTime Command / GetTime 命令
+:page-en: commands/GetTime
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+GetTime()::
+
+[.lang-en]
+  Returns a list with the current time and date in this order:
+  milliseconds, seconds, minutes, hours (0-23), date, month (1-12), year, month (as text), day (as text), day (1 =
+  Sunday, 2 = Monday, etc)
+
+[.lang-zh]
+  返回包含当前时间和日期的列表，顺序如下：
+  毫秒、秒、分钟、小时 (0-23)、日期、月份 (1-12)、年份、月份（文本）、星期几（文本）、星期几 (1 = 周日, 2 = 周一, 等)
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GetTime()++` returns a list such as _{647, 59, 39, 23, 28, 2, 2011, "February", "Monday", 2}_.
+
+[.lang-zh]
+`++GetTime()++` 返回如 _{647, 59, 39, 23, 28, 2, 2011, "February", "Monday", 2}_ 的列表。
+====
+
+GetTime( "<Format>" )::
+
+[.lang-en]
+  Creates a text using _Format_ as a template replacing any of the following characters when prefixed by a backslash
+  (\):
+  d, D, j, l, N, S, w, z, W, F, m, M, n, t, L, Y, y, a, A, g, G, h, H, i, s, U - the explanation to these characters are
+  here http://php.net/manual/en/function.date.php
+
+[.lang-zh]
+  使用 _Format_ 作为模板创建文本，当以下字符前加反斜杠 (\) 时将被替换：
+  d, D, j, l, N, S, w, z, W, F, m, M, n, t, L, Y, y, a, A, g, G, h, H, i, s, U —— 这些字符的说明请参阅
+  http://php.net/manual/en/function.date.php
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GetTime("The date is \l the \j\S of \F \Y")++` might give _The date is Thursday the 5th of July 2012_
+
+[.lang-zh]
+`++GetTime("The date is \l the \j\S of \F \Y")++` 可能得到 _The date is Thursday the 5th of July 2012_
+====

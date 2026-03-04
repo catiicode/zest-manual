@@ -1,0 +1,38 @@
+:page-revisar:
+= CorrelationCoefficient Command / CorrelationCoefficient 命令
+:page-en: commands/CorrelationCoefficient
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CorrelationCoefficient( <List of x-coordinates>, <List of y-coordinates> )::
+
+[.lang-en]
+  Calculates the product moment correlation coefficient using the given _x_- and _y_-coordinates.
+
+[.lang-zh]
+  使用给定的 _x_ 坐标和 _y_ 坐标计算积矩相关系数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CorrelationCoefficient({1, 3, 2, 1, 5, 2}, {1, 6, 4, 3, 3, 2})++` yields _0.36_.
+
+[.lang-zh]
+`++CorrelationCoefficient({1, 3, 2, 1, 5, 2}, {1, 6, 4, 3, 3, 2})++` 得到 _0.36_。
+====
+
+CorrelationCoefficient( <List of Points> )::
+
+[.lang-en]
+  Calculates the product moment correlation coefficient using the coordinates of the given points.
+
+[.lang-zh]
+  使用给定点的坐标计算积矩相关系数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CorrelationCoefficient({(1, 1), (3, 6), (2, 4), (1, 3), (5, 3), (2, 2)})++` yields _0.36_.
+
+[.lang-zh]
+`++CorrelationCoefficient({(1, 1), (3, 6), (2, 4), (1, 3), (5, 3), (2, 2)})++` 得到 _0.36_。
+====

@@ -1,0 +1,49 @@
+:page-revisar:
+= Polar Command / Polar 命令
+:page-en: commands/Polar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Polar( <Point>, <Conic> )::
+
+[.lang-en]
+  Creates the polar line of the given point relative to the conic section.
+
+[.lang-zh]
+  创建给定点相对于圆锥曲线的极线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polar((0,2), y = x^2 - 3x + 5)++` creates the line 1.5__x__ + 0.5__y__ = 4
+
+[.lang-zh]
+`++Polar((0,2), y = x^2 - 3x + 5)++` 创建直线 1.5__x__ + 0.5__y__ = 4
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_polardiameter.svg.png[Mode polardiameter.svg,width=24,height=24]
+xref:/tools/Polar_or_Diameter_Line.adoc[Polar or Diameter Line] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_polardiameter.svg.png[Mode polardiameter.svg,width=24,height=24]
+xref:/tools/Polar_or_Diameter_Line.adoc[极线或直径线 (Polar or Diameter Line)] 工具。
+====
+
+Polar(<Line>, <Conic>)::
+
+[.lang-en]
+  Creates the pole, given a polar line and a conic.
+
+[.lang-zh]
+  给定极线和圆锥曲线，创建极点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polar(1.5x+0.5y=4, y = x^2 - 3x + 5)++` creates the point _(0, 2)_
+
+[.lang-zh]
+`++Polar(1.5x+0.5y=4, y = x^2 - 3x + 5)++` 创建点 _(0, 2)_
+====

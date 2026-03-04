@@ -1,0 +1,24 @@
+:page-revisar:
+= LinearEccentricity Command / LinearEccentricity 命令
+:page-en: commands/LinearEccentricity
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LinearEccentricity( <Conic> )::
+
+[.lang-en]
+  Calculates the linear eccentricity of the conic section.
+  For ellipses or hyperbolas the command gives the distance between the conic's center and one of its foci, for circles
+  it gives 0, and for parabolas gives the distance between its focus and the vertex.
+
+[.lang-zh]
+  计算圆锥曲线的线性离心率。
+  对于椭圆或双曲线，该命令返回圆锥曲线中心与其一个焦点之间的距离；对于圆，返回 0；对于抛物线，返回焦点与顶点之间的距离。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LinearEccentricity(4x^2 - y^2 + 16x + 20 = 0)++` returns 2.24
+
+[.lang-zh]
+`++LinearEccentricity(4x^2 - y^2 + 16x + 20 = 0)++` 返回 2.24
+====

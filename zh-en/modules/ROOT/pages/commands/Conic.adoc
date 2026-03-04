@@ -1,0 +1,76 @@
+:page-revisar:
+= Conic Command / Conic 命令
+:page-en: commands/Conic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Conic( <Point>, <Point>, <Point>, <Point>, <Point> )::
+
+[.lang-en]
+  Returns a conic section through the five given points.
+
+[.lang-zh]
+  返回过五个给定点的圆锥曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Conic((0, -4), (2, 4), (3,1), (-2,3), (-3,-1))++` yields _151x² - 37x y + 72y² + 14x - 42y = 1320_ .
+
+[.lang-zh]
+`++Conic((0, -4), (2, 4), (3,1), (-2,3), (-3,-1))++` 得到 _151x² - 37x y + 72y² + 14x - 42y = 1320_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If four of the points lie on one line, then the conic section is not defined.
+
+[.lang-zh]
+如果五个点中有四个共线，则圆锥曲线无法定义。
+====
+
+Conic( <Number a>, <Number b>, <Number c>, <Number d>, <Number e>, <Number f> )::
+
+[.lang-en]
+  Returns a conic section stem:[a\cdot x^2+d\cdot xy+b\cdot y^2+e\cdot x+f\cdot y=-c].
+
+[.lang-zh]
+  返回圆锥曲线 stem:[a\cdot x^2+d\cdot xy+b\cdot y^2+e\cdot x+f\cdot y=-c]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Conic(2, 3, -1, 4, 2, -3)++` yields _2x² + 4x y + 3y² + 2x - 3y = 1_ .
+
+[.lang-zh]
+`++Conic(2, 3, -1, 4, 2, -3)++` 得到 _2x² + 4x y + 3y² + 2x - 3y = 1_。
+====
+
+Conic( <List> )::
+
+[.lang-en]
+  Returns a conic section stem:[a\cdot x^2+d\cdot xy+b\cdot y^2+e\cdot x+f\cdot y=-c].
+
+[.lang-zh]
+  返回圆锥曲线 stem:[a\cdot x^2+d\cdot xy+b\cdot y^2+e\cdot x+f\cdot y=-c]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Conic({2, 3, -1, 4, 2, -3})++` yields _2x² + 4x y + 3y² + 2x - 3y = 1_ .
+
+[.lang-zh]
+`++Conic({2, 3, -1, 4, 2, -3})++` 得到 _2x² + 4x y + 3y² + 2x - 3y = 1_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_conic5.svg.png[Mode conic5.svg,width=24,height=24]
+xref:/tools/Conic_through_5_Points.adoc[Conic through 5 Points] tool and xref:/commands/Coefficients.adoc[Coefficients]
+command.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_conic5.svg.png[Mode conic5.svg,width=24,height=24]
+xref:/tools/Conic_through_5_Points.adoc[过五点的圆锥曲线 (Conic through 5 Points)] 工具和 xref:/commands/Coefficients.adoc[Coefficients] 命令。
+====

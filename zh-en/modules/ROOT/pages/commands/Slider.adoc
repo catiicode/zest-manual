@@ -1,0 +1,39 @@
+:page-revisar:
+= Slider Command / Slider 命令
+:page-en: commands/Slider
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Slider( <Min>, <Max>, <Increment>, <Speed>, <Width>,<Is Angle>, <Horizontal>, <Animating>, <Boolean Random>)::
+
+[.lang-en]
+  Creates a xref:/tools/Slider.adoc[slider]. The parameters settings can be as follows:
+  * _Min_, _Max_: set the range of the slider - These parameters are compulsory.
+  * _Increment_: set the increment of the slider's value - default: 0.1
+  * _Speed_: set the slider speed during animations - default: 1
+  * _Width_: sets the slider width in pixels - default: 100
+  * _Is Angle_: sets if the slider is related to an angle. This parameter can be _true_ or _false_ - default: _false_
+  * _Horizontal_: sets whether the slider is shown as an horizontal (_true_) or vertical (_false_) segment - default:
+  _true_
+  * _Animating_: sets the automatic animation of the slider - default: _false_
+  * _Random_: sets if the slider assumes continuous values in the [Min, Max] range (_false_), or random values in the
+  same interval (_true_) - default: _false_
+
+[.lang-zh]
+  创建一个 xref:/tools/Slider.adoc[滑动条]。参数设置如下：
+  * _Min_、_Max_：设置滑动条的范围——这些参数为必填项。
+  * _Increment_：设置滑动条值的增量——默认值：0.1
+  * _Speed_：设置动画播放时的滑动条速度——默认值：1
+  * _Width_：设置滑动条的宽度（像素）——默认值：100
+  * _Is Angle_：设置滑动条是否与角度相关。此参数可以为 _true_ 或 _false_——默认值：_false_
+  * _Horizontal_：设置滑动条是水平显示（_true_）还是垂直显示（_false_）——默认值：_true_
+  * _Animating_：设置滑动条的自动动画——默认值：_false_
+  * _Random_：设置滑动条在 [Min, Max] 范围内取连续值（_false_）还是随机值（_true_）——默认值：_false_
+
+[NOTE]
+====
+[.lang-en]
+See also the image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] xref:/tools/Slider.adoc[Slider] tool.
+
+[.lang-zh]
+另请参阅 image:26px-Mode_slider.svg.png[Mode slider.svg,width=26,height=26] xref:/tools/Slider.adoc[滑动条] 工具。
+====

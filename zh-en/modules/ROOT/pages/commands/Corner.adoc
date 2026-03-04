@@ -1,0 +1,117 @@
+:page-revisar:
+= Corner Command / Corner 命令
+:page-en: commands/Corner
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Corner( <Number of Corner> )::
+
+[.lang-en]
+  For number _n = 1, 2, 3, 4_ creates a point at the corner of the image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View], for _n = 5_ returns point _(w, h)_, where
+  _w_ and _h_ are width and height of the Graphics View in pixels. Always uses
+  image:16px-Menu_view_graphics1.svg.png[Menu view graphics1.svg,width=16,height=16] xref:/Graphics_View.adoc[first
+  Graphics View], even if second is active.
+
+[.lang-zh]
+  当 _n = 1, 2, 3, 4_ 时，在 image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的角处创建一个点；当 _n = 5_ 时，返回点 _(w, h)_，其中
+  _w_ 和 _h_ 是图形视图的宽度和高度（以像素为单位）。始终使用
+  image:16px-Menu_view_graphics1.svg.png[Menu view graphics1.svg,width=16,height=16] xref:/Graphics_View.adoc[第一个图形视图]，即使第二个视图处于活动状态。
+
+[NOTE]
+====
+[.lang-en]
+Corner( <Number of Corner> ) won't work inside other commands. Instead create eg `++C_1 = Corner(1)++` and use that.
+
+[.lang-zh]
+Corner( <Number of Corner> ) 不能在其他命令内部使用。请先创建例如 `++C_1 = Corner(1)++`，然后使用该变量。
+====
+
+Corner( <Graphics View>, <Number of Corner> )::
+
+[.lang-en]
+  Creates a point at the corner of image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  Graphics View (1, 2) which is never visible in that view. Supported values of number _n_ are _1, 2, 3, 4_ and _5_ as
+  above.
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  图形视图 (1, 2) 的角处创建一个点，该点在该视图中不可见。支持的 _n_ 值为 _1, 2, 3, 4_ 和 _5_，含义如上。
+
+[NOTE]
+====
+[.lang-en]
+Corner( <Graphics View>, <Number of Corner> ) won't work inside other commands. Instead create eg
+`++C_1 = Corner(1, 1)++` and use that.
+
+[.lang-zh]
+Corner( <Graphics View>, <Number of Corner> ) 不能在其他命令内部使用。请先创建例如
+`++C_1 = Corner(1, 1)++`，然后使用该变量。
+====
+
+[NOTE]
+====
+[.lang-en]
+Use `++-1++` for the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D Graphics View]'s corners (available values for
+_Number_: from 1 to 8).  Moreover:
+
+* `++Corner(-1,9)++` returns point (_w_, _h_, 0), where _w_ and _h_ are width and height of the 3D Graphics
+View in pixels
+
+* `++Corner(-1,10)++` returns point (_w_, _h_, 0), where _w_ and _h_ are width and height of the main window in
+pixels
+
+* `++Corner(-1,11)++` returns view direction (for parallel projections) or eye position (for e.g. perspective
+projection)
+
+* `++Corner(-1,12)++` returns screen left-to-right direction
+
+* `++Corner(-1,13)++` returns scales for _x_, _y_ and _z_ axes.
+
+[.lang-zh]
+使用 `++-1++` 获取 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D 图形视图 (3D Graphics View)] 的角点（_Number_ 的可用值：1 到 8）。此外：
+
+* `++Corner(-1,9)++` 返回点 (_w_, _h_, 0)，其中 _w_ 和 _h_ 是 3D 图形视图的宽度和高度（以像素为单位）
+
+* `++Corner(-1,10)++` 返回点 (_w_, _h_, 0)，其中 _w_ 和 _h_ 是主窗口的宽度和高度（以像素为单位）
+
+* `++Corner(-1,11)++` 返回视图方向（平行投影时）或视点位置（例如透视投影时）
+
+* `++Corner(-1,12)++` 返回屏幕从左到右的方向
+
+* `++Corner(-1,13)++` 返回 _x_、_y_ 和 _z_ 轴的缩放比例。
+====
+
+
+Corner( <Image>, <Number of Corner> )::
+
+[.lang-en]
+  Creates a point at the corner of the image (number _n_ = 1, 2, 3, 4).
+
+[.lang-zh]
+  在图片的角处创建一个点（_n_ = 1, 2, 3, 4）。
+
+Corner( <Text>, <Number of Corner> )::
+
+[.lang-en]
+  Creates a point at the corner of the text (number _n_ = 1, 2, 3, 4).
+
+[.lang-zh]
+  在文本的角处创建一个点（_n_ = 1, 2, 3, 4）。
+
+[NOTE]
+====
+[.lang-en]
+* `++Corner( <Text>, <Number of Corner> )++` won't work inside the xref:/commands/Sequence.adoc[Sequence] or
+xref:/commands/Zip.adoc[Zip] commands. Also the _Absolute Position on Screen_ property must be unchecked
+
+* The numbering of the corners is counter‐clockwise and starts at the lower left corner.
+
+[.lang-zh]
+* `++Corner( <Text>, <Number of Corner> )++` 不能在 xref:/commands/Sequence.adoc[Sequence] 或
+xref:/commands/Zip.adoc[Zip] 命令内部使用。此外，必须取消勾选 _屏幕上的绝对位置 (Absolute Position on Screen)_ 属性
+
+* 角点的编号为逆时针方向，从左下角开始。
+====

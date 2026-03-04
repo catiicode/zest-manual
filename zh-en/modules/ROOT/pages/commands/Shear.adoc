@@ -1,0 +1,19 @@
+:page-revisar:
+= Shear Command / Shear 命令
+:page-en: commands/Shear
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Shear( <Object>, <Line>, <Ratio> )::
+
+[.lang-en]
+  Shears the object so that
+  * points on the line stay fixed.
+  * points at distance _d_ from the line are shifted by _d stem:[\cdot] ratio_ in direction of the line (direction of
+  the shift is different for halfplanes with respect to the line).
+  A sheared plane figure maintains its original area.
+
+[.lang-zh]
+  对对象进行错切变换，使得
+  * 直线上的点保持不动。
+  * 距直线距离为 _d_ 的点沿直线方向移动 _d stem:[\cdot] ratio_（相对于直线的两个半平面，移动方向相反）。
+  错切变换后的平面图形保持其原有面积不变。

@@ -1,0 +1,24 @@
+:page-revisar:
+= ReadText Command / ReadText 命令
+:page-en: commands/ReadText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+This command allows authors to include information for visually impaired users, making their applets more
+xref:/Accessibility.adoc[accessible]. To hear the output you need to install a screen reader such as
+https://www.nvaccess.org/download/[NVDA] or VoiceOver. Currently it is only supported in the online version of GeoGebra.
+
+[.lang-zh]
+此命令允许作者为视障用户提供信息，使其小程序更具 xref:/Accessibility.adoc[无障碍性]。要听到输出，需要安装屏幕阅读器，如
+https://www.nvaccess.org/download/[NVDA] 或 VoiceOver。目前仅在 GeoGebra 在线版本中受支持。
+====
+
+ReadText( <Text> )::
+
+[.lang-en]
+  Tells the screen reader to read given text immediately.
+
+[.lang-zh]
+  告诉屏幕阅读器立即朗读给定的文本。

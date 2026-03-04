@@ -1,0 +1,54 @@
+:page-revisar:
+= Rationalize Command / Rationalize 命令
+:page-en: commands/Rationalize
+:page-aliases: commands/Rationalise.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* Rationalize (US)
+* Rationalise (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* Rationalize（美式）
+* Rationalise（英式 + 澳式）
+====
+
+== CAS Syntax
+
+Rationalize( <Number> )::
+
+[.lang-en]
+  Creates the fraction of the given _Number_, and rationalizes the denominator, if it contains square roots.
+
+[.lang-zh]
+  将给定的 _Number_（数）转换为分数，并对含有平方根的分母进行有理化。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Rationalize(3.5)++` yields stem:[\frac{7}{2}].
+* `++Rationalize(1/sqrt(2))++` yields stem:[\frac{\sqrt{2} }{2}].
+
+[.lang-zh]
+* `++Rationalize(3.5)++` 得到 stem:[\frac{7}{2}]。
+* `++Rationalize(1/sqrt(2))++` 得到 stem:[\frac{\sqrt{2} }{2}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/MixedNumber.adoc[MixedNumber Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/MixedNumber.adoc[MixedNumber 命令]。
+====

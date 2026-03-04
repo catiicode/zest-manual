@@ -1,0 +1,23 @@
+:page-revisar:
+= SetTooltipMode Command / SetTooltipMode 命令
+:page-en: commands/SetTooltipMode
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetTooltipMode( <Object>, <Number> )::
+
+[.lang-en]
+  Changes the xref:/Tooltips.adoc[tooltip mode] for given object according to following table (values out of range [0,4]
+  are treated as 0):
+
+[.lang-zh]
+  根据下表更改给定对象的 xref:/Tooltips.adoc[工具提示模式]（超出 [0,4] 范围的值将被视为 0）：
+
+[cols=",",options="header",]
+|===
+|Number / 数字 |Mode / 模式
+|0 |Automatic / 自动
+|1 |On / 开启
+|2 |Off / 关闭
+|3 |Caption / 标题
+|4 |Next cell / 下一单元格
+|===

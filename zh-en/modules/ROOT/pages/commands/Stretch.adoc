@@ -1,0 +1,23 @@
+:page-revisar:
+= Stretch Command / Stretch 命令
+:page-en: commands/Stretch
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Stretch( <xref:/Geometric_Objects.adoc[Object]>, <Vector> )::
+
+[.lang-en]
+  The object is stretched *parallel* to the given vector by the ratio given by the *magnitude* of the vector (i.e.
+  points on the line perpendicular to the vector (through its startpoint) stay on their place and distance of other
+  points from the line is multiplied by given ratio.)
+
+[.lang-zh]
+  将对象沿给定向量的方向按向量 *大小* 所确定的比例进行 *平行* 拉伸（即垂直于向量且过其起点的直线上的点保持不动，其他点到该直线的距离按给定比例缩放。）
+
+Stretch( <xref:/Geometric_Objects.adoc[Object]>, <Line>, <Ratio> )::
+
+[.lang-en]
+  The object is stretched *perpendicular* to the line by the given ratio (i.e. points on the line aren't moved and the
+  distance of other points from the line is multiplied by given ratio.)
+
+[.lang-zh]
+  将对象沿 *垂直* 于直线的方向按给定比例进行拉伸（即直线上的点保持不动，其他点到直线的距离按给定比例缩放。）

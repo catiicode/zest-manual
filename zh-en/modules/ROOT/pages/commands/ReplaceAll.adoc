@@ -1,0 +1,40 @@
+:page-revisar:
+= ReplaceAll Command / ReplaceAll 命令
+:page-en: commands/ReplaceAll
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ReplaceAll( <Text>, <Text to Match>, <Text to Replace> )::
+
+[.lang-en]
+  Creates a new text containing the given _text_ whose _text to match_ has been replaced with the given _text to
+  replace_.
+
+[.lang-zh]
+  创建一个新文本，其中给定 _text_ 中的 _text to match_ 已被替换为给定的 _text to replace_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ReplaceAll("3cos(t)+cos(2y)", "cos", "sin")++` creates the new text `++"3sin(t)+sin(2y)"++`.
+
+[.lang-zh]
+`++ReplaceAll("3cos(t)+cos(2y)", "cos", "sin")++` 创建新文本 `++"3sin(t)+sin(2y)"++`。
+====
+
+[NOTE]
+====
+[.lang-en]
+Use the xref:/commands/FormulaText.adoc[FormulaText] command to create a LaTeX text.
+
+[.lang-zh]
+使用 xref:/commands/FormulaText.adoc[FormulaText] 命令可以创建 LaTeX 文本。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FormulaText(ReplaceAll("3cos(t)+cos(2y)", "cos", "sin"))++` creates the new LaTeX text `++"3sin(t)+sin(2y)"++`.
+
+[.lang-zh]
+`++FormulaText(ReplaceAll("3cos(t)+cos(2y)", "cos", "sin"))++` 创建新的 LaTeX 文本 `++"3sin(t)+sin(2y)"++`。
+====

@@ -1,0 +1,80 @@
+:page-revisar:
+= IntegralBetween Command / IntegralBetween 命令
+:page-en: commands/IntegralBetween
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IntegralBetween( <Function>, <Function>, <Number>, <Number> )::
+
+[.lang-en]
+  Gives the definite integral of the difference _f(x) ‐ g(x)_ of two function _f_ and _g_ over the interval _[a, b]_,
+  where _a_ is the first number and _b_ the second, with respect to the main variable.
+
+[.lang-zh]
+  求两个函数 _f_ 和 _g_ 的差 _f(x) ‐ g(x)_ 在区间 _[a, b]_ 上关于主变量的定积分，其中 _a_ 为第一个数，_b_ 为第二个数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntegralBetween(sin(x), cos(x), 0, pi)++` yields 2.
+
+[.lang-zh]
+`++IntegralBetween(sin(x), cos(x), 0, pi)++` 得到 2。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command also shades the area between the function graphs of _f_ and _g_.
+
+[.lang-zh]
+此命令还会对函数 _f_ 和 _g_ 的图像之间的区域进行着色。
+====
+
+IntegralBetween( <Function>, <Function>, <Number>, <Number>, <Boolean Evaluate> )::
+
+[.lang-en]
+  Gives the definite integral of the difference _f(x) ‐ g(x)_ of two function _f_ and _g_ over the interval _[a, b]_,
+  where _a_ is the first number and _b_ the second, with respect to the main variable and shadows the related area if
+  _Evaluate_ is _true_. In case _Evaluate_ is _false_ the related area is shaded but the integral value is not calculated.
+
+[.lang-zh]
+  求两个函数 _f_ 和 _g_ 的差 _f(x) ‐ g(x)_ 在区间 _[a, b]_ 上关于主变量的定积分，其中 _a_ 为第一个数，_b_ 为第二个数。当 _Evaluate_ 为 _true_ 时对相关区域进行着色。当 _Evaluate_ 为 _false_ 时，相关区域会被着色但不计算积分值。
+
+
+== CAS Syntax
+
+IntegralBetween( <Function>, <Function>, <Number>, <Number> )::
+
+[.lang-en]
+  Gives the definite integral of the difference _f(x) ‐ g(x)_ of two function _f_ and _g_ over the interval _[a, b]_,
+  where _a_ is the first number and _b_ the second, with respect to the main variable.
+
+[.lang-zh]
+  求两个函数 _f_ 和 _g_ 的差 _f(x) ‐ g(x)_ 在区间 _[a, b]_ 上关于主变量的定积分，其中 _a_ 为第一个数，_b_ 为第二个数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntegralBetween(sin(x), cos(x), pi / 4, pi * 5 / 4)++` yields stem:[2 \sqrt{2}].
+
+[.lang-zh]
+`++IntegralBetween(sin(x), cos(x), pi / 4, pi * 5 / 4)++` 得到 stem:[2 \sqrt{2}]。
+====
+
+IntegralBetween( <Function>, <Function>, <Variable>, <Number>, <Number> )::
+
+[.lang-en]
+  Gives the definite integral of a variable of the difference _f(x) ‐ g(x)_ of two function _f_ and _g_ over the
+  interval _[a, b]_, where _a_ is the first number and _b_ the second, with respect to the given variable.
+
+[.lang-zh]
+  求两个函数 _f_ 和 _g_ 的差 _f(x) ‐ g(x)_ 关于给定变量在区间 _[a, b]_ 上的定积分，其中 _a_ 为第一个数，_b_ 为第二个数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntegralBetween(a * sin(t), a * cos(t), t, pi / 4, pi * 5 / 4)++` yields stem:[2 \sqrt{2} a].
+
+[.lang-zh]
+`++IntegralBetween(a * sin(t), a * cos(t), t, pi / 4, pi * 5 / 4)++` 得到 stem:[2 \sqrt{2} a]。
+====

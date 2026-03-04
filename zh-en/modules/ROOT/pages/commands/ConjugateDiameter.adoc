@@ -1,0 +1,40 @@
+:page-revisar:
+= ConjugateDiameter Command / ConjugateDiameter 命令
+:page-en: commands/ConjugateDiameter
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ConjugateDiameter( <Line>, <Conic> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Conjugate_diameters[conjugate diameter] of the diameter that is parallel to the given line (relative
+  to the conic section).
+
+[.lang-zh]
+  返回平行于给定直线的直径的 https://en.wikipedia.org/wiki/Conjugate_diameters[共轭直径]（相对于该圆锥曲线）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ConjugateDiameter(-4x + 5y = -2, x^2 + 4 y^2 + 2x - 8y + 1 = 0)++` yields line 5__x__ + 16__y__ = 11
+
+[.lang-zh]
+`++ConjugateDiameter(-4x + 5y = -2, x^2 + 4 y^2 + 2x - 8y + 1 = 0)++` 得到直线 5__x__ + 16__y__ = 11
+====
+
+ConjugateDiameter( <Vector>, <Conic> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Conjugate_diameters[conjugate diameter] of the diameter that is parallel to the given vector
+  (relative to the conic section).
+
+[.lang-zh]
+  返回平行于给定向量的直径的 https://en.wikipedia.org/wiki/Conjugate_diameters[共轭直径]（相对于该圆锥曲线）。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _u_ = (4,1) be a vector. Then `++ConjugateDiameter(u, x^2 + 4 y^2 + 2x - 8y + 1 = 0)++` yields line _x_ + _y_ = 0
+
+[.lang-zh]
+设 _u_ = (4,1) 为一个向量。则 `++ConjugateDiameter(u, x^2 + 4 y^2 + 2x - 8y + 1 = 0)++` 得到直线 _x_ + _y_ = 0
+====

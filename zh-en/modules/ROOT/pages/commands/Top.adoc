@@ -1,0 +1,34 @@
+:page-revisar:
+= Top Command / Top 命令
+:page-en: commands/Top
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Top( <Quadric> )::
+
+[.lang-en]
+  Creates the top of the limited quadric.
+
+[.lang-zh]
+  创建有界二次曲面的顶面。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Top( cylinder )++` yields a circle.
+* `++Top( cone )++` yields the cone end (point).
+
+[.lang-zh]
+* `++Top( cylinder )++` 得到一个圆。
+* `++Top( cone )++` 得到圆锥的端点（点）。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Bottom.adoc[Bottom Command], xref:/commands/Ends.adoc[Ends Command] and
+xref:/commands/Side.adoc[Side Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Bottom.adoc[Bottom 命令]、xref:/commands/Ends.adoc[Ends 命令] 和
+xref:/commands/Side.adoc[Side 命令]。
+====

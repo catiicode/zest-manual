@@ -1,0 +1,21 @@
+:page-revisar:
+= Difference Command / Difference 命令
+:page-en: commands/Difference
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Difference( <Polygon>, <Polygon> )::
+
+[.lang-en]
+  Finds the difference of the two polygons.
+
+[.lang-zh]
+  求两个多边形的差集。
+
+[NOTE]
+====
+[.lang-en]
+Works only for where the polygons are not self-intersecting, and where the resulting pieces don't have holes.
+
+[.lang-zh]
+仅适用于多边形不自相交且结果部分没有孔洞的情况。
+====

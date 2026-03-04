@@ -1,0 +1,49 @@
+:page-revisar:
+= SetDynamicColor Command / SetDynamicColor 命令
+:page-en: commands/SetDynamicColor
+:page-aliases: commands/SetDynamicColour.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* SetDynamicColor (US)
+* SetDynamicColour (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* SetDynamicColor（美式英语）
+* SetDynamicColour（英式英语 + 澳式英语）
+====
+
+SetDynamicColor( <Object>, <Red>, <Green>, <Blue> )::
+
+[.lang-en]
+  Sets the xref:/Dynamic_Colors.adoc[dynamic color] of the object.
+
+[.lang-zh]
+  设置对象的 xref:/Dynamic_Colors.adoc[动态颜色]。
+
+SetDynamicColor( <Object>, <Red>, <Green>, <Blue>, <Opacity> )::
+
+[.lang-en]
+  Sets the xref:/Dynamic_Colors.adoc[dynamic color and opacity] of the object.
+
+[.lang-zh]
+  设置对象的 xref:/Dynamic_Colors.adoc[动态颜色和不透明度]。
+
+[NOTE]
+====
+[.lang-en]
+All numbers are on a scale from 0 (off/transparent) to 1 (on/opaque).
+
+[.lang-zh]
+所有数字的范围为 0（关闭/透明）到 1（开启/不透明）。
+====

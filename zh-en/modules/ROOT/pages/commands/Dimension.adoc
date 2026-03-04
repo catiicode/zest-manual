@@ -1,0 +1,48 @@
+:page-revisar:
+= Dimension Command / Dimension 命令
+:page-en: commands/Dimension
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Dimension( <Object> )::
+
+[.lang-en]
+  Gives the dimension of a vector or a matrix.
+
+[.lang-zh]
+  求向量或矩阵的维度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Dimension({1, 2, 0, -4, 3})++` yields _5_.
+
+`++Dimension({{1, 2}, {3, 4}, {5, 6}})++` yields _{3, 2}_.
+
+[.lang-zh]
+`++Dimension({1, 2, 0, -4, 3})++` 得到 _5_。
+
+`++Dimension({{1, 2}, {3, 4}, {5, 6}})++` 得到 _{3, 2}_。
+====
+
+== CAS Syntax / CAS 语法
+
+Dimension( <Object> )::
+
+[.lang-en]
+  Gives the dimension of a vector or matrix.
+
+[.lang-zh]
+  求向量或矩阵的维度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Dimension({1, 2, 0, -4, 3})++` yields _5_.
+
+`++Dimension({{a, b}, {c, d}, {e, f}})++` yields _{3, 2}_.
+
+[.lang-zh]
+`++Dimension({1, 2, 0, -4, 3})++` 得到 _5_。
+
+`++Dimension({{a, b}, {c, d}, {e, f}})++` 得到 _{3, 2}_。
+====

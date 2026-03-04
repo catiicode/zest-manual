@@ -1,0 +1,26 @@
+:page-revisar:
+= Curvature Command / Curvature 命令
+:page-en: commands/Curvature
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+
+Curvature( <Point>, <Object> )::
+
+[.lang-en]
+  Yields the curvature of the object (function, curve, conic) at the given point.
+
+[.lang-zh]
+  返回对象（函数、曲线、圆锥曲线）在给定点处的曲率。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Curvature((0 ,0), x^2)++` yields _2_
+* `++Curvature((0, 0), Curve(cos(t), sin(2t), t, 0, π))++` yields _0_
+* `++Curvature((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` yields _2_
+
+[.lang-zh]
+* `++Curvature((0 ,0), x^2)++` 得到 _2_
+* `++Curvature((0, 0), Curve(cos(t), sin(2t), t, 0, π))++` 得到 _0_
+* `++Curvature((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` 得到 _2_
+====

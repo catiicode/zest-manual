@@ -1,0 +1,102 @@
+:page-revisar:
+= SetColor Command / SetColor 命令
+:page-en: commands/SetColor
+:page-aliases: commands/SetColour.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* SetColor (US)
+* SetColour (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* SetColor（美式英语）
+* SetColour（英式英语 + 澳式英语）
+====
+
+SetColor( <Object>, <Red>, <Green>, <Blue> )::
+
+[.lang-en]
+  Changes the color of given object. The red, green and blue represent amount of corresponding color component, 0 being
+  minimum and 1 maximum. Number _t_ exceeding this interval is mapped to it using function
+  stem:[2\left|\frac{t}2-\mathrm round\left(\frac{t}2\right)\right|].
+
+[.lang-zh]
+  更改给定对象的颜色。红、绿、蓝分别表示对应颜色分量的数值，0 为最小值，1 为最大值。超出此区间的数字 _t_ 通过函数 stem:[2\left|\frac{t}2-\mathrm round\left(\frac{t}2\right)\right|] 映射到该区间。
+
+SetColor( <Object>, <"Color"> )::
+
+[.lang-en]
+  Changes the color of given object. The color is entered as xref:/Texts.adoc[text], that may be:
+  * an English color name (see xref:en@reference::/Colors.adoc[the list of colors]). Some of them can be also used in national
+  languages and are listed below.
+
+[.lang-zh]
+  更改给定对象的颜色。颜色以 xref:/Texts.adoc[文本] 形式输入，可以是：
+  * 英文颜色名称（参见 xref:en@reference::/Colors.adoc[颜色列表]）。其中一些也可以用国家语言使用，如下所列。
+
+[NOTE]
+====
+[.lang-en]
+If you use this command in a GeoGebraScript, you must use the English color names
+
+[.lang-zh]
+如果在 GeoGebraScript 中使用此命令，必须使用英文颜色名称
+====
+
+* an hexadecimal string of the type #AARRGGBB or #RRGGBB, where _AA_ defines transparency (01 full transparency to FF
+full opacity), _RR_ defines the red component, _GG_ the green one and _BB_ the blue one.
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SetColor(text1, "#80FF0000")++` sets the color of existing _text1_ as red, with a 50% white transparency.
+
+[.lang-zh]
+`++SetColor(text1, "#80FF0000")++` 将已有的 _text1_ 的颜色设置为红色，透明度为 50%。
+====
+
+* Black
+* Dark Gray
+* Gray
+* Dark Blue
+* Blue
+* Dark Green
+* Green
+* Maroon
+* Crimson
+* Red
+* Magenta
+* Indigo
+* Purple
+* Brown
+* Orange
+* Gold
+
+* Lime
+* Cyan
+* Turquoise
+* Light Blue
+* Aqua
+* Silver
+* Light Gray
+* Pink
+* Violet
+* Yellow
+* Light Yellow
+* Light Orange
+* Light Violet
+* Light Purple
+* Light Green
+* White
+
+

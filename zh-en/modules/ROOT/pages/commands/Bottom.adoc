@@ -1,0 +1,32 @@
+:page-revisar:
+= Bottom Command / Bottom 命令
+:page-en: commands/Bottom
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Bottom( <Quadric> )::
+
+[.lang-en]
+  Creates the bottom of the limited quadric.
+
+[.lang-zh]
+  创建有限二次曲面的底面。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Bottom(cylinder)++` yields a circle.
+
+[.lang-zh]
+`++Bottom(cylinder)++` 得到一个圆。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Top.adoc[Top Command], xref:/commands/Ends.adoc[Ends Command] and xref:/commands/Side.adoc[Side
+Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Top.adoc[Top 命令]、xref:/commands/Ends.adoc[Ends 命令] 和 xref:/commands/Side.adoc[Side
+命令]。
+====

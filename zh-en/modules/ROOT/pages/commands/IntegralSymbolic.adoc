@@ -1,0 +1,42 @@
+:page-revisar:
+= IntegralSymbolic Command / IntegralSymbolic 命令
+:page-en: commands/IntegralSymbolic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+IntegralSymbolic(<Function>)::
+
+[.lang-en]
+  Gives the indefinite symbolic integral with respect to the main variable. The constant of integration _c_ is not shown
+  automatically as a slider.
+
+[.lang-zh]
+  求关于主变量的不定符号积分。积分常数 _c_ 不会自动显示为滑动条。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntegralSymbolic(3x^2)++` yields stem:[x^3+c_{1}].
+
+[.lang-zh]
+`++IntegralSymbolic(3x^2)++` 得到 stem:[x^3+c_{1}]。
+====
+
+IntegralSymbolic(<Function>, <Variable>)::
+
+[.lang-en]
+  Gives the partial symbolic integral with respect to the given variable. The constant of integration _c_ is not shown
+  automatically as a slider.
+
+[.lang-zh]
+  求关于给定变量的偏符号积分。积分常数 _c_ 不会自动显示为滑动条。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntegralSymbolic(x³+3x y, x)++` gives _stem:[ \frac{1}{4}x^4] + stem:[\frac{3}{2} x² y+c_{1} ]_ .
+
+[.lang-zh]
+`++IntegralSymbolic(x³+3x y, x)++` 得到 _stem:[ \frac{1}{4}x^4] + stem:[\frac{3}{2} x² y+c_{1} ]_ 。
+====

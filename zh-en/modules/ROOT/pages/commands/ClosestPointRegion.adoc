@@ -1,0 +1,12 @@
+:page-revisar:
+= ClosestPointRegion Command / ClosestPointRegion 命令
+:page-en: commands/ClosestPointRegion
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ClosestPointRegion( <Region>, <Point> )::
+
+[.lang-en]
+  Returns a new point on the xref:/Geometric_Objects.adoc[region] which is the closest to a selected point.
+
+[.lang-zh]
+  返回 xref:/Geometric_Objects.adoc[区域] 上距离所选点最近的新点。

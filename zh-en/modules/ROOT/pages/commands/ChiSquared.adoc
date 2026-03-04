@@ -1,0 +1,48 @@
+:page-revisar:
+= ChiSquared Command / ChiSquared 命令
+:page-en: commands/ChiSquared
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ChiSquared( <Degrees of Freedom>, <Variable Value> )::
+
+[.lang-en]
+  Calculates the value of the cumulative distribution function of a Chi squared distribution at _variable value_ _v_, i.e. the
+  probability _P(X ≤ v)_ where _X_ is a random variable with a Chi squared distribution with the given _degrees of freedom_.
+
+[.lang-zh]
+  计算卡方分布在 _变量值_ _v_ 处的累积分布函数值，即概率 _P(X ≤ v)_，其中 _X_ 是具有给定 _自由度_ 的卡方分布随机变量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ChiSquared(4, 3)++` yields stem:[\gamma\left(2, \frac{3}{2}\right)], which is approximately _0.44_.
+
+[.lang-zh]
+`++ChiSquared(4, 3)++` 得到 stem:[\gamma\left(2, \frac{3}{2}\right)]，约为 _0.44_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given _x_-coordinate's value, that is the area under the Chi squared distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定 _x_ 坐标值处的概率，即卡方分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+ChiSquared( <Degrees of Freedom>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, calculates the value of the cumulative distribution function of a Chi squared distribution with given _degrees of freedom_ at the given _variable value_, otherwise it calculates the probability density function of the distribution at _variable value_.
+
+[.lang-zh]
+  如果 _Cumulative = true_，计算具有给定 _自由度_ 的卡方分布在给定 _variable value_ 处的累积分布函数值，否则计算该分布在 _variable value_ 处的概率密度函数值。
+
+ChiSquared( <Degrees of Freedom>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of a https://en.wikipedia.org/wiki/Chi-square_distribution[Chi squared
+  distribution] with the given degrees of freedom, othewise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  如果 _Cumulative = true_，创建具有给定自由度的 https://en.wikipedia.org/wiki/Chi-square_distribution[卡方分布] 的累积分布函数 (cdf)，否则创建该分布的概率密度函数 (pdf)。

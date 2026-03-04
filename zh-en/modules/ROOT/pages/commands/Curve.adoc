@@ -1,0 +1,56 @@
+:page-revisar:
+= Curve Command / Curve 命令
+:page-en: commands/Curve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Curve( <Expression>, <Expression>, <Parameter Variable>, <Start Value>, <End Value> )::
+
+[.lang-en]
+  Yields the Cartesian xref:/Curves.adoc[parametric curve] for the given _x_-expression (first <Expression>) and
+  _y_-expression (second <Expression>) (using parameter variable) within the given interval [_Start Value_, _End
+  Value_].
+
+[.lang-zh]
+  返回由给定的 _x_ 表达式（第一个 <Expression>）和 _y_ 表达式（第二个 <Expression>）在给定区间 [_Start Value_, _End Value_] 内（使用参数变量）定义的笛卡尔 xref:/Curves.adoc[参数曲线]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Curve(2 cos(t), 2 sin(t), t, 0, 2π)++` creates a circle with radius _2_ around the origin of the coordinate system.
+
+[.lang-zh]
+`++Curve(2 cos(t), 2 sin(t), t, 0, 2π)++` 创建一个以坐标原点为圆心、半径为 _2_ 的圆。
+====
+
+Curve( <Expression> , <Expression> , <Expression> , <Parameter Variable> , <Start Value> , <End Value> )::
+
+[.lang-en]
+  Yields the 3D Cartesian parametric curve for the given _x_-expression (first <Expression>), _y_-expression (second
+  <Expression>) and _z_-expression (third <Expression>) (using parameter variable) within the given interval [_Start
+  Value_, _End Value_].
+
+[.lang-zh]
+  返回由给定的 _x_ 表达式（第一个 <Expression>）、_y_ 表达式（第二个 <Expression>）和 _z_ 表达式（第三个 <Expression>）在给定区间 [_Start Value_, _End Value_] 内（使用参数变量）定义的三维笛卡尔参数曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Curve(cos(t), sin(t), t, t, 0, 10π)++` creates a 3D spiral.
+
+[.lang-zh]
+`++Curve(cos(t), sin(t), t, t, 0, 10π)++` 创建一条三维螺旋线。
+====
+
+[NOTE]
+====
+[.lang-en]
+* _End Value_ must be greater than or equal to _Start Value_ and both must be finite.
+* _x_, _y_ and _z_ are not allowed as parameter variables.
+* See xref:/Curves.adoc[Curves] for details, also see the xref:/commands/Derivative.adoc[Derivative Command] and the
+xref:/commands/ParametricDerivative.adoc[Parametric Derivative Command].
+
+[.lang-zh]
+* _End Value_ 必须大于或等于 _Start Value_，且两者必须是有限值。
+* _x_、_y_ 和 _z_ 不允许用作参数变量。
+* 详情请参阅 xref:/Curves.adoc[曲线]，另请参阅 xref:/commands/Derivative.adoc[Derivative 命令] 和 xref:/commands/ParametricDerivative.adoc[ParametricDerivative 命令]。
+====

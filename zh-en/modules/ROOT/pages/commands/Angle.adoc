@@ -1,0 +1,271 @@
+:page-revisar:
+= Angle Command / Angle 命令
+:page-en: commands/Angle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Angle( <Object> )
+
+[.lang-en]
+* *Conic:* Returns the angle of twist of a conic section's major axis (see command xref:/commands/Axes.adoc[Axes]).
+
+[.lang-zh]
+* *圆锥曲线 (Conic):* 返回圆锥曲线长轴的旋转角（参见命令 xref:/commands/Axes.adoc[Axes]）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle(x²/4+y²/9=1)++` yields _90°_ or _1.57_ if the default angle unit is _radians_.
+
+[.lang-zh]
+`++Angle(x²/4+y²/9=1)++` 得到 _90°_，如果默认角度单位为__弧度__则为 _1.57_。
+====
+
+[NOTE]
+====
+[.lang-en]
+It is not possible to change the Angle Unit to Radian in GeoGebra 5.0 Web and Tablet App Version.
+
+[.lang-zh]
+在 GeoGebra 5.0 网页版和平板应用版本中，无法将角度单位更改为弧度。
+====
+
+[.lang-en]
+* *Vector:* Returns the angle between the _x_-axis and given vector.
+
+[.lang-zh]
+* *向量 (Vector):* 返回 _x_ 轴与给定向量之间的角度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle(Vector((1, 1)))++` yields _45°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+`++Angle(Vector((1, 1)))++` 得到 _45°_ 或对应的__弧度__值。
+====
+
+[.lang-en]
+* *Point:* Returns the angle between the _x_-axis and the position vector of the given point.
+
+[.lang-zh]
+* *点 (Point):* 返回 _x_ 轴与给定点的位置向量之间的角度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle((1, 1))++` yields _45°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+`++Angle((1, 1))++` 得到 _45°_ 或对应的__弧度__值。
+====
+
+[.lang-en]
+* *Number:* Converts the number into an angle (result in [0,360°] or [0,2π] depending on the default angle unit).
+
+[.lang-zh]
+* *数值 (Number):* 将数值转换为角度（结果在 [0,360°] 或 [0,2π] 范围内，取决于默认角度单位）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle(20)++` yields _65.92°_ when the default unit for angles is _degrees_.
+
+[.lang-zh]
+`++Angle(20)++` 当默认角度单位为__度__时，得到 _65.92°_。
+====
+
+[.lang-en]
+* *Polygon:* Creates all angles of a polygon in mathematically positive orientation (counter clockwise).
+
+[.lang-zh]
+* *多边形 (Polygon):* 按数学正方向（逆时针）创建多边形的所有角。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle(Polygon((4, 1), (2, 4), (1, 1)))++` yields _56.31°_, _52.13°_ and _71.57°_ or the corresponding values in
+_radians_.
+
+[.lang-zh]
+`++Angle(Polygon((4, 1), (2, 4), (1, 1)))++` 得到 _56.31°_、_52.13°_ 和 _71.57°_，或对应的__弧度__值。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the polygon was created in counter clockwise orientation, you get the interior angles. If the polygon was created in
+clockwise orientation, you get the exterior angles.
+
+[.lang-zh]
+如果多边形是按逆时针方向创建的，则得到内角。如果多边形是按顺时针方向创建的，则得到外角。
+====
+
+Angle( <Vector>, <Vector> )::
+
+[.lang-en]
+  Returns the angle between two vectors (result in [0,360°] or [0,2π] depending on the default angle unit).
+
+[.lang-zh]
+  返回两个向量之间的角度（结果在 [0,360°] 或 [0,2π] 范围内，取决于默认角度单位）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle(Vector((1, 1)), Vector((2, 5)))++` yields _23.2°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+`++Angle(Vector((1, 1)), Vector((2, 5)))++` 得到 _23.2°_ 或对应的__弧度__值。
+====
+
+Angle( <Line>, <Line> )::
+
+[.lang-en]
+  Returns the angle between the direction vectors of two lines (result in [0,360°] or [0,2π] depending on the default
+  angle unit).
+
+[.lang-zh]
+  返回两条直线方向向量之间的角度（结果在 [0,360°] 或 [0,2π] 范围内，取决于默认角度单位）。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Angle(y = x + 2, y = 2x + 3)++` yields _18.43°_ or the corresponding value in _radians_.
+* `++Angle(Line((-2, 0, 0), (0, 0, 2)), Line((2, 0, 0), (0, 0, 2)))++` yields _90°_ or the corresponding value in
+_radians_.
+
+and in _CAS View_ :
+
+* `++Angle(x + 2,  2x + 3)++` yields stem:[acos \left( 3 \cdot \frac{\sqrt{10}}{10} \right)].
+* Define `++f(x) := x + 2++` and `++g(x) := 2x + 3++` then command `++Angle(f(x), g(x))++` yields stem:[acos \left(3
+\cdot \frac{\sqrt{10}}{10} \right)].
+
+[.lang-zh]
+* `++Angle(y = x + 2, y = 2x + 3)++` 得到 _18.43°_ 或对应的__弧度__值。
+* `++Angle(Line((-2, 0, 0), (0, 0, 2)), Line((2, 0, 0), (0, 0, 2)))++` 得到 _90°_ 或对应的__弧度__值。
+
+在 _CAS 视图_ 中：
+
+* `++Angle(x + 2,  2x + 3)++` 得到 stem:[acos \left( 3 \cdot \frac{\sqrt{10}}{10} \right)]。
+* 定义 `++f(x) := x + 2++` 和 `++g(x) := 2x + 3++`，然后命令 `++Angle(f(x), g(x))++` 得到 stem:[acos \left(3
+\cdot \frac{\sqrt{10}}{10} \right)]。
+====
+
+Angle( <Line>, <Plane> )::
+
+[.lang-en]
+  Returns the angle between the line and the plane.
+
+[.lang-zh]
+  返回直线与平面之间的角度。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Angle(Line((1, 2, 3),(-2, -2, 0)), z = 0)++` yields _30.96°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+* `++Angle(Line((1, 2, 3),(-2, -2, 0)), z = 0)++` 得到 _30.96°_ 或对应的__弧度__值。
+====
+
+Angle( <Plane>, <Plane> )::
+
+[.lang-en]
+  Returns the angle between the two given planes.
+
+[.lang-zh]
+  返回两个给定平面之间的角度。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Angle(2x - y + z = 0, z = 0)++` yields _114.09°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+* `++Angle(2x - y + z = 0, z = 0)++` 得到 _114.09°_ 或对应的__弧度__值。
+====
+
+Angle( <Point>, <Apex>, <Point> )::
+
+[.lang-en]
+  Returns the angle defined by the given points (result in [0,360°] or [0,2π] depending on the default angle unit).
+
+[.lang-zh]
+  返回由给定点定义的角度（结果在 [0,360°] 或 [0,2π] 范围内，取决于默认角度单位）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle((1, 1), (1, 4), (4, 2))++` yields _56.31°_ or the corresponding value in _radians_.
+
+[.lang-zh]
+`++Angle((1, 1), (1, 4), (4, 2))++` 得到 _56.31°_ 或对应的__弧度__值。
+====
+
+Angle( <Point>, <Apex>, <Angle> )::
+
+[.lang-en]
+  Returns the angle of size _α_ drawn from _point_ with _apex_.
+
+[.lang-zh]
+  返回从__点 (point)__到__顶点 (apex)__绘制的大小为 _α_ 的角。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Angle((0, 0), (3, 3), 30°)++` yields _30°_ and the point _(1.9, -1.1)_.
+
+[.lang-zh]
+* `++Angle((0, 0), (3, 3), 30°)++` 得到 _30°_ 和点 _(1.9, -1.1)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The point _Rotate( <Point>, <Angle>, <Apex> )_ is created as well.
+
+[.lang-zh]
+同时会创建点 _Rotate( <Point>, <Angle>, <Apex> )_。
+====
+
+Angle( <Point>, <Point>, <Point>, <Direction> )::
+
+[.lang-en]
+  Returns the angle defined by the points and the given _Direction_, that may be a line or a plane (result in [0,360°]
+  or [0,2π] depending on the default angle unit).
+
+[.lang-zh]
+  返回由这些点和给定的__方向 (Direction)__定义的角度，方向可以是直线或平面（结果在 [0,360°] 或 [0,2π] 范围内，取决于默认角度单位）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Angle((1, -1, 0),(0, 0, 0),(-1, -1, 0), zAxis)++` yields _270°_ and
+`++Angle((-1, -1, 0),(0, 0, 0),(1, -1, 0), zAxis)++` yields _90°_ or the corresponding values in _radians_.
+
+[.lang-zh]
+`++Angle((1, -1, 0),(0, 0, 0),(-1, -1, 0), zAxis)++` 得到 _270°_，而
+`++Angle((-1, -1, 0),(0, 0, 0),(1, -1, 0), zAxis)++` 得到 _90°_，或对应的__弧度__值。
+====
+
+[NOTE]
+====
+[.lang-en]
+Using a _Direction_ allows to bypass the standard display of angles in 3__D__ which can be set as just [0,180°] or
+[180°,360°], so that given three points _A_, _B_, _C_ in 3__D__ the commands `++Angle(A, B, C)++` and
+`++Angle(C, B, A)++` return their real measure instead of the one restricted to the set intervals.
+
+[.lang-zh]
+使用__方向 (Direction)__可以绕过 3__D__ 中角度的标准显示方式（该方式可设置为仅 [0,180°] 或 [180°,360°]），这样对于 3__D__ 中的三个点 _A_、_B_、_C_，命令 `++Angle(A, B, C)++` 和 `++Angle(C, B, A)++` 将返回其实际度量值，而不是限制在设定区间内的值。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:20px-Mode_angle.svg.png[Mode angle.svg,width=20,height=20] xref:/tools/Angle.adoc[Angle] and
+image:20px-Mode_anglefixed.svg.png[Mode anglefixed.svg,width=20,height=20] xref:/tools/Angle_with_Given_Size.adoc[Angle
+with Given Size] tools.
+
+[.lang-zh]
+另请参阅 image:20px-Mode_angle.svg.png[Mode angle.svg,width=20,height=20] xref:/tools/Angle.adoc[角度 (Angle)] 和
+image:20px-Mode_anglefixed.svg.png[Mode anglefixed.svg,width=20,height=20] xref:/tools/Angle_with_Given_Size.adoc[已知大小的角 (Angle with Given Size)] 工具。
+====

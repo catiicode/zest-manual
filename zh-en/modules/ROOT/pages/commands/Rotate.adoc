@@ -1,0 +1,58 @@
+:page-revisar:
+= Rotate Command / Rotate 命令
+:page-en: commands/Rotate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Rotate( <Object>, <Angle> )::
+
+[.lang-en]
+  Rotates the xref:/Geometric_Objects.adoc[geometric object] by the angle around the axis origin.
+
+[.lang-zh]
+  将 xref:/Geometric_Objects.adoc[几何对象 (geometric object)] 绕原点旋转给定角度。
+
+Rotate( <Object>, <Angle>, <Point> )::
+
+[.lang-en]
+  Rotates the geometric object by the angle around the given point.
+
+[.lang-zh]
+  将几何对象绕给定点旋转给定角度。
+
+Rotate( <Object>, <Angle>, <Axis of Rotation>)::
+
+[.lang-en]
+  Rotates the geometric object by the angle around the given axis of rotation.
+
+[.lang-zh]
+  将几何对象绕给定旋转轴旋转给定角度。
+
+Rotate( <Object>, <Angle>, <Point on Axis>, <Axis Direction or Plane> )::
+
+[.lang-en]
+  Rotates the geometric object by the angle around the axis defined by the given point and the axis direction or plane.
+
+[.lang-zh]
+  将几何对象绕由给定点和轴方向或平面所确定的轴旋转给定角度。
+
+[NOTE]
+====
+[.lang-en]
+* Vectors are not rotated around axis origin, but around their initial point.
+* When a polygon, segment, arc, etc. is rotated, also images of the vertices / endpoints and sides (in case of polygon)
+are created.
+* This command also rotates images.
+* For text rotation use xref:/commands/RotateText.adoc[RotateText Command].
+* See also image:24px-Mode_rotatebyangle.svg.png[Mode rotatebyangle.svg,width=24,height=24]
+xref:/tools/Rotate_around_Point.adoc[Rotate around Point] and image:24px-Mode_rotatearoundline.svg.png[Mode
+rotatearoundline.svg,width=24,height=24] xref:/tools/Rotate_around_Line.adoc[Rotate around Line] tools.
+
+[.lang-zh]
+* 向量不是绕原点旋转，而是绕其起始点旋转。
+* 当旋转多边形、线段、弧等对象时，也会创建顶点/端点和边（对于多边形）的像。
+* 此命令也可以旋转图像。
+* 要旋转文本，请使用 xref:/commands/RotateText.adoc[RotateText 命令]。
+* 另请参阅 image:24px-Mode_rotatebyangle.svg.png[Mode rotatebyangle.svg,width=24,height=24]
+xref:/tools/Rotate_around_Point.adoc[绕点旋转 (Rotate around Point)] 和 image:24px-Mode_rotatearoundline.svg.png[Mode
+rotatearoundline.svg,width=24,height=24] xref:/tools/Rotate_around_Line.adoc[绕线旋转 (Rotate around Line)] 工具。
+====

@@ -1,0 +1,49 @@
+:page-revisar:
+= VerticalText Command / VerticalText 命令
+:page-en: commands/VerticalText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+VerticalText( <Text> )::
+
+[.lang-en]
+  Creates a xref:/LaTeX.adoc[LaTeX] xref:/Texts.adoc[text], containing the given text rotated 90° counter-clockwise.
+
+[.lang-zh]
+  创建一个 xref:/LaTeX.adoc[LaTeX] xref:/Texts.adoc[文本 (text)]，将给定文本逆时针旋转 90°。
+
+[NOTE]
+====
+[.lang-en]
+* The text needs to be enclosed in double quotes `++"++`.
+* The text is rotated such that the top left corner (also known as Corner 4) of the box containing it is placed at the origin of the coordinate system.
+
+[.lang-zh]
+* 文本需要用双引号 `++"++` 括起来。
+* 文本旋转后，其包含框的左上角（也称为角点 4）位于坐标系的原点处。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++VerticalText("a = 5")++` creates the LaTeX text "_a_ = 5" displayed vertically, with its top left corner at (0,0)
+
+[.lang-zh]
+* `++VerticalText("a = 5")++` 创建竖直显示的 LaTeX 文本 "_a_ = 5"，其左上角位于 (0,0)
+====
+
+VerticalText( <Text>, <Point> )::
+
+[.lang-en]
+  Creates at the given point a xref:/LaTeX.adoc[LaTeX] xref:/Texts.adoc[text], containing the given text rotated 90° counter-clockwise.
+
+[.lang-zh]
+  在给定点处创建一个 xref:/LaTeX.adoc[LaTeX] xref:/Texts.adoc[文本 (text)]，将给定文本逆时针旋转 90°。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++VerticalText("GeoGebra", (6, 6))++` creates the LaTeX text "_GeoGebra_" displayed vertically, with its top left corner at (6,6)
+
+[.lang-zh]
+* `++VerticalText("GeoGebra", (6, 6))++` 创建竖直显示的 LaTeX 文本 "_GeoGebra_"，其左上角位于 (6,6)
+====

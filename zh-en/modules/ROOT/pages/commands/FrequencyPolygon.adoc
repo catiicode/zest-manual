@@ -1,0 +1,69 @@
+:page-revisar:
+= FrequencyPolygon Command / FrequencyPolygon 命令
+:page-en: commands/FrequencyPolygon
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+Frequency polygon is a line graph drawn by joining all the midpoints of the top of the bars of a histogram. Therefore
+usage of this command is the same as usage of xref:/commands/Histogram.adoc[Histogram Command].
+
+[.lang-zh]
+频率折线图是通过连接直方图各柱顶部中点而绘制的折线图。因此，此命令的用法与 xref:/commands/Histogram.adoc[Histogram 命令] 相同。
+====
+
+FrequencyPolygon( <List of Class Boundaries>, <List of Heights> )::
+
+[.lang-en]
+  Creates a frequency polygon with vertices in given heights. The class boundaries determine the x-coordinate of each
+  vertex.
+
+[.lang-zh]
+  创建一个具有给定高度的顶点的频率折线图。分组边界决定每个顶点的 x 坐标。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FrequencyPolygon({0, 1, 2, 3, 4, 5}, {2, 6, 8, 3, 1})++` creates the corresponding line graph.
+
+[.lang-zh]
+`++FrequencyPolygon({0, 1, 2, 3, 4, 5}, {2, 6, 8, 3, 1})++` 创建对应的折线图。
+====
+
+FrequencyPolygon( <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor (optional)> )::
+
+[.lang-en]
+  Creates a frequency polygon using the raw data. The class boundaries determine the x-coordinates of vertices and are
+  used to determine how many data elements lie in each class. The y-coordinate of a vertex is determined as follows
+  * If _Use Density = true_, height = (Density Scale Factor) * (class frequency) / (class width)
+  * If _Use Density = false_, height = class frequency
+
+[.lang-zh]
+  使用原始数据创建频率折线图。分组边界决定顶点的 x 坐标，并用于确定每个分组中有多少数据元素。顶点的 y 坐标按以下方式确定：
+  * 如果 _Use Density = true_，高度 = (Density Scale Factor) * (分组频率) / (分组宽度)
+  * 如果 _Use Density = false_，高度 = 分组频率
+
+[.lang-en]
+By default, Use Density = true and Density Scale Factor = 1.
+
+[.lang-zh]
+默认情况下，Use Density = true 且 Density Scale Factor = 1。
+
+FrequencyPolygon( <Boolean Cumulative>, <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density> , <Density Scale Factor (optional)> )::
+
+[.lang-en]
+  If Cumulative is true this creates a frequency polygon where each vertex y-coordinate equals the frequency of the
+  class plus the sum of all previous frequencies.
+
+[.lang-zh]
+  如果 Cumulative 为 true，则创建一个频率折线图，其中每个顶点的 y 坐标等于该分组的频率加上所有前面分组的频率之和。
+
+[NOTE]
+====
+[.lang-en]
+For further examples see xref:/commands/Histogram.adoc[Histogram Command].
+
+[.lang-zh]
+更多示例请参阅 xref:/commands/Histogram.adoc[Histogram 命令]。
+====

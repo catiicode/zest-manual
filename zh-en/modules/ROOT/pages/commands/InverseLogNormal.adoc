@@ -1,0 +1,29 @@
+:page-revisar:
+= InverseLogNormal Command / InverseLogNormal 命令
+:page-en: commands/InverseLogNormal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseLogNormal( <Mean>, <Standard Deviation>, <Probability> )::
+
+[.lang-en]
+  Computes the inverse of the cumulative distribution function of a
+  https://en.wikipedia.org/wiki/Log-normal_distribution[log-normal distribution] at probability _p_, where the log-normal
+  distribution is defined by the given parameters _mean_ and _standard deviation_.
+  In other words, it finds _t_ such that _P(X ≤ t) = p_, where _X_ is a log-normal random variable.
+  Probability _p_ must be a value in the closed interval [_0, 1_].
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/Log-normal_distribution[对数正态分布 (log-normal distribution)] 在概率 _p_ 处的累积分布函数的逆函数值，其中对数正态分布由给定的参数__均值__和__标准差__定义。
+  换言之，它求出满足 _P(X ≤ t) = p_ 的 _t_，其中 _X_ 是对数正态随机变量。
+  概率 _p_ 必须是闭区间 [_0, 1_] 内的值。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++InverseLogNormal(10, 20, 1/3)++` returns _3.997_.
+* `++InverseLogNormal(1000, 2, 1)++` returns stem:[ \infty ].
+
+[.lang-zh]
+* `++InverseLogNormal(10, 20, 1/3)++` 返回 _3.997_。
+* `++InverseLogNormal(1000, 2, 1)++` 返回 stem:[ \infty ]。
+====

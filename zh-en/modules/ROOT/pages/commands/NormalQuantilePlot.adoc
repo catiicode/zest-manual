@@ -1,0 +1,14 @@
+:page-revisar:
+= NormalQuantilePlot Command / NormalQuantilePlot 命令
+:page-en: commands/NormalQuantilePlot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+NormalQuantilePlot( <List of Raw Data> )::
+
+[.lang-en]
+  Creates a normal quantile plot from the given list of data and draws a line through the points showing the ideal plot
+  for exactly normal data. Points are formed by plotting data values on the _x_-axis against their expected normal score
+  (Z-score) on the _y_-axis. More precisely the _y_-values are computed using Filliben's estimate.
+
+[.lang-zh]
+  根据给定的数据列表创建正态分位图，并绘制一条穿过各点的直线，显示完全正态数据的理想图形。各点通过在 _x_ 轴上绘制数据值、在 _y_ 轴上绘制其对应的期望正态得分（Z 分数）来形成。更准确地说，_y_ 值是使用 Filliben 估计法计算的。

@@ -1,0 +1,120 @@
+:page-revisar:
+= PerpendicularLine Command / PerpendicularLine 命令
+:page-en: commands/PerpendicularLine
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PerpendicularLine( <Point>, <Line> )::
+
+[.lang-en]
+  Creates a line through the point perpendicular to the given line.
+
+[.lang-zh]
+  创建过给定点且垂直于给定直线的直线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++c: -3x + 4y = -6++` be a line and `++A = (-2, -3)++` a point. `++PerpendicularLine(A, c)++` yields the line _d_:
+-4__x__ - 3__y__ = 17.
+
+[.lang-zh]
+设 `++c: -3x + 4y = -6++` 为一条直线，`++A = (-2, -3)++` 为一个点。`++PerpendicularLine(A, c)++` 得到直线 _d_:
+-4__x__ - 3__y__ = 17。
+====
+
+[NOTE]
+====
+[.lang-en]
+For 3D objects a third argument is added to this command to specify the behavior: if 2D view is active, plane _z=0_ is
+used as third argument, if 3D view is active, _space_ is used instead. See PerpendicularLine( <Point>, <Line>, <Context>
+) further below for details.
+
+[.lang-zh]
+对于三维对象，此命令需要添加第三个参数来指定行为：如果二维视图处于活动状态，则使用平面 _z=0_ 作为第三个参数；如果三维视图处于活动状态，则使用__空间 (space)__代替。详情请参阅下文的 PerpendicularLine( <Point>, <Line>, <Context> )。
+====
+
+PerpendicularLine( <Point>, <Segment> )::
+
+[.lang-en]
+  Creates a line through the point perpendicular to the given segment.
+
+[.lang-zh]
+  创建过给定点且垂直于给定线段的直线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _c_ be the segment between the two points _A_ = (-3, 3) and _B_ = (0, 1). `++PerpendicularLine(A, c)++` yields the
+line _d: -3x + 2y = 15_.
+
+[.lang-zh]
+设 _c_ 为两点 _A_ = (-3, 3) 和 _B_ = (0, 1) 之间的线段。`++PerpendicularLine(A, c)++` 得到直线 _d: -3x + 2y = 15_。
+====
+
+PerpendicularLine( <Point>, <Vector> )::
+
+[.lang-en]
+  Creates a line through the point perpendicular to the given vector.
+
+[.lang-zh]
+  创建过给定点且垂直于给定向量的直线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++u = Vector((5, 3), (1, 1))++` and `++A = (-2, 0)++` a point. `++PerpendicularLine(A, u)++` yields the line _c: 2x
++ y = -4_.
+
+[.lang-zh]
+设 `++u = Vector((5, 3), (1, 1))++`，`++A = (-2, 0)++` 为一个点。`++PerpendicularLine(A, u)++` 得到直线 _c: 2x
++ y = -4_。
+====
+
+PerpendicularLine( <Point>, <Plane> )::
+
+[.lang-en]
+  Creates a perpendicular line to the plane through the given point.
+
+[.lang-zh]
+  创建过给定点且垂直于给定平面的直线。
+
+PerpendicularLine( <Line> , <Line> )::
+
+[.lang-en]
+  Creates a perpendicular line to the given lines through the intersection point of the two lines.
+
+[.lang-zh]
+  创建过两条直线交点且垂直于给定直线的直线。
+
+PerpendicularLine( <Point>, <Direction>, <Direction> )::
+
+[.lang-en]
+  Creates a perpendicular line to the given directions (that can be lines or vectors) through the given point.
+
+[.lang-zh]
+  创建过给定点且垂直于给定方向（可以是直线或向量）的直线。
+
+PerpendicularLine( <Point>, <Line>, <Context> )::
+
+[.lang-en]
+  Creates a perpendicular line to the line through the point and depending on the context.
+  * PerpendicularLine( <Point>, <Line>, <Plane> ) creates a perpendicular line to the given line through the point and
+  parallel to the plane.
+  * PerpendicularLine( <Point>, <Line>, space ) creates a perpendicular line to the given line through the point. The
+  two lines have an intersection point. This command yields undefined if the point is on the line in 3D.
+
+[.lang-zh]
+  根据上下文，创建过给定点且垂直于给定直线的直线。
+  * PerpendicularLine( <Point>, <Line>, <Plane> ) 创建过给定点且垂直于给定直线并平行于给定平面的直线。
+  * PerpendicularLine( <Point>, <Line>, space ) 创建过给定点且垂直于给定直线的直线。两条直线有一个交点。在三维空间中，如果该点在直线上，此命令返回未定义。
+
+[NOTE]
+====
+[.lang-en]
+See also image:22px-Mode_linebisector.svg.png[Mode linebisector.svg,width=22,height=22]
+xref:/tools/Perpendicular_Line.adoc[Perpendicular Line] tool.
+
+[.lang-zh]
+另请参阅 image:22px-Mode_linebisector.svg.png[Mode linebisector.svg,width=22,height=22]
+xref:/tools/Perpendicular_Line.adoc[垂线 (Perpendicular Line)] 工具。
+====

@@ -1,0 +1,21 @@
+:page-revisar:
+= IsDefined Command / IsDefined 命令
+:page-en: commands/IsDefined
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IsDefined( <Object> )::
+
+[.lang-en]
+  Returns _true_ or _false_ depending on whether the object is defined or not.
+
+[.lang-zh]
+  根据对象是否已定义，返回 _true_ 或 _false_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IsDefined(Circle((1,1), -2))++` returns _false_.
+
+[.lang-zh]
+`++IsDefined(Circle((1,1), -2))++` 返回 _false_。
+====

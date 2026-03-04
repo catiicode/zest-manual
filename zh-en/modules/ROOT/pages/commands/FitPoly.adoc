@@ -1,0 +1,67 @@
+:page-revisar:
+= FitPoly Command / FitPoly 命令
+:page-en: commands/FitPoly
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FitPoly( <List of Points>, <Degree of Polynomial> )::
+
+[.lang-en]
+  Calculates the polynomial regression model of given _degree_ that fits the specified _points_.
+
+[.lang-zh]
+  计算给定 _阶数_ 的多项式回归模型，以拟合指定的 _点_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitPoly({(-1, -1), (0, 1), (1, 1), (2, 5)}, 3)++` yields _f(x) = x^3^ - 1 x^2^ + 1_.
+
+[.lang-zh]
+`++FitPoly({(-1, -1), (0, 1), (1, 1), (2, 5)}, 3)++` 得到 _f(x) = x^3^ - 1 x^2^ + 1_。
+====
+
+FitPoly( <Freehand Function>, <Degree of Polynomial> )::
+
+[.lang-en]
+  Calculates the polynomial regression model of given _degree_ that fits a function drawn using the
+  xref:/tools/Freehand_Shape.adoc[Freehand Shape Tool].
+
+[.lang-zh]
+  计算给定 _阶数_ 的多项式回归模型，以拟合使用
+  xref:/tools/Freehand_Shape.adoc[手绘图形工具 (Freehand Shape Tool)] 绘制的函数。
+
+[NOTE]
+====
+[.lang-en]
+* To obtain a polynomial of degree _n_ the list must contain at least _n_ + 1 points.
+* See also xref:/commands/FitExp.adoc[FitExp Command], xref:/commands/FitLog.adoc[FitLog Command],
+xref:/commands/FitPow.adoc[FitPow Command] and xref:/commands/FitSin.adoc[FitSin Command].
+* When working with big/small numbers, consider normalizing them for a more accurate result. See
+xref:/commands/Normalize.adoc[Normalize Command].
+
+[.lang-zh]
+* 要获得 _n_ 次多项式，列表中至少需要 _n_ + 1 个点。
+* 另请参阅 xref:/commands/FitExp.adoc[FitExp 命令]、xref:/commands/FitLog.adoc[FitLog 命令]、
+xref:/commands/FitPow.adoc[FitPow 命令] 和 xref:/commands/FitSin.adoc[FitSin 命令]。
+* 如果处理的数值很大或很小，建议先进行标准化以获得更精确的结果，参见
+xref:/commands/Normalize.adoc[Normalize 命令]。
+====
+
+== CAS Syntax / CAS 语法
+
+FitPoly( <List of Points>, <Degree of Polynomial> )::
+
+[.lang-en]
+  Calculates the polynomial regression model of given _degree_ that fits the specified _points_.
+
+[.lang-zh]
+  计算给定 _阶数_ 的多项式回归模型，以拟合指定的 _点_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitPoly({(-1, -1), (0, 1), (1, 1), (2, 5)}, 3)++` yields _x^3^ - x^2^ + 1_.
+
+[.lang-zh]
+`++FitPoly({(-1, -1), (0, 1), (1, 1), (2, 5)}, 3)++` 得到 _x^3^ - x^2^ + 1_。
+====

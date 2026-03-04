@@ -1,0 +1,35 @@
+:page-revisar:
+= Cylinder Command / Cylinder 命令
+:page-en: commands/Cylinder
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cylinder( <Circle>, <Height> )::
+
+[.lang-en]
+  Creates a cylinder with given base and given height.
+
+[.lang-zh]
+  创建具有给定底面和给定高的圆柱。
+
+Cylinder( <Point>, <Point>, <Radius> )::
+
+[.lang-en]
+  Creates a cylinder with given radius and with given points as the centers of the top and bottom.
+
+[.lang-zh]
+  创建具有给定半径、以给定两点分别为上下底面圆心的圆柱。
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/InfiniteCylinder.adoc[InfiniteCylinder] command and the
+image:24px-Mode_cylinder.svg.png[Mode cylinder.svg,width=24,height=24] xref:/tools/Cylinder.adoc[Cylinder] and
+image:24px-Mode_extrusion.svg.png[Mode extrusion.svg,width=24,height=24]
+xref:/tools/Extrude_to_Prism_or_Cylinder.adoc[Extrude to Prism or Cylinder] tools.
+
+[.lang-zh]
+另请参阅 xref:/commands/InfiniteCylinder.adoc[InfiniteCylinder] 命令和
+image:24px-Mode_cylinder.svg.png[Mode cylinder.svg,width=24,height=24] xref:/tools/Cylinder.adoc[圆柱 (Cylinder)] 及
+image:24px-Mode_extrusion.svg.png[Mode extrusion.svg,width=24,height=24]
+xref:/tools/Extrude_to_Prism_or_Cylinder.adoc[拉伸为棱柱或圆柱 (Extrude to Prism or Cylinder)] 工具。
+====

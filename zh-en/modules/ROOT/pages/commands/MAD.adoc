@@ -1,0 +1,48 @@
+:page-revisar:
+= MAD Command / MAD 命令
+:page-en: commands/MAD
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+MAD( <List of Numbers> )::
+
+[.lang-en]
+  Calculates the https://en.wikipedia.org/wiki/Average_absolute_deviation[Mean Absolute Deviation] of the numbers in the
+  list.
+
+[.lang-zh]
+  计算列表中数值的 https://en.wikipedia.org/wiki/Average_absolute_deviation[平均绝对偏差]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++MAD({1, 2, 3, 4, 5})++` yields _1.2_
+
+[.lang-zh]
+`++MAD({1, 2, 3, 4, 5})++` 得到 _1.2_
+====
+
+MAD( <List of Numbers>, <List of Frequencies> )::
+
+[.lang-en]
+  Calculates the weighted _mean absolute deviation_ of the given numbers.
+
+[.lang-zh]
+  计算给定数值的加权 _平均绝对偏差_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++MAD({20, 40, 41, 42, 40, 54}, {20, 6, 4, 5, 2})++` yields _5.79_
+
+[.lang-zh]
+`++MAD({20, 40, 41, 42, 40, 54}, {20, 6, 4, 5, 2})++` 得到 _5.79_
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SD.adoc[SD Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/SD.adoc[SD 命令]。
+====

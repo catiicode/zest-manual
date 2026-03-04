@@ -1,0 +1,111 @@
+:page-revisar:
+= Coefficients Command / Coefficients 命令
+:page-en: commands/Coefficients
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Coefficients( <Polynomial> )::
+
+[.lang-en]
+  Yields the list of all coefficients stem:[a_k,a_{k-1},\ldots,a_1, a_0] of the polynomial
+  stem:[a_k x^k+a_{k-1}x^{k-1}+\cdots+a_1 x+a_0].
+
+[.lang-zh]
+  返回多项式 stem:[a_k x^k+a_{k-1}x^{k-1}+\cdots+a_1 x+a_0] 的所有系数列表
+  stem:[a_k,a_{k-1},\ldots,a_1, a_0]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Coefficients(x^3 - 3 x^2 + 3 x)++` yields _{1, -3, 3, 0}_.
+
+[.lang-zh]
+`++Coefficients(x^3 - 3 x^2 + 3 x)++` 得到 _{1, -3, 3, 0}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+For non-polynomial curves obtained using one the fitting commands e.g. `++f(x) = FitExp(l1)++`, the command
+`++Coefficients(f)++` will return the list of the calculated parameters.
+
+[.lang-zh]
+对于使用拟合命令获得的非多项式曲线，例如 `++f(x) = FitExp(l1)++`，命令
+`++Coefficients(f)++` 将返回计算得到的参数列表。
+====
+
+Coefficients( <Conic> )::
+
+[.lang-en]
+  Returns the list of the coefficients _a_, _b_, _c_, _d_, _e_, _f_ of a conic in standard form: stem:[a\cdot x^2 + b\cdot
+  y^2 + c + d\cdot x\cdot y + e\cdot x + f\cdot y = 0]
+
+[.lang-zh]
+  返回圆锥曲线标准形式 stem:[a\cdot x^2 + b\cdot
+  y^2 + c + d\cdot x\cdot y + e\cdot x + f\cdot y = 0] 的系数列表 _a_、_b_、_c_、_d_、_e_、_f_
+
+[NOTE]
+====
+[.lang-en]
+For a line in implicit form _l: ax + by + c = 0_ it is possible to obtain the coefficients using the syntax _x_(_l_),
+_y_(_l_), _z_(_l_).
+
+[.lang-zh]
+对于隐式形式的直线 _l: ax + by + c = 0_，可以使用语法 _x_(_l_)、_y_(_l_)、_z_(_l_) 来获取系数。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Given line `++l: 3x + 2y - 2 = 0++`:
+
+
+* `++x(l)++` returns 3
+* `++y(l)++` returns 2
+* `++z(l)++` returns -2
+
+[.lang-zh]
+给定直线 `++l: 3x + 2y - 2 = 0++`：
+
+
+* `++x(l)++` 返回 3
+* `++y(l)++` 返回 2
+* `++z(l)++` 返回 -2
+====
+
+== CAS Syntax
+
+Coefficients( <Polynomial> )::
+
+[.lang-en]
+  Yields the list of all coefficients of the polynomial in the main variable.
+
+[.lang-zh]
+  返回多项式中主变量的所有系数列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Coefficients(x^3 - 3 x^2 + 3 x)++` yields _{1, -3, 3, 0}_.
+
+[.lang-zh]
+`++Coefficients(x^3 - 3 x^2 + 3 x)++` 得到 _{1, -3, 3, 0}_。
+====
+
+Coefficients( <Polynomial>, <Variable> )::
+
+[.lang-en]
+  Yields the list of all coefficients of the polynomial in the given variable.
+
+[.lang-zh]
+  返回多项式中给定变量的所有系数列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Coefficients(a^3 - 3 a^2 + 3 a, a)++` yields _{1, -3, 3, 0}_.
+* `++Coefficients(a^3 - 3 a^2 + 3 a, x)++` yields {__a__³ - 3 __a__² + 3 _a_}.
+
+[.lang-zh]
+* `++Coefficients(a^3 - 3 a^2 + 3 a, a)++` 得到 _{1, -3, 3, 0}_。
+* `++Coefficients(a^3 - 3 a^2 + 3 a, x)++` 得到 {__a__³ - 3 __a__² + 3 _a_}。
+====

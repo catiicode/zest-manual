@@ -1,0 +1,48 @@
+:page-revisar:
+= Substitute Command / Substitute 命令
+:page-en: commands/Substitute
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+Substitute( <Expression>, <from>, <to> )::
+
+[.lang-en]
+  Replaces in _expression_ all occurrences of _from_ with _to_ and evaluates the result when variables are substituted with values.
+
+[.lang-zh]
+  将 _expression_ 中所有出现的 _from_ 替换为 _to_，当变量被替换为数值时对结果进行求值。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Substitute((3 m - 3)^2 - (m + 3)^2, m, a)++` yields _8 a^2^ - 24 a_.
+
+* `++Substitute((3 m - 3)^2 - (m + 3)^2, m, 2)++` yields _-16_.
+
+[.lang-zh]
+* `++Substitute((3 m - 3)^2 - (m + 3)^2, m, a)++` 得到 _8 a^2^ - 24 a_。
+
+* `++Substitute((3 m - 3)^2 - (m + 3)^2, m, 2)++` 得到 _-16_。
+====
+
+Substitute( <Expression>, <Substitution List> )::
+
+[.lang-en]
+  Replaces in _expression_ every occurrence of the variables in the _substitution list_ with the corresponding terms or values, and evaluates numerical substitutions.
+
+[.lang-zh]
+  将 _expression_ 中 _substitution list_（替换列表）中每个变量的出现替换为对应的项或值，并对数值替换进行求值。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Substitute(2x + 3y - z, {x = a, y = 2, z = b})++` yields _2a - b + 6_.
+
+* `++Substitute(2x + 3y - z, x = a, y = 2, z = b)++` yields _2a - b + 6_.
+
+[.lang-zh]
+* `++Substitute(2x + 3y - z, {x = a, y = 2, z = b})++` 得到 _2a - b + 6_。
+
+* `++Substitute(2x + 3y - z, x = a, y = 2, z = b)++` 得到 _2a - b + 6_。
+====

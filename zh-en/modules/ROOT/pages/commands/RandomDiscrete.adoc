@@ -1,0 +1,12 @@
+:page-revisar:
+= RandomDiscrete Command / RandomDiscrete 命令
+:page-en: commands/RandomDiscrete
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomDiscrete( <List>, <List> )::
+
+[.lang-en]
+  Returns a random number from the first list according to the (relative) probability distribution defined in the second list. The two lists must have the same length, and the sum of values in the second list may not be 1, since the probabilities are normalized.
+
+[.lang-zh]
+  根据第二个列表定义的（相对）概率分布，从第一个列表中返回一个随机数。两个列表的长度必须相同，第二个列表中的值之和不必为 1，因为概率会被归一化。

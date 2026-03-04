@@ -1,0 +1,30 @@
+:page-revisar:
+= RectangleSum Command / RectangleSum 命令
+:page-en: commands/RectangleSum
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RectangleSum( <Function>, <Start x-Value>, <End x-Value>, <Number of Rectangles>, <Position for rectangle start> )::
+
+[.lang-en]
+  Calculates between the _Start x-Value_ and the _End x-Value_ the sum of rectangles with left height starting at a
+  fraction _d_ (0 ≤ _d_ ≤ 1) of each interval, using _n_ rectangles.
+  When _d_ = 0 it is equivalent to the xref:/commands/LeftSum.adoc[LeftSum] command, and when _d_ = 1 it computes the
+  right sum of the given function.
+
+[.lang-zh]
+  在 _Start x-Value_ 和 _End x-Value_ 之间，使用 _n_ 个矩形，计算以每个区间的分数位置 _d_（0 ≤ _d_ ≤ 1）处的函数值为高的矩形面积之和。
+  当 _d_ = 0 时，等价于 xref:/commands/LeftSum.adoc[LeftSum 命令]；当 _d_ = 1 时，计算给定函数的右和。
+
+[NOTE]
+====
+[.lang-en]
+* This command draws the rectangles of the left sum as well.
+* This command is designed as a visual aid so won't give accurate answers if the number of rectangles is too large.
+* See also the commands: xref:/commands/UpperSum.adoc[UpperSum], xref:/commands/LowerSum.adoc[LowerSum],
+xref:/commands/LeftSum.adoc[LeftSum] , xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum].
+
+[.lang-zh]
+* 此命令也会绘制矩形。
+* 此命令旨在作为可视化辅助工具，因此当矩形数量过大时不会给出精确结果。
+* 另请参阅以下命令：xref:/commands/UpperSum.adoc[UpperSum]、xref:/commands/LowerSum.adoc[LowerSum]、xref:/commands/LeftSum.adoc[LeftSum]、xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum]。
+====

@@ -1,0 +1,38 @@
+:page-revisar:
+= Eigenvectors Command / Eigenvectors 命令
+:page-en: commands/Eigenvectors
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+Eigenvectors( <Matrix> )::
+
+[.lang-en]
+  Finds the eigenvectors of the given matrix.
+
+[.lang-zh]
+  求给定矩阵的特征向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Eigenvectors({{1, 2}, {3, 4}})++` yields stem:[ \left(\begin{array}\sqrt{33} - 3&-\sqrt{33} -
+3\\6&6\\\end{array}\right) ]
+
+[.lang-zh]
+`++Eigenvectors({{1, 2}, {3, 4}})++` 得到 stem:[ \left(\begin{array}\sqrt{33} - 3&-\sqrt{33} -
+3\\6&6\\\end{array}\right) ]
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Eigenvalues.adoc[Eigenvalues Command], xref:/commands/SVD.adoc[SVD Command],
+xref:/commands/Invert.adoc[Invert Command], xref:/commands/Transpose.adoc[Transpose Command],
+xref:/commands/JordanDiagonalization.adoc[JordanDiagonalization Command]
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Eigenvalues.adoc[Eigenvalues 命令]、xref:/commands/SVD.adoc[SVD 命令]、
+xref:/commands/Invert.adoc[Invert 命令]、xref:/commands/Transpose.adoc[Transpose 命令]、
+xref:/commands/JordanDiagonalization.adoc[JordanDiagonalization 命令]
+====

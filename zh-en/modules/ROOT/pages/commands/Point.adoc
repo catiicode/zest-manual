@@ -1,0 +1,56 @@
+:page-revisar:
+= Point Command / Point 命令
+:page-en: commands/Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Point( <Object> )::
+
+[.lang-en]
+  Returns a point on the geometric object. The resulting point can be moved along the xref:/Geometric_Objects.adoc[path].
+
+[.lang-zh]
+  返回几何对象上的一个点。所得到的点可以沿 xref:/Geometric_Objects.adoc[路径 (path)] 移动。
+
+Point( <Object>, <Parameter> )::
+
+[.lang-en]
+  Returns a point on the geometric object with given xref:/commands/PathParameter.adoc[path parameter].
+
+[.lang-zh]
+  返回几何对象上具有给定 xref:/commands/PathParameter.adoc[路径参数 (path parameter)] 的点。
+
+Point( <Point>, <Vector> )::
+
+[.lang-en]
+  Creates a new point by adding the vector to the given point.
+
+[.lang-zh]
+  通过将向量加到给定点来创建一个新点。
+
+Point( <List> )::
+
+[.lang-en]
+  Converts a list containing two numbers into a Point.
+
+[.lang-zh]
+  将包含两个数字的列表转换为一个点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ Point({1, 2})++` yields _(1, 2)_.
+
+[.lang-zh]
+`++ Point({1, 2})++` 得到 _(1, 2)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24] xref:/tools/Point.adoc[Point] tool.
+* See also xref:/Points_and_Vectors.adoc[Points and vectors]
+
+[.lang-zh]
+* 另请参阅 image:24px-Mode_point.svg.png[Mode point.svg,width=24,height=24] xref:/tools/Point.adoc[点工具 (Point)] 工具。
+* 另请参阅 xref:/Points_and_Vectors.adoc[点和向量 (Points and vectors)]
+====

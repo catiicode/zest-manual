@@ -1,0 +1,49 @@
+:page-revisar:
+= Delete Command / Delete 命令
+:page-en: commands/Delete
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Delete( <Object> )::
+
+[.lang-en]
+  Deletes the object and all its dependent objects.
+
+[.lang-zh]
+  删除对象及其所有从属对象。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _P_ be a point, _sli_ a slider, and _seg=Segment(P, sli)_. The command `++Delete(sli)++` deletes the slider _sli_ and the segment _seg_, but doesn't delete point _P_ from the construction, since the point does not depend on the slider _sli_.
+
+[.lang-zh]
+设 _P_ 为一个点，_sli_ 为一个滑动条，_seg=Segment(P, sli)_。命令 `++Delete(sli)++` 将删除滑动条 _sli_ 和线段 _seg_，但不会从作图中删除点 _P_，因为该点不依赖于滑动条 _sli_。
+====
+
+== CAS Syntax / CAS 语法
+
+Delete( <Object> )::
+
+[.lang-en]
+  Deletes the object and all its dependent objects in GeoGebra and removes any value assigned to the object in the CAS View.
+
+[.lang-zh]
+  删除 GeoGebra 中的对象及其所有从属对象，并移除在 CAS 视图中分配给该对象的所有值。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _P_ be a point, _sli_ a slider, and _seg=Segment(P,sli)_. The command `++Delete(sli)++` deletes the slider _sli_ and the segment _seg_, but doesn't delete point _P_ from the construction, since the point does not depend on the slider _sli_.
+
+[.lang-zh]
+设 _P_ 为一个点，_sli_ 为一个滑动条，_seg=Segment(P,sli)_。命令 `++Delete(sli)++` 将删除滑动条 _sli_ 和线段 _seg_，但不会从作图中删除点 _P_，因为该点不依赖于滑动条 _sli_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_delete.svg.png[Mode delete.svg,width=24,height=24] xref:/tools/Delete.adoc[Delete] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_delete.svg.png[Mode delete.svg,width=24,height=24] xref:/tools/Delete.adoc[删除 (Delete)] 工具。
+====

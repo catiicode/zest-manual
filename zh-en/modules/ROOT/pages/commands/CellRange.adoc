@@ -1,0 +1,32 @@
+:page-revisar:
+= CellRange Command / CellRange 命令
+:page-en: commands/CellRange
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CellRange( <Start Cell>, <End Cell> )::
+
+[.lang-en]
+  Creates a list containing the cell values in this cell range.
+
+[.lang-zh]
+  创建一个包含给定单元格范围内所有单元格值的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++A1 = 1++`, `++A2 = 4++`, `++A3 = 9++` be xref:/Spreadsheet_View.adoc[spreadsheet] cells values.Then
+`++CellRange(A1, A3)++` returns the list {1, 4, 9}.
+
+[.lang-zh]
+设 `++A1 = 1++`、`++A2 = 4++`、`++A3 = 9++` 为 xref:/Spreadsheet_View.adoc[电子表格 (spreadsheet)] 的单元格值，则
+`++CellRange(A1, A3)++` 返回列表 {1, 4, 9}。
+====
+
+[NOTE]
+====
+[.lang-en]
+`++A1:A3++` is a shorter syntax.
+
+[.lang-zh]
+`++A1:A3++` 是更简短的语法。
+====

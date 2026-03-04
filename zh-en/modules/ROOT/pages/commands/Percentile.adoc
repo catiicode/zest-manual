@@ -1,0 +1,43 @@
+:page-revisar:
+= Percentile Command / Percentile 命令
+:page-en: commands/Percentile
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Percentile( <List of Numbers>, <Percent> )::
+
+[.lang-en]
+  Let _P_ equal the given _Percent_.
+  Returns the value that cuts off the first _P_ percent of the _list of numbers_, when the list is sorted in ascending
+  order. _Percent_ must be a number in the interval _0 < P ≤ 1_.
+
+[.lang-zh]
+  设 _P_ 等于给定的 _Percent_。
+  返回当数值列表按升序排列时，截取前 _P_ 百分比的值。_Percent_ 必须是区间 _0 < P ≤ 1_ 内的数值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Percentile({1, 2, 3, 4}, 0.25)++` yields _1.25_.
+
+[.lang-zh]
+`++Percentile({1, 2, 3, 4}, 0.25)++` 得到 _1.25_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The commands xref:/commands/Quartile1.adoc[Quartile] and Percentile use different rules and do not always return matching
+results.
+
+[.lang-zh]
+xref:/commands/Quartile1.adoc[Quartile] 命令和 Percentile 命令使用不同的规则，不一定总是返回匹配的结果。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Q1({1, 2, 3, 4})++` yields _1.5_ whereas `++Percentile({1, 2, 3, 4}, 0.25)++` yields _1.25_.
+
+[.lang-zh]
+`++Q1({1, 2, 3, 4})++` 得到 _1.5_，而 `++Percentile({1, 2, 3, 4}, 0.25)++` 得到 _1.25_。
+====

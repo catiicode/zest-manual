@@ -1,0 +1,52 @@
+:page-revisar:
+= GroebnerLexDeg Command / GroebnerLexDeg 命令
+:page-en: commands/GroebnerLexDeg
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+GroebnerLexDeg( <List of Polynomials> )::
+
+[.lang-en]
+  Computes the Groebner basis of the list of the polynomials with respect to graded lexicographical ordering of the
+  variables (also known as _grlex_, _tdeg_, _lexdeg_, _total degree lexicographic ordering_ or _elimination ordering_).
+
+[.lang-zh]
+  计算多项式列表关于变量的分级字典序（也称为 _grlex_、_tdeg_、_lexdeg_、总次数字典序或消元序）的 Groebner 基。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GroebnerLexDeg({x^3 - y - 2, x^2 + y + 1})++` yields {stem:[ -y^{2} + x - 3 y - 3, -x y - x - y - 2, x^{2} + y + 1]}.
+
+[.lang-zh]
+`++GroebnerLexDeg({x^3 - y - 2, x^2 + y + 1})++` 得到 {stem:[ -y^{2} + x - 3 y - 3, -x y - x - y - 2, x^{2} + y + 1]}。
+====
+
+GroebnerLexDeg( <List of Polynomials>, <List of Variables> )::
+
+[.lang-en]
+  Computes the Groebner basis of the list of the polynomials with respect to graded lexicographical ordering of the given
+  variables (also known as _grlex_, _tdeg_, _lexdeg_, _total degree lexicographic ordering_ or _elimination ordering_).
+
+[.lang-zh]
+  计算多项式列表关于给定变量的分级字典序（也称为 _grlex_、_tdeg_、_lexdeg_、总次数字典序或消元序）的 Groebner 基。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GroebnerLexDeg({x^3 - y -2, x^2 + y + 1},{y, x})++` yields {stem:[ x^{2} + y + 1, -y x - y - x - 2, y^{2} + 3 y - x + 3 ]}.
+
+[.lang-zh]
+`++GroebnerLexDeg({x^3 - y -2, x^2 + y + 1},{y, x})++` 得到 {stem:[ x^{2} + y + 1, -y x - y - x - 2, y^{2} + 3 y - x + 3 ]}。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/GroebnerDegRevLex.adoc[GroebnerDegRevLex] and xref:/commands/GroebnerLex.adoc[GroebnerLex]
+commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/GroebnerDegRevLex.adoc[GroebnerDegRevLex] 和 xref:/commands/GroebnerLex.adoc[GroebnerLex] 命令。
+====

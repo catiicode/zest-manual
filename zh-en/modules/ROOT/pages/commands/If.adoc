@@ -1,0 +1,169 @@
+:page-revisar:
+= If Command / If 命令
+:page-en: commands/If
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+If( <Condition>, <Then> )::
+
+[.lang-en]
+  Yields a copy of the object _Then_ if the condition evaluates to _true_, and an undefined object if it evaluates to
+  _false_.
+
+[.lang-zh]
+  当条件为 _true_ 时返回对象 _Then_ 的副本，当条件为 _false_ 时返回未定义对象。
+
+[EXAMPLE]
+====
+[.lang-en]
+* Let _n_ = 3. `++If(n==3, x + y = 4)++` yields line _x_ + _y_ = 4, because the condition on number _n_ is met.
+* Let _n_ = 4. `++If(n==3, x + y = 4)++` creates an _undefined_ object, because the condition on number _n_ is not met .
+
+[.lang-zh]
+* 令 _n_ = 3。`++If(n==3, x + y = 4)++` 得到直线 _x_ + _y_ = 4，因为关于数值 _n_ 的条件成立。
+* 令 _n_ = 4。`++If(n==3, x + y = 4)++` 创建一个 _undefined_（未定义）对象，因为关于数值 _n_ 的条件不成立。
+====
+
+If( <Condition>, <Then>, <Else> )::
+
+[.lang-en]
+  Yields a copy of object _Then_ if the condition evaluates to _true_, and a copy of object _Else_ if it evaluates to
+  _false_. *Both objects _must_ be of the same type.*
+
+[.lang-zh]
+  当条件为 _true_ 时返回对象 _Then_ 的副本，当条件为 _false_ 时返回对象 _Else_ 的副本。*两个对象__必须__是相同类型的。*
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _n_ be a number. `++If(n==3, x + y = 4, x - y = 4)++` yields line _x_ + _y_ = 4 when _n_ = 3, and line _x_ - _y_ = 4
+for all _n_ not equal to 3.
+
+[.lang-zh]
+令 _n_ 为一个数。`++If(n==3, x + y = 4, x - y = 4)++` 当 _n_ = 3 时得到直线 _x_ + _y_ = 4，当 _n_ 不等于 3 时得到直线 _x_ - _y_ = 4。
+====
+
+If( <Condition 1>, <Then 1>, <Condition 2>, <Then 2>, ... , <Else (optional)> )::
+
+[.lang-en]
+  Yields a copy of "Then 1" when first condition is satisfied, "Then 2" if second condition is satisfied etc. If none of
+  the conditions are satisfied and Else is given, this command yields a copy of Else. Otherwise undefined is returned.
+
+[.lang-zh]
+  当第一个条件满足时返回 "Then 1" 的副本，当第二个条件满足时返回 "Then 2" 的副本，以此类推。如果所有条件都不满足且给定了 Else，则返回 Else 的副本。否则返回 undefined。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++If(a ≟ 1, "Matthew", a ≟ 2,"Larry", a ≟ 3, "Vivian", "Alex")++` When __a__=1 this returns the text "Matthew", for
+__a__=2' it returns "Larry", for __a__=3 "Vivian" and for all other values of _a_ it yields "Alex".
+
+[.lang-zh]
+`++If(a ≟ 1, "Matthew", a ≟ 2,"Larry", a ≟ 3, "Vivian", "Alex")++` 当 __a__=1 时返回文本 "Matthew"，当 __a__=2 时返回 "Larry"，当 __a__=3 时返回 "Vivian"，对于 _a_ 的所有其他值返回 "Alex"。
+====
+
+== Conditional Functions
+
+[.lang-en]
+The *If* command can be used to create conditional functions. Such conditional functions may be used as arguments in any
+command that takes a function argument, such as xref:/commands/Derivative.adoc[Derivative],
+xref:/commands/Integral.adoc[Integral], and xref:/commands/Intersect.adoc[Intersect].
+
+[.lang-zh]
+*If* 命令可用于创建条件函数。这些条件函数可以用作任何接受函数参数的命令的参数，例如 xref:/commands/Derivative.adoc[Derivative]、
+xref:/commands/Integral.adoc[Integral] 和 xref:/commands/Intersect.adoc[Intersect]。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++f(x) = If(x < 3, sin(x), x^2)++` yields a piecewise function that equals _sin(x)_ for _x < 3_ and _x^2^_ for _x ≥
+3_.
+* `++f(x) = If(0 <= x <= 3, sin(x))++` yields a function that equals _sin(x)_ for x between 0 and 3 (and undefined
+otherwise).
+
+[.lang-zh]
+* `++f(x) = If(x < 3, sin(x), x^2)++` 得到一个分段函数，当 _x < 3_ 时等于 _sin(x)_，当 _x ≥ 3_ 时等于 _x^2^_。
+* `++f(x) = If(0 <= x <= 3, sin(x))++` 得到一个当 x 在 0 到 3 之间时等于 _sin(x)_ 的函数（否则为未定义）。
+
+[NOTE]
+====
+[.lang-en]
+A shorter syntax for this is `++f(x) = sin(x), 0 <= x <= 3++`
+
+[.lang-zh]
+其简写语法为 `++f(x) = sin(x), 0 <= x <= 3++`
+====
+
+[.lang-en]
+* `++f(x) =If(x<-1,x²,-1<=x<=1,1,-x²+2)++` yields the piecewise function stem:[f(x) = \begin{cases} \begin{array}{rcl}x^{2} & :& x < -1 \\
+1 & : &-1 \leq x \leq 1 \\-x^{2} + 2 & :& \text{otherwise}\end{array}\end{cases} ].
+
+[.lang-zh]
+* `++f(x) =If(x<-1,x²,-1<=x<=1,1,-x²+2)++` 得到分段函数 stem:[f(x) = \begin{cases} \begin{array}{rcl}x^{2} & :& x < -1 \\
+1 & : &-1 \leq x \leq 1 \\-x^{2} + 2 & :& \text{otherwise}\end{array}\end{cases} ]。
+====
+
+== Multivariate Conditional Functions
+
+[.lang-en]
+The *If* command can also be used to create multivariate conditional functions. In this case, the definition of the
+pieces of the given function must contain all the variables of the given function.
+
+[.lang-zh]
+*If* 命令也可用于创建多变量条件函数。在这种情况下，给定函数各段的定义必须包含该函数的所有变量。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++sliderVal = 1++` be a slider in the interval [1,3]. The command
+`++f(x,y,a,b,c) = If(sliderVal==1, x + 0y +a + 0b + c, sliderVal==2, 0x+ y^2 + 0a +2b +0c, x + y + 0a + b +0c)++` yields
+a multivariate function that equals _x+a+c_ when the slider value is 1, _y^2^ + 2b_ when the slider value is 2, and _x +
+y + b_ when the slider value is 3.
+
+[.lang-zh]
+令 `++sliderVal = 1++` 为区间 [1,3] 上的一个滑动条。命令
+`++f(x,y,a,b,c) = If(sliderVal==1, x + 0y +a + 0b + c, sliderVal==2, 0x+ y^2 + 0a +2b +0c, x + y + 0a + b +0c)++` 得到一个多变量函数，当滑动条值为 1 时等于 _x+a+c_，当滑动条值为 2 时等于 _y^2^ + 2b_，当滑动条值为 3 时等于 _x + y + b_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* Derivative of _If(condition, f(x), g(x))_ gives _If(condition, f'(x), g'(x))_. It does not do any evaluation of limits
+at the critical points.
+* See section: xref:/Boolean_values.adoc[Boolean values] for the symbols used in conditional statements.
+
+[.lang-zh]
+* _If(condition, f(x), g(x))_ 的导数为 _If(condition, f'(x), g'(x))_。它不会在临界点处进行极限计算。
+* 有关条件语句中使用的符号，请参阅 xref:/Boolean_values.adoc[布尔值] 部分。
+====
+
+== If Command in Scripting
+
+[.lang-en]
+*If* command can be used in scripts to perform different actions under certain conditions.
+
+[.lang-zh]
+*If* 命令可在脚本中使用，以在特定条件下执行不同的操作。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _n_ be a number, and _A_ a point. The command `++If(Mod(n, 7) == 0, SetCoords(A, n, 0), SetCoords(A, n, 1))++`
+modifies the coordinates of point _A_ according to the given condition. In this case it would be easier to use
+`++ SetCoords(A, n, If(Mod(n, 7) == 0,0,1))++`.
+
+[.lang-zh]
+令 _n_ 为一个数，_A_ 为一个点。命令 `++If(Mod(n, 7) == 0, SetCoords(A, n, 0), SetCoords(A, n, 1))++`
+根据给定条件修改点 _A_ 的坐标。在这种情况下，使用
+`++ SetCoords(A, n, If(Mod(n, 7) == 0,0,1))++` 会更简单。
+====
+
+[NOTE]
+====
+[.lang-en]
+Arguments of *If* must be Objects or xref:/commands/Scripting_Commands.adoc[Scripting Commands], not assignments. Syntax
+`++b = If(a > 1, 2, 3)++` is correct, but _b = 2_ or _b = 3_ would not be accepted as parameters of *If*.
+
+[.lang-zh]
+*If* 的参数必须是对象或 xref:/commands/Scripting_Commands.adoc[脚本命令]，而不是赋值语句。语法
+`++b = If(a > 1, 2, 3)++` 是正确的，但 _b = 2_ 或 _b = 3_ 不能作为 *If* 的参数。
+====

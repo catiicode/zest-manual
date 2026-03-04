@@ -1,0 +1,36 @@
+:page-revisar:
+= Remove Command / Remove 命令
+:page-en: commands/Remove
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Remove( <List>, <List> )::
+
+[.lang-en]
+  Removes objects from the first list each time they appear in the second list.
+
+[.lang-zh]
+  从第一个列表中移除每次在第二个列表中出现的对象。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Remove({1,3,4,4,9},{1,4,5})++` yields list `++{3,4,9}++`.
+
+[.lang-zh]
+`++Remove({1,3,4,4,9},{1,4,5})++` 返回列表 `++{3,4,9}++`。
+====
+
+[NOTE]
+====
+[.lang-en]
+* {blank}
++
+See also xref:/commands/RemoveUndefined.adoc[RemoveUndefined Command].
+* You can also type `++{1,3,4,4,9} \ {1,4,5}++` if you want the set-theoretic difference .
+
+[.lang-zh]
+* {blank}
++
+另请参阅 xref:/commands/RemoveUndefined.adoc[RemoveUndefined 命令]。
+* 如果需要集合论差集，也可以输入 `++{1,3,4,4,9} \ {1,4,5}++`。
+====

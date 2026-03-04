@@ -1,0 +1,68 @@
+:page-revisar:
+= Vertex Command / Vertex 命令
+:page-en: commands/Vertex
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Vertex( <Conic> )::
+
+[.lang-en]
+  Returns (all) vertices of the conic section.
+
+[.lang-zh]
+  返回圆锥曲线的（所有）顶点。
+
+Vertex( <Inequality> )::
+
+[.lang-en]
+  Returns the points of intersection of the borders.
+
+[.lang-zh]
+  返回边界的交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Vertex((x + y < 3) && (x - y > 1))++` returns point _A = (2, 1)_.
+* `++{Vertex((x + y < 3) ∧ (x - y > 1) && (y > - 2))}++` returns _list1 = {(2, 1), (5, -2), (-1, -2)}_.
+* `++Vertex((y > x²) ∧ (y < x))++` returns two points _A = (0, 0)_ and _B = (1, 1)_.
+* `++{Vertex((y > x²) ∧ (y < x))}++` returns _list1 = {(0, 0), (1, 1)}_.
+
+[.lang-zh]
+* `++Vertex((x + y < 3) && (x - y > 1))++` 返回点 _A = (2, 1)_。
+* `++{Vertex((x + y < 3) ∧ (x - y > 1) && (y > - 2))}++` 返回 _list1 = {(2, 1), (5, -2), (-1, -2)}_。
+* `++Vertex((y > x²) ∧ (y < x))++` 返回两个点 _A = (0, 0)_ 和 _B = (1, 1)_。
+* `++{Vertex((y > x²) ∧ (y < x))}++` 返回 _list1 = {(0, 0), (1, 1)}_。
+====
+
+Vertex( <Polygon> )::
+
+[.lang-en]
+  Returns (all) vertices of the polygon.
+
+[.lang-zh]
+  返回多边形的（所有）顶点。
+
+Vertex( <Polygon>, <Index n> )::
+
+[.lang-en]
+  Returns _n_-th vertex of the polygon.
+
+[.lang-zh]
+  返回多边形的第 _n_ 个顶点。
+
+[NOTE]
+====
+[.lang-en]
+To get the vertices of the objects polygon / conic / inequality in a xref:/Lists.adoc[list], use `++{Vertex(Object)}++`.
+
+[.lang-zh]
+要将多边形/圆锥曲线/不等式对象的顶点放入 xref:/Lists.adoc[列表] 中，请使用 `++{Vertex(Object)}++`。
+====
+
+Vertex( <Segment>, <Index> )::
+
+[.lang-en]
+  Returns the start-point (Index = 1) or end-point (Index = 2) of the Segment.
+
+[.lang-zh]
+  返回线段的起点 (Index = 1) 或终点 (Index = 2)。

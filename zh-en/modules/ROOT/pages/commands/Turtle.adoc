@@ -1,0 +1,25 @@
+:page-revisar:
+= Turtle Command / Turtle 命令
+:page-en: commands/Turtle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Turtle()::
+
+[.lang-en]
+  Creates a turtle at the coordinate origin.
+
+[.lang-zh]
+  在坐标原点创建一只海龟。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/TurtleForward.adoc[TurtleForward], xref:/commands/TurtleBack.adoc[TurtleBack],
+xref:/commands/TurtleLeft.adoc[TurtleLeft], xref:/commands/TurtleRight.adoc[TurtleRight],
+xref:/commands/TurtleUp.adoc[TurtleUp] and xref:/commands/TurtleDown.adoc[TurtleDown] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/TurtleForward.adoc[TurtleForward]、xref:/commands/TurtleBack.adoc[TurtleBack]、
+xref:/commands/TurtleLeft.adoc[TurtleLeft]、xref:/commands/TurtleRight.adoc[TurtleRight]、
+xref:/commands/TurtleUp.adoc[TurtleUp] 和 xref:/commands/TurtleDown.adoc[TurtleDown] 命令。
+====

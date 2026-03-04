@@ -1,0 +1,16 @@
+:page-revisar:
+= CopyFreeObject Command / CopyFreeObject 命令
+:page-en: commands/CopyFreeObject
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CopyFreeObject( <Object> )::
+
+[.lang-en]
+  Creates a xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] copy of the object. Preserves all basic
+  xref:/Object_Properties.adoc[Object Properties] and copy of xref:/Free_Dependent_and_Auxiliary_Objects.adoc[Auxiliary
+  Object] is auxiliary as well.
+
+[.lang-zh]
+  创建对象的 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由 (Free)] 副本。保留所有基本的
+  xref:/Object_Properties.adoc[对象属性 (Object Properties)]，且 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[辅助对象 (Auxiliary Object)]
+  的副本同样是辅助对象。

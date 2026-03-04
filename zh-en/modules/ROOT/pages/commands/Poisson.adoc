@@ -1,0 +1,67 @@
+:page-revisar:
+= Poisson Command / Poisson 命令
+:page-en: commands/Poisson
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Poisson( <Mean> )::
+
+[.lang-en]
+  Returns a bar graph of a https://en.wikipedia.org/wiki/Poisson_distribution[Poisson distribution] with given mean _λ_.
+
+[.lang-zh]
+  返回具有给定均值 _λ_ 的 https://en.wikipedia.org/wiki/Poisson_distribution[Poisson 分布（泊松分布）] 的条形图。
+
+Poisson( <Mean>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Returns a bar graph of a Poisson distribution when _Cumulative = false_.
+  Returns a graph of a cumulative Poisson distribution when _Cumulative = true_.
+  The first parameter is same as above.
+
+[.lang-zh]
+  当 _Cumulative = false_ 时，返回 Poisson 分布的条形图。
+  当 _Cumulative = true_ 时，返回 Poisson 累积分布的图形。
+  第一个参数同上。
+
+Poisson( <Mean>, <Variable Value v>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Let X be a Poisson random variable.
+  Returns P( X = _v_) when _Cumulative_ = false.
+  Returns P( X ≤ _v_) when _Cumulative_ = true.
+  First parameter is same as above.
+
+[.lang-zh]
+  设 X 为 Poisson 随机变量。
+  当 _Cumulative_ = false 时，返回 P( X = _v_)。
+  当 _Cumulative_ = true 时，返回 P( X ≤ _v_)。
+  第一个参数同上。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Poisson(3, 1, true)++` yields _0.2_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ and _stem:[\frac{4}{e³}] in the image:16px-Menu_view_cas.svg.png[Menu
+view cas.svg,width=16,height=16]_ CAS View__.__
+* `++Poisson(3, 1, false)++` yields _0.15_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra View_ and _stem:[\frac{3}{e³}]_ in the image:16px-Menu_view_cas.svg.png[Menu
+view cas.svg,width=16,height=16] _CAS View_.
+
+[.lang-zh]
+* `++Poisson(3, 1, true)++` 在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] __代数区 (Algebra View)__ 中得到 _0.2_，在 image:16px-Menu_view_cas.svg.png[Menu
+view cas.svg,width=16,height=16] __CAS 运算区 (CAS View)__ 中得到 _stem:[\frac{4}{e³}]_。
+* `++Poisson(3, 1, false)++` 在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] __代数区 (Algebra View)__ 中得到 _0.15_，在 image:16px-Menu_view_cas.svg.png[Menu
+view cas.svg,width=16,height=16] __CAS 运算区 (CAS View)__ 中得到 _stem:[\frac{3}{e³}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+A simplified syntax is available to calculate P(_u_ ≤ X ≤ _v_): e.g. `++Poisson(1, 1..5)++` yields _0.63153_, that is
+the same as Poisson(1, {1, 2, 3, 4, 5}).
+
+[.lang-zh]
+可使用简化语法计算 P(_u_ ≤ X ≤ _v_)：例如 `++Poisson(1, 1..5)++` 得到 _0.63153_，与 Poisson(1, {1, 2, 3, 4, 5}) 相同。
+====

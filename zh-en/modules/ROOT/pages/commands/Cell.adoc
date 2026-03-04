@@ -1,0 +1,37 @@
+:page-revisar:
+= Cell Command / Cell 命令
+:page-en: commands/Cell
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cell( <Column>, <Row> )::
+
+[.lang-en]
+  Returns copy of xref:/Spreadsheet_View.adoc[spreadsheet] cell in given column and row.
+
+[.lang-zh]
+  返回 xref:/Spreadsheet_View.adoc[电子表格 (spreadsheet)] 中给定列和行的单元格副本。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Cell(2, 1)++` returns copy of B1.
+
+[.lang-zh]
+`++Cell(2, 1)++` 返回 B1 的副本。
+====
+
+[NOTE]
+====
+[.lang-en]
+* By default the cells in spreadsheet cells are xref:/Free_Dependent_and_Auxiliary_Objects.adoc[auxiliary] and in such
+case this command returns auxiliary object as well.
+* You must make sure that the cells you refer to are *earlier* in the
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[Construction Protocol] than this command.
+
+[.lang-zh]
+* 默认情况下，电子表格中的单元格是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[辅助对象 (auxiliary)]，在这种情况下，此命令也会返回辅助对象。
+* 您必须确保所引用的单元格在
+image:16px-Menu_view_construction_protocol.svg.png[Menu view construction protocol.svg,width=16,height=16]
+xref:/Construction_Protocol.adoc[构造步骤 (Construction Protocol)] 中位于此命令*之前*。
+====

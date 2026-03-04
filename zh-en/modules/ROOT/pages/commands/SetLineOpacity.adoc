@@ -1,0 +1,12 @@
+:page-revisar:
+= SetLineOpacity Command / SetLineOpacity 命令
+:page-en: commands/SetLineOpacity
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetLineOpacity( <Object>, <Number> )::
+
+[.lang-en]
+  Sets the line opacity for the given object to a number between 0 and 1.
+
+[.lang-zh]
+  将给定对象的线条不透明度设置为 0 到 1 之间的数值。

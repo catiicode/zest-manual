@@ -1,0 +1,21 @@
+:page-revisar:
+= TurtleUp Command / TurtleUp 命令
+:page-en: commands/TurtleUp
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TurtleUp( <Turtle> )::
+
+[.lang-en]
+  Instructs the named turtle not trace its movement from now.
+
+[.lang-zh]
+  指示指定的海龟从现在起不再记录其移动轨迹。
+
+[NOTE]
+====
+[.lang-en]
+See also command xref:/commands/TurtleDown.adoc[TurtleDown]
+
+[.lang-zh]
+另请参阅 xref:/commands/TurtleDown.adoc[TurtleDown] 命令。
+====

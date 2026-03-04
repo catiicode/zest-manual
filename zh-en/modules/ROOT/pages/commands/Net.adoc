@@ -1,0 +1,44 @@
+:page-revisar:
+= Net Command / Net 命令
+:page-en: commands/Net
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Net( <Polyhedron> , <Number> )::
+
+[.lang-en]
+  Creates the net of a convex polyhedron, on the plane containing the face used for its construction. The number is used
+  to define the progress of the unfolding procedure, and needs to be between 0 and 1. The net is totally unfold when the
+  given number is 1.
+
+[.lang-zh]
+  在包含用于构建的面的平面上，创建凸多面体的展开图。该数字用于定义展开过程的进度，需要在 0 和 1 之间。当给定数字为 1 时，展开图完全展开。
+
+[NOTE]
+====
+[.lang-en]
+The net of a cube is displayed as Latin cross.
+
+[.lang-zh]
+正方体的展开图显示为拉丁十字形。
+====
+
+Net( <Polyhedron>, <Number>, <Face>, <Edge>, <Edge>, ... )::
+
+[.lang-en]
+  Applicable only to cubes (for the moment), allows you to create different nets of a cube, by specifying the face and
+  edges that need to be cut to create the net.
+
+[.lang-zh]
+  仅适用于正方体（目前），允许通过指定需要剪切的面和棱来创建正方体的不同展开图。
+
+[NOTE]
+====
+[.lang-en]
+* To explore the different configurations of the net of a cube, see http://geogebra.org/material/show/id/136596[this
+example file] on GeoGebra.
+* See also image:24px-Mode_net.svg.png[Mode net.svg,width=24,height=24] xref:/tools/Net.adoc[Net] tool.
+
+[.lang-zh]
+* 要探索正方体展开图的不同配置，请参阅 GeoGebra 上的 http://geogebra.org/material/show/id/136596[此示例文件]。
+* 另请参阅 image:24px-Mode_net.svg.png[Mode net.svg,width=24,height=24] xref:/tools/Net.adoc[展开图 (Net)] 工具。
+====

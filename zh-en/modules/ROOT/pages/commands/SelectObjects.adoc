@@ -1,0 +1,41 @@
+:page-revisar:
+= SelectObjects Command / SelectObjects 命令
+:page-en: commands/SelectObjects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SelectObjects( )::
+
+[.lang-en]
+  Deselects all selected objects.
+
+[.lang-zh]
+  取消选择所有已选中的对象。
+
+SelectObjects( <Object>, <Object>, ... )::
+
+[.lang-en]
+  Deselects all objects and selects objects passed as parameters. All parameters must be
+  xref:/Labels_and_Captions.adoc[labeled] objects.
+
+[.lang-zh]
+  取消选择所有对象，然后选择作为参数传递的对象。所有参数必须是已 xref:/Labels_and_Captions.adoc[标注] 的对象。
+
+[EXAMPLE]
+====
+[.lang-en]
+* Let _A_, _B_ and _C_ be points. `++SelectObjects(A, B, C)++` selects points _A_, _B_ and _C_.
+* The command `++SelectObjects(Midpoint(A, B))++` has no effect, besides deselecting all selected objects.
+
+[.lang-zh]
+* 设 _A_、_B_ 和 _C_ 为点。`++SelectObjects(A, B, C)++` 选择点 _A_、_B_ 和 _C_。
+* 命令 `++SelectObjects(Midpoint(A, B))++` 除了取消选择所有已选中的对象外，没有其他效果。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command now cancels any drag that is in progress (useful in scripts).
+
+[.lang-zh]
+此命令现在会取消正在进行的任何拖拽操作（在脚本中很有用）。
+====

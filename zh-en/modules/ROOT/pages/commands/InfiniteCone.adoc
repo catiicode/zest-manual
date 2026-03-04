@@ -1,0 +1,43 @@
+:page-revisar:
+= InfiniteCone Command / InfiniteCone 命令
+:page-en: commands/InfiniteCone
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InfiniteCone( <Point>, <Vector>, <Angle α> )::
+
+[.lang-en]
+  Creates an infinite cone with given point as vertex, axis of symmetry parallel to the given vector and apex angle
+  _2α_.
+
+[.lang-zh]
+  创建以给定点为顶点、对称轴平行于给定向量、顶角为 _2α_ 的无限圆锥。
+
+InfiniteCone( <Point>, <Point>, <Angle α> )::
+
+[.lang-en]
+  Creates an infinite cone with given first point as vertex, line through two points as axis of symmetry and apex angle
+  _2α_.
+
+[.lang-zh]
+  创建以第一个给定点为顶点、过两点的直线为对称轴、顶角为 _2α_ 的无限圆锥。
+
+InfiniteCone( <Point>, <Line>, <Angle α> )::
+
+[.lang-en]
+  Creates an infinite cone with given point as vertex, axis of symmetry parallel to given line and apex angle _2α_.
+
+[.lang-zh]
+  创建以给定点为顶点、对称轴平行于给定直线、顶角为 _2α_ 的无限圆锥。
+
+[NOTE]
+====
+[.lang-en]
+* If you enter the angle without the degree symbol, you will get the apex angle in radian.
+* See also the xref:/commands/Cone.adoc[Cone] command and image:24px-Mode_cone.svg.png[Mode cone.svg,width=24,height=24]
+xref:/tools/Cone.adoc[Cone] tool.
+
+[.lang-zh]
+* 如果输入角度时不带度数符号，将得到以弧度为单位的顶角。
+* 另请参阅 xref:/commands/Cone.adoc[Cone] 命令和 image:24px-Mode_cone.svg.png[Mode cone.svg,width=24,height=24]
+xref:/tools/Cone.adoc[圆锥 (Cone)] 工具。
+====

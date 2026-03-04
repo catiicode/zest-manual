@@ -1,0 +1,21 @@
+:page-revisar:
+= InverseBinomialMinimumTrials Command / InverseBinomialMinimumTrials 命令
+:page-en: commands/InverseBinomialMinimumTrials
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseBinomialMinimumTrials(Cumulative Probability, Probability of Success, Number of Successes)::
+
+[.lang-en]
+  Returns the minimum number _n_ of trials to obtain the given number of successes.
+
+[.lang-zh]
+  返回获得给定成功次数所需的最少试验次数 _n_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`InverseBinomialMinimumTrials(0.5, 0.2 ,50)` yields 254.
+
+[.lang-zh]
+`InverseBinomialMinimumTrials(0.5, 0.2 ,50)` 得到 254。
+====

@@ -1,0 +1,61 @@
+:page-revisar:
+= Relation Command / Relation 命令
+:page-en: commands/Relation
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Relation( <List> )::
+
+[.lang-en]
+  Shows a message box that gives you information about the relation between two or more (up to 4) objects.
+
+[.lang-zh]
+  显示一个消息框，提供关于两个或多个（最多 4 个）对象之间关系的信息。
+
+Relation( <Object>, <Object> )::
+
+[.lang-en]
+  Shows a message box that gives you information about the relation between two objects.
+
+[.lang-zh]
+  显示一个消息框，提供关于两个对象之间关系的信息。
+
+[.lang-en]
+This command allows you to find out whether
+
+* two lines are perpendicular
+* two lines are parallel
+* two (or more) objects are equal
+* a point lies on a line or conic
+* a line is tangent or a passing line to a conic
+* three points are collinear
+* three lines are concurrent (or parallel)
+* four points are concyclic (or collinear).
+
+[.lang-zh]
+此命令可以判断以下关系：
+
+* 两条直线是否垂直
+* 两条直线是否平行
+* 两个（或多个）对象是否相等
+* 一个点是否在直线或圆锥曲线上
+* 一条直线是否为圆锥曲线的切线或割线
+* 三个点是否共线
+* 三条直线是否共点（或平行）
+* 四个点是否共圆（或共线）。
+
+[.lang-en]
+Some of these checks can also be performed symbolically. If GeoGebra supports symbolic check for a certain property, the
+"More" button appears. By clicking it, GeoGebra may provide more information whether the property is true in general
+(eventually under certain conditions).
+
+[.lang-zh]
+其中一些检查也可以通过符号计算完成。如果 GeoGebra 支持某一属性的符号检查，会出现 "More"（更多）按钮。点击该按钮后，GeoGebra 可能会提供关于该属性是否在一般情况下成立（可能需要满足某些条件）的更多信息。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/tools/Relation.adoc[Relation] tool.
+
+[.lang-zh]
+另请参阅 xref:/tools/Relation.adoc[关系 (Relation)] 工具。
+====

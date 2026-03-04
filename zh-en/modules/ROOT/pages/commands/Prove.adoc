@@ -1,0 +1,58 @@
+:page-revisar:
+= Prove Command / Prove 命令
+:page-en: commands/Prove
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Prove( <Boolean Expression> )::
+
+[.lang-en]
+  Returns whether the given boolean expression is true or false in general.
+
+[.lang-zh]
+  返回给定布尔表达式在一般情况下为真还是为假。
+
+[.lang-en]
+Normally, GeoGebra decides whether a xref:/Boolean_values.adoc[boolean expression] is true or not by using numerical
+computations. However, the Prove command uses https://en.wikipedia.org/wiki/Symbolic_computation[symbolic methods] to
+determine whether a statement is _true_ or _false_ in general. If GeoGebra cannot determine the answer, the result is
+_undefined_.
+
+[.lang-zh]
+通常，GeoGebra 通过数值计算来判断 xref:/Boolean_values.adoc[布尔表达式] 是否为真。但是，Prove 命令使用 https://en.wikipedia.org/wiki/Symbolic_computation[符号计算方法] 来确定一个命题在一般情况下是 _true_ 还是 _false_。如果 GeoGebra 无法确定答案，结果为 _undefined_。
+
+[EXAMPLE]
+====
+[.lang-en]
+We define three free points, `++A=(1,2)++`, `++B=(3,4)++`, `++C=(5,6)++`. The command `++AreCollinear(A,B,C)++` yields
+_true_, since a numerical check is used on the current coordinates of the points. Using `++Prove(AreCollinear(A,B,C))++`
+you will get _false_ as an answer, since the three points are not collinear in general, i.e. when we change the points.
+
+[.lang-zh]
+定义三个自由点 `++A=(1,2)++`、`++B=(3,4)++`、`++C=(5,6)++`。命令 `++AreCollinear(A,B,C)++` 得到
+_true_，因为对点的当前坐标进行了数值检验。使用 `++Prove(AreCollinear(A,B,C))++`
+将得到 _false_，因为这三个点在一般情况下不共线，即当我们改变点的位置时。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Let us define a triangle with vertices _A_, _B_ and _C_, and define `++D=MidPoint(B,C)++`, `++E=MidPoint(A,C)++`,
+`++p=Line(A,B)++`, `++q=Line(D,E)++`. Now both `++p∥q++` and `++Prove(p∥q)++` yield _true_, since a midline of a
+triangle will always be parallel to the appropriate side. See also https://www.geogebra.org/m/vhZETdtd[interactive
+version of this example].
+
+[.lang-zh]
+定义一个顶点为 _A_、_B_ 和 _C_ 的三角形，并定义 `++D=MidPoint(B,C)++`、`++E=MidPoint(A,C)++`、
+`++p=Line(A,B)++`、`++q=Line(D,E)++`。此时 `++p∥q++` 和 `++Prove(p∥q)++` 都得到 _true_，因为三角形的中位线总是平行于对应的边。另请参阅 https://www.geogebra.org/m/vhZETdtd[此示例的交互版本]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ProveDetails.adoc[ProveDetails] command, xref:/Boolean_values.adoc[Boolean values], and
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra Automated Reasoning Tools: A Tutorial].
+
+[.lang-zh]
+另请参阅 xref:/commands/ProveDetails.adoc[ProveDetails] 命令、xref:/Boolean_values.adoc[布尔值] 和
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra 自动推理工具：教程]。
+====

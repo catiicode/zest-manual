@@ -1,0 +1,139 @@
+:page-revisar:
+= ZoomIn Command / ZoomIn 命令
+:page-en: commands/ZoomIn
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZoomIn( )::
+
+[.lang-en]
+  Restores the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] to the default initial position
+
+[.lang-zh]
+  将 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 恢复到默认初始位置。
+
+ZoomIn( <Scale Factor> )::
+
+[.lang-en]
+  Zooms the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] in by given factor with respect to current zoom, center of the screen is used
+  as center point for the zoom.
+
+[.lang-zh]
+  以给定的缩放因子放大 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)]（相对于当前缩放），以屏幕中心为缩放中心点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomIn(1)++` doesn't change the view, but does remove traces
+
+`++ZoomIn(2)++` zooms the view in
+
+`++ZoomIn(0.5)++` is equivalent to `++ZoomOut(2)++`, i.e. it zooms the view out.
+
+[.lang-zh]
+`++ZoomIn(1)++` 不改变视图，但会移除轨迹。
+
+`++ZoomIn(2)++` 放大视图。
+
+`++ZoomIn(0.5)++` 等价于 `++ZoomOut(2)++`，即缩小视图。
+====
+
+ZoomIn( <Scale Factor>, <Center Point> )::
+
+[.lang-en]
+  Zooms the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] in by given factor with respect to current zoom, second parameter specifies
+  center point for the zoom.
+
+[.lang-zh]
+  以给定的缩放因子放大 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)]（相对于当前缩放），第二个参数指定缩放中心点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomIn(2, (0, 0))++`
+
+[.lang-zh]
+`++ZoomIn(2, (0, 0))++`
+====
+
+ZoomIn( <Min x>, <Min y>, <Max x>, <Max y> )::
+
+[.lang-en]
+  Zooms the graphics view to the rectangle given by vertices (Min x, Min y), (Max x, Max y).
+
+[.lang-zh]
+  将图形视图缩放到由顶点 (Min x, Min y)、(Max x, Max y) 定义的矩形区域。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomIn(0, 1, 5, 6)++`
+
+[.lang-zh]
+`++ZoomIn(0, 1, 5, 6)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+If any of these parameters are dependent or has label set, the bounds of the view become dynamic. To avoid this
+behavior, use xref:/commands/CopyFreeObject.adoc[CopyFreeObject Command].
+
+[.lang-zh]
+如果这些参数中有任何一个是从属的或已设置标签，则视图的边界将变为动态的。要避免此行为，请使用 xref:/commands/CopyFreeObject.adoc[CopyFreeObject 命令]。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+If _a_ is a slider, `++ZoomIn(-a, -a, a, a)++` makes the zoom of the view dependent on slider _a_.
+
+[.lang-zh]
+如果 _a_ 是一个滑动条，`++ZoomIn(-a, -a, a, a)++` 会使视图的缩放依赖于滑动条 _a_。
+====
+
+ZoomIn( <Min x>, <Min y>, <Min z>, <Max x>, <Max y>, <Max z> )::
+
+[.lang-en]
+  Zooms the 3D graphics view to the cuboid given by vertices (Min x, Min y, Min z), (Max x, Max y, Max z).
+
+[.lang-zh]
+  将 3D 图形视图缩放到由顶点 (Min x, Min y, Min z)、(Max x, Max y, Max z) 定义的长方体区域。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomIn(-5, -5, -5, 5, 5, 5)++`
+
+[.lang-zh]
+`++ZoomIn(-5, -5, -5, 5, 5, 5)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+The dynamic behavior of the 2D version isn't supported
+
+[.lang-zh]
+不支持 2D 版本的动态行为。
+====
+
+[NOTE]
+====
+[.lang-en]
+* If multiple image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics Views] are present, the active one is used
+* See also xref:/commands/ZoomOut.adoc[ZoomOut], xref:/commands/SetActiveView.adoc[SetActiveView],
+xref:/commands/Pan.adoc[Pan] commands.
+
+[.lang-zh]
+* 如果存在多个 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)]，则使用当前活动的视图。
+* 另请参阅 xref:/commands/ZoomOut.adoc[ZoomOut]、xref:/commands/SetActiveView.adoc[SetActiveView]、
+xref:/commands/Pan.adoc[Pan] 命令。
+====

@@ -1,0 +1,53 @@
+:page-revisar:
+= InverseLaplace Command / InverseLaplace 命令
+:page-en: commands/InverseLaplace
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+InverseLaplace( <Function> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Inverse_Laplace_transform[inverse Laplace transform] of the given function.
+
+[.lang-zh]
+  返回给定函数的 https://en.wikipedia.org/wiki/Inverse_Laplace_transform[逆拉普拉斯变换 (inverse Laplace transform)]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ InverseLaplace(1/(1+t^2))++` returns stem:[\mathbf{ sin(t)} ].
+
+[.lang-zh]
+`++ InverseLaplace(1/(1+t^2))++` 返回 stem:[\mathbf{ sin(t)} ]。
+====
+
+InverseLaplace( <Function>, <Variable> )::
+
+[.lang-en]
+  Returns the inverse Laplace transform of the function, with respect to the given variable.
+
+[.lang-zh]
+  返回函数关于给定变量的逆拉普拉斯变换。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++InverseLaplace( exp(- a*b),a)++` returns stem:[\mathbf{Dirac(a-b)}]
+
+`++InverseLaplace( exp(- a*b),b)++` returns stem:[\mathbf{Dirac(b-a)}]
+
+[.lang-zh]
+`++InverseLaplace( exp(- a*b),a)++` 返回 stem:[\mathbf{Dirac(a-b)}]
+
+`++InverseLaplace( exp(- a*b),b)++` 返回 stem:[\mathbf{Dirac(b-a)}]
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Laplace.adoc[Laplace] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Laplace.adoc[Laplace] 命令。
+====

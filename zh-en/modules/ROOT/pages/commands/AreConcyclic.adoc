@@ -1,0 +1,43 @@
+:page-revisar:
+= AreConcyclic Command / AreConcyclic 命令
+:page-en: commands/AreConcyclic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AreConcyclic( <Point>, <Point>, <Point>, <Point> )::
+
+[.lang-en]
+  Decides if the points are concyclic.
+
+[.lang-zh]
+  判断这些点是否共圆。
+
+[.lang-en]
+Normally this command computes the result numerically. This behavior can be changed by using the
+xref:/commands/Prove.adoc[Prove] command.
+
+[.lang-zh]
+通常此命令以数值方式计算结果。可以通过使用 xref:/commands/Prove.adoc[Prove] 命令来更改此行为。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AreConcyclic((1, 2), (3, 4), (1, 4), (3, 2))++` yields _true_ since the points are lying on the same circle.
+
+[.lang-zh]
+`++AreConcyclic((1, 2), (3, 4), (1, 4), (3, 2))++` 得到 _true_，因为这些点在同一个圆上。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/AreCollinear.adoc[AreCollinear], xref:/commands/AreConcurrent.adoc[AreConcurrent],
+xref:/commands/AreCongruent.adoc[AreCongruent], xref:/commands/AreEqual.adoc[AreEqual],
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular], xref:/commands/AreParallel.adoc[AreParallel],
+xref:/commands/IsTangent.adoc[IsTangent] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/AreCollinear.adoc[AreCollinear]、xref:/commands/AreConcurrent.adoc[AreConcurrent]、
+xref:/commands/AreCongruent.adoc[AreCongruent]、xref:/commands/AreEqual.adoc[AreEqual]、
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular]、xref:/commands/AreParallel.adoc[AreParallel]、
+xref:/commands/IsTangent.adoc[IsTangent] 命令。
+====

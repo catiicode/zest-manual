@@ -1,0 +1,72 @@
+:page-revisar:
+= Take Command / Take 命令
+:page-en: commands/Take
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Take( <List>, <Start Position> )::
+
+[.lang-en]
+  Returns a list containing the elements from _Start Position_ to the end of the initial list.
+
+[.lang-zh]
+  返回一个列表，包含从 _Start Position_ 到初始列表末尾的元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Take({2, 4, 3, 7, 4}, 3)++` yields _{3, 7, 4}_.
+
+[.lang-zh]
+`++Take({2, 4, 3, 7, 4}, 3)++` 返回 _{3, 7, 4}_。
+====
+
+Take( <Text>, <Start Position> )::
+
+[.lang-en]
+  Returns a text containing the elements from _Start Position_ to the end of the initial text.
+
+[.lang-zh]
+  返回一个文本，包含从 _Start Position_ 到初始文本末尾的字符。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Take("GeoGebra", 3)++` yields the text _oGebra_.
+
+[.lang-zh]
+`++Take("GeoGebra", 3)++` 返回文本 _oGebra_。
+====
+
+Take( <List>, <Start Position>, <End Position> )::
+
+[.lang-en]
+  Returns a list containing the elements from _Start Position_ to _End Position_ of the initial list.
+
+[.lang-zh]
+  返回一个列表，包含初始列表中从 _Start Position_ 到 _End Position_ 的元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Take({2, 4, 3, 7, 4}, 3, 4)++` yields _{3, 7}_.
+
+[.lang-zh]
+`++Take({2, 4, 3, 7, 4}, 3, 4)++` 返回 _{3, 7}_。
+====
+
+Take( <Text>, <Start Position>, <End Position> )::
+
+[.lang-en]
+  Returns a text containing the elements from _Start Position_ to _End Position_ of the initial text.
+
+[.lang-zh]
+  返回一个文本，包含初始文本中从 _Start Position_ 到 _End Position_ 的字符。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Take("GeoGebra", 3, 6)++` yields the text _oGeb_.
+
+[.lang-zh]
+`++Take("GeoGebra", 3, 6)++` 返回文本 _oGeb_。
+====

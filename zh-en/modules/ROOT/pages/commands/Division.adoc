@@ -1,0 +1,59 @@
+:page-revisar:
+= Division Command / Division 命令
+:page-en: commands/Division
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Division( <Dividend Number>, <Divisor Number> )::
+
+[.lang-en]
+  Gives the quotient (integer part of the result) and the remainder of the division of the two numbers.
+
+[.lang-zh]
+  返回两个数相除的商（结果的整数部分）和余数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Division(16, 3)++` yields _{5, 1}_.
+
+[.lang-zh]
+`++Division(16, 3)++` 得到 _{5, 1}_。
+====
+
+Division( <Dividend Polynomial>, <Divisor Polynomial> )::
+
+[.lang-en]
+  Gives the quotient and the remainder of the division of the two polynomials.
+
+[.lang-zh]
+  返回两个多项式相除的商和余数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Division(x^2 + 3 x + 1, x - 1)++` yields _{x + 4, 5}_.
+
+[.lang-zh]
+`++Division(x^2 + 3 x + 1, x - 1)++` 得到 _{x + 4, 5}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the _Algebra View_ only one variable can be used and it will always be renamed to _x_. In the _CAS View_
+multivariable division is also supported.
+
+[.lang-zh]
+在 _代数区 (Algebra View)_ 中只能使用一个变量，并且它将始终被重命名为 _x_。在 _CAS 运算区 (CAS View)_ 中还支持多变量除法。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Division(x^2+y^2, x+y)++` yields _{x - y, 2y^2}_.
+* `++Division(x^2+y^2, y+x)++` yields _{y - x, 2x^2}_.
+
+[.lang-zh]
+* `++Division(x^2+y^2, x+y)++` 得到 _{x - y, 2y^2}_。
+* `++Division(x^2+y^2, y+x)++` 得到 _{y - x, 2x^2}_。
+====

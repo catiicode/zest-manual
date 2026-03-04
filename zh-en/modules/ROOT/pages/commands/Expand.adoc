@@ -1,0 +1,50 @@
+:page-revisar:
+= Expand Command / Expand 命令
+:page-en: commands/Expand
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Expand( <Expression> )::
+
+[.lang-en]
+  Expands the expression.
+
+[.lang-zh]
+  展开表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Expand((2 x - 1)^2 + 2 x + 3)++` yields stem:[4 x^2 - 2 x + 4].
+
+[.lang-zh]
+`++Expand((2 x - 1)^2 + 2 x + 3)++` 得到 stem:[4 x^2 - 2 x + 4]。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command needs to load the Computer Algebra System, so can be slow on some computers. Try using the
+xref:/commands/Polynomial.adoc[Polynomial Command] instead.
+
+[.lang-zh]
+此命令需要加载计算机代数系统，因此在某些计算机上可能较慢。可以尝试使用 xref:/commands/Polynomial.adoc[Polynomial 命令] 代替。
+====
+
+== CAS Syntax
+
+Expand( <Expression> )::
+
+[.lang-en]
+  Expands the expression.
+
+[.lang-zh]
+  展开表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Expand((2 x - 1)^2 + 2 x + 3)++` yields stem:[4 x^2 - 2 x + 4].
+
+[.lang-zh]
+`++Expand((2 x - 1)^2 + 2 x + 3)++` 得到 stem:[4 x^2 - 2 x + 4]。
+====

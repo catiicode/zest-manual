@@ -1,0 +1,129 @@
+:page-revisar:
+= SetBackgroundColor Command / SetBackgroundColor 命令
+:page-en: commands/SetBackgroundColor
+:page-aliases: commands/SetBackgroundCour.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* SetBackgroundColor (US)
+* SetBackgroundColour (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* SetBackgroundColor（美式英语）
+* SetBackgroundColour（英式英语 + 澳式英语）
+====
+
+SetBackgroundColor( <Object>, <Red>, <Green>, <Blue> )::
+
+[.lang-en]
+  Changes the background color of given object. This is used for _Texts_ and for objects in the _Spreadsheet_. The red,
+  green and blue represent amount of corresponding color component, 0 being minimum and 1 maximum. Number _t_ exceeding
+  this interval is mapped to it using function stem:[2\left|\frac{t}2-\mathrm round\left(\frac{t}2\right)\right|].
+
+[.lang-zh]
+  更改给定对象的背景颜色。此命令用于 _文本_ 和 _电子表格_ 中的对象。红、绿、蓝分别表示对应颜色分量的数值，0 为最小值，1 为最大值。超出此区间的数字 _t_ 通过函数 stem:[2\left|\frac{t}2-\mathrm round\left(\frac{t}2\right)\right|] 映射到该区间。
+
+SetBackgroundColor( <Object>, <"Color"> )::
+
+[.lang-en]
+  Changes the background color of given object. This is used for _Texts_ and for objects in the _Spreadsheet_. The color
+  is entered as xref:/Texts.adoc[text], that may be:
+  * an English color name (see xref:en@reference::/Colors.adoc[the list of colors]). Some of them can be also used in national
+  languages and are listed below.
+
+[.lang-zh]
+  更改给定对象的背景颜色。此命令用于 _文本_ 和 _电子表格_ 中的对象。颜色以 xref:/Texts.adoc[文本] 形式输入，可以是：
+  * 英文颜色名称（参见 xref:en@reference::/Colors.adoc[颜色列表]）。其中一些也可以用国家语言使用，如下所列。
+
+[NOTE]
+====
+[.lang-en]
+If you use this command in a GeoGebraScript, you must use the English color names
+
+[.lang-zh]
+如果在 GeoGebraScript 中使用此命令，必须使用英文颜色名称
+====
+
+* an hexadecimal string of the type #AARRGGBB or #RRGGBB, where _AA_ defines transparency (00 full transparency to FF
+full opacity), _RR_ defines the red component, _GG_ the green one and _BB_ the blue one.
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SetBackgroundColor(text1, "#80FF0000")++` sets the background color of exixting _text1_ as Red, with a 50%
+transparency.
+
+[.lang-zh]
+`++SetBackgroundColor(text1, "#80FF0000")++` 将已有的 _text1_ 的背景颜色设置为红色，透明度为 50%。
+====
+
+SetBackgroundColor( <Red>, <Green>, <Blue> )::
+
+[.lang-en]
+  Changes the background color of the active Graphics View
+
+[.lang-zh]
+  更改活动绘图区的背景颜色
+
+SetBackgroundColor( <"Color"> )::
+
+[.lang-en]
+  Changes the background color of the active Graphics View
+
+[.lang-zh]
+  更改活动绘图区的背景颜色
+
+[NOTE]
+====
+[.lang-en]
+If you use this command in a GeoGebraScript, you must use the English color names
+
+[.lang-zh]
+如果在 GeoGebraScript 中使用此命令，必须使用英文颜色名称
+====
+
+* Black
+* Dark Gray
+* Gray
+* Dark Blue
+* Blue
+* Dark Green
+* Green
+* Maroon
+* Crimson
+* Red
+* Magenta
+* Indigo
+* Purple
+* Brown
+* Orange
+* Gold
+
+* Lime
+* Cyan
+* Turquoise
+* Light Blue
+* Aqua
+* Silver
+* Light Gray
+* Pink
+* Violet
+* Yellow
+* Light Yellow
+* Light Orange
+* Light Violet
+* Light Purple
+* Light Green
+* White
+
+

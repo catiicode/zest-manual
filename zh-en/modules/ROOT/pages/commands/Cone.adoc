@@ -1,0 +1,51 @@
+:page-revisar:
+= Cone Command / Cone 命令
+:page-en: commands/Cone
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cone( <Circle>, <Height> )::
+
+[.lang-en]
+  Creates a cone with given base and height.
+
+[.lang-zh]
+  创建具有给定底面和高的圆锥。
+
+Cone( <Point>, <Point>, <Radius> )::
+
+[.lang-en]
+  Creates a cone with vertex (second point), circle center (first point) and given radius.
+
+[.lang-zh]
+  创建以第二个点为顶点、第一个点为底面圆心、给定半径的圆锥。
+
+Cone( <Point>, <Vector>, <Angle α> )::
+
+[.lang-en]
+  Creates an infinite cone with given point as vertex, axis of symmetry parallel to the given vector and apex angle 2α.
+
+[.lang-zh]
+  创建以给定点为顶点、对称轴平行于给定向量、顶角为 2α 的无限圆锥。
+
+[NOTE]
+====
+[.lang-en]
+This command yields _undefined_ if angle ≥ stem:[\frac{\pi}{2}].
+
+[.lang-zh]
+当角度 ≥ stem:[\frac{\pi}{2}] 时，此命令返回__未定义__。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/InfiniteCone.adoc[InfiniteCone] command, the image:24px-Mode_cone.svg.png[Mode
+cone.svg,width=24,height=24] xref:/tools/Cone.adoc[Cone] tool and the image:24px-Mode_conify.svg.png[Mode
+conify.svg,width=24,height=24] xref:/tools/Extrude_to_Pyramid_or_Cone.adoc[Extrude to Pyramid or Cone] tool, that
+operates by dragging or selecting a circle and entering altitude to create a right circular cone.
+
+[.lang-zh]
+另请参阅 xref:/commands/InfiniteCone.adoc[InfiniteCone] 命令、image:24px-Mode_cone.svg.png[Mode
+cone.svg,width=24,height=24] xref:/tools/Cone.adoc[圆锥 (Cone)] 工具和 image:24px-Mode_conify.svg.png[Mode
+conify.svg,width=24,height=24] xref:/tools/Extrude_to_Pyramid_or_Cone.adoc[拉伸为棱锥或圆锥 (Extrude to Pyramid or Cone)] 工具，该工具通过拖动或选择圆并输入高度来创建直圆锥。
+====

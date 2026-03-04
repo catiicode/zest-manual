@@ -1,0 +1,67 @@
+:page-revisar:
+= ShowAxes Command / ShowAxes 命令
+:page-en: commands/ShowAxes
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ShowAxes( )::
+
+[.lang-en]
+  Shows the axes in the active View.
+
+[.lang-zh]
+  在当前活动视图中显示坐标轴。
+
+ShowAxes( <Boolean> )::
+
+[.lang-en]
+  Shows/hides the axes in the active View.
+
+[.lang-zh]
+  在当前活动视图中显示/隐藏坐标轴。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ShowAxes(true)++` shows the axes in the active View.
+* `++ShowAxes(false)++` hides the axes in the active View.
+
+[.lang-zh]
+* `++ShowAxes(true)++` 在当前活动视图中显示坐标轴。
+* `++ShowAxes(false)++` 在当前活动视图中隐藏坐标轴。
+====
+
+ShowAxes( <View>, <Boolean> )::
+
+[.lang-en]
+  Shows/hides the axes in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics
+  View_ specified by the number 1 or 2 (or 3 for image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _3D View_) .
+
+[.lang-zh]
+  在由数字 1 或 2 指定的 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 中显示/隐藏坐标轴（数字 3 表示 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _三维视图_）。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ShowAxes(1, true)++` shows the axes in image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_.
+* `++ShowAxes(2, false)++` hides the axes in image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] _Graphics 2 View_.
+
+[.lang-zh]
+* `++ShowAxes(1, true)++` 在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 中显示坐标轴。
+* `++ShowAxes(2, false)++` 在 image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] _绘图区 2_ 中隐藏坐标轴。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ShowGrid.adoc[ShowGrid command]. To show / hide a single axis please use
+xref:/commands/SetVisibleInView.adoc[SetVisibleInView Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/ShowGrid.adoc[ShowGrid 命令]。要显示/隐藏单个坐标轴，请使用 xref:/commands/SetVisibleInView.adoc[SetVisibleInView 命令]。
+====

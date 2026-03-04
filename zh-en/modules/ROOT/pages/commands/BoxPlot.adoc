@@ -1,0 +1,50 @@
+:page-revisar:
+= BoxPlot Command / BoxPlot 命令
+:page-en: commands/BoxPlot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+BoxPlot( yOffset, yScale, List of Raw Data )::
+
+[.lang-en]
+  Creates a box plot using the given raw data and whose vertical position in the coordinate system is controlled by
+  variable _yOffset_ and whose height is influenced by factor _yScale_.
+
+[.lang-zh]
+  使用给定的原始数据创建箱线图，其在坐标系中的垂直位置由变量 _yOffset_ 控制，高度由因子 _yScale_ 影响。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++BoxPlot(0, 1, {2, 2, 3, 4, 5, 5, 6, 7, 7, 8, 8, 8, 9})++`
+
+[.lang-zh]
+`++BoxPlot(0, 1, {2, 2, 3, 4, 5, 5, 6, 7, 7, 8, 8, 8, 9})++`
+====
+
+BoxPlot( yOffset, yScale, Start Value, Q1, Median, Q3, End Value )::
+
+[.lang-en]
+  Creates a box plot for the given statistical data in interval (_Start Value, End Value_).
+
+[.lang-zh]
+  根据给定的统计数据在区间 (_Start Value, End Value_) 内创建箱线图。
+
+BoxPlot( <yOffset>, <yScale>, <List of Raw Data>, <Boolean Outliers> )::
+
+[.lang-en]
+  This allows outliers to be plotted as "X"s rather than included in the boxplot. For this command,
+  https://en.wikipedia.org/wiki/Outlier[outliers] are data lying below _Q1 - 1.5 * (Q3 - Q1)_ or above _Q3 + 1.5 * (Q3 -
+  Q1)_ (https://en.wikipedia.org/wiki/IQR[see IQR]).
+
+[.lang-zh]
+  此命令允许将离群值绘制为 "X" 而不是包含在箱线图中。对于此命令，
+  https://en.wikipedia.org/wiki/Outlier[离群值] 是指低于 _Q1 - 1.5 * (Q3 - Q1)_ 或高于 _Q3 + 1.5 * (Q3 -
+  Q1)_ 的数据（https://en.wikipedia.org/wiki/IQR[参见 IQR]）。
+
+BoxPlot( <yOffset>, <yScale>, <List of Data>, <List of Frequencies>, <Boolean Outliers> )::
+
+[.lang-en]
+  This allows data from a frequency table to be easily plotted as a boxplot.
+
+[.lang-zh]
+  此命令允许将频率表中的数据方便地绘制为箱线图。

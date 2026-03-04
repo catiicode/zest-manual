@@ -1,0 +1,68 @@
+:page-revisar:
+= Normalize Command / Normalize 命令
+:page-en: commands/Normalize
+:page-aliases: commands/Normalise.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] This command differs among variants of English:
+
+* Normalize (US)
+* Normalise (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] 此命令在不同英语变体中有所不同：
+
+* Normalize（美式英语）
+* Normalise（英式英语 + 澳大利亚英语）
+====
+
+Normalize( <List of Numbers> )::
+
+[.lang-en]
+  Returns a list containing the _normalized_ form of the given numbers.
+
+[.lang-zh]
+  返回包含给定数值的 _归一化_ 形式的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Normalize({1, 2, 3, 4, 5})++` returns _{0, 0.25, 0.5, 0.75, 1}_.
+
+[.lang-zh]
+`++Normalize({1, 2, 3, 4, 5})++` 返回 _{0, 0.25, 0.5, 0.75, 1}_。
+====
+
+Normalize( <List of Points> )::
+
+[.lang-en]
+  Returns a list containing the _normalized_ form of the given points.
+
+[.lang-zh]
+  返回包含给定点的 _归一化_ 形式的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Normalize({(1,5), (2,4), (3,3), (4,2), (5,1)})++` returns _{(0,1), (0.25,0.75), (0.5,0.5), (0.75,0.25), (1,0)}_.
+
+[.lang-zh]
+`++Normalize({(1,5), (2,4), (3,3), (4,2), (5,1)})++` 返回 _{(0,1), (0.25,0.75), (0.5,0.5), (0.75,0.25), (1,0)}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* If you are doing calculations using big or small numbers (eg using xref:/commands/FitGrowth.adoc[FitGrowth]) then
+normalizing them might avoid rounding/overflow errors
+* This command is not applicable to 3D points.
+* The operation of _normalization_ maps a value _x_ to the interval [0, 1] using the linear function stem:[x \rightarrow \frac{x-Min(list)}{Max(list)-Min(list)}].
+
+[.lang-zh]
+* 如果使用较大或较小的数进行计算（例如使用 xref:/commands/FitGrowth.adoc[FitGrowth]），对其进行归一化可以避免舍入/溢出错误
+* 此命令不适用于三维点。
+* _归一化_ 操作使用线性函数 stem:[x \rightarrow \frac{x-Min(list)}{Max(list)-Min(list)}] 将值 _x_ 映射到区间 [0, 1]。
+====

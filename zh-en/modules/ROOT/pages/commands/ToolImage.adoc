@@ -1,0 +1,38 @@
+:page-revisar:
+= ToolImage Command / ToolImage 命令
+:page-en: commands/ToolImage
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ToolImage( <Number> )::
+
+[.lang-en]
+  Creates in the _Graphics View_ a 32x32 pixel image of the xref:en@reference::/Toolbar.adoc[tool icon] with given number.
+
+[.lang-zh]
+  在 _图形视图 (Graphics View)_ 中创建一个 32x32 像素的 xref:en@reference::/Toolbar.adoc[工具图标 (tool icon)] 图像，图标由给定编号指定。
+
+ToolImage( <Number>, <Point> )::
+
+[.lang-en]
+  Creates in the _Graphics view_ a 32x32 pixel image of the tool icon, anchored to the given point.
+
+[.lang-zh]
+  在 _图形视图 (Graphics View)_ 中创建一个 32x32 像素的工具图标图像，锚定到给定点。
+
+ToolImage( <Number>, <Point>, <Point> )::
+
+[.lang-en]
+  Creates in the _Graphics view_ an image of the tool icon. The two given points define two adjacent vertices of the
+  side of the oriented square containing the image.
+
+[.lang-zh]
+  在 _图形视图 (Graphics View)_ 中创建工具图标的图像。两个给定点定义了包含该图像的有向正方形一条边的两个相邻顶点。
+
+[NOTE]
+====
+[.lang-en]
+See xref:en@reference::/Toolbar.adoc[Toolbar reference page] for the icons numbering, or xref:/ToolsEN.adoc[ToolsEN].
+
+[.lang-zh]
+有关图标编号，请参阅 xref:en@reference::/Toolbar.adoc[工具栏参考页面 (Toolbar reference page)] 或 xref:/ToolsEN.adoc[ToolsEN]。
+====

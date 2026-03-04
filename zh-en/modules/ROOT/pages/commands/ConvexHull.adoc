@@ -1,0 +1,13 @@
+:page-revisar:
+= ConvexHull Command / ConvexHull 命令
+:page-en: commands/ConvexHull
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ConvexHull( <List of Points> )::
+
+[.lang-en]
+  Creates https://en.wikipedia.org/wiki/convex_hull[convex hull] of given set of points. Returned object is a
+  xref:/commands/Locus.adoc[locus], so it is xref:/Free_Dependent_and_Auxiliary_Objects.adoc[auxiliary].
+
+[.lang-zh]
+  创建给定点集的 https://en.wikipedia.org/wiki/convex_hull[凸包]。返回的对象是一个 xref:/commands/Locus.adoc[轨迹]，因此它是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[辅助对象]。

@@ -1,0 +1,38 @@
+:page-revisar:
+= RotateText Command / RotateText 命令
+:page-en: commands/RotateText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RotateText( <Text>, <Angle> )::
+
+[.lang-en]
+  Creates a new xref:/LaTeX.adoc[LaTeX] text, rotated by the given angle.
+
+[.lang-zh]
+  创建一个按给定角度旋转的新 xref:/LaTeX.adoc[LaTeX] 文本。
+
+[NOTE]
+====
+[.lang-en]
+* The text needs to be enclosed in double quotes `++"++`.
+* The text is rotated around the top left corner (also known as Corner 4) of the box containing it, and placed at the origin of the coordinate system.
+* The default setting for the angle is radians. Use the degree symbol `++°++` for rotation angles measured in degrees.
+
+[.lang-zh]
+* 文本需要用双引号 `++"++` 括起来。
+* 文本围绕其包含框的左上角（也称为角点 4）旋转，并放置在坐标系原点处。
+* 角度的默认设置为弧度。使用度数符号 `++°++` 表示以度为单位的旋转角度。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++RotateText("a = 5", 45°)++`
+
+* If you want to place the text "GeoGebra", rotated by 42°, at point (6,6), use the command `++Text(RotateText("GeoGebra", 42°), (6, 6),true,true)++`
+
+[.lang-zh]
+* `++RotateText("a = 5", 45°)++`
+
+* 如果要将文本 "GeoGebra" 旋转 42° 并放置在点 (6,6) 处，请使用命令 `++Text(RotateText("GeoGebra", 42°), (6, 6),true,true)++`
+====

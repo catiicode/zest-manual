@@ -1,0 +1,48 @@
+:page-revisar:
+= Cubic Command / Cubic 命令
+:page-en: commands/Cubic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cubic( <Point>, <Point>, <Point>, <Number> )::
+
+[.lang-en]
+  Gives _n_-th https://bernard-gibert.pagesperso-orange.fr/ctc.html[triangle cubic] of the given triangle _ABC_.
+
+[.lang-zh]
+  给出给定三角形 _ABC_ 的第 _n_ 条 https://bernard-gibert.pagesperso-orange.fr/ctc.html[三角形三次曲线 (triangle cubic)]。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _A = (0, 1)_, _B = (2, 1)_ and _C = (1, 2)_. `++Cubic(A, B, C, 2)++` yields the implicit curve _-x³ + 3x² + 5x y² -
+14x y + 7x - 5y² + 14y = 9_.
+
+[.lang-zh]
+设 _A = (0, 1)_、_B = (2, 1)_ 和 _C = (1, 2)_。`++Cubic(A, B, C, 2)++` 得到隐式曲线 _-x³ + 3x² + 5x y² -
+14x y + 7x - 5y² + 14y = 9_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command is in development, set of supported index _n_ is changing.
+
+[.lang-zh]
+此命令正在开发中，支持的索引 _n_ 的集合可能会变化。
+====
+
+== Some common triangle cubics / 一些常见的三角形三次曲线
+
+[cols=",",options="header",]
+|===
+|Index n |Cubic
+
+|1 |Neuberg Cubic
+|2 |Thomson Cubic
+|3 |McCay Cubic
+|4 |Darboux Cubic
+|5 |Napoleon/Feuerbach Cubic
+|7 |Lucas Cubic
+|17 |1st Brocard Cubic
+|18 |2nd Brocard Cubic
+|===

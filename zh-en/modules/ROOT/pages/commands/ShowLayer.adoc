@@ -1,0 +1,22 @@
+:page-revisar:
+= ShowLayer Command / ShowLayer 命令
+:page-en: commands/ShowLayer
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ShowLayer( <Number> )::
+
+[.lang-en]
+  Makes all objects in given xref:/Layers.adoc[layer] xref:/Object_Properties.adoc[visible]. Does not override
+  xref:/Conditional_Visibility.adoc[Conditional Visibility].
+
+[.lang-zh]
+  使给定 xref:/Layers.adoc[图层] 中的所有对象 xref:/Object_Properties.adoc[可见]。不会覆盖 xref:/Conditional_Visibility.adoc[条件可见性]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ShowLayer(2)++` makes all objects in the second layer visible.
+
+[.lang-zh]
+`++ShowLayer(2)++` 使第二图层中的所有对象可见。
+====

@@ -1,0 +1,79 @@
+:page-revisar:
+= Insert Command / Insert 命令
+:page-en: commands/Insert
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Insert( <Object>, <List>, <Position> )::
+
+[.lang-en]
+  Inserts the object in the list at the given position.
+
+[.lang-zh]
+  将对象插入到列表的指定位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Insert(x^2, {1, 2, 3, 4, 5}, 3)++` places _x^2^_ at the third position and creates the list _{1, 2, x^2^, 3, 4, 5}_.
+
+[.lang-zh]
+`++Insert(x^2, {1, 2, 3, 4, 5}, 3)++` 将 _x^2^_ 放在第三个位置，创建列表 _{1, 2, x^2^, 3, 4, 5}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the position is a negative number, then the position is counted from the right.
+
+[.lang-zh]
+如果位置为负数，则从右侧开始计数。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Insert(x^2, {1, 2, 3, 4, 5}, -1)++` places _x^2^_ at the end of the list and creates the list _{1, 2, 3, 4, 5,
+x^2^}_.
+
+[.lang-zh]
+`++Insert(x^2, {1, 2, 3, 4, 5}, -1)++` 将 _x^2^_ 放在列表末尾，创建列表 _{1, 2, 3, 4, 5,
+x^2^}_。
+====
+
+
+Insert( <List>, <List>, <Position> )::
+
+[.lang-en]
+  Inserts all elements of the first list in the second list at the given position.
+
+[.lang-zh]
+  将第一个列表的所有元素插入到第二个列表的指定位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Insert({11, 12}, {1, 2, 3, 4, 5}, 3)++` places the elements of the first list at the third (and following)
+position(s) of the second list and creates the list _{1, 2, 11, 12, 3, 4, 5}_.
+
+[.lang-zh]
+`++Insert({11, 12}, {1, 2, 3, 4, 5}, 3)++` 将第一个列表的元素放在第二个列表的第三个（及后续）位置，创建列表 _{1, 2, 11, 12, 3, 4, 5}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the position is a negative number, then the position is counted from the right.
+
+[.lang-zh]
+如果位置为负数，则从右侧开始计数。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Insert({11, 12}, {1, 2, 3, 4, 5}, -2)++` places the elements of the first list at the end of the second list before
+its last element and creates the list _{1, 2, 3, 4, 11, 12, 5}_.
+
+[.lang-zh]
+`++Insert({11, 12}, {1, 2, 3, 4, 5}, -2)++` 将第一个列表的元素放在第二个列表末尾、最后一个元素之前，创建列表 _{1, 2, 3, 4, 11, 12, 5}_。
+====

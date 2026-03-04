@@ -1,0 +1,160 @@
+:page-revisar:
+= Histogram Command / Histogram 命令
+:page-en: commands/Histogram
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Histogram( <List of Class Boundaries>, <List of Heights> )::
+
+[.lang-en]
+  Creates a histogram with bars of the given heights. The class boundaries determine the width and position of each bar
+  of the histogram.
+
+[.lang-zh]
+  创建具有给定高度的柱的直方图。分组边界决定直方图中每个柱的宽度和位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Histogram({0, 1, 2, 3, 4, 5}, {2, 6, 8, 3, 1})++` creates a histogram with 5 bars of the given heights. The first bar
+is positioned at the interval [_0, 1_], the second bar is positioned at the interval [_1, 2_], and so on.
+
+[.lang-zh]
+`++Histogram({0, 1, 2, 3, 4, 5}, {2, 6, 8, 3, 1})++` 创建一个具有 5 个给定高度的柱的直方图。第一个柱位于区间 [_0, 1_]，第二个柱位于区间 [_1, 2_]，以此类推。
+====
+
+Histogram( <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor>(optional) )::
+
+[.lang-en]
+  Creates a histogram using the raw data. The class boundaries determine the width and position of each bar of the
+  histogram and are used to determine how many data elements lie in each class. Bar height is determined as follows
+
+[.lang-zh]
+  使用原始数据创建直方图。分组边界决定直方图中每个柱的宽度和位置，并用于确定每个分组中有多少数据元素。柱的高度按以下方式确定：
+
+[.lang-en]
+* If _Use Density = true_, height = (Density Scale Factor) * (class frequency) / (class width)
+* If _Use Density = false_, height = class frequency
+
+[.lang-zh]
+* 如果 _Use Density = true_，高度 = (Density Scale Factor) * (分组频率) / (分组宽度)
+* 如果 _Use Density = false_，高度 = 分组频率
+
+[.lang-en]
+By default, Use Density = true and Density Scale Factor = 1. This creates a histogram with total area = n, the number of
+data values.
+
+[.lang-zh]
+默认情况下，Use Density = true 且 Density Scale Factor = 1。这将创建一个总面积为 n（数据值的数量）的直方图。
+
+[NOTE]
+====
+[.lang-en]
+All elements of Raw Data must be within the interval of the class boundaries, otherwise "undefined" will be returned.
+
+[.lang-zh]
+原始数据的所有元素必须在分组边界的区间范围内，否则将返回 "undefined"。
+====
+
+[NOTE]
+====
+[.lang-en]
+By convention this uses the a ≤ x < b rule for each class except for the last class which is a ≤ x ≤ b
+
+[.lang-zh]
+按照惯例，每个分组使用 a ≤ x < b 规则，但最后一个分组使用 a ≤ x ≤ b
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+(_Default Histogram_)
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true)++` creates a histogram with 3 bars, with the
+heights 0.5 (first bar), 0.2 (second bar), and 0.1 (third bar).
+
+This histogram has total area = 0.5*10 + 0.2*10 + 0.1*10 = 8.
+
+[.lang-zh]
+（_默认直方图_）
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true)++` 创建一个具有 3 个柱的直方图，高度分别为 0.5（第一个柱）、0.2（第二个柱）和 0.1（第三个柱）。
+
+此直方图的总面积 = 0.5*10 + 0.2*10 + 0.1*10 = 8。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+(_Count Histogram_)
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, false)++` creates a histogram with 3 bars, with the
+heights 5 (first bar), 2 (second bar), and 1 (third bar). This histogram does not use density scaling and gives bar
+heights that equal the count of values in each class.
+
+[.lang-zh]
+（_计数直方图_）
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, false)++` 创建一个具有 3 个柱的直方图，高度分别为 5（第一个柱）、2（第二个柱）和 1（第三个柱）。此直方图不使用密度缩放，柱的高度等于每个分组中的值的计数。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+(_Relative Frequency Histogram_)
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true, 10/ 8)++` creates a histogram with 3 bars, with
+the heights 0.625 (first bar), 0.25 (second bar), and 0.125 (third bar). This histogram uses density scaling to give bar
+heights that equal the proportion of values in each class.
+
+If n is the number of data values, and the classes have constant width w, then Density Scale Factor = w/n creates a
+relative histogram.
+
+[.lang-zh]
+（_相对频率直方图_）
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true, 10/ 8)++` 创建一个具有 3 个柱的直方图，高度分别为 0.625（第一个柱）、0.25（第二个柱）和 0.125（第三个柱）。此直方图使用密度缩放，柱的高度等于每个分组中值的比例。
+
+如果 n 是数据值的数量，且分组具有恒定宽度 w，则 Density Scale Factor = w/n 可创建相对直方图。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+(_Normalized Histogram_)
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true, 1/8)++` creates a histogram with 3 bars, with the
+heights .0625 (first bar), .025 (second bar), and .0125 (third bar).
+
+This histogram has total area = .0625*10 + .025*10 + .0125*10 = 1.
+
+If n is the number of data values, then Density Scale Factor = 1/n creates a normalized histogram with total area = 1.
+This is useful for fitting a histogram with a density curve.
+
+[.lang-zh]
+（_归一化直方图_）
+
+`++Histogram({10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true, 1/8)++` 创建一个具有 3 个柱的直方图，高度分别为 .0625（第一个柱）、.025（第二个柱）和 .0125（第三个柱）。
+
+此直方图的总面积 = .0625*10 + .025*10 + .0125*10 = 1。
+
+如果 n 是数据值的数量，则 Density Scale Factor = 1/n 可创建总面积为 1 的归一化直方图。这对于将直方图与密度曲线拟合很有用。
+====
+
+Histogram( <Boolean Cumulative>, <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density> , <Density Scale Factor> (optional) )::
+
+[.lang-en]
+  If Cumulative is true this creates a histogram where each bar height equals the frequency of the class plus the sum of
+  all previous frequencies.
+
+[.lang-zh]
+  如果 Cumulative 为 true，则创建一个直方图，其中每个柱的高度等于该分组的频率加上所有前面分组的频率之和。
+
+[EXAMPLE]
+====
+[.lang-en]
+ `++Histogram(true, {10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true)++` creates a histogram with 3 bars, with
+the heights 0.5 (first bar), 0.7 (second bar), and 0.8 (third bar).
+
+[.lang-zh]
+ `++Histogram(true, {10, 20, 30, 40}, {10, 11, 11, 12, 18, 20, 25, 40}, true)++` 创建一个具有 3 个柱的直方图，高度分别为 0.5（第一个柱）、0.7（第二个柱）和 0.8（第三个柱）。
+====

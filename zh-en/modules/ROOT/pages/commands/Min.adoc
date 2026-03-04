@@ -1,0 +1,157 @@
+:page-revisar:
+= Min Command / Min 命令
+:page-en: commands/Min
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Min( <List> )::
+
+[.lang-en]
+  Returns the minimum of the numbers within the list.
+
+[.lang-zh]
+  返回列表中数值的最小值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Min({-2, 12, -23, 17, 15})++` yields _-23_.
+
+[.lang-zh]
+`++Min({-2, 12, -23, 17, 15})++` 得到 _-23_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the input consists of non-numeric objects, then this command considers the numbers associated with those objects. If
+you have a list of segments for example, the command Min( <List> ) will yield the minimum segment length.
+
+[.lang-zh]
+如果输入由非数值对象组成，则此命令会考虑与这些对象关联的数值。例如，如果有一个线段列表，命令 Min( <List> ) 将返回最小线段长度。
+====
+
+Min( <Interval> )::
+
+[.lang-en]
+  Returns the lower bound of the interval.
+
+[.lang-zh]
+  返回区间的下界。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Min(2 < x < 3)++` yields _2_ .
+
+[.lang-zh]
+`++Min(2 < x < 3)++` 得到 _2_。
+====
+
+[NOTE]
+====
+[.lang-en]
+Open and closed intervals are not distinguished.
+
+[.lang-zh]
+开区间和闭区间不做区分。
+====
+
+
+Min( <Number>, <Number> )::
+
+[.lang-en]
+  Returns the minimum of the two given numbers.
+
+[.lang-zh]
+  返回两个给定数值中的最小值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Min(12, 15)++` yields _12_.
+
+[.lang-zh]
+`++Min(12, 15)++` 得到 _12_。
+====
+
+
+Min( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Calculates (numerically) the *local* minimum point for function in the given interval. Function should be continuous
+  and have only one _local_ minimum point in the interval (and no local maximum).
+
+[.lang-zh]
+  （数值方法）计算函数在给定区间内的 *局部* 最小值点。函数应是连续的，并且在区间内只有一个 _局部_ 最小值点（没有局部最大值）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Min(exp(x) x^3,-4,-2)++` creates the point (-3, -1.34425) .
+
+[.lang-zh]
+`++Min(exp(x) x^3,-4,-2)++` 创建点 (-3, -1.34425)。
+====
+
+[NOTE]
+====
+[.lang-en]
+For polynomials you should use the xref:/commands/Extremum.adoc[Extremum Command].
+
+[.lang-zh]
+对于多项式，应使用 xref:/commands/Extremum.adoc[Extremum 命令]。
+====
+
+Min( <List of Data>, <List of Frequencies> )::
+
+[.lang-en]
+  Returns the minimum of the list of data with corresponding frequencies.
+
+[.lang-zh]
+  返回具有对应频率的数据列表中的最小值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Min({1, 2, 3, 4, 5}, {0, 3, 4, 2, 3})++` yields 2, the lowest number of the first list whose frequency is greater
+than 0.
+
+[.lang-zh]
+`++Min({1, 2, 3, 4, 5}, {0, 3, 4, 2, 3})++` 得到 2，即第一个列表中频率大于 0 的最小数值。
+====
+
+[NOTE]
+====
+[.lang-en]
+* If you want the minimum of two functions `++f(x)++` and `++g(x)++` then you can define
+`++(f(x) + g(x) - abs(f(x) - g(x)))/2++`
+* See also xref:/commands/Max.adoc[Max Command], xref:/commands/Extremum.adoc[Extremum Command] and
+xref:/tools/Function_Inspector.adoc[Function Inspector Tool].
+
+[.lang-zh]
+* 如果要求两个函数 `++f(x)++` 和 `++g(x)++` 的最小值，可以定义
+`++(f(x) + g(x) - abs(f(x) - g(x)))/2++`
+* 另请参阅 xref:/commands/Max.adoc[Max 命令]、xref:/commands/Extremum.adoc[Extremum 命令] 和
+xref:/tools/Function_Inspector.adoc[函数检查器工具]。
+====
+
+== CAS Syntax
+
+Min( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Unlike in the Algebra View, this syntax will give the minimum over the interval, including endpoints
+
+[.lang-zh]
+  与代数视图不同，此语法将给出区间（包括端点）上的最小值
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Min(x^2,-1,2)++` yields the point _(0,0)_
+* `++Min(-x^2,-1,2)++` yields the point _(2,-4)_
+
+[.lang-zh]
+* `++Min(x^2,-1,2)++` 得到点 _(0,0)_
+* `++Min(-x^2,-1,2)++` 得到点 _(2,-4)_
+====

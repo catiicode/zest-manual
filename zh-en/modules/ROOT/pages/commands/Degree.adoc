@@ -1,0 +1,62 @@
+:page-revisar:
+= Degree Command / Degree 命令
+:page-en: commands/Degree
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Degree( <Polynomial> )::
+
+[.lang-en]
+  Gives the https://en.wikipedia.org/wiki/degree_of_a_polynomial[degree of a polynomial] (in the main variable).
+
+[.lang-zh]
+  返回多项式（主变量）的 https://en.wikipedia.org/wiki/degree_of_a_polynomial[次数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Degree(x^4 + 2 x^2)++` yields _4_
+
+[.lang-zh]
+`++Degree(x^4 + 2 x^2)++` 得到 _4_
+====
+
+== CAS Syntax
+
+Degree( <Polynomial> )::
+
+[.lang-en]
+  Gives the https://en.wikipedia.org/wiki/degree_of_a_polynomial[degree of a polynomial] (in the main variable or
+  https://en.wikipedia.org/wiki/Monomial[monomial]).
+
+[.lang-zh]
+  返回多项式（主变量或 https://en.wikipedia.org/wiki/Monomial[单项式]）的 https://en.wikipedia.org/wiki/degree_of_a_polynomial[次数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Degree(x^4 + 2 x^2)++` yields _4_
+* `++Degree(x^6 y^3 + 2 x^2 y^3)++` yields _9_
+
+[.lang-zh]
+* `++Degree(x^4 + 2 x^2)++` 得到 _4_
+* `++Degree(x^6 y^3 + 2 x^2 y^3)++` 得到 _9_
+====
+
+Degree( <Polynomial>, <Variable> )::
+
+[.lang-en]
+  Gives the degree of a polynomial in the given variable.
+
+[.lang-zh]
+  返回多项式中给定变量的次数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Degree(x^4 y^3 + 2 x^2 y^3, x)++` yields _4_
+* `++Degree(x^4 y^3 + 2 x^2 y^3, y)++` yields _3_
+
+[.lang-zh]
+* `++Degree(x^4 y^3 + 2 x^2 y^3, x)++` 得到 _4_
+* `++Degree(x^4 y^3 + 2 x^2 y^3, y)++` 得到 _3_
+====

@@ -1,0 +1,79 @@
+:page-revisar:
+= TriangleCenter Command / TriangleCenter 命令
+:page-en: commands/TriangleCenter
+:page-aliases: commands/TrinagleCentre.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* TriangleCenter (US)
+* TriangleCentre (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* TriangleCenter（美式）
+* TriangleCentre（英式 + 澳式）
+====
+
+TriangleCenter( <Point>, <Point>, <Point>, <Number> )::
+
+[.lang-en]
+  gives _n_-th https://en.wikipedia.org/wiki/Triangle_center[triangle center] of triangle _ABC_. Works for _n < 3054_.
+
+[.lang-zh]
+  给出三角形 _ABC_ 的第 _n_ 个 https://en.wikipedia.org/wiki/Triangle_center[三角形中心]。适用于 _n < 3054_。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _A = (1, -2)_, _B = (6, 1)_ and _C = (4, 3)_. `++TriangleCenter(A, B, C, 2)++` yields the centroid _D = (3.67,
+0.67)_ of the triangle _ABC_.
+
+[.lang-zh]
+设 _A = (1, -2)_、_B = (6, 1)_ 和 _C = (4, 3)_。`++TriangleCenter(A, B, C, 2)++` 得到三角形 _ABC_ 的重心 _D = (3.67,
+0.67)_。
+====
+
+== Some common triangle centers / 一些常见的三角形中心
+
+[.lang-en]
+--
+[cols=",",options="header",]
+|===
+|Index n |Center
+|1 |Incenter
+|2 |Centroid
+|3 |Circumcenter
+|4 |Orthocenter
+|5 |Nine-point center
+|6 |Symmedian point
+|7 |Gergonne point
+|8 |Nagel point
+|13 |First isogonic center
+|===
+--
+
+[.lang-zh]
+--
+[cols=",",options="header",]
+|===
+|索引 n |中心
+|1 |内心 (Incenter)
+|2 |重心 (Centroid)
+|3 |外心 (Circumcenter)
+|4 |垂心 (Orthocenter)
+|5 |九点圆心 (Nine-point center)
+|6 |陪位重心 (Symmedian point)
+|7 |Gergonne 点 (Gergonne point)
+|8 |Nagel 点 (Nagel point)
+|13 |第一等角共轭点 (First isogonic center)
+|===
+--

@@ -1,0 +1,22 @@
+:page-revisar:
+= InversePascal Command / InversePascal 命令
+:page-en: commands/InversePascal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InversePascal( <n>, <p>, <Probability> )::
+
+[.lang-en]
+  Returns least integer _n_ such that _P(X≤n) ≥ p_, where p is the probability and _X_ is
+  https://en.wikipedia.org/wiki/Negative_binomial_distribution[Pascal random variable] given by _n_ and _p_.
+
+[.lang-zh]
+  返回满足 _P(X≤n) ≥ p_ 的最小整数 _n_，其中 p 是概率，_X_ 是由 _n_ 和 _p_ 定义的 https://en.wikipedia.org/wiki/Negative_binomial_distribution[Pascal 随机变量（负二项分布）]。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Pascal.adoc[Pascal Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Pascal.adoc[Pascal 命令]。
+====

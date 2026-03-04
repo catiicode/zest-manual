@@ -1,0 +1,26 @@
+:page-revisar:
+= RootList Command / RootList 命令
+:page-en: commands/RootList
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RootList( <List> )::
+
+[.lang-en]
+  Converts a given list of numbers {a~1~,a~2~,...,a~n~} to a list of points {(a~1~,0),(a~2~,0),...,(a~n~,0)}, which is
+  also displayed in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+  将给定的数字列表 {a~1~,a~2~,...,a~n~} 转换为点的列表 {(a~1~,0),(a~2~,0),...,(a~n~,0)}，这些点也会显示在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[绘图区] 中。
+
+[EXAMPLE]
+====
+[.lang-en]
+Command `++RootList({3, 4, 5, 2, 1, 3})++` returns the list of points _list1={(3,0), (4,0), (5,0), (2,0), (1,0),
+(3,0)}_
+
+[.lang-zh]
+命令 `++RootList({3, 4, 5, 2, 1, 3})++` 返回点的列表 _list1={(3,0), (4,0), (5,0), (2,0), (1,0),
+(3,0)}_
+====

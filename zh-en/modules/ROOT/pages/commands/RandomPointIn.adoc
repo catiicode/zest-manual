@@ -1,0 +1,41 @@
+:page-revisar:
+= RandomPointIn Command / RandomPointIn 命令
+:page-en: commands/RandomPointIn
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomPointIn( <Region> )::
+
+[.lang-en]
+  Creates a random point inside a given polygon or closed conic.
+
+[.lang-zh]
+  在给定的多边形或封闭圆锥曲线内创建一个随机点。
+
+RandomPointIn( <List of Points> )::
+
+[.lang-en]
+  Returns a random point inside the polygon with given vertices.
+
+[.lang-zh]
+  返回由给定顶点构成的多边形内的一个随机点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomPointIn(Polygon(A,B,C))++` and `++RandomPointIn(A,B,C)++` both give random point inside triangle ABC.
+
+To get a random point that belongs to the list use xref:/commands/RandomElement.adoc[Random Element] instead.
+
+[.lang-zh]
+`++RandomPointIn(Polygon(A,B,C))++` 和 `++RandomPointIn(A,B,C)++` 都给出三角形 ABC 内的随机点。
+
+要获取属于列表的随机点，请改用 xref:/commands/RandomElement.adoc[RandomElement] 命令。
+====
+
+RandomPointIn( <xMin>, <xMax>, <yMin>, <yMax> )::
+
+[.lang-en]
+  Creates a random point with x-coordinate from interval [xMin,xMax] and y-coordinate from interval [yMin, yMax].
+
+[.lang-zh]
+  创建一个随机点，其 x 坐标在区间 [xMin,xMax] 内，y 坐标在区间 [yMin, yMax] 内。

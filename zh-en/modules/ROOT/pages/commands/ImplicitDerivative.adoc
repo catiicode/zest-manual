@@ -1,0 +1,66 @@
+:page-revisar:
+= ImplicitDerivative Command / ImplicitDerivative 命令
+:page-en: commands/ImplicitDerivative
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ImplicitDerivative( <f(x, y)> )::
+
+[.lang-en]
+  Gives the https://en.wikipedia.org/wiki/Implicit_derivative[implicit derivative] of the given expression.
+
+[.lang-zh]
+  返回给定表达式的 https://en.wikipedia.org/wiki/Implicit_derivative[隐函数导数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ImplicitDerivative(x + 2 y)++` yields _-0.5_.
+
+[.lang-zh]
+`++ImplicitDerivative(x + 2 y)++` 得到 _-0.5_。
+====
+
+== CAS Syntax
+
+ImplicitDerivative( <f(x, y)> )::
+
+[.lang-en]
+  Gives the https://en.wikipedia.org/wiki/Implicit_derivative[implicit derivative] of the given expression.
+
+[.lang-zh]
+  返回给定表达式的 https://en.wikipedia.org/wiki/Implicit_derivative[隐函数导数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ImplicitDerivative(x + 2 y)++` yields _-stem:[\frac{1}{2}]_.
+
+[.lang-zh]
+`++ImplicitDerivative(x + 2 y)++` 得到 _-stem:[\frac{1}{2}]_。
+====
+
+ImplicitDerivative( <Expression>, <Dependent Variable>, <Independent Variable> )::
+
+[.lang-en]
+  Gives the https://en.wikipedia.org/wiki/Implicit_derivative[implicit derivative] of the given expression.
+
+[.lang-zh]
+  返回给定表达式的 https://en.wikipedia.org/wiki/Implicit_derivative[隐函数导数]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ImplicitDerivative(x^2 + y^2, y, x)++` yields _-stem:[\frac{x}{y}]_.
+
+[.lang-zh]
+`++ImplicitDerivative(x^2 + y^2, y, x)++` 得到 _-stem:[\frac{x}{y}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Derivative.adoc[Derivative Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Derivative.adoc[Derivative 命令]。
+====

@@ -1,0 +1,83 @@
+:page-revisar:
+= SurdText Command / SurdText 命令
+:page-en: commands/SurdText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SurdText( <Point> )::
+
+[.lang-en]
+  Creates a text representation of the point, with coordinates in the form stem:[\frac{a+b\sqrt{c}}{d}].
+
+[.lang-zh]
+  创建点的文本表示，坐标以 stem:[\frac{a+b\sqrt{c}}{d}] 的形式显示。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SurdText((2.414213562373095, 1.414213562373095))++` creates the text _(stem:[1 + \sqrt{2}, \sqrt{2})]_
+
+[.lang-zh]
+`++SurdText((2.414213562373095, 1.414213562373095))++` 创建文本 _(stem:[1 + \sqrt{2}, \sqrt{2})]_
+====
+
+SurdText( <Number> )::
+
+[.lang-en]
+  Creates a text representation of the number in the form stem:[\frac{a+b\sqrt{c}}{d}].
+
+[.lang-zh]
+  创建数值的文本表示，以 stem:[\frac{a+b\sqrt{c}}{d}] 的形式显示。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SurdText(2.414213562373095)++` creates the text _stem:[1 + \sqrt{2}]_
+* `++SurdText(2.439230484541326)++` creates the text _stem:[\frac{7+3 \sqrt{3} }{5}]_
+
+[.lang-zh]
+* `++SurdText(2.414213562373095)++` 创建文本 _stem:[1 + \sqrt{2}]_
+* `++SurdText(2.439230484541326)++` 创建文本 _stem:[\frac{7+3 \sqrt{3} }{5}]_
+====
+
+SurdText( <Number>, <List> )::
+
+[.lang-en]
+  Creates a text representation of the number, rewritten as a multiple of the constants in the list. If the list is empty, the command uses a
+  list of common constants.
+
+[.lang-zh]
+  创建数值的文本表示，将其改写为列表中常数的倍数。如果列表为空，该命令使用常用常数列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SurdText(3.718281828459045, {exp(1)})++` creates the text _stem:[e + 1]_
+* `++SurdText(5.382332347441762, {sqrt(2), sqrt(3), sqrt(5)})++` creates the text _stem:[ \sqrt{5} + \sqrt{3} + \sqrt{2}]_
+* `++SurdText(1.693147180559945, {ln(2)})++` creates the text _stem:[ \ln(2) + 1]_
+
+[.lang-zh]
+* `++SurdText(3.718281828459045, {exp(1)})++` 创建文本 _stem:[e + 1]_
+* `++SurdText(5.382332347441762, {sqrt(2), sqrt(3), sqrt(5)})++` 创建文本 _stem:[ \sqrt{5} + \sqrt{3} + \sqrt{2}]_
+* `++SurdText(1.693147180559945, {ln(2)})++` 创建文本 _stem:[ \ln(2) + 1]_
+====
+
+
+
+[NOTE]
+====
+[.lang-en]
+* In order to use this command in a Text object, the option *_LaTeX Formula_* needs to be enabled in the _Text_ tab of
+the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[Properties Dialog]
+of the text.
+* Since this command works with a rounded decimal number as input, in some cases the result might be unexpected.
+* If a suitable answer can't be found, the number will be returned. For example, the command `++SurdText(1.23456789012345)++` returns _1.23456789012345_.
+
+* See also the xref:/commands/FractionText.adoc[FractionText] and xref:/commands/ScientificText.adoc[ScientificText] commands.
+
+[.lang-zh]
+* 要在文本对象中使用此命令，需要在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _文本_ 选项卡中启用 *_LaTeX 公式_* 选项。
+* 由于此命令使用四舍五入的小数作为输入，在某些情况下结果可能与预期不符。
+* 如果找不到合适的结果，将返回原数值。例如，命令 `++SurdText(1.23456789012345)++` 返回 _1.23456789012345_。
+
+* 另请参阅 xref:/commands/FractionText.adoc[FractionText] 和 xref:/commands/ScientificText.adoc[ScientificText] 命令。
+====

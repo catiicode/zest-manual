@@ -1,0 +1,52 @@
+:page-revisar:
+= Shuffle Command / Shuffle 命令
+:page-en: commands/Shuffle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Shuffle( <List> )::
+
+[.lang-en]
+  Returns list with same elements, but in random order.
+
+[.lang-zh]
+  返回包含相同元素但顺序随机的列表。
+
+[NOTE]
+====
+[.lang-en]
+You can recompute the list via _Recompute all objects_ in image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16]
+xref:/View_Menu.adoc[View Menu] (or pressing [.kcode]#F9#).
+
+[.lang-zh]
+你可以通过 image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16]
+xref:/View_Menu.adoc[视图菜单 (View Menu)] 中的 _全部重新计算 (Recompute all objects)_（或按 [.kcode]#F9#）重新计算列表。
+====
+
+[.lang-en]
+See also xref:/commands/RandomElement.adoc[RandomElement Command] and xref:/commands/RandomBetween.adoc[RandomBetween
+Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/RandomElement.adoc[RandomElement 命令] 和 xref:/commands/RandomBetween.adoc[RandomBetween
+命令]。
+
+== CAS Syntax / CAS 语法
+
+Shuffle( <List> )::
+
+[.lang-en]
+  Returns list with same elements, but in random order.
+
+[.lang-zh]
+  返回包含相同元素但顺序随机的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Shuffle({3, 5, 1, 7, 3})++` yields for example _++{5, 1, 3, 3, 7}++_.
+* `++Shuffle(Sequence(20))++` gives the first 20 whole numbers in a random order.
+
+[.lang-zh]
+* `++Shuffle({3, 5, 1, 7, 3})++` 例如返回 _++{5, 1, 3, 3, 7}++_。
+* `++Shuffle(Sequence(20))++` 以随机顺序给出前 20 个整数。
+====

@@ -1,0 +1,23 @@
+:page-revisar:
+= CrossRatio Command / CrossRatio 命令
+:page-en: commands/CrossRatio
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CrossRatio( <Point A>, <Point B>, <Point C>, <Point D> )::
+
+[.lang-en]
+  Calculates the cross ratio _λ_ of four collinear points _A_, _B_, _C_ and _D_, where: _λ =
+  xref:/commands/AffineRatio.adoc[AffineRatio[B, C, D]] / xref:/commands/AffineRatio.adoc[AffineRatio[A, C, D]]._
+
+[.lang-zh]
+  计算四个共线点 _A_、_B_、_C_ 和 _D_ 的交比 _λ_，其中：_λ =
+  xref:/commands/AffineRatio.adoc[AffineRatio[B, C, D]] / xref:/commands/AffineRatio.adoc[AffineRatio[A, C, D]]._
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CrossRatio((-1, 1), (1, 1), (3, 1), (4, 1))++` yields _1.2_
+
+[.lang-zh]
+`++CrossRatio((-1, 1), (1, 1), (3, 1), (4, 1))++` 得到 _1.2_
+====

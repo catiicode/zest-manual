@@ -1,0 +1,189 @@
+:page-revisar:
+= Derivative Command / Derivative 命令
+:page-en: commands/Derivative
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Derivative( <Function> )::
+
+[.lang-en]
+  Returns the derivative of the function with respect to the main variable.
+
+[.lang-zh]
+  返回函数对主变量的导数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(x^3 + x^2 + x)++` yields _3x² + 2x + 1_.
+
+[.lang-zh]
+`++Derivative(x^3 + x^2 + x)++` 得到 _3x² + 2x + 1_。
+====
+
+Derivative( <Function>, <Number> )::
+
+[.lang-en]
+  Returns the __n__^th^ derivative of the function with respect to the main variable, whereupon _n_ equals <Number>.
+
+[.lang-zh]
+  返回函数对主变量的 __n__ 阶导数，其中 _n_ 等于 <Number>。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(x^3 + x^2 + x, 2)++` yields _6x + 2_.
+
+[.lang-zh]
+`++Derivative(x^3 + x^2 + x, 2)++` 得到 _6x + 2_。
+====
+
+Derivative( <Function>, <Variable> )::
+
+[.lang-en]
+  Returns the partial derivative of the function with respect to the given variable.
+
+[.lang-zh]
+  返回函数对给定变量的偏导数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(x^3 y^2 + y^2 + xy, y)++` yields _2x³y + x + 2y_.
+
+[.lang-zh]
+`++Derivative(x^3 y^2 + y^2 + xy, y)++` 得到 _2x³y + x + 2y_。
+====
+
+Derivative( <Function>, <Variable>, <Number> )::
+
+[.lang-en]
+  Returns the __n__^th^ partial derivative of the function with respect to the given variable, whereupon _n_ equals
+  <Number>.
+
+[.lang-zh]
+  返回函数对给定变量的 __n__ 阶偏导数，其中 _n_ 等于 <Number>。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(x^3 + 3x y, x, 2)++` yields _6x_.
+
+[.lang-zh]
+`++Derivative(x^3 + 3x y, x, 2)++` 得到 _6x_。
+====
+
+Derivative( <Curve> )::
+
+[.lang-en]
+  Returns the derivative of the curve.
+
+[.lang-zh]
+  返回曲线的导数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(Curve(cos(t), t sin(t), t, 0, π))++` yields curve _x = -sin(t), y = sin(t) + t cos(t)_.
+
+[.lang-zh]
+`++Derivative(Curve(cos(t), t sin(t), t, 0, π))++` 得到曲线 _x = -sin(t), y = sin(t) + t cos(t)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This only works for parametric curves.
+
+[.lang-zh]
+此功能仅适用于参数曲线。
+====
+
+Derivative( <Curve>, <Number> )::
+
+[.lang-en]
+  Returns the __n__^th^ derivative of the curve, whereupon _n_ equals <Number>.
+
+[.lang-zh]
+  返回曲线的 __n__ 阶导数，其中 _n_ 等于 <Number>。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(Curve(cos(t), t sin(t), t, 0, π), 2)++` yields curve _x = -cos(t), y = 2cos(t) - t sin(t)_.
+
+[.lang-zh]
+`++Derivative(Curve(cos(t), t sin(t), t, 0, π), 2)++` 得到曲线 _x = -cos(t), y = 2cos(t) - t sin(t)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This only works for parametric curves.
+
+[.lang-zh]
+此功能仅适用于参数曲线。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can use `++f'(x)++` instead of `++Derivative(f)++`, or `++f''(x)++` instead of `++Derivative(f, 2)++`, and so on.
+
+[.lang-zh]
+您可以使用 `++f'(x)++` 代替 `++Derivative(f)++`，或使用 `++f''(x)++` 代替 `++Derivative(f, 2)++`，以此类推。
+====
+
+== CAS Syntax
+
+Derivative( <Expression> )::
+
+[.lang-en]
+  Returns derivative of an expression with respect to the main variable.
+
+[.lang-zh]
+  返回表达式对主变量的导数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(x^2)++` yields _2x_.
+
+[.lang-zh]
+`++Derivative(x^2)++` 得到 _2x_。
+====
+
+Derivative( <Expression>, <Variable> )::
+
+[.lang-en]
+  Returns derivative of an expression with respect to the given variable.
+
+[.lang-zh]
+  返回表达式对给定变量的导数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Derivative(a x^3, a)++` yields _x³_.
+
+[.lang-zh]
+`++Derivative(a x^3, a)++` 得到 _x³_。
+====
+
+Derivative( <Expression>, <Variable>, <Number> )::
+
+[.lang-en]
+  Returns the __n__^th^ derivative of an expression with respect to the given variable, whereupon _n_ equals <Number>.
+
+[.lang-zh]
+  返回表达式对给定变量的 __n__ 阶导数，其中 _n_ 等于 <Number>。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Derivative(y x^3, x, 2)++` yields _6xy_.
+* `++Derivative(x³ + 3x y, x, 2)++` yields _6x_.
+
+[.lang-zh]
+* `++Derivative(y x^3, x, 2)++` 得到 _6xy_。
+* `++Derivative(x³ + 3x y, x, 2)++` 得到 _6x_。
+====

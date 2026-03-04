@@ -1,0 +1,105 @@
+:page-revisar:
+= NSolutions Command / NSolutions 命令
+:page-en: commands/NSolutions
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+NSolutions( <Equation> )::
+
+[.lang-en]
+  Attempts (numerically) to find a solution for the equation for the main variable. For non-polynomials you should
+  always specify a starting value (see below)
+
+[.lang-zh]
+  尝试（数值方法）求解方程关于主变量的解。对于非多项式方程，应始终指定一个初始值（见下文）
+
+[EXAMPLE]
+====
+[.lang-en]
+`++NSolutions(x^6 - 2x + 1 = 0)++` yields _{0.51, 1}_ or _{0.508660391642, 1}_ (the number of decimals depends on the
+choosen in xref:/Options_Menu.adoc[global rounding])
+
+[.lang-zh]
+`++NSolutions(x^6 - 2x + 1 = 0)++` 得到 _{0.51, 1}_ 或 _{0.508660391642, 1}_（小数位数取决于 xref:/Options_Menu.adoc[全局舍入] 设置）
+====
+
+== CAS Syntax
+
+[.lang-en]
+The following syntaxes are only available in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+以下语法仅在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图] 中可用。
+
+NSolutions( <Equation>, <Variable> )::
+
+[.lang-en]
+  Attempts (numerically) to find a solution of the equation for the given unknown variable. For non-polynomials you
+  should always specify a starting value (see below)
+
+[.lang-zh]
+  尝试（数值方法）求解方程关于给定未知变量的解。对于非多项式方程，应始终指定一个初始值（见下文）
+
+[EXAMPLE]
+====
+[.lang-en]
+`++NSolutions(a^4 + 34a^3 = 34, a)++` yields _{a = -34.00086498588374, a = 0.9904738885574178}_.
+
+[.lang-zh]
+`++NSolutions(a^4 + 34a^3 = 34, a)++` 得到 _{a = -34.00086498588374, a = 0.9904738885574178}_。
+====
+
+NSolutions( <Equation>, <Variable = starting value> )::
+
+[.lang-en]
+  Finds numerically the list of solutions to the given equation for the given unknown variable with its starting value.
+
+[.lang-zh]
+  对给定的未知变量及其初始值，数值求解给定方程的解列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++NSolutions(cos(x) = x, x = 0)++` yields _{0.74}_
+* `++NSolutions(a^4 + 34a^3 = 34, a = 3)++` yields the list _{0.99}_.
+
+[.lang-zh]
+* `++NSolutions(cos(x) = x, x = 0)++` 得到 _{0.74}_
+* `++NSolutions(a^4 + 34a^3 = 34, a = 3)++` 得到列表 _{0.99}_。
+====
+
+NSolutions( <List of Equations>, <List of Variables> )::
+
+[.lang-en]
+  Attempts (numerically) to find a solution of the set of equations for the given set of unknown variables.
+
+[.lang-zh]
+  尝试（数值方法）求解给定未知变量集合的方程组的解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++NSolutions({pi / x = cos(x - 2y), 2 y - pi = sin(x)}, {x = 3, y = 1.5})++` yields the list _{3.14, 1.57}_
+
+[.lang-zh]
+`++NSolutions({pi / x = cos(x - 2y), 2 y - pi = sin(x)}, {x = 3, y = 1.5})++` 得到列表 _{3.14, 1.57}_
+====
+
+[NOTE]
+====
+[.lang-en]
+* If you don't give a starting point like _a=3_ or _{x = 3, y = 1.5}_ the numerical algorithm may find it hard to find
+a solution (and giving a starting point doesn't guarantee that a solution will be found)
+* The number of decimals depends on the choosen in xref:/Options_Menu.adoc[global rounding].
+* NSolutions won't work for functions that are asymptotic to the x-axis. They can often be reformulated though.
+* NSolutions will work only if the function is continuous
+* See also xref:/commands/Solutions.adoc[Solutions Command] and xref:/commands/NSolve.adoc[NSolve Command].
+
+[.lang-zh]
+* 如果不提供初始点（如 _a=3_ 或 _{x = 3, y = 1.5}_），数值算法可能难以找到解（提供初始点也不保证能找到解）
+* 小数位数取决于 xref:/Options_Menu.adoc[全局舍入] 设置。
+* NSolutions 不适用于渐近于 x 轴的函数，但通常可以对其进行变换。
+* NSolutions 仅在函数连续时有效
+* 另请参阅 xref:/commands/Solutions.adoc[Solutions 命令] 和 xref:/commands/NSolve.adoc[NSolve 命令]。
+====

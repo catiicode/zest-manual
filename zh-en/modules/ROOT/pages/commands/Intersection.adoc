@@ -1,0 +1,25 @@
+:page-revisar:
+= Intersection Command / Intersection 命令
+:page-en: commands/Intersection
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Intersection( <List>, <List> )::
+
+[.lang-en]
+  Gives you a new list containing all elements that are part of both lists.
+
+[.lang-zh]
+  返回一个包含两个列表共有元素的新列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++list1 = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}++` and
+`++list2 = {2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30}++` be two lists. `++Intersection(list1, list2)++`
+yields a new list _list3 = {2, 4, 6, 8, 10, 12, 14}_.
+
+[.lang-zh]
+设 `++list1 = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}++` 和
+`++list2 = {2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30}++` 为两个列表。`++Intersection(list1, list2)++`
+返回新列表 _list3 = {2, 4, 6, 8, 10, 12, 14}_。
+====

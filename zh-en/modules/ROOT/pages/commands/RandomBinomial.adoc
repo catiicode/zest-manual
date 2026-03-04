@@ -1,0 +1,35 @@
+:page-revisar:
+= RandomBinomial Command / RandomBinomial 命令
+:page-en: commands/RandomBinomial
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomBinomial( <Number of Trials>, <Probability> )::
+
+[.lang-en]
+  Generates a random number from a binomial distribution with _n_ trials and probability _p_.
+
+[.lang-zh]
+  从具有 _n_ 次试验和概率 _p_ 的二项分布中生成一个随机数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomBinomial(3, 0.1)++` gives _j ∈ {0, 1, 2, 3}_, where the probability of getting _j_ is the probability of an
+event with probability _0.1_ occuring _j_ times in three tries.
+
+[.lang-zh]
+`++RandomBinomial(3, 0.1)++` 给出 _j ∈ {0, 1, 2, 3}_，其中得到 _j_ 的概率是概率为 _0.1_ 的事件在三次试验中发生 _j_ 次的概率。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SetSeed.adoc[SetSeed command], xref:/commands/RandomBetween.adoc[RandomBetween command],
+xref:/commands/RandomElement.adoc[RandomElement command], xref:/commands/RandomNormal.adoc[RandomNormal command],
+xref:/commands/RandomPoisson.adoc[RandomPoisson command], xref:/commands/RandomUniform.adoc[RandomUniform command].
+
+[.lang-zh]
+另请参阅 xref:/commands/SetSeed.adoc[SetSeed 命令]、xref:/commands/RandomBetween.adoc[RandomBetween 命令]、
+xref:/commands/RandomElement.adoc[RandomElement 命令]、xref:/commands/RandomNormal.adoc[RandomNormal 命令]、
+xref:/commands/RandomPoisson.adoc[RandomPoisson 命令]、xref:/commands/RandomUniform.adoc[RandomUniform 命令]。
+====

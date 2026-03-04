@@ -1,0 +1,70 @@
+:page-revisar:
+= OsculatingCircle Command / OsculatingCircle 命令
+:page-en: commands/OsculatingCircle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+OsculatingCircle( <Point>, <Function> )::
+
+[.lang-en]
+  Yields the osculating circle of the function in the given point.
+
+[.lang-zh]
+  求函数在给定点处的密切圆。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++OsculatingCircle((0, 0), x^2)++` yields _x² + y² - y = 0_.
+
+[.lang-zh]
+`++OsculatingCircle((0, 0), x^2)++` 得到 _x² + y² - y = 0_。
+====
+
+OsculatingCircle( <Point>, <Curve> )::
+
+[.lang-en]
+  Yields the osculating circle of the curve in the given point.
+
+[.lang-zh]
+  求曲线在给定点处的密切圆。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++OsculatingCircle((1, 0), Curve(cos(t), sin(2t), t, 0, 2π))++` yields _x² + y² + 6x = 7_.
+
+[.lang-zh]
+`++OsculatingCircle((1, 0), Curve(cos(t), sin(2t), t, 0, 2π))++` 得到 _x² + y² + 6x = 7_。
+====
+
+OsculatingCircle( <Point>, <Object> )::
+
+[.lang-en]
+  Yields the osculating circle of the object (function, curve, conic) in the given point.
+
+[.lang-zh]
+  求对象（函数、曲线、圆锥曲线）在给定点处的密切圆。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++OsculatingCircle((0, 0), x^2)++` yields _x² + y² - y = 0_
+* `++OsculatingCircle((1, 0), Curve(cos(t), sin(2t), t, 0, 2π))++` yields _x² + y² + 6x = 7_
+* `++OsculatingCircle((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` yields _x² + y² + 2x + 1y = -1_
+
+[.lang-zh]
+* `++OsculatingCircle((0, 0), x^2)++` 得到 _x² + y² - y = 0_
+* `++OsculatingCircle((1, 0), Curve(cos(t), sin(2t), t, 0, 2π))++` 得到 _x² + y² + 6x = 7_
+* `++OsculatingCircle((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` 得到 _x² + y² + 2x + 1y = -1_
+====
+
+[NOTE]
+====
+[.lang-en]
+* This command is for 2D objects only. For 3D, you can make a custom tool for example
+https://www.geogebra.org/m/tan7dxjt
+
+[.lang-zh]
+* 此命令仅适用于 2D 对象。对于 3D 对象，您可以创建自定义工具，例如
+https://www.geogebra.org/m/tan7dxjt
+====

@@ -1,0 +1,23 @@
+:page-revisar:
+= CharacteristicPolynomial Command / CharacteristicPolynomial 命令
+:page-en: commands/CharacteristicPolynomial
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+CharacteristicPolynomial( <Matrix> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Characteristic_polynomial[characteristic polynomial] of the given matrix.
+
+[.lang-zh]
+  返回给定矩阵的 https://en.wikipedia.org/wiki/Characteristic_polynomial[特征多项式]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CharacteristicPolynomial({{1,2},{3,4}})++` yields stem:[x^2-5x-2].
+
+[.lang-zh]
+`++CharacteristicPolynomial({{1,2},{3,4}})++` 得到 stem:[x^2-5x-2]。
+====

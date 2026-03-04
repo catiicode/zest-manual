@@ -1,0 +1,92 @@
+:page-revisar:
+= Polynomial Command / Polynomial 命令
+:page-en: commands/Polynomial
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Polynomial( <Function> )::
+
+[.lang-en]
+  Expands the expression of a polynomial function and simplifies the result.
+
+[.lang-zh]
+  展开多项式函数的表达式并化简结果。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial((x - 3)^2)++` yields _x^2^ - 6x + 9_.
+
+[.lang-zh]
+`++Polynomial((x - 3)^2)++` 得到 _x^2^ - 6x + 9_。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial(y^2+(x+y)^2)++` yields _x^2^ + 2xy + 2y^2^_.
+
+[.lang-zh]
+`++Polynomial(y^2+(x+y)^2)++` 得到 _x^2^ + 2xy + 2y^2^_。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial(2x³ - 1 x² + 0x + 4)++` yields _2x³ - x² + 4_.
+
+[.lang-zh]
+`++Polynomial(2x³ - 1 x² + 0x + 4)++` 得到 _2x³ - x² + 4_。
+====
+
+Polynomial( <List of Points> )::
+
+[.lang-en]
+  Creates the interpolation polynomial of degree _n-1_ through the given _n_ points.
+
+[.lang-zh]
+  创建过给定 _n_ 个点的 _n-1_ 次插值多项式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial({(1, 1), (2, 3), (3, 6)})++` yields _0.5 x^2^ + 0.5 x_.
+
+[.lang-zh]
+`++Polynomial({(1, 1), (2, 3), (3, 6)})++` 得到 _0.5 x^2^ + 0.5 x_。
+====
+
+== CAS Syntax
+
+Polynomial( <Function> )::
+
+[.lang-en]
+  Expands the function and writes it as a polynomial in x (grouping the coefficients).
+
+[.lang-zh]
+  展开函数并将其写成关于 x 的多项式（合并系数）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial((x - 3)^2 + (a + x)^2)++` yields _2 x^2^ + (2a - 6) x + a^2^ + 9_.
+
+[.lang-zh]
+`++Polynomial((x - 3)^2 + (a + x)^2)++` 得到 _2 x^2^ + (2a - 6) x + a^2^ + 9_。
+====
+
+Polynomial( <Function>, <Variable> )::
+
+[.lang-en]
+  Expands the function and writes it as a polynomial in the variable (grouping the coefficients).
+
+[.lang-zh]
+  展开函数并将其写成关于给定变量的多项式（合并系数）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polynomial((x - 3)^2 + (a + x)^2, a)++` yields _a^2^ + 2 x a + 2 x^2^ - 6 x + 9_.
+
+[.lang-zh]
+`++Polynomial((x - 3)^2 + (a + x)^2, a)++` 得到 _a^2^ + 2 x a + 2 x^2^ - 6 x + 9_。
+====

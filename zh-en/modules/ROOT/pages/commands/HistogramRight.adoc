@@ -1,0 +1,43 @@
+:page-revisar:
+= HistogramRight Command / HistogramRight 命令
+:page-en: commands/HistogramRight
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+HistogramRight( <List of Class Boundaries>, <List of Heights> )::
+
+[.lang-en]
+  Same as `++Histogram(<List of Class Boundaries>, <List of Heights>)++` (see xref:./Histogram.adoc[Histogram Command]).
+
+[.lang-zh]
+  与 `++Histogram(<List of Class Boundaries>, <List of Heights>)++` 相同（参见 xref:./Histogram.adoc[Histogram 命令]）。
+
+HistogramRight( <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density> , <Density Scale Factor> (optional) )::
+
+[.lang-en]
+  Same as
+  `++Histogram(<List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor>)++`, except
+  that if a datum is equal to the right border of a class, it is counted in this class and not in the next one.
+
+[.lang-zh]
+  与 `++Histogram(<List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor>)++` 相同，
+  但如果数据值等于某个分组的右边界，则将其计入该分组而不是下一个分组。
+
+HistogramRight( <Boolean Cumulative>, <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density> , <Density Scale Factor> (optional) )::
+
+[.lang-en]
+  Same as
+  `++Histogram(<Boolean Cumulative>, <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor>)++`,
+  except that if a datum is equal to the right border of a class, it is counted in this class and not in the next one.
+
+[.lang-zh]
+  与 `++Histogram(<Boolean Cumulative>, <List of Class Boundaries>, <List of Raw Data>, <Boolean Use Density>, <Density Scale Factor>)++` 相同，
+  但如果数据值等于某个分组的右边界，则将其计入该分组而不是下一个分组。
+
+[NOTE]
+====
+[.lang-en]
+By convention this uses the a < x ≤ b rule for each class except for the first class which is a ≤ x ≤ b
+
+[.lang-zh]
+按照惯例，每个分组使用 a < x ≤ b 规则，但第一个分组使用 a ≤ x ≤ b
+====

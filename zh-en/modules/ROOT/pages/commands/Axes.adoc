@@ -1,0 +1,57 @@
+:page-revisar:
+= Axes Command / Axes 命令
+:page-en: commands/Axes
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Axes( <Conic> )::
+
+[.lang-en]
+  Returns the equations of the major and minor axes of a conic section.
+
+[.lang-zh]
+  返回圆锥曲线的长轴和短轴方程。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/MajorAxis.adoc[MajorAxis] and xref:/commands/MinorAxis.adoc[MinorAxis] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/MajorAxis.adoc[MajorAxis] 和 xref:/commands/MinorAxis.adoc[MinorAxis] 命令。
+====
+
+Axes( <Quadric> )::
+
+[.lang-en]
+  Creates the 3 axes of the given quadric.
+
+[.lang-zh]
+  创建给定二次曲面的 3 条轴。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Axes(x^2 + y^2 + z^2= 3)++` returns the three lines
+
+_a_: _X_ = (0, 0, 0) + _λ_ (1, 0, 0), _b_: _X_ = (0, 0, 0) + _λ_ (0, 1, 0) and _c_: _X_ = (0, 0, 0) + _λ_ (0, 0, 1)
+
+[.lang-zh]
+`++Axes(x^2 + y^2 + z^2= 3)++` 返回三条直线
+
+_a_: _X_ = (0, 0, 0) + _λ_ (1, 0, 0)、_b_: _X_ = (0, 0, 0) + _λ_ (0, 1, 0) 和 _c_: _X_ = (0, 0, 0) + _λ_ (0, 0, 1)
+====
+
+[NOTE]
+====
+[.lang-en]
+Specifically:
+
+* if the given quadric is a _cylinder_, the command yields the two axes of the bottom circle and the rotation axis.
+* if the given quadric is a _sphere_, the command yields the three axes parallel to the coordinate system axes.
+
+[.lang-zh]
+具体来说：
+
+* 如果给定的二次曲面是_圆柱体_，该命令返回底面圆的两条轴和旋转轴。
+* 如果给定的二次曲面是_球体_，该命令返回平行于坐标轴的三条轴。
+====

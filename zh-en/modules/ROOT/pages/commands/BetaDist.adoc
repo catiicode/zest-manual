@@ -1,0 +1,38 @@
+:page-revisar:
+= BetaDist Command / BetaDist 命令
+:page-en: commands/BetaDist
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+BetaDist( <Number α>, <Number β>, <Variable value> )::
+
+[.lang-en]
+  Calculates the value of the cumulative distribution function of a https://en.wikipedia.org/wiki/Beta_distribution[Beta distribution] with parameters _α, β_ at the variable value _v_, that is the probability _P(X≤v)_ where _X_ is a random variable with a beta distribution with parameters _α_ and _β_
+
+[.lang-zh]
+  计算参数为 _α, β_ 的 https://en.wikipedia.org/wiki/Beta_distribution[Beta 分布] 在变量值 _v_ 处的累积分布函数值，即概率 _P(X≤v)_，其中 _X_ 是参数为 _α_ 和 _β_ 的 Beta 分布随机变量
+
+BetaDist( <Number α>, <Number β>, <Variable value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative_ is _true_, calculates the value of the cumulative distribution function of a Beta distribution with parameters _α_ and _β_ at the variable value _v_. If _Cumulative_ is _false_, it calculates the value of the probability density function (pdf) of the corresponding beta distribution at _v_.
+
+[.lang-zh]
+  如果 _Cumulative_ 为 _true_，计算参数为 _α_ 和 _β_ 的 Beta 分布在变量值 _v_ 处的累积分布函数值。如果 _Cumulative_ 为 _false_，计算对应 Beta 分布在 _v_ 处的概率密度函数 (pdf) 值。
+
+
+BetaDist(<Number α>, <Number β>, x, <Boolean Cumulative>)::
+
+[.lang-en]
+  If _Cumulative_ is _true_, creates the cumulative distribution function of a beta distribution with parameters _α_ and _β_, otherwise it creates the probability density function (pdf) of the corresponding Beta distribution.
+
+[.lang-zh]
+  如果 _Cumulative_ 为 _true_，创建参数为 _α_ 和 _β_ 的 Beta 分布的累积分布函数，否则创建对应 Beta 分布的概率密度函数 (pdf)。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/InverseBeta.adoc[InverseBeta] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/InverseBeta.adoc[InverseBeta] 命令。
+====

@@ -1,0 +1,63 @@
+:page-revisar:
+= IsFactored Command / IsFactored 命令
+:page-en: commands/IsFactored
+:page-aliases: commands/IsFactorised.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* IsFactored (US)
+* IsFactorised (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* IsFactored（美式英语）
+* IsFactorised（英式英语 + 澳大利亚英语）
+====
+
+IsFactored( <Polynomial> )::
+
+[.lang-en]
+  Returns ''true'' if the polynomial is factored in stem:[\mathbb Q] and ''false'' otherwise. In general, in order to consider a polynomial decomposition as factored, the coefficient of the leading term of each factor needs to be positive.
+
+[.lang-zh]
+  如果多项式在 stem:[\mathbb Q] 上已分解，则返回 ''true''，否则返回 ''false''。一般来说，要认为多项式分解是已分解的，每个因式的首项系数需要为正。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `IsFactored(x)` yields _true_ +
+* `IsFactored(0.5)` yields _true_ +
+* `IsFactored(5)` yields _true_ +
+* `IsFactored(x^2-1)` yields _false_ +
+* `IsFactored(x^2-2)` yields _true_ +
+* `IsFactored(x(x+1))` yields _true_ +
+* `IsFactored(x(2x+2))` yields _false_ +
+* `IsFactored(x^3-1)` yields _false_ +
+* `IsFactored(x(x/2+1/2))` yields _false_ +
+* `+IsFactored((x+1)(x^2-1))+` yields _false_ +
+* `IsFactored(-2x-2)` yields _false_ +
+* `IsFactored(2x+2)` yields _false_ +
+
+[.lang-zh]
+* `IsFactored(x)` 得到 _true_ +
+* `IsFactored(0.5)` 得到 _true_ +
+* `IsFactored(5)` 得到 _true_ +
+* `IsFactored(x^2-1)` 得到 _false_ +
+* `IsFactored(x^2-2)` 得到 _true_ +
+* `IsFactored(x(x+1))` 得到 _true_ +
+* `IsFactored(x(2x+2))` 得到 _false_ +
+* `IsFactored(x^3-1)` 得到 _false_ +
+* `IsFactored(x(x/2+1/2))` 得到 _false_ +
+* `+IsFactored((x+1)(x^2-1))+` 得到 _false_ +
+* `IsFactored(-2x-2)` 得到 _false_ +
+* `IsFactored(2x+2)` 得到 _false_ +
+====

@@ -1,0 +1,49 @@
+:page-revisar:
+= DivisorsList Command / DivisorsList 命令
+:page-en: commands/DivisorsList
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+DivisorsList( <Number> )::
+
+[.lang-en]
+  Gives the list of all the positive divisors, including the number itself.
+
+[.lang-zh]
+  返回所有正因数的列表，包括该数本身。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DivisorsList(15)++` yields _{1, 3, 5, 15}_, the list of all positive divisors of _15_, including _15_.
+
+[.lang-zh]
+`++DivisorsList(15)++` 得到 _{1, 3, 5, 15}_，即 _15_ 的所有正因数的列表，包括 _15_ 本身。
+====
+
+== CAS Syntax
+
+DivisorsList( <Number> )::
+
+[.lang-en]
+  Gives the list of all the positive divisors, including the number itself.
+
+[.lang-zh]
+  返回所有正因数的列表，包括该数本身。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DivisorsList(15)++` yields _{1, 3, 5, 15}_, the list of all positive divisors of _15_, including _15_.
+
+[.lang-zh]
+`++DivisorsList(15)++` 得到 _{1, 3, 5, 15}_，即 _15_ 的所有正因数的列表，包括 _15_ 本身。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Divisors.adoc[Divisors Command] and xref:/commands/DivisorsSum.adoc[DivisorsSum Command].
+
+[.lang-zh]
+参见 xref:/commands/Divisors.adoc[Divisors 命令] 和 xref:/commands/DivisorsSum.adoc[DivisorsSum 命令]。
+====

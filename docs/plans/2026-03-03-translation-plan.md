@@ -15,11 +15,11 @@
 | 类别 | 文件数 | 已翻译 | 剩余 |
 |------|--------|--------|------|
 | 根页面（主文档） | 80 | 72 | 8 |
-| 命令分类页 | 22 | 0 | 22 |
-| 命令详情页 | 502 | 1 | 501 |
+| 命令分类页 | 22 | 22 | 0 |
+| 命令详情页 | 502 | 502 | 0 |
 | 工具分类页 | 20 | 20 | 0 |
-| 工具详情页 | 116 | 16 | 100 |
-| **总计** | **740** | **109** | **631** |
+| 工具详情页 | 116 | 116 | 0 |
+| **总计** | **740** | **732** | **8** |
 
 > 注：`broken.adoc` 和 `missing.adoc` 为系统生成的状态页，不需要翻译。
 
@@ -256,7 +256,7 @@ GeoGebra 中各类数学对象的概念说明。
 
 剩余的全部工具详情页。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files:** `tools/` 目录下除 Batch 6 已翻译的 36 个文件外的全部工具详情页（约 100 个文件）。
 
@@ -288,81 +288,81 @@ GeoGebra 中各类数学对象的概念说明。
 
 22 个命令分类页 + 40 个最常用的命令详情页。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files — 命令分类页（22 个）:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 1 | `commands/Geometry_Commands.adoc` | ⬜ |
-| 2 | `commands/Algebra_Commands.adoc` | ⬜ |
-| 3 | `commands/Functions_and_Calculus_Commands.adoc` | ⬜ |
-| 4 | `commands/3D_Commands.adoc` | ⬜ |
-| 5 | `commands/Statistics_Commands.adoc` | ⬜ |
-| 6 | `commands/Probability_Commands.adoc` | ⬜ |
-| 7 | `commands/List_Commands.adoc` | ⬜ |
-| 8 | `commands/Vector_and_Matrix_Commands.adoc` | ⬜ |
-| 9 | `commands/Text_Commands.adoc` | ⬜ |
-| 10 | `commands/Logic_Commands.adoc` | ⬜ |
-| 11 | `commands/Conic_Commands.adoc` | ⬜ |
-| 12 | `commands/Chart_Commands.adoc` | ⬜ |
-| 13 | `commands/Transformation_Commands.adoc` | ⬜ |
-| 14 | `commands/Scripting_Commands.adoc` | ⬜ |
-| 15 | `commands/Spreadsheet_Commands.adoc` | ⬜ |
-| 16 | `commands/GeoGebra_Commands.adoc` | ⬜ |
-| 17 | `commands/Discrete_Math_Commands.adoc` | ⬜ |
-| 18 | `commands/Optimization_Commands.adoc` | ⬜ |
-| 19 | `commands/Financial_Commands.adoc` | ⬜ |
-| 20 | `commands/CAS_Specific_Commands.adoc` | ⬜ |
-| 21 | `commands/CAS_Restricted_Commands.adoc` | ⬜ |
-| 22 | `commands/CAS_View_Supported_Geometry_Commands.adoc` | ⬜ |
+| 1 | `commands/Geometry_Commands.adoc` | ✅ |
+| 2 | `commands/Algebra_Commands.adoc` | ✅ |
+| 3 | `commands/Functions_and_Calculus_Commands.adoc` | ✅ |
+| 4 | `commands/3D_Commands.adoc` | ✅ |
+| 5 | `commands/Statistics_Commands.adoc` | ✅ |
+| 6 | `commands/Probability_Commands.adoc` | ✅ |
+| 7 | `commands/List_Commands.adoc` | ✅ |
+| 8 | `commands/Vector_and_Matrix_Commands.adoc` | ✅ |
+| 9 | `commands/Text_Commands.adoc` | ✅ |
+| 10 | `commands/Logic_Commands.adoc` | ✅ |
+| 11 | `commands/Conic_Commands.adoc` | ✅ |
+| 12 | `commands/Chart_Commands.adoc` | ✅ |
+| 13 | `commands/Transformation_Commands.adoc` | ✅ |
+| 14 | `commands/Scripting_Commands.adoc` | ✅ |
+| 15 | `commands/Spreadsheet_Commands.adoc` | ✅ |
+| 16 | `commands/GeoGebra_Commands.adoc` | ✅ |
+| 17 | `commands/Discrete_Math_Commands.adoc` | ✅ |
+| 18 | `commands/Optimization_Commands.adoc` | ✅ |
+| 19 | `commands/Financial_Commands.adoc` | ✅ |
+| 20 | `commands/CAS_Specific_Commands.adoc` | ✅ |
+| 21 | `commands/CAS_Restricted_Commands.adoc` | ✅ |
+| 22 | `commands/CAS_View_Supported_Geometry_Commands.adoc` | ✅ |
 
 **Files — 核心几何命令（20 个）:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 23 | `commands/Point.adoc` | ⬜ |
-| 24 | `commands/Line.adoc` | ⬜ |
-| 25 | `commands/Segment.adoc` | ⬜ |
-| 26 | `commands/Ray.adoc` | ⬜ |
-| 27 | `commands/Polygon.adoc` | ⬜ |
-| 28 | `commands/Angle.adoc` | ⬜ |
-| 29 | `commands/Distance.adoc` | ⬜ |
-| 30 | `commands/Midpoint.adoc` | ⬜ |
-| 31 | `commands/Intersect.adoc` | ⬜ |
-| 32 | `commands/Slope.adoc` | ⬜ |
-| 33 | `commands/PerpendicularLine.adoc` | ⬜ |
-| 34 | `commands/ParallelLine.adoc` | ⬜ |
-| 35 | `commands/Tangent.adoc` | ⬜ |
-| 36 | `commands/Area.adoc` | ⬜ |
-| 37 | `commands/Length.adoc` | ⬜ |
-| 38 | `commands/Ellipse.adoc` | ⬜ |
-| 39 | `commands/Hyperbola.adoc` | ⬜ |
-| 40 | `commands/Parabola.adoc` | ⬜ |
-| 41 | `commands/AngleBisector.adoc` | ⬜ |
-| 42 | `commands/PerpendicularBisector.adoc` | ⬜ |
+| 23 | `commands/Point.adoc` | ✅ |
+| 24 | `commands/Line.adoc` | ✅ |
+| 25 | `commands/Segment.adoc` | ✅ |
+| 26 | `commands/Ray.adoc` | ✅ |
+| 27 | `commands/Polygon.adoc` | ✅ |
+| 28 | `commands/Angle.adoc` | ✅ |
+| 29 | `commands/Distance.adoc` | ✅ |
+| 30 | `commands/Midpoint.adoc` | ✅ |
+| 31 | `commands/Intersect.adoc` | ✅ |
+| 32 | `commands/Slope.adoc` | ✅ |
+| 33 | `commands/PerpendicularLine.adoc` | ✅ |
+| 34 | `commands/ParallelLine.adoc` | ✅ |
+| 35 | `commands/Tangent.adoc` | ✅ |
+| 36 | `commands/Area.adoc` | ✅ |
+| 37 | `commands/Length.adoc` | ✅ |
+| 38 | `commands/Ellipse.adoc` | ✅ |
+| 39 | `commands/Hyperbola.adoc` | ✅ |
+| 40 | `commands/Parabola.adoc` | ✅ |
+| 41 | `commands/AngleBisector.adoc` | ✅ |
+| 42 | `commands/PerpendicularBisector.adoc` | ✅ |
 
 **Files — 核心代数/函数命令（20 个）:**
 | # | 文件 | 状态 |
 |---|------|------|
-| 43 | `commands/Solve.adoc` | ⬜ |
-| 44 | `commands/Solutions.adoc` | ⬜ |
-| 45 | `commands/Root.adoc` | ⬜ |
-| 46 | `commands/Factor.adoc` | ⬜ |
-| 47 | `commands/Expand.adoc` | ⬜ |
-| 48 | `commands/Simplify.adoc` | ⬜ |
-| 49 | `commands/Derivative.adoc` | ⬜ |
-| 50 | `commands/Integral.adoc` | ⬜ |
-| 51 | `commands/Limit.adoc` | ⬜ |
-| 52 | `commands/Sum.adoc` | ⬜ |
-| 53 | `commands/Product.adoc` | ⬜ |
-| 54 | `commands/Sequence.adoc` | ⬜ |
-| 55 | `commands/Function.adoc` | ⬜ |
-| 56 | `commands/If.adoc` | ⬜ |
-| 57 | `commands/Max.adoc` | ⬜ |
-| 58 | `commands/Min.adoc` | ⬜ |
-| 59 | `commands/GCD.adoc` | ⬜ |
-| 60 | `commands/LCM.adoc` | ⬜ |
-| 61 | `commands/Polynomial.adoc` | ⬜ |
-| 62 | `commands/Substitute.adoc` | ⬜ |
+| 43 | `commands/Solve.adoc` | ✅ |
+| 44 | `commands/Solutions.adoc` | ✅ |
+| 45 | `commands/Root.adoc` | ✅ |
+| 46 | `commands/Factor.adoc` | ✅ |
+| 47 | `commands/Expand.adoc` | ✅ |
+| 48 | `commands/Simplify.adoc` | ✅ |
+| 49 | `commands/Derivative.adoc` | ✅ |
+| 50 | `commands/Integral.adoc` | ✅ |
+| 51 | `commands/Limit.adoc` | ✅ |
+| 52 | `commands/Sum.adoc` | ✅ |
+| 53 | `commands/Product.adoc` | ✅ |
+| 54 | `commands/Sequence.adoc` | ✅ |
+| 55 | `commands/Function.adoc` | ✅ |
+| 56 | `commands/If.adoc` | ✅ |
+| 57 | `commands/Max.adoc` | ✅ |
+| 58 | `commands/Min.adoc` | ✅ |
+| 59 | `commands/GCD.adoc` | ✅ |
+| 60 | `commands/LCM.adoc` | ✅ |
+| 61 | `commands/Polynomial.adoc` | ✅ |
+| 62 | `commands/Substitute.adoc` | ✅ |
 
 **Step 1:** 翻译命令分类页（参照 `docs/template-command.adoc`）
 **Step 2:** 翻译核心命令详情页
@@ -376,7 +376,7 @@ GeoGebra 中各类数学对象的概念说明。
 
 翻译几何、代数、函数与微积分三大类命令详情页（排除 Batch 8 已翻译的）。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 **Files — 几何命令（约 46 个剩余）:**
 `commands/` 中属于 Geometry_Commands 的剩余文件，包括：`AffineRatio`, `Arc`, `AreCollinear`, `AreConcurrent`, `AreConcyclic`, `AreCongruent`, `AreEqual`, `AreParallel`, `ArePerpendicular`, `Barycenter`, `Centroid`, `CircularArc`, `CircularSector`, `CircumcircularArc`, `CircumcircularSector`, `Circumference`, `ClosestPoint`, `ClosestPointRegion`, `CrossRatio`, `Cubic`, `Difference`, `Direction`, `Envelope`, `Incircle`, `InteriorAngles`, `IntersectPath`, `IsInRegion`, `IsTangent`, `LocusEquation`, `Locus`, `PathParameter`, `Perimeter`, `PointIn`, `Polyline`, `Prove`, `ProveDetails`, `Radius`, `RandomPointIn`, `RigidPolygon`, `Sector`, `Semicircle`, `TriangleCenter`, `TriangleCurve`, `Trilinear`, `Union`, `Type`, `Vertex`
@@ -398,7 +398,7 @@ GeoGebra 中各类数学对象的概念说明。
 
 翻译全部剩余命令详情页。
 
-**状态：** ⬜ 未开始
+**状态：** ✅ 已完成
 
 按子类别划分：
 
@@ -484,8 +484,8 @@ pnpm run build
 | Batch 4 | 对象操作与高级功能 | 18 | ✅ 已完成 |
 | Batch 5 | 其他根页面与索引 | 13 | ✅ 已完成 |
 | Batch 6 | 工具分类页 + 常用工具 | 36 | ✅ 已完成 |
-| Batch 7 | 剩余工具详情页 | 100 | ⬜ 未开始 |
-| Batch 8 | 命令分类页 + 核心命令 | 62 | ⬜ 未开始 |
-| Batch 9 | 几何/代数/函数命令 | 170 | ⬜ 未开始 |
-| Batch 10 | 统计/概率/其他命令 | 330 | ⬜ 未开始 |
+| Batch 7 | 剩余工具详情页 | 100 | ✅ 已完成 |
+| Batch 8 | 命令分类页 + 核心命令 | 62 | ✅ 已完成 |
+| Batch 9 | 几何/代数/函数命令 | 170 | ✅ 已完成 |
+| Batch 10 | 统计/概率/其他命令 | 330 | ✅ 已完成 |
 | **总计** | | **~771** | |

@@ -1,0 +1,21 @@
+:page-revisar:
+= StartRecord Command / StartRecord 命令
+:page-en: commands/StartRecord
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+StartRecord( )::
+
+[.lang-en]
+  Resumes all recording to spreadsheet if paused (and stores a value for each object).
+
+[.lang-zh]
+  如果电子表格记录处于暂停状态，则恢复记录（并为每个对象存储一个值）。
+
+StartRecord( <Boolean> )::
+
+[.lang-en]
+  When the boolean is false, pauses all recording to the spreadsheet, otherwise resumes it (and stores a value for each
+  object).
+
+[.lang-zh]
+  当布尔值为 false 时，暂停所有向电子表格的记录；否则恢复记录（并为每个对象存储一个值）。

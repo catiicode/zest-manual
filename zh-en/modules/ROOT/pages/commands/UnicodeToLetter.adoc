@@ -1,0 +1,36 @@
+:page-revisar:
+= UnicodeToLetter Command / UnicodeToLetter 命令
+:page-en: commands/UnicodeToLetter
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+UnicodeToLetter( <Integer> )::
+
+[.lang-en]
+  Converts the integer Unicode number back into a letter which is displayed as a text object in the
+  image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+  View].
+
+[.lang-zh]
+  将整数 Unicode 编号转换回字母，并在
+  image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区 (Graphics
+  View)] 中以文本对象的形式显示。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++UnicodeToLetter(97)++` yields the text _"a"_.
+
+[.lang-zh]
+`++UnicodeToLetter(97)++` 得到文本 _"a"_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/LetterToUnicode.adoc[LetterToUnicode Command] and
+xref:/commands/UnicodeToText.adoc[UnicodeToText Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/LetterToUnicode.adoc[LetterToUnicode 命令] 和
+xref:/commands/UnicodeToText.adoc[UnicodeToText 命令]。
+====

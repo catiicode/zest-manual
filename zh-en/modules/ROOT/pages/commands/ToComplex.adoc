@@ -1,0 +1,52 @@
+:page-revisar:
+= ToComplex Command / ToComplex 命令
+:page-en: commands/ToComplex
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ToComplex( <Vector> )::
+
+[.lang-en]
+  Transforms a vector or point to a complex number in algebraic form.
+
+[.lang-zh]
+  将向量或点转换为代数形式的复数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToComplex((3, 2))++` yields _3 + 2ί_.
+
+[.lang-zh]
+`++ToComplex((3, 2))++` 得到 _3 + 2ί_。
+====
+
+== CAS Syntax
+
+ToComplex( <Vector> )::
+
+[.lang-en]
+  Transforms a vector or point to a complex number in algebraic form.
+
+[.lang-zh]
+  将向量或点转换为代数形式的复数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToComplex((3, 2))++` yields _3 + 2ί_.
+
+[.lang-zh]
+`++ToComplex((3, 2))++` 得到 _3 + 2ί_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/commands/ToExponential.adoc[ToExponential Command], xref:/commands/ToPoint.adoc[ToPoint Command] and
+xref:/commands/ToPolar.adoc[ToPolar Command].
+
+[.lang-zh]
+* 复数 ί 通过按 [.kcode]#ALT# + [.kcode]#i# 获得。
+* 另请参阅 xref:/commands/ToExponential.adoc[ToExponential 命令]、xref:/commands/ToPoint.adoc[ToPoint 命令] 和 xref:/commands/ToPolar.adoc[ToPolar 命令]。
+====

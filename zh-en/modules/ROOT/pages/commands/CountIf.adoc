@@ -1,0 +1,54 @@
+:page-revisar:
+= CountIf Command / CountIf 命令
+:page-en: commands/CountIf
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CountIf( <Condition>, <List> )::
+
+[.lang-en]
+  Counts the number of elements in the list satisfying the condition.
+
+[.lang-zh]
+  计算列表中满足条件的元素个数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++CountIf(x < 3, {1, 2, 3, 4, 5})++` gives you the number _2_.
+* `++CountIf(x < 3, A1:A10)++`, where _A1:A10_ is a range of cells in the spreadsheet, counts all cells whose values are
+less than _3_.
+
+[.lang-zh]
+* `++CountIf(x < 3, {1, 2, 3, 4, 5})++` 得到数值 _2_。
+* `++CountIf(x < 3, A1:A10)++`，其中 _A1:A10_ 是电子表格中的单元格范围，计算所有值小于 _3_ 的单元格数量。
+====
+
+[NOTE]
+====
+[.lang-en]
+For list of numbers arbitrary condition may be used. For list of other objects one can use only conditions of the form
+`++x==constant++` or `++x!=constant++`.
+
+[.lang-zh]
+对于数字列表，可以使用任意条件。对于其他对象的列表，只能使用 `++x==constant++` 或 `++x!=constant++` 形式的条件。
+====
+
+CountIf( <Condition>, <Variable>, <List> )::
+
+[.lang-en]
+  As above, using a more flexible syntax.
+
+[.lang-zh]
+  与上述相同，但使用更灵活的语法。
+
+[EXAMPLE]
+====
+[.lang-en]
+Given points _P_, _Q_, _R_ `++CountIf(x(A) < 3, A, {P, Q, R})++` will count only the points whose x-coordinate is less
+than _3_. The variable _A_ is replaced in turn with _P_ then _Q_ then _R_ for the check. Therefore
+`++CountIf(x(A) < 3, A, {(0, 1), (4, 2), (2, 2)})++` yields the number _2_.
+
+[.lang-zh]
+给定点 _P_、_Q_、_R_，`++CountIf(x(A) < 3, A, {P, Q, R})++` 只会计算 x 坐标小于 _3_ 的点。变量 _A_ 依次被替换为 _P_、_Q_、_R_ 进行检查。因此
+`++CountIf(x(A) < 3, A, {(0, 1), (4, 2), (2, 2)})++` 得到数值 _2_。
+====

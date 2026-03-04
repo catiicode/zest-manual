@@ -1,0 +1,87 @@
+:page-revisar:
+= LimitBelow Command / LimitBelow 命令
+:page-en: commands/LimitBelow
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LimitBelow( <Function>, <Value> )::
+
+[.lang-en]
+  Computes the left https://en.wikipedia.org/wiki/Limit_of_a_function#One-sided_limits[one-sided limit] of the function
+  for the given value of the main function variable.
+
+[.lang-zh]
+  计算函数在主变量取给定值时的左 https://en.wikipedia.org/wiki/Limit_of_a_function#One-sided_limits[单侧极限 (one-sided limit)]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LimitBelow(1 / x, 0)++` yields stem:[-\infty] .
+
+[.lang-zh]
+`++LimitBelow(1 / x, 0)++` 得到 stem:[-\infty] 。
+====
+
+[NOTE]
+====
+[.lang-en]
+Not all limits can be calculated by GeoGebra, so _undefined_ will be returned in those cases (as well as when the
+correct result is undefined).
+
+[.lang-zh]
+并非所有极限都能被 GeoGebra 计算，在这些情况下（以及正确结果确实为未定义时）将返回 _undefined_。
+====
+
+== CAS Syntax
+
+LimitBelow( <Expression>, <Value> )::
+
+[.lang-en]
+  Computes the left one-sided limit of the function for the given value of the main function variable.
+
+[.lang-zh]
+  计算函数在主变量取给定值时的左单侧极限。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LimitBelow(1 / x, 0)++` yields stem:[-\infty] .
+
+[.lang-zh]
+`++LimitBelow(1 / x, 0)++` 得到 stem:[-\infty] 。
+====
+
+LimitBelow( <Expression>, <Variable>, <Value> )::
+
+[.lang-en]
+  Computes the left one-sided limit of the multivariate function for the given value of the given function variable.
+
+[.lang-zh]
+  计算多元函数在给定变量取给定值时的左单侧极限。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LimitBelow(1 / a, a, 0)++` yields stem:[-\infty] .
+
+[.lang-zh]
+`++LimitBelow(1 / a, a, 0)++` 得到 stem:[-\infty] 。
+====
+
+[NOTE]
+====
+[.lang-en]
+Not all limits can be calculated by GeoGebra, so _?_ will be returned in those cases (as well as when the correct result
+is undefined).
+
+[.lang-zh]
+并非所有极限都能被 GeoGebra 计算，在这些情况下（以及正确结果确实为未定义时）将返回 _?_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Limit.adoc[Limit Command] and xref:/commands/LimitAbove.adoc[LimitAbove Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Limit.adoc[Limit 命令] 和 xref:/commands/LimitAbove.adoc[LimitAbove 命令]。
+====

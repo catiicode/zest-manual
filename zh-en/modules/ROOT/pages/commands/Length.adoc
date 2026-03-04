@@ -1,0 +1,132 @@
+:page-revisar:
+= Length Command / Length 命令
+:page-en: commands/Length
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Length( <Object> )::
+
+[.lang-en]
+  Yields the length of the object.
+
+[.lang-zh]
+  返回对象的长度。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Length( <Vector> )++` yields the length of the vector.
+* `++Length( <Point> )++` yields the length of the position vector of the given point.
+* `++Length( <List> )++` yields the length of the list, which is the number of elements in the list.
+* `++Length( <Text> )++` yields the number of characters in the text.
+* `++Length( <Locus> )++` returns the number of points that the given locus is made up of. Use
+xref:/commands/Perimeter.adoc[Perimeter](Locus) to get the length of the locus itself. For details see the article about
+xref:/commands/First.adoc[First Command].
+* `++Length( <Arc> )++` returns the _arc length_ (i.e. just the length of the curved section) of an arc or sector.
+
+[.lang-zh]
+* `++Length( <Vector> )++` 返回向量的长度。
+* `++Length( <Point> )++` 返回给定点的位置向量的长度。
+* `++Length( <List> )++` 返回列表的长度，即列表中元素的数量。
+* `++Length( <Text> )++` 返回文本中的字符数。
+* `++Length( <Locus> )++` 返回给定轨迹由多少个点组成。使用 xref:/commands/Perimeter.adoc[Perimeter](Locus) 获取轨迹本身的长度。详情请参阅 xref:/commands/First.adoc[First 命令] 的相关文章。
+* `++Length( <Arc> )++` 返回弧或扇形的__弧长__（即仅曲线部分的长度）。
+====
+
+Length( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Yields the length of the function graph in the given interval.
+
+[.lang-zh]
+  返回函数图像在给定区间内的长度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Length(2x, 0, 1)++` returns _2.236067977_, about stem:[\sqrt{5}].
+
+[.lang-zh]
+`++Length(2x, 0, 1)++` 返回 _2.236067977_，约等于 stem:[\sqrt{5}]。
+====
+
+Length( <Function>, <Start Point>, <End Point> )::
+
+[.lang-en]
+  Yields the length of the function graph between the two points.
+
+[.lang-zh]
+  返回两点之间函数图像的长度。
+
+[NOTE]
+====
+[.lang-en]
+If the given points do not lie on the function graph, their x‐coordinates are used to determine the interval.
+
+[.lang-zh]
+如果给定的点不在函数图像上，则使用它们的 x 坐标来确定区间。
+====
+
+Length( <Curve>, <Start t-Value>, <End t-Value> )::
+
+[.lang-en]
+  Yields the length of the curve between the two values *of the parameter*.
+
+[.lang-zh]
+  返回曲线在两个**参数值**之间的长度。
+
+Length( <Curve>, <Start Point>, <End Point> )::
+
+[.lang-en]
+  Yields the length of the curve between the two points that lie on the curve.
+
+[.lang-zh]
+  返回曲线上两点之间的曲线长度。
+
+
+
+== CAS Syntax
+
+Length( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Calculates the length of a function graph between the two points.
+
+[.lang-zh]
+  计算两点之间函数图像的长度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Length(2 x, 0, 1)++` yields stem:[\sqrt{5}].
+
+[.lang-zh]
+`++Length(2 x, 0, 1)++` 得到 stem:[\sqrt{5}]。
+====
+
+Length( <Function>, <Variable>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Calculates the length of a function graph from _Start x-value_ to _End x-value_.
+
+[.lang-zh]
+  计算函数图像从__起始 x 值__到__终止 x 值__之间的长度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Length(2 a, a,  0, 1)++` yields stem:[\sqrt{5}].
+
+[.lang-zh]
+`++Length(2 a, a,  0, 1)++` 得到 stem:[\sqrt{5}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:22px-Mode_distance.svg.png[Mode distance.svg,width=22,height=22]
+xref:/tools/Distance_or_Length.adoc[Distance or Length] tool.
+
+[.lang-zh]
+另请参阅 image:22px-Mode_distance.svg.png[Mode distance.svg,width=22,height=22]
+xref:/tools/Distance_or_Length.adoc[距离或长度 (Distance or Length)] 工具。
+====

@@ -1,0 +1,13 @@
+:page-revisar:
+= SetCaption Command / SetCaption 命令
+:page-en: commands/SetCaption
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetCaption( <Object>, <Text> )::
+
+[.lang-en]
+  Changes the xref:/Labels_and_Captions.adoc[caption] of the given object. _Text_ must be enclosed in double quotes
+  [.kcode]#"#.
+
+[.lang-zh]
+  更改给定对象的 xref:/Labels_and_Captions.adoc[标题]。_Text_ 必须用双引号 [.kcode]#"# 括起来。

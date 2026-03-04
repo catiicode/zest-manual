@@ -1,0 +1,55 @@
+:page-revisar:
+= Transpose Command / Transpose 命令
+:page-en: commands/Transpose
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Transpose( <Matrix> )::
+
+[.lang-en]
+  Transposes the matrix.
+
+[.lang-zh]
+  对矩阵进行转置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Transpose({{1, 2, 3}, {4, 5, 6}, {7, 8, 9}})++` yields the matrix stem:[\begin{pmatrix}1&4&7\\ 2&5&8\\
+3&6&9\end{pmatrix}].
+
+[.lang-zh]
+`++Transpose({{1, 2, 3}, {4, 5, 6}, {7, 8, 9}})++` 得到矩阵 stem:[\begin{pmatrix}1&4&7\\ 2&5&8\\
+3&6&9\end{pmatrix}]。
+====
+
+== CAS Syntax / CAS 语法
+
+Transpose( <Matrix> )::
+
+[.lang-en]
+  Transposes the matrix.
+
+[.lang-zh]
+  对矩阵进行转置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Transpose({{a, b}, {c, d}})++` yields the matrixstem:[\begin{pmatrix}a&c\\b&d\end{pmatrix}].
+
+[.lang-zh]
+`++Transpose({{a, b}, {c, d}})++` 得到矩阵 stem:[\begin{pmatrix}a&c\\b&d\end{pmatrix}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Eigenvalues.adoc[Eigenvalues Command], xref:/commands/Eigenvectors.adoc[Eigenvectors Command],
+xref:/commands/SVD.adoc[SVD Command], xref:/commands/Invert.adoc[Invert Command],
+xref:/commands/JordanDiagonalization.adoc[JordanDiagonalization Command]
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Eigenvalues.adoc[Eigenvalues 命令]、xref:/commands/Eigenvectors.adoc[Eigenvectors 命令]、
+xref:/commands/SVD.adoc[SVD 命令]、xref:/commands/Invert.adoc[Invert 命令]、
+xref:/commands/JordanDiagonalization.adoc[JordanDiagonalization 命令]
+====

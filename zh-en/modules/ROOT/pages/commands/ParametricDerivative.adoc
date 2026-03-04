@@ -1,0 +1,23 @@
+:page-revisar:
+= ParametricDerivative Command / ParametricDerivative 命令
+:page-en: commands/ParametricDerivative
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ParametricDerivative( <Curve> )::
+
+[.lang-en]
+  Returns a new xref:/Curves.adoc[parametric curve] given by _stem:[ \left( x(t), \frac{y'(t)}{ x'(t)} \right) ]_.
+
+[.lang-zh]
+  返回一条新的 xref:/Curves.adoc[参数曲线]，由 _stem:[ \left( x(t), \frac{y'(t)}{ x'(t)} \right) ]_ 给出。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ParametricDerivative(Curve(2t, t², t, 0, 10))++` returns the parametric curve _(x(t) = 2t, y(t) = t)_. The curve
+given as argument to the command is the function _f(x) = stem:[ \frac{x²}{4}]_, and the result is the derivative of
+that function: _f'(x) = stem:[ \frac{x}{2}]._
+
+[.lang-zh]
+`++ParametricDerivative(Curve(2t, t², t, 0, 10))++` 返回参数曲线 _(x(t) = 2t, y(t) = t)_。作为命令参数的曲线是函数 _f(x) = stem:[ \frac{x²}{4}]_，结果是该函数的导数：_f'(x) = stem:[ \frac{x}{2}]_。
+====

@@ -1,0 +1,93 @@
+:page-revisar:
+= IntersectPath Command / IntersectPath 命令
+:page-en: commands/IntersectPath
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IntersectPath( <Line>, <Polygon> )::
+
+[.lang-en]
+  Creates the intersection path between line and polygon.
+
+[.lang-zh]
+  创建直线与多边形之间的交集路径。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntersectPath(a, triangle)++` creates a segment between the first and second intersection point of line _a_ and
+polygon _triangle_.
+
+[.lang-zh]
+`++IntersectPath(a, triangle)++` 创建直线 _a_ 与多边形 _triangle_ 的第一个和第二个交点之间的线段。
+====
+
+IntersectPath( <Polygon>, <Polygon> )::
+
+[.lang-en]
+  Creates the intersection polygon between two given polygons.
+
+[.lang-zh]
+  创建两个给定多边形之间的交集多边形。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntersectPath(quadrilateral, triangle)++` creates a new polygon as intersection of the two given polygons.
+
+[.lang-zh]
+`++IntersectPath(quadrilateral, triangle)++` 创建一个新的多边形作为两个给定多边形的交集。
+====
+
+[NOTE]
+====
+[.lang-en]
+The new polygon can either be a quadrilateral, a pentagon or a hexagon. This depends on the position of the vertices of
+the given polygons.
+
+[.lang-zh]
+新多边形可以是四边形、五边形或六边形。这取决于给定多边形的顶点位置。
+====
+
+IntersectPath( <Plane>, <Polygon> )::
+
+[.lang-en]
+  Creates the intersection path between plane and polygon.
+
+[.lang-zh]
+  创建平面与多边形之间的交集路径。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntersectPath(a, triangle)++` creates a segment between the first and second intersection point of plane _a_ and
+polygon _triangle_ in the plane of the polygon.
+
+[.lang-zh]
+`++IntersectPath(a, triangle)++` 在多边形所在平面内，创建平面 _a_ 与多边形 _triangle_ 的第一个和第二个交点之间的线段。
+====
+
+IntersectPath( <Plane>, <Quadric> )::
+
+[.lang-en]
+  Creates the intersection path between plane and quadric.
+
+[.lang-zh]
+  创建平面与二次曲面之间的交集路径。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntersectPath(a, sphere)++` creates a circle as intersection between plane _a_ and quadric _sphere_.
+
+[.lang-zh]
+`++IntersectPath(a, sphere)++` 创建平面 _a_ 与二次曲面 _sphere_ 之间的交圆。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Intersect.adoc[Intersect] and xref:/commands/IntersectConic.adoc[IntersectConic] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Intersect.adoc[Intersect] 和 xref:/commands/IntersectConic.adoc[IntersectConic] 命令。
+====

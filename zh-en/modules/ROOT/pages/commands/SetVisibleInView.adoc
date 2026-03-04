@@ -1,0 +1,23 @@
+:page-revisar:
+= SetVisibleInView Command / SetVisibleInView 命令
+:page-en: commands/SetVisibleInView
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetVisibleInView( <Object>, <View Number 1|2|-1>, <Boolean> )::
+
+[.lang-en]
+  Makes object xref:/Object_Properties.adoc[visible] or hidden in given image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]. Use `++-1++` for the 3D View
+
+[.lang-zh]
+  在给定的 image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中使对象 xref:/Object_Properties.adoc[可见] 或隐藏。使用 `++-1++` 表示三维视图
+
+[NOTE]
+====
+[.lang-en]
+You can also use these special object names: *xAxis*, *yAxis*, *zAxis*, *xOyPlane*
+
+[.lang-zh]
+您还可以使用以下特殊对象名称：*xAxis*、*yAxis*、*zAxis*、*xOyPlane*
+====

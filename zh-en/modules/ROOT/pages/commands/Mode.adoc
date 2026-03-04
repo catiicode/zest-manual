@@ -1,0 +1,25 @@
+:page-revisar:
+= Mode Command / Mode 命令
+:page-en: commands/Mode
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Mode( <List of Numbers> )::
+
+[.lang-en]
+  Determines the mode(s) of the list elements.
+
+[.lang-zh]
+  计算列表元素的众数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Mode({1, 2, 3, 4})++` returns an empty list _{}_.
+* `++Mode({1, 1, 1, 2, 3, 4})++` returns the list _{1}_ .
+* `++Mode({1, 1, 2, 2, 3, 3, 4})++` returns the list _++{1, 2, 3}++_.
+
+[.lang-zh]
+* `++Mode({1, 2, 3, 4})++` 返回空列表 _{}_。
+* `++Mode({1, 1, 1, 2, 3, 4})++` 返回列表 _{1}_。
+* `++Mode({1, 1, 2, 2, 3, 3, 4})++` 返回列表 _++{1, 2, 3}++_。
+====

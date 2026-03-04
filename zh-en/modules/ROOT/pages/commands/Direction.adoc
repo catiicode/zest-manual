@@ -1,0 +1,30 @@
+:page-revisar:
+= Direction Command / Direction 命令
+:page-en: commands/Direction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Direction( <Line> )::
+
+[.lang-en]
+  Yields the direction vector of the line.
+
+[.lang-zh]
+  返回直线的方向向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Direction(-2x + 3y + 1 = 0)++` yields the vector stem:[u= \begin{pmatrix} 3 \\ 2 \end{pmatrix} ]
+
+[.lang-zh]
+`++Direction(-2x + 3y + 1 = 0)++` 得到向量 stem:[u= \begin{pmatrix} 3 \\ 2 \end{pmatrix} ]
+====
+
+[NOTE]
+====
+[.lang-en]
+A line with equation _ax + by = c_ has the direction vector _(b, - a)_.
+
+[.lang-zh]
+方程为 _ax + by = c_ 的直线具有方向向量 _(b, - a)_。
+====

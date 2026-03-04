@@ -1,0 +1,85 @@
+:page-revisar:
+= Root Command / Root 命令
+:page-en: commands/Root
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Root( <Polynomial> )::
+
+[.lang-en]
+  Yields all roots of the polynomial as intersection points of the function graph and the _x_-axis.
+
+[.lang-zh]
+  求多项式的所有根，即函数图像与 _x_ 轴的交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Root(0.1*x^2 - 1.5*x + 5)++` yields _A = (5, 0)_ and _B = (10, 0)_.
+
+[.lang-zh]
+`++Root(0.1*x^2 - 1.5*x + 5)++` 得到 _A = (5, 0)_ 和 _B = (10, 0)_。
+====
+
+Root( <Function>, <Initial x-Value> )::
+
+[.lang-en]
+  Yields one root of the function using the initial value _a_ for a numerical iterative method.
+
+[.lang-zh]
+  使用初始值 _a_ 通过数值迭代法求函数的一个根。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Root(0.1*x^2 - 1.5*x + 5, 6)++` yields _A = (5, 0)_.
+
+[.lang-zh]
+`++Root(0.1*x^2 - 1.5*x + 5, 6)++` 得到 _A = (5, 0)_。
+====
+
+Root( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Let _a_ be the _Start x-Value_ and _b_ the _End x-Value_ . This command yields one root of the function in the
+  interval [_a, b_] using a numerical iterative method.
+
+[.lang-zh]
+  令 _a_ 为 _Start x-Value_，_b_ 为 _End x-Value_。此命令使用数值迭代法求函数在区间 [_a, b_] 内的一个根。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Root(0.1x² - 1.5x + 5, 8, 13)++` yields _A = (10, 0)_.
+
+[.lang-zh]
+`++Root(0.1x² - 1.5x + 5, 8, 13)++` 得到 _A = (10, 0)_。
+====
+
+== CAS Syntax
+
+Root( <Polynomial> )::
+
+[.lang-en]
+  Yields all roots of the polynomial as a list.
+
+[.lang-zh]
+  以列表形式返回多项式的所有根。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Root(x^3 - 3 * x^2 - 4 * x + 12)++` yields _{x = -2, x = 2, x = 3}_.
+
+[.lang-zh]
+`++Root(x^3 - 3 * x^2 - 4 * x + 12)++` 得到 _{x = -2, x = 2, x = 3}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View], this
+command is only a special variant of xref:/commands/Solve.adoc[Solve Command].
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，此命令只是 xref:/commands/Solve.adoc[Solve 命令] 的一个特殊变体。
+====

@@ -1,0 +1,74 @@
+:page-revisar:
+= Dodecahedron Command / Dodecahedron 命令
+:page-en: commands/Dodecahedron
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Dodecahedron( <Regular pentagon> )::
+
+[.lang-en]
+  Creates a dodecahedron having the given regular pentagon as base.
+
+[.lang-zh]
+  创建以给定正五边形为底面的正十二面体。
+
+Dodecahedron( <Point>, <Point>, <Direction> )::
+
+[.lang-en]
+  Creates a dodecahedron having the segment between two points as an edge.
+  The other vertices are univocally determined by the given direction, that needs to be:
+  * a vector, a segment, a line, a ray *orthogonal* to the segment, or
+  * a polygon, a plane *parallel* to the segment.
++
+The created dodecahedron will have:
+  * a face with the segment as an edge in a plane orthogonal to the given vector/segment/line/ray, or
+  * a face with the segment as an edge in a plane parallel to the polygon/plane.
+
+[.lang-zh]
+  创建以两点之间的线段为棱的正十二面体。
+  其余顶点由给定方向唯一确定，该方向需要为以下之一：
+  * 与该线段__正交__的向量、线段、直线或射线，或
+  * 与该线段__平行__的多边形或平面。
++
+创建的正十二面体将具有：
+  * 以该线段为棱的面位于垂直于给定向量/线段/直线/射线的平面内，或
+  * 以该线段为棱的面位于平行于给定多边形/平面的平面内。
+
+Dodecahedron( <Point>, <Point>, <Point>)::
+
+[.lang-en]
+  Creates a dodecahedron with three (adjacent) points of the first face. The points have to start a regular pentagon for
+  the dodecahedron to be defined.
+
+[.lang-zh]
+  创建以第一个面的三个（相邻）点为基础的正十二面体。这些点必须构成一个正五边形，正十二面体才能被定义。
+
+Dodecahedron( <Point>, <Point>)::
+
+[.lang-en]
+  Creates a dodecahedron with two (adjacent) points of the first face, and the third point automatically created on a
+  circle, so that the dodecahedron can rotate around its first edge.
+
+[.lang-zh]
+  创建以第一个面的两个（相邻）点为基础的正十二面体，第三个点自动在圆上创建，使正十二面体可以绕其第一条棱旋转。
+
+[NOTE]
+====
+[.lang-en]
+`Dodecahedron(A, B)` is a shortcut for `Dodecahedron(A, B, C)` with `++C = Point(Circle(((1 - sqrt(5)) A + (3 + sqrt(5)) B) /
+4, Distance(A, B) sqrt(10 + 2sqrt(5)) / 4, Segment(A, B)))++`.
+
+[.lang-zh]
+`Dodecahedron(A, B)` 是 `Dodecahedron(A, B, C)` 的简写，其中 `++C = Point(Circle(((1 - sqrt(5)) A + (3 + sqrt(5)) B) /
+4, Distance(A, B) sqrt(10 + 2sqrt(5)) / 4, Segment(A, B)))++`。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Cube.adoc[Cube], xref:/commands/Tetrahedron.adoc[Tetrahedron],
+xref:/commands/Icosahedron.adoc[Icosahedron], xref:/commands/Octahedron.adoc[Octahedron] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Cube.adoc[Cube]、xref:/commands/Tetrahedron.adoc[Tetrahedron]、
+xref:/commands/Icosahedron.adoc[Icosahedron]、xref:/commands/Octahedron.adoc[Octahedron] 命令。
+====

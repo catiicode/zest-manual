@@ -1,0 +1,52 @@
+:page-revisar:
+= Unique Command / Unique 命令
+:page-en: commands/Unique
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Unique( <List> )::
+
+[.lang-en]
+  Returns list of elements of the given list in ascending order, repetitive elements are included only once. Works for
+  both a list of numbers and a list of text.
+
+[.lang-zh]
+  返回给定列表中元素的升序排列列表，重复元素仅包含一次。适用于数字列表和文本列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Unique({1, 2, 4, 1, 4})++` yields _{1, 2, 4}_.
+* `++Unique({"a", "b", "Hello", "Hello"})++` yields _{"'Hello", "a", "b"}_.
+
+[.lang-zh]
+* `++Unique({1, 2, 4, 1, 4})++` 得到 _{1, 2, 4}_。
+* `++Unique({"a", "b", "Hello", "Hello"})++` 得到 _{"'Hello", "a", "b"}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Frequency.adoc[Frequency command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Frequency.adoc[Frequency 命令]。
+====
+
+== CAS Syntax / CAS 语法
+
+Unique( <List> )::
+
+[.lang-en]
+  Returns a list where each element of the given list occurs only once.
+
+[.lang-zh]
+  返回一个列表，其中给定列表的每个元素仅出现一次。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Unique({1, x, x, 1, a})++` yields _{1, x, a}_.
+
+[.lang-zh]
+`++Unique({1, x, x, 1, a})++` 得到 _{1, x, a}_。
+====

@@ -1,0 +1,22 @@
+:page-revisar:
+= FillRow Command / FillRow 命令
+:page-en: commands/FillRow
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FillRow( <Row>, <List> )::
+
+[.lang-en]
+  Copies values from the list to the first cells of the row given by number. Resulting cells are free objects, i.e.
+  independent of the list.
+
+[.lang-zh]
+  将列表中的值复制到由行号指定的行的第一批单元格中。生成的单元格是自由对象，即独立于原列表。
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/FillColumn.adoc[FillColumn] and xref:/commands/FillCells.adoc[FillCells] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/FillColumn.adoc[FillColumn] 和 xref:/commands/FillCells.adoc[FillCells] 命令。
+====

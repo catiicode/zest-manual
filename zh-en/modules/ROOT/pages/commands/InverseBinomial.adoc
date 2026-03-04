@@ -1,0 +1,23 @@
+:page-revisar:
+= InverseBinomial Command / InverseBinomial 命令
+:page-en: commands/InverseBinomial
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseBinomial( <Number of Trials>, <Probability of Success>, <Cumulative Probability> )::
+
+[.lang-en]
+  Returns least integer _n_ such that _P(X ≤ n) ≥ p_, where _p_ is the probability and _X_ is
+  https://en.wikipedia.org/wiki/Binomial_distribution[binomial random variable] given by _Number of Trials_ and
+  _Probability of Success_.
+
+[.lang-zh]
+  返回满足 _P(X ≤ n) ≥ p_ 的最小整数 _n_，其中 _p_ 是概率，_X_ 是由 _Number of Trials_ 和 _Probability of Success_ 确定的 https://en.wikipedia.org/wiki/Binomial_distribution[二项随机变量]。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/BinomialDist.adoc[BinomialDist Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/BinomialDist.adoc[BinomialDist 命令]。
+====

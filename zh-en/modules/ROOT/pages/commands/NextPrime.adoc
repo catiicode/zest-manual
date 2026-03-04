@@ -1,0 +1,30 @@
+:page-revisar:
+= NextPrime Command / NextPrime 命令
+:page-en: commands/NextPrime
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+NextPrime( <Number> )::
+
+[.lang-en]
+  Returns the smallest prime greater than the entered number.
+
+[.lang-zh]
+  返回大于给定数的最小素数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++NextPrime(10000)++` yields _10007_.
+
+[.lang-zh]
+`++NextPrime(10000)++` 得到 _10007_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/PreviousPrime.adoc[PreviousPrime Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/PreviousPrime.adoc[PreviousPrime 命令]。
+====

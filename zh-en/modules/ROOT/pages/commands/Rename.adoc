@@ -1,0 +1,21 @@
+:page-revisar:
+= Rename Command / Rename 命令
+:page-en: commands/Rename
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Rename( <Object>, <Name> )::
+
+[.lang-en]
+  Sets the xref:/Labels_and_Captions.adoc[label] of given object to the given name.
+
+[.lang-zh]
+  将给定对象的 xref:/Labels_and_Captions.adoc[标签 (Label)] 设置为给定名称。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++c: x^2 + 2y^2 = 2++`. `++Rename(c, "ell")++` sets the label to _ell_.
+
+[.lang-zh]
+设 `++c: x^2 + 2y^2 = 2++`。`++Rename(c, "ell")++` 将标签设置为 _ell_。
+====

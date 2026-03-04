@@ -1,0 +1,23 @@
+:page-revisar:
+= Centroid Command / Centroid 命令
+:page-en: commands/Centroid
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Centroid( <Polygon> )::
+
+[.lang-en]
+  Returns the centroid of the polygon.
+
+[.lang-zh]
+  返回多边形的质心。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++A = (1, 4)++`, `++B = (1, 1)++`, `++C = (5, 1)++` and `++D = (5, 4)++` be the vertices of a polygon.
+`++Polygon(A, B, C, D)++` yields _poly1 = 12_. `++Centroid(poly1)++` yields the centroid _E = (3, 2.5)_.
+
+[.lang-zh]
+设 `++A = (1, 4)++`、`++B = (1, 1)++`、`++C = (5, 1)++` 和 `++D = (5, 4)++` 为多边形的顶点。
+`++Polygon(A, B, C, D)++` 得到 _poly1 = 12_。`++Centroid(poly1)++` 得到质心 _E = (3, 2.5)_。
+====

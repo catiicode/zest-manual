@@ -1,0 +1,33 @@
+:page-revisar:
+= ToBase Command / ToBase 命令
+:page-en: commands/ToBase
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ToBase( <Number>, <Base> )::
+
+[.lang-en]
+  Converts given number into different https://en.wikipedia.org/wiki/Radix[base]. The base must be between _2_ and _36_.
+  The number must be an integer.
+
+[.lang-zh]
+  将给定的数转换为不同的 https://en.wikipedia.org/wiki/Radix[进制]。进制基数必须在 _2_ 到 _36_ 之间。该数必须是整数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ToBase(255,16)++` returns "FF".
+* `++ToBase(256, 2)++` returns "100000000".
+
+[.lang-zh]
+* `++ToBase(255,16)++` 返回 "FF"。
+* `++ToBase(256, 2)++` 返回 "100000000"。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/FromBase.adoc[FromBase] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/FromBase.adoc[FromBase] 命令。
+====

@@ -1,0 +1,38 @@
+:page-revisar:
+= LeftSum Command / LeftSum 命令
+:page-en: commands/LeftSum
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LeftSum( <Function>, <Start x-Value>, <End x-Value>, <Number of Rectangles> )::
+
+[.lang-en]
+  Calculates the left sum of the function in the interval using _n_ rectangles.
+
+[.lang-zh]
+  使用 _n_ 个矩形计算函数在该区间上的左和。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSum(x^2 + 1, 0, 2, 4)++` yields _a_ = 3.75
+
+[.lang-zh]
+`++LeftSum(x^2 + 1, 0, 2, 4)++` 得到 _a_ = 3.75
+====
+
+[NOTE]
+====
+[.lang-en]
+* This command draws the rectangles of the left sum as well.
+* This command is designed as a visual aid so won't give accurate answers if the number of rectangles is too large.
+* See also the commands: xref:/commands/RectangleSum.adoc[RectangleSum],
+xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum], xref:/commands/LowerSum.adoc[LowerSum] and
+xref:/commands/UpperSum.adoc[UpperSum].
+
+[.lang-zh]
+* 此命令还会绘制左和的矩形。
+* 此命令设计为可视化辅助工具，因此当矩形数量过多时不会给出精确结果。
+* 另请参阅命令：xref:/commands/RectangleSum.adoc[RectangleSum]、
+xref:/commands/TrapezoidalSum.adoc[TrapezoidalSum]、xref:/commands/LowerSum.adoc[LowerSum] 和
+xref:/commands/UpperSum.adoc[UpperSum]。
+====

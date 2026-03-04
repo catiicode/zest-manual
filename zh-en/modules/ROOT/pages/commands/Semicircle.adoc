@@ -1,0 +1,23 @@
+:page-revisar:
+= Semicircle Command / Semicircle 命令
+:page-en: commands/Semicircle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Semicircle( <Point>, <Point> )::
+
+[.lang-en]
+  Creates a semicircle above the segment between the two points and displays its length in _Algebra View_.
+
+[.lang-zh]
+  创建两点之间线段上方的半圆，并在__代数视图 (Algebra View)__中显示其长度。
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_semicircle.svg.png[Mode semicircle.svg,width=24,height=24]
+xref:/tools/Semicircle_through_2_Points.adoc[Semicircle] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_semicircle.svg.png[Mode semicircle.svg,width=24,height=24]
+xref:/tools/Semicircle_through_2_Points.adoc[半圆 (Semicircle)] 工具。
+====

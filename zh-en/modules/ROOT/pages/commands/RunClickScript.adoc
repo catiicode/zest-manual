@@ -1,0 +1,31 @@
+:page-revisar:
+= RunClickScript Command / RunClickScript 命令
+:page-en: commands/RunClickScript
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RunClickScript( <Object> )::
+
+[.lang-en]
+  Runs the click script associated with the Object (if it has one).
+
+[.lang-zh]
+  运行与对象关联的点击脚本（如果有的话）。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _A_ and _B_ be points. The _OnClick_ script for _B_ is `++SetValue(B,(1,1))++`. Setting the _OnClick_ script of _A_
+as `++RunClickScript(B)++`, moves point _B_ to (1,1) when point _A_ is clicked.
+
+[.lang-zh]
+设 _A_ 和 _B_ 为点。_B_ 的 _OnClick_ 脚本为 `++SetValue(B,(1,1))++`。将 _A_ 的 _OnClick_ 脚本设置为 `++RunClickScript(B)++`，则当点击点 _A_ 时，点 _B_ 会移动到 (1,1)。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/RunUpdateScript.adoc[RunUpdateScript] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/RunUpdateScript.adoc[RunUpdateScript] 命令。
+====

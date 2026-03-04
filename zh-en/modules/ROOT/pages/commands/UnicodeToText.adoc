@@ -1,0 +1,32 @@
+:page-revisar:
+= UnicodeToText Command / UnicodeToText 命令
+:page-en: commands/UnicodeToText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+UnicodeToText( <List of Integers> )::
+
+[.lang-en]
+  Converts the integer Unicode numbers back into text.
+
+[.lang-zh]
+  将整数 Unicode 编号列表转换回文本。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++UnicodeToText({104, 101, 108, 108, 111})++` yields the text _"hello"_.
+
+[.lang-zh]
+`++UnicodeToText({104, 101, 108, 108, 111})++` 得到文本 _"hello"_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/TextToUnicode.adoc[TextToUnicode Command] and
+xref:/commands/UnicodeToLetter.adoc[UnicodeToLetter Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/TextToUnicode.adoc[TextToUnicode 命令] 和
+xref:/commands/UnicodeToLetter.adoc[UnicodeToLetter 命令]。
+====

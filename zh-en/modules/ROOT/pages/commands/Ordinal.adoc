@@ -1,0 +1,21 @@
+:page-revisar:
+= Ordinal Command / Ordinal 命令
+:page-en: commands/Ordinal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Ordinal( <Integer> )::
+
+[.lang-en]
+  Turns a number into an ordinal (as a text).
+
+[.lang-zh]
+  将数字转换为序数词（以文本形式）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Ordinal(5)++` returns "5th".
+
+[.lang-zh]
+`++Ordinal(5)++` 返回 "5th"。
+====

@@ -1,0 +1,21 @@
+:page-revisar:
+= PointList Command / PointList 命令
+:page-en: commands/PointList
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PointList( <List> )::
+
+[.lang-en]
+  Creates list of points from a list of two-element lists.
+
+[.lang-zh]
+  从包含二元列表的列表中创建点列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PointList({{1,2},{3,4}})++` returns {(1,2),(3,4)}.
+
+[.lang-zh]
+`++PointList({{1,2},{3,4}})++` 返回 {(1,2),(3,4)}。
+====

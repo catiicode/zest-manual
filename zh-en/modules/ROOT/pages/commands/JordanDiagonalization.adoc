@@ -1,0 +1,62 @@
+:page-revisar:
+= JordanDiagonalization Command / JordanDiagonalization 命令
+:page-en: commands/JordanDiagonalization
+:page-aliases: commands/JordanDiagonalisation.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64, role=left]
+
+This command differs among variants of English:
+
+* JordanDiagonalization (US)
+* JordanDiagonalisation (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64, role=left]
+
+此命令在不同英语变体中有所不同：
+
+* JordanDiagonalization（美式）
+* JordanDiagonalisation（英式 + 澳式）
+====
+
+== CAS Syntax / CAS 语法
+
+JordanDiagonalization( <Matrix> )::
+
+[.lang-en]
+  Decomposes the given matrix into the form S J S⁻¹ where J is in
+  https://mathworld.wolfram.com/JordanCanonicalForm.html[Jordan Canonical Form]
+
+[.lang-zh]
+  将给定矩阵分解为 S J S⁻¹ 的形式，其中 J 为
+  https://mathworld.wolfram.com/JordanCanonicalForm.html[Jordan 标准形]
+
+[EXAMPLE]
+====
+[.lang-en]
+`++JordanDiagonalization({{1, 2}, {3, 4}})++` yields stem:[ \left(\begin{array}{}\sqrt{33} - 3&-\sqrt{33} -
+3\\6&6\\\end{array}\right) ], stem:[ \left(\begin{array}{}\frac{\sqrt{33} + 5}{2}&0\\0&\frac{-\sqrt{33} +
+5}{2}\\\end{array}\right) ]
+
+[.lang-zh]
+`++JordanDiagonalization({{1, 2}, {3, 4}})++` 得到 stem:[ \left(\begin{array}{}\sqrt{33} - 3&-\sqrt{33} -
+3\\6&6\\\end{array}\right) ]、stem:[ \left(\begin{array}{}\frac{\sqrt{33} + 5}{2}&0\\0&\frac{-\sqrt{33} +
+5}{2}\\\end{array}\right) ]
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Eigenvalues.adoc[Eigenvalues Command], xref:/commands/Eigenvectors.adoc[Eigenvectors Command],
+xref:/commands/SVD.adoc[SVD Command], xref:/commands/Invert.adoc[Invert Command],
+xref:/commands/Transpose.adoc[Transpose Command]
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Eigenvalues.adoc[Eigenvalues 命令]、xref:/commands/Eigenvectors.adoc[Eigenvectors 命令]、
+xref:/commands/SVD.adoc[SVD 命令]、xref:/commands/Invert.adoc[Invert 命令]、
+xref:/commands/Transpose.adoc[Transpose 命令]
+====

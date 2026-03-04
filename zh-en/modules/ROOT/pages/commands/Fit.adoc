@@ -1,0 +1,64 @@
+:page-revisar:
+= Fit Command / Fit 命令
+:page-en: commands/Fit
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Fit( <List of Points>, <List of Functions> )::
+
+[.lang-en]
+  Returns a linear combination of the _functions_ that best fit the _points_ in the list.
+
+[.lang-zh]
+  返回最佳拟合列表中各 _点_ 的 _函数_ 的线性组合。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Fit({(-2, 3), (0, 1), (2, 1), (2, 3)}, {x^2, x})++` yields _0.625 x^2 - 0.25x_.
+* Let _L = {A, B, C, ...}_, _f(x) = 1_, _g(x) = x_, _h(x) = e^x_, _F = {f, g, h}_. `++Fit(L, F)++` calculates a
+function of the form _a + b x + c e^x_ that fits the points in the list.
+
+[.lang-zh]
+* `++Fit({(-2, 3), (0, 1), (2, 1), (2, 3)}, {x^2, x})++` 得到 _0.625 x^2 - 0.25x_。
+* 设 _L = {A, B, C, ...}_、_f(x) = 1_、_g(x) = x_、_h(x) = e^x_、_F = {f, g, h}_。`++Fit(L, F)++` 计算出形如 _a + b x + c e^x_ 的函数来拟合列表中的点。
+====
+
+Fit( <List of points>, <Function> )::
+
+[.lang-en]
+  Returns a function that fits the _points_ in the list with minimum squared error with respect to the specified model. The given model _function_ must depend on one or more
+  sliders, that are taken as start values of parameters to be optimized. The non-linear iteration might not converge,
+  but adjusting the sliders to a better starting point might help.
+
+[.lang-zh]
+  返回一个函数，该函数以最小二乘误差拟合列表中的 _点_，模型为指定函数。给定的模型 _函数_ 必须依赖于一个或多个滑动条，这些滑动条的值作为待优化参数的初始值。非线性迭代可能不会收敛，但将滑动条调整到更好的起始位置可能会有所帮助。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _a_ be slider with interval from _-5_ to _5_ and increment 1. `++Fit({(-2, 3), (0, 1), (2, 1), (2, 3)}, a + x^2)++`
+yields _-1 + x^2_.
+
+[.lang-zh]
+设 _a_ 为区间从 _-5_ 到 _5_、步长为 1 的滑动条。`++Fit({(-2, 3), (0, 1), (2, 1), (2, 3)}, a + x^2)++`
+得到 _-1 + x^2_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/FitExp.adoc[FitExp], xref:/commands/FitGrowth.adoc[FitGrowth],
+xref:/commands/FitLine.adoc[FitLine], xref:/commands/FitLineX.adoc[FitLineX], xref:/commands/FitLog.adoc[FitLog],
+xref:/commands/FitLogistic.adoc[FitLogistic], xref:/commands/FitPoly.adoc[FitPoly], xref:/commands/FitPow.adoc[FitPow]
+and xref:/commands/FitSin.adoc[FitSin]
+* If you work with big/small numbers, you should consider normalizing them for a more accurate result, see
+xref:/commands/Normalize.adoc[Normalize Command].
+
+[.lang-zh]
+* 另请参阅 xref:/commands/FitExp.adoc[FitExp]、xref:/commands/FitGrowth.adoc[FitGrowth]、
+xref:/commands/FitLine.adoc[FitLine]、xref:/commands/FitLineX.adoc[FitLineX]、xref:/commands/FitLog.adoc[FitLog]、
+xref:/commands/FitLogistic.adoc[FitLogistic]、xref:/commands/FitPoly.adoc[FitPoly]、xref:/commands/FitPow.adoc[FitPow]
+和 xref:/commands/FitSin.adoc[FitSin]
+* 如果处理的数值很大或很小，建议先进行标准化以获得更精确的结果，参见
+xref:/commands/Normalize.adoc[Normalize 命令]。
+====

@@ -1,0 +1,35 @@
+:page-revisar:
+= SetLabelMode Command / SetLabelMode 命令
+:page-en: commands/SetLabelMode
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetLabelMode( <Object>, <Number> )::
+
+[.lang-en]
+  Changes the label mode of the given object, according to the table below.
+
+[.lang-zh]
+  根据下表更改给定对象的标签模式。
+
+[NOTE]
+====
+[.lang-en]
+* Integers distinct from the ones listed in table are treated as 0.
+* The default option for the object's label is _Name_.
+* For options 3 and 9, if the object's _Caption_ box is empty, the _Name_ of the object is used as caption.
+
+[.lang-zh]
+* 不在表中列出的整数将被视为 0。
+* 对象标签的默认选项为 _Name_（名称）。
+* 对于选项 3 和 9，如果对象的 _Caption_（标题）框为空，则使用对象的 _Name_（名称）作为标题。
+====
+
+[cols=",",options="header",]
+|===
+|Number / 编号 |Mode / 模式
+|0 |Name / 名称
+|1 |Name + Value / 名称 + 值
+|2 |Value / 值
+|3 |xref:/Labels_and_Captions.adoc[Caption] / xref:/Labels_and_Captions.adoc[标题]
+|9 |xref:/Labels_and_Captions.adoc[Caption] + Value / xref:/Labels_and_Captions.adoc[标题] + 值
+|===

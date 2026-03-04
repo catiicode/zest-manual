@@ -1,0 +1,133 @@
+:page-revisar:
+= SD Command / SD 命令
+:page-en: commands/SD
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SD( <List of Raw Data> )::
+
+[.lang-en]
+  Calculates the https://en.wikipedia.org/wiki/Standard_deviation[standard deviation] of the numbers in the list.
+
+[.lang-zh]
+  计算列表中数值的 https://en.wikipedia.org/wiki/Standard_deviation[标准差]。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdevp( <List of Raw Data> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdevp( <List of Raw Data> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SD({1, 2, 3, 4, 5})++` yields _1.41_
+
+* `++stdevp({1, 2, 3, 4, 5})++` yields _1.41_
+
+[.lang-zh]
+* `++SD({1, 2, 3, 4, 5})++` 得到 _1.41_
+
+* `++stdevp({1, 2, 3, 4, 5})++` 得到 _1.41_
+====
+
+SD( <List of Numbers>, <List of Frequencies> )::
+
+[.lang-en]
+  Calculates the weighted _standard deviation_ of the given numbers.
+
+[.lang-zh]
+  计算给定数值的加权_标准差_。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdevp( <List of Numbers>, <List of Frequencies> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdevp( <List of Numbers>, <List of Frequencies> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SD({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` yields _1.25_
+* `++stdevp({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` yields _1.25_
+
+[.lang-zh]
+* `++SD({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` 得到 _1.25_
+* `++stdevp({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` 得到 _1.25_
+====
+
+== CAS Syntax / CAS 语法
+
+SD( <List of Raw Data> )::
+
+[.lang-en]
+  Calculates the _standard deviation_ of the numbers in the list.
+
+[.lang-zh]
+  计算列表中数值的_标准差_。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdevp( <List of Raw Data> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdevp( <List of Raw Data> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SD({1, 2, 3, 4, 5})++` yields stem:[\sqrt{2}].
+* `++stdevp({1, 2, 3, 4, 5})++` yields stem:[\sqrt{2}].
+* `++SD({-3 + 2 x, -1- 4 x, -2 + 5 x^2})++` is xref:/tools/Evaluate.adoc[evaluated] as stem:[ \sqrt{2}
+\frac{\sqrt{25x⁴ + 10x³ + 28x² - 18x + 3} } { 3 } ].
+
+[.lang-zh]
+* `++SD({1, 2, 3, 4, 5})++` 得到 stem:[\sqrt{2}]。
+* `++stdevp({1, 2, 3, 4, 5})++` 得到 stem:[\sqrt{2}]。
+* `++SD({-3 + 2 x, -1- 4 x, -2 + 5 x^2})++` xref:/tools/Evaluate.adoc[化简] 为 stem:[ \sqrt{2}
+\frac{\sqrt{25x⁴ + 10x³ + 28x² - 18x + 3} } { 3 } ]。
+====
+
+SD( <List of Numbers>, <List of Frequencies> )::
+
+[.lang-en]
+  Calculates the weighted _standard deviation_ of the given numbers.
+
+[.lang-zh]
+  计算给定数值的加权_标准差_。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdevp( <List of Numbers>, <List of Frequencies> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdevp( <List of Numbers>, <List of Frequencies> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SD({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` yields stem:[\frac{\sqrt{14}}{3}]
+* `++stdevp({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` yields stem:[\frac{\sqrt{14}}{3}]
+
+[.lang-zh]
+* `++SD({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` 得到 stem:[\frac{\sqrt{14}}{3}]
+* `++stdevp({1, 2, 3, 4, 5}, {5, 4, 3, 2, 1})++` 得到 stem:[\frac{\sqrt{14}}{3}]
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Mean.adoc[Mean Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Mean.adoc[Mean 命令]。
+====

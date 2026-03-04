@@ -1,0 +1,36 @@
+:page-revisar:
+= SolveCubic Command / SolveCubic 命令
+:page-en: commands/SolveCubic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+SolveCubic( <Cubic Polynomial> )::
+
+[.lang-en]
+  Solves a given https://en.wikipedia.org/wiki/Cubic_function[cubic polynomial] and returns a list of all solutions.
+
+[.lang-zh]
+  求解给定的 https://en.wikipedia.org/wiki/Cubic_function[三次多项式]，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SolveCubic(x³ - 1)++` yields { 1, stem:[ \frac{1}{2} (\sqrt{3} i -1) ] , stem:[ \frac{1}{2} (\sqrt{3} (-i) -1)
+] } .
+
+[.lang-zh]
+`++SolveCubic(x³ - 1)++` 得到 { 1, stem:[ \frac{1}{2} (\sqrt{3} i -1) ] , stem:[ \frac{1}{2} (\sqrt{3} (-i) -1)
+] }。
+====
+
+[NOTE]
+====
+[.lang-en]
+Often the answers are very cumbersome, e.g. `++SolveCubic(x³ + x² + x + 2)++` in which case `++Solve(x³ + x² + x + 2)++`
+or `++CSolve(x³ + x² + x + 2)++` may work better for you.
+
+[.lang-zh]
+通常结果会非常复杂，例如 `++SolveCubic(x³ + x² + x + 2)++`，在这种情况下使用 `++Solve(x³ + x² + x + 2)++`
+或 `++CSolve(x³ + x² + x + 2)++` 可能更为合适。
+====

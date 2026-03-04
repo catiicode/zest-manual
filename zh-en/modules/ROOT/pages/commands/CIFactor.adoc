@@ -1,0 +1,53 @@
+:page-revisar:
+= CIFactor Command / CIFactor 命令
+:page-en: commands/CIFactor
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+CIFactor( <Expression> )::
+
+[.lang-en]
+  Factors over the complex irrationals.
+
+[.lang-zh]
+  在复数无理数范围内进行因式分解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CIFactor(x^2 + x + 1)++` returns stem:[ \left( x + \frac{-ί \sqrt{3} + 1}{2} \right) \left( x + \frac{ί \sqrt{3}
++ 1}{2} \right)]
+
+[.lang-zh]
+`++CIFactor(x^2 + x + 1)++` 返回 stem:[ \left( x + \frac{-ί \sqrt{3} + 1}{2} \right) \left( x + \frac{ί \sqrt{3}
++ 1}{2} \right)]
+====
+
+CIFactor( <Expression>, <Variable> )::
+
+[.lang-en]
+  Factors over the complex irrationals with respect to a given variable.
+
+[.lang-zh]
+  对给定变量在复数无理数范围内进行因式分解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CIFactor(a^2 + a + 1, a)++` returns stem:[ \left( a + \frac{-ί \sqrt{3} + 1}{2} \right) \left( a + \frac{ί
+\sqrt{3} + 1}{2} \right)]
+
+[.lang-zh]
+`++CIFactor(a^2 + a + 1, a)++` 返回 stem:[ \left( a + \frac{-ί \sqrt{3} + 1}{2} \right) \left( a + \frac{ί
+\sqrt{3} + 1}{2} \right)]
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/IFactor.adoc[IFactor] command.
+
+[.lang-zh]
+另见 xref:/commands/IFactor.adoc[IFactor] 命令。
+====

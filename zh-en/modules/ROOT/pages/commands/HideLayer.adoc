@@ -1,0 +1,14 @@
+:page-revisar:
+= HideLayer Command / HideLayer 命令
+:page-en: commands/HideLayer
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+HideLayer( <Number> )::
+
+[.lang-en]
+  Makes all objects in given xref:/Layers.adoc[layer] xref:/Object_Properties.adoc[invisible]. Does not override
+  xref:/Conditional_Visibility.adoc[Conditional Visibility].
+
+[.lang-zh]
+  使给定 xref:/Layers.adoc[图层 (Layer)] 中的所有对象 xref:/Object_Properties.adoc[不可见]。不会覆盖
+  xref:/Conditional_Visibility.adoc[条件可见性 (Conditional Visibility)]。

@@ -1,0 +1,36 @@
+:page-revisar:
+= Volume Command / Volume 命令
+:page-en: commands/Volume
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Volume( <Solid> )::
+
+[.lang-en]
+  Calculates the volume of the given solid.
+
+[.lang-zh]
+  计算给定立体的体积。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Volume( <Pyramid> )++` calculates the volume of the given pyramid.
+* `++Volume( <Prism> )++` calculates the volume of the given prism.
+* `++Volume( <Cone> )++` calculates the volume of the given cone.
+* `++Volume( <Cylinder> )++` calculates the volume of the given cylinder.
+
+[.lang-zh]
+* `++Volume( <Pyramid> )++` 计算给定棱锥的体积。
+* `++Volume( <Prism> )++` 计算给定棱柱的体积。
+* `++Volume( <Cone> )++` 计算给定圆锥的体积。
+* `++Volume( <Cylinder> )++` 计算给定圆柱的体积。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_volume.svg.png[Mode volume.svg,width=24,height=24] xref:/tools/Volume.adoc[Volume] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_volume.svg.png[Mode volume.svg,width=24,height=24] xref:/tools/Volume.adoc[体积 (Volume)] 工具。
+====

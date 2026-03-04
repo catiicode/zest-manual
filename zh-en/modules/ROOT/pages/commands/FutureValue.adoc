@@ -1,0 +1,67 @@
+:page-revisar:
+= FutureValue Command / FutureValue 命令
+:page-en: commands/FutureValue
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FutureValue( <Rate>, <Number of Periods>, <Payment>, <Present Value (optional)>, <Type (optional)> )::
+
+[.lang-en]
+  Returns the future value of an investment based on periodic, constant payments and a constant interest rate.
+
+[.lang-zh]
+  根据定期、固定的付款额和固定利率，返回投资的未来值（终值）。
+
+[.lang-en]
+* *<Rate>* Interest rate per period.
+* *<Number of Periods>* Total number of payment periods in an annuity.
+* *<Payment>* The amount paid in each period.
+* *<Present Value (optional)>* Total amount that a series of future payments is worth now. If you do not enter a value,
+it is assumed to be 0.
+* *<Type (optional)>* Indicates when payments are due. If you do not enter a value or you enter 0 the payment is due at
+the end of the period. If you enter 1 it is due at the beginning of the period.
+
+[.lang-zh]
+* *<Rate>* 每期利率。
+* *<Number of Periods>* 年金的总付款期数。
+* *<Payment>* 每期支付的金额。
+* *<Present Value (optional)>* 一系列未来付款在当前的总价值（现值）。如果不输入值，则默认为 0。
+* *<Type (optional)>* 指示付款到期时间。如果不输入值或输入 0，则付款在期末到期。如果输入 1，则在期初到期。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FutureValue(10%/12, 15, -200, 0, 1)++` yields a future value of 3207.99.
+
+[.lang-zh]
+`++FutureValue(10%/12, 15, -200, 0, 1)++` 得到未来值 3207.99。
+====
+
+[NOTE]
+====
+[.lang-en]
+Make sure that you are consistent about the units you use for `++<Rate>++` and `++<Number of Periods>++`. If you make
+monthly payments on a four-year loan at an annual interest rate of 10 percent, use 10%/12 for rate and 4*12 for number
+of payments.
+
+[.lang-zh]
+请确保 `++<Rate>++` 和 `++<Number of Periods>++` 使用的单位一致。如果您按月支付年利率为 10% 的四年期贷款，请使用 10%/12 作为利率，4*12 作为付款期数。
+====
+
+[NOTE]
+====
+[.lang-en]
+For all arguments, cash paid out is represented by negative numbers and cash received by positive numbers.
+
+[.lang-zh]
+对于所有参数，支出用负数表示，收入用正数表示。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Payment.adoc[Payment], xref:/commands/Rate.adoc[Rate], xref:/commands/PresentValue.adoc[Present
+Value] and xref:/commands/Periods.adoc[Periods] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Payment.adoc[Payment]、xref:/commands/Rate.adoc[Rate]、xref:/commands/PresentValue.adoc[PresentValue] 和 xref:/commands/Periods.adoc[Periods] 命令。
+====

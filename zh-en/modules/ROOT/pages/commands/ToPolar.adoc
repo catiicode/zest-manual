@@ -1,0 +1,59 @@
+:page-revisar:
+= ToPolar Command / ToPolar 命令
+:page-en: commands/ToPolar
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ToPolar( <Vector> )::
+
+[.lang-en]
+  Transforms a vector into its polar coordinates.
+
+[.lang-zh]
+  将向量转换为其极坐标形式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToPolar({1, sqrt(3)})++` yields _(2; 60°)_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] and _(2; stem:[\frac{\pi}{3}])_ in the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+`++ToPolar({1, sqrt(3)})++` 在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中得到 _(2; 60°)_，在
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中得到 _(2; stem:[\frac{\pi}{3}])_。
+====
+
+ToPolar( <Complex Number> )::
+
+[.lang-en]
+  Transforms a complex number into its polar coordinates.
+
+[.lang-zh]
+  将复数转换为其极坐标形式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToPolar(1 + sqrt(3) * ί)++` yields _(2; 60°)_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] and _(2; stem:[\frac{\pi}{3}])_ in the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+`++ToPolar(1 + sqrt(3) * ί)++` 在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中得到 _(2; 60°)_，在
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中得到 _(2; stem:[\frac{\pi}{3}])_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/commands/ToComplex.adoc[ToComplex Command], xref:/commands/ToExponential.adoc[ToExponential Command]
+and xref:/commands/ToPoint.adoc[ToPoint Command].
+
+[.lang-zh]
+* 复数 ί 通过按 [.kcode]#ALT# + [.kcode]#i# 获得。
+* 另请参阅 xref:/commands/ToComplex.adoc[ToComplex 命令]、xref:/commands/ToExponential.adoc[ToExponential 命令]
+和 xref:/commands/ToPoint.adoc[ToPoint 命令]。
+====

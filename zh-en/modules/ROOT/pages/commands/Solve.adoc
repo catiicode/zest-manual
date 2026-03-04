@@ -1,0 +1,151 @@
+:page-revisar:
+= Solve Command / Solve 命令
+:page-en: commands/Solve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+Commands *Solve* and xref:/commands/Solutions.adoc[Solutions] solve an equation or a system of equations over the real
+numbers symbolically. To solve equations numerically, use the xref:/commands/NSolve.adoc[NSolve Command]. For solving
+equations in complex numbers see xref:/commands/CSolve.adoc[CSolve Command].
+
+[.lang-zh]
+命令 *Solve* 和 xref:/commands/Solutions.adoc[Solutions] 在实数范围内符号化地求解方程或方程组。若要数值求解方程，请使用 xref:/commands/NSolve.adoc[NSolve 命令]。若要在复数范围内求解方程，请参阅 xref:/commands/CSolve.adoc[CSolve 命令]。
+====
+
+
+
+Solve( <Equation in x> )::
+
+[.lang-en]
+  Solves a given equation for the main variable and returns a list of all solutions.
+
+[.lang-zh]
+  对主变量求解给定方程，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Solve(x^2 = 4x)++` yields _{x = 4, x = 0}_, the solutions of _x^2^ = 4x_.
+
+[.lang-zh]
+`++Solve(x^2 = 4x)++` 得到 _{x = 4, x = 0}_，即 _x^2^ = 4x_ 的解。
+====
+
+== CAS Syntax
+
+[.lang-en]
+The following commands are only available in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+以下命令仅在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图] 中可用。
+
+Solve( <Equation>, <Variable> )::
+
+[.lang-en]
+  Solves an equation for a given unknown variable and returns a list of all solutions.
+
+[.lang-zh]
+  对给定的未知变量求解方程，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Solve(x * a^2 = 4a, a)++` yields {stem:[a = \frac{4}{x}, a = 0]}.
+
+[.lang-zh]
+`++Solve(x * a^2 = 4a, a)++` 得到 {stem:[a = \frac{4}{x}, a = 0]}。
+====
+
+Solve( <Equation in x>, <Assumption> )::
+
+[.lang-en]
+  Solves an equation x, conditional on the assumption
+
+[.lang-zh]
+  在给定假设条件下求解关于 x 的方程
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Solve(x^2=1, x>0)++` yields stem:[{x = 1}]
+
+[.lang-zh]
+`++Solve(x^2=1, x>0)++` 得到 stem:[{x = 1}]
+====
+
+Solve( <List of Equations>, <List of Variables> )::
+
+[.lang-en]
+  Solves a set of equations for a given set of unknown variables and returns a list of all solutions.
+
+[.lang-zh]
+  对给定的未知变量集合求解方程组，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Solve({x = 4 x + y , y + x = 2}, {x, y})++` yields _{{ x = -1, y = 3 }}_
+* `++Solve({2a^2 + 5a + 3 = b, a + b = 3}, {a, b})++` yields _{{a = 0, b = 3}, {a = -3, b = 6}}_.
+
+[.lang-zh]
+* `++Solve({x = 4 x + y , y + x = 2}, {x, y})++` 得到 _{{ x = -1, y = 3 }}_
+* `++Solve({2a^2 + 5a + 3 = b, a + b = 3}, {a, b})++` 得到 _{{a = 0, b = 3}, {a = -3, b = 6}}_。
+====
+
+Solve( <Equation>, <Variable> , <List of assumptions>)::
+
+[.lang-en]
+  Solves an equation for a given unknown variable with the list of assumptions and returns a list of all solutions.
+
+[.lang-zh]
+  在给定假设条件列表下，对给定的未知变量求解方程，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Solve(u *x < a,x, u>0)++` yields _{x < a / u}_, the solution of _u *x < a_ assuming that _u>0_
+* `++Solve(u *x < a,x, {u<0, a<0})++` yields _{x > a / u}_.
+
+[.lang-zh]
+* `++Solve(u *x < a,x, u>0)++` 得到 _{x < a / u}_，即在假设 _u>0_ 的条件下 _u *x < a_ 的解
+* `++Solve(u *x < a,x, {u<0, a<0})++` 得到 _{x > a / u}_。
+====
+
+Solve( <List of Parametric Equations>, <List of Variables> )::
+
+[.lang-en]
+  Solves a set of parametric equations for a given set of unknown variables and returns a list of all solutions.
+
+[.lang-zh]
+  对给定的未知变量集合求解参数方程组，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Solve({(x, y) = (3, 2) + t*(5, 1), (x, y) = (4, 1) + s*(1, -1)}, {x, y, t, s})++` yields _{{x = 3, y = 2, t = 0,
+s = -1}}_.
+
+[.lang-zh]
+* `++Solve({(x, y) = (3, 2) + t*(5, 1), (x, y) = (4, 1) + s*(1, -1)}, {x, y, t, s})++` 得到 _{{x = 3, y = 2, t = 0,
+s = -1}}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The right hand side of equations (in any of the above syntaxes) can be omitted. If the right hand side is missing, it
+is treated as 0.
+* Sometimes you need to do some manipulation to allow the automatic solver to work, for example
+`++ Solve(TrigExpand(sin(5/4 π + x) - cos(x - 3/4 π) = sqrt(6) * cos(x) - sqrt(2)))++`.
+* For piecewise-defined functions, you will need to use xref:/commands/NSolve.adoc[NSolve]
+
+[.lang-zh]
+* 方程的右边（在上述任何语法中）可以省略。如果省略右边，则视为 0。
+* 有时需要进行一些变换才能使自动求解器正常工作，例如
+`++ Solve(TrigExpand(sin(5/4 π + x) - cos(x - 3/4 π) = sqrt(6) * cos(x) - sqrt(2)))++`。
+* 对于分段定义的函数，需要使用 xref:/commands/NSolve.adoc[NSolve]
+====

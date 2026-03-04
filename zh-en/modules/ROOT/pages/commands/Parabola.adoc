@@ -1,0 +1,31 @@
+:page-revisar:
+= Parabola Command / Parabola 命令
+:page-en: commands/Parabola
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Parabola( <Point>, <Line> )::
+
+[.lang-en]
+  Returns a parabola with focal point and the line as directrix.
+
+[.lang-zh]
+  返回以给定点为焦点、以给定直线为准线的抛物线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let a = Line\((0,1), (2,1)). `++Parabola((3, 3), a)++` yields _x² - 6x - 4y = -17_ .
+
+[.lang-zh]
+设 a = Line\((0,1), (2,1))。`++Parabola((3, 3), a)++` 得到 _x² - 6x - 4y = -17_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_parabola.svg.png[Mode parabola.svg,width=24,height=24] xref:/tools/Parabola.adoc[Parabola] tool
+.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_parabola.svg.png[Mode parabola.svg,width=24,height=24] xref:/tools/Parabola.adoc[抛物线 (Parabola)] 工具。
+====

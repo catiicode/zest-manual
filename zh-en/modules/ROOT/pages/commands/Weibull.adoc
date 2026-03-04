@@ -1,0 +1,49 @@
+:page-revisar:
+= Weibull Command / Weibull 命令
+:page-en: commands/Weibull
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Weibull( <Shape>, <Scale>, <Variable Value> )::
+
+[.lang-en]
+  Evaluates the cumulative distribution function of a Weibull distribution at _variable value v_, i.e. calculates the
+  probability _P(X ≤ v)_ where _X_ is a random variable with a Weibull distribution defined by the given parameters _shape_ and _scale_.
+
+[.lang-zh]
+  计算 Weibull 分布（威布尔分布）在__变量值 v__ 处的累积分布函数值，即计算概率 _P(X ≤ v)_，其中 _X_ 是由给定参数__形状__和__尺度__定义的 Weibull 分布随机变量。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Weibull(0.5, 1, 0)++` yields _0_.
+* `++Weibull(0.5, 1, 1)++` yields _stem:[1 - \frac{1} { e } ]._
+
+[.lang-zh]
+* `++Weibull(0.5, 1, 0)++` 得到 _0_。
+* `++Weibull(0.5, 1, 1)++` 得到 _stem:[1 - \frac{1} { e } ]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given value, that is the area under the Weibull distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值处的概率，即 Weibull 分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+Weibull( <Shape>, <Scale>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, evaluates the cumulative distribution function of a Weibull distribution with given _shape_ and _scale_ at the given _variable value_, otherwise it evaluates the probability density function of the distribution at _variable value_.
+
+[.lang-zh]
+  若 _Cumulative = true_，则计算具有给定__形状__和__尺度__的 Weibull 分布在给定__变量值__处的累积分布函数值；否则计算该分布在__变量值__处的概率密度函数值。
+
+Weibull( <Shape>, <Scale>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of a Weibull distribution with given _shape_ and _scale_, otherwise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  若 _Cumulative = true_，则创建具有给定__形状__和__尺度__的 Weibull 分布的累积分布函数 (cdf)；否则创建该分布的概率密度函数 (pdf)。

@@ -1,0 +1,40 @@
+:page-revisar:
+= Reverse Command / Reverse 命令
+:page-en: commands/Reverse
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Reverse( <List> )::
+
+[.lang-en]
+  Reverses the order of a xref:/Lists.adoc[list].
+
+[.lang-zh]
+  反转 xref:/Lists.adoc[列表] 的顺序。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Reverse(list1)++` reverses `++list1 = {(1, 2), (3, 4), (5, 6)}++` to create _list2 = {(5, 6), (3, 4), (1, 2)}_
+
+[.lang-zh]
+`++Reverse(list1)++` 反转 `++list1 = {(1, 2), (3, 4), (5, 6)}++`，创建 _list2 = {(5, 6), (3, 4), (1, 2)}_
+====
+
+== CAS Syntax / CAS 语法
+
+Reverse( <List> )::
+
+[.lang-en]
+  Reverses the order of a xref:/Lists.adoc[list].
+
+[.lang-zh]
+  反转 xref:/Lists.adoc[列表] 的顺序。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Reverse({1, 2, 3, 4})++` reverses the list to create _{4, 3, 2, 1}_
+
+[.lang-zh]
+`++Reverse({1, 2, 3, 4})++` 反转列表，创建 _{4, 3, 2, 1}_
+====

@@ -1,0 +1,57 @@
+:page-revisar:
+= Asymptote Command / Asymptote 命令
+:page-en: commands/Asymptote
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Asymptote( <Conic> )::
+
+[.lang-en]
+  Yields both asymptotes of the conic.
+
+[.lang-zh]
+  返回圆锥曲线的两条渐近线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Asymptote(x^2 - y^2 /4 = 1)++` returns line _-2x + y = 0_ and line _-2x - y = 0_.
+
+[.lang-zh]
+`++Asymptote(x^2 - y^2 /4 = 1)++` 返回直线 _-2x + y = 0_ 和直线 _-2x - y = 0_。
+====
+
+Asymptote( <Function> )::
+
+[.lang-en]
+  GeoGebra will attempt to find the asymptotes of the function and return them in a list. It may not find them all, for
+  example vertical asymptotes of non-rational functions such as ln(x). *This syntax is not available in the Graphing and
+  Geometry Apps*
+
+[.lang-zh]
+  GeoGebra 将尝试查找函数的渐近线并以列表形式返回。它可能无法找到所有渐近线，例如非有理函数（如 ln(x)）的垂直渐近线。*此语法在图形计算器 (Graphing) 和几何 (Geometry) 应用中不可用*
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Asymptote((x^3 - 2x^2 - x + 4) / (2x^2 - 2))++` returns the list _{y = 0.5x - 1, x = 1, x = -1}_.
+
+[.lang-zh]
+`++Asymptote((x^3 - 2x^2 - x + 4) / (2x^2 - 2))++` 返回列表 _{y = 0.5x - 1, x = 1, x = -1}_。
+====
+
+Asymptote( <Implicit Curve> )::
+
+[.lang-en]
+  Yields a list containing all the asymptotes of the Implicit Curve.
+
+[.lang-zh]
+  返回包含隐式曲线所有渐近线的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Asymptote(x^3 + y^3 + y^2 - 3 x = 0)++` returns the list _{x + y = -0.33}_.
+
+[.lang-zh]
+`++Asymptote(x^3 + y^3 + y^2 - 3 x = 0)++` 返回列表 _{x + y = -0.33}_。
+====

@@ -1,0 +1,32 @@
+:page-revisar:
+= Focus Command / Focus 命令
+:page-en: commands/Focus
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Focus( <Conic> )::
+
+[.lang-en]
+  Yields (all) foci of the conic section.
+
+[.lang-zh]
+  返回圆锥曲线的（所有）焦点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Focus(4x^2 - y^2 + 16x + 20 = 0)++` returns the two foci of the given hyperbola: __A__=(-2, -2.24) and __B__=(-2,
+2.24).
+
+[.lang-zh]
+`++Focus(4x^2 - y^2 + 16x + 20 = 0)++` 返回给定双曲线的两个焦点：__A__=(-2, -2.24) 和 __B__=(-2,
+2.24)。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Directrix.adoc[Directrix] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Directrix.adoc[Directrix] 命令。
+====

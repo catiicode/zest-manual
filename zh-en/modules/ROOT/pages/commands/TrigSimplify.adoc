@@ -1,0 +1,68 @@
+:page-revisar:
+= TrigSimplify Command / TrigSimplify 命令
+:page-en: commands/TrigSimplify
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TrigSimplify( <Expression> )::
+
+[.lang-en]
+  Simplifies the given trigonometric expression.
+
+[.lang-zh]
+  化简给定的三角表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++TrigSimplify(1 - sin(x)^2)++` gives _cos²(x)_.
+* `++TrigSimplify(sin(x)^2 - cos(x)^2 + 1)++` gives _2 sin²(x)_.
+
+[.lang-zh]
+* `++TrigSimplify(1 - sin(x)^2)++` 得到 _cos²(x)_。
+* `++TrigSimplify(sin(x)^2 - cos(x)^2 + 1)++` 得到 _2 sin²(x)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command works only for variables "x", "y" and "z" in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View]
+
+[.lang-zh]
+此命令在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中仅适用于变量 "x"、"y" 和 "z"。
+====
+
+== CAS Syntax
+
+TrigSimplify( <Expression> )::
+
+[.lang-en]
+  Simplifies the given trigonometric expression.
+
+[.lang-zh]
+  化简给定的三角表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++TrigSimplify(1 - sin(x)^2)++` gives _cos²(x)_
+* `++TrigSimplify(sin(x)^2 - cos(x)^2 + 1)++` gives _2 sin²(x)_.
+
+[.lang-zh]
+* `++TrigSimplify(1 - sin(x)^2)++` 得到 _cos²(x)_
+* `++TrigSimplify(sin(x)^2 - cos(x)^2 + 1)++` 得到 _2 sin²(x)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* This command works for all variables in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View]
+* See also xref:/commands/TrigExpand.adoc[TrigExpand Command] and xref:/commands/TrigCombine.adoc[TrigCombine Command].
+
+[.lang-zh]
+* 此命令在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中适用于所有变量。
+* 另请参阅 xref:/commands/TrigExpand.adoc[TrigExpand 命令] 和 xref:/commands/TrigCombine.adoc[TrigCombine 命令]。
+====

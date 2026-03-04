@@ -1,0 +1,30 @@
+:page-revisar:
+= SemiMinorAxisLength Command / SemiMinorAxisLength 命令
+:page-en: commands/SemiMinorAxisLength
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SemiMinorAxisLength( <Conic> )::
+
+[.lang-en]
+  Returns the length of the semiminor axis (half of the minor axis) of the conic section.
+
+[.lang-zh]
+  返回圆锥曲线的半短轴长度（短轴的一半）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SemiMinorAxisLength(x^2 + 2y^2 - 2x - 4y = 5)++` yields _2_.
+
+[.lang-zh]
+`++SemiMinorAxisLength(x^2 + 2y^2 - 2x - 4y = 5)++` 得到 _2_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SemiMajorAxisLength.adoc[SemiMajorAxisLength] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/SemiMajorAxisLength.adoc[SemiMajorAxisLength] 命令。
+====

@@ -1,0 +1,59 @@
+:page-revisar:
+= ContinuedFraction Command / ContinuedFraction 命令
+:page-en: commands/ContinuedFraction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ContinuedFraction( <Number> )::
+
+[.lang-en]
+  Creates the https://en.wikipedia.org/wiki/Continued_fraction[continued fraction] approximating a given number. The result is a LaTeX
+  xref:/Texts.adoc[text object]. The fraction is computed numerically within precision 10^-8^.
+
+[.lang-zh]
+  创建逼近给定数的 https://en.wikipedia.org/wiki/Continued_fraction[连分数]。结果为 LaTeX
+  xref:/Texts.adoc[文本对象]。连分数在 10^-8^ 精度内进行数值计算。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ContinuedFraction(5.45)++` gives _stem:[5 + \frac{1}{ 2+ \frac{1}{4+ \frac{1}{ 1+ \frac{1}{ 1 } } } }]_
+
+[.lang-zh]
+`++ContinuedFraction(5.45)++` 得到 _stem:[5 + \frac{1}{ 2+ \frac{1}{4+ \frac{1}{ 1+ \frac{1}{ 1 } } } }]_
+====
+
+ContinuedFraction( <Number>, <Level> )::
+
+[.lang-en]
+  Creates the continued fraction approximating the given number. The number of quotients is less than or equal to _Level_, but never exceeding the number of quotients needed to achieve the numerical precision of 10^-8^.
+
+[.lang-zh]
+  创建逼近给定数的连分数。商的个数小于或等于 _Level_，但不会超过达到 10^-8^ 数值精度所需的商的个数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ContinuedFraction(5.45, 3)++` gives _stem:[5 + \frac{1}{ 2+ \frac{1}{4+ ... } }]_
+
+[.lang-zh]
+`++ContinuedFraction(5.45, 3)++` 得到 _stem:[5 + \frac{1}{ 2+ \frac{1}{4+ ... } }]_
+====
+
+ContinuedFraction( <Number>, <Level> (optional), <Boolean Shorthand> )::
+
+[.lang-en]
+  Creates the continued fraction approximating the given number. If the parameter _Level_ is specified, the number of quotients is less than or equal to _Level_, but never exceeding the number of quotients needed to achieve the numerical precision of 10^-8^. When _Shorthand_ is _true_, the LaTeX text uses a shorter syntax, and contains a list of the integer parts of the continued fraction.
+
+[.lang-zh]
+  创建逼近给定数的连分数。如果指定了参数 _Level_，商的个数小于或等于 _Level_，但不会超过达到 10^-8^ 数值精度所需的商的个数。当 _Shorthand_ 为 _true_ 时，LaTeX 文本使用更简短的语法，包含连分数整数部分的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ContinuedFraction(5.45, true)++` gives [_5; 2, 4, 1, 1_]
+* `++ContinuedFraction(5.45, 3, true)++` gives [_5; 2, 4, ..._]
+
+[.lang-zh]
+* `++ContinuedFraction(5.45, true)++` 得到 [_5; 2, 4, 1, 1_]
+* `++ContinuedFraction(5.45, 3, true)++` 得到 [_5; 2, 4, ..._]
+====

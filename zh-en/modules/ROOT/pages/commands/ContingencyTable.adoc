@@ -1,0 +1,85 @@
+:page-revisar:
+= ContingencyTable Command / ContingencyTable 命令
+:page-en: commands/ContingencyTable
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ContingencyTable( <List of Text>, <List of Text> )::
+
+[.lang-en]
+  Draws a https://en.wikipedia.org/wiki/Contingency_table[Contingency Table] created from the two given lists. Unique
+  values from the first list are used as row values in the table. Unique values from the second list are used as column
+  values in the table.
+
+[.lang-zh]
+  根据两个给定列表绘制 https://en.wikipedia.org/wiki/Contingency_table[列联表]。第一个列表中的唯一值用作表中的行值，第二个列表中的唯一值用作表中的列值。
+
+ContingencyTable( <List of Text>, <List of Text>, <Options> )::
+
+[.lang-en]
+  Draws a https://en.wikipedia.org/wiki/Contingency_table[Contingency Table] created from the two given lists as
+  described above. The text _Options_ controls the display of optional calculations within the table.
+
+[.lang-zh]
+  如上所述，根据两个给定列表绘制 https://en.wikipedia.org/wiki/Contingency_table[列联表]。文本 _Options_ 控制表中可选计算的显示。
+
+[NOTE]
+====
+[.lang-en]
+Possible values for _Options_ are "|", "_", "+", "e", "k", "=".
+
+* "|" = show column percentages
+* "_" = show row percentages
+* "+" = show total percentages
+* "e" = show expected counts
+* "k" = show Chi Squared contributions
+* "=" = show results of a Chi Squared test
+
+[.lang-zh]
+_Options_ 的可选值为 "|"、"_"、"+"、"e"、"k"、"="。
+
+* "|" = 显示列百分比
+* "_" = 显示行百分比
+* "+" = 显示总百分比
+* "e" = 显示期望频数
+* "k" = 显示卡方贡献值
+* "=" = 显示卡方检验结果
+====
+
+ContingencyTable( <List of Row Values>, <List of Column Values>, <Frequency Table> )::
+
+[.lang-en]
+  Draws a https://en.wikipedia.org/wiki/Contingency_table[Contingency Table] using the given list of row values, column
+  values and corresponding frequency table.
+
+[.lang-zh]
+  使用给定的行值列表、列值列表和对应的频率表绘制 https://en.wikipedia.org/wiki/Contingency_table[列联表]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ContingencyTable({"Males","Females"},{"Right-handed", "Left-handed"},{{43,9},{44,4}})++` yields the corresponding
+Contingency Table.
+
+[.lang-zh]
+`++ContingencyTable({"Males","Females"},{"Right-handed", "Left-handed"},{{43,9},{44,4}})++` 得到对应的列联表。
+====
+
+ContingencyTable( <List of Row Values>, <List of Column Values> <Frequency Table>, <Options> )::
+
+[.lang-en]
+  Draws a https://en.wikipedia.org/wiki/Contingency_table[Contingency Table] using the given list of row values, column
+  values and corresponding frequency table. The text _Options_ controls the display of optional calculations within the
+  table as described above.
+
+[.lang-zh]
+  使用给定的行值列表、列值列表和对应的频率表绘制 https://en.wikipedia.org/wiki/Contingency_table[列联表]。文本 _Options_ 控制表中可选计算的显示，如上所述。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ContingencyTable({"Males","Females"},{"Right-handed", "Left-handed"},{{43,9},{44,4}},"_")++` yields the corresponding
+Contingency Table showing the row percentages.
+
+[.lang-zh]
+`++ContingencyTable({"Males","Females"},{"Right-handed", "Left-handed"},{{43,9},{44,4}},"_")++` 得到对应的列联表，并显示行百分比。
+====

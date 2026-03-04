@@ -1,0 +1,49 @@
+:page-revisar:
+= KeepIf Command / KeepIf 命令
+:page-en: commands/KeepIf
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+KeepIf( <Condition>, <List> )::
+
+[.lang-en]
+  Creates a new list that only contains those elements of the initial list that fulfil the condition.
+
+[.lang-zh]
+  创建一个新列表，仅包含初始列表中满足条件的元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++KeepIf(x<3, {1, 2, 3, 4, 1, 5, 6})++` returns the new list _{1, 2, 1}_.
+
+[.lang-zh]
+`++KeepIf(x<3, {1, 2, 3, 4, 1, 5, 6})++` 返回新列表 _{1, 2, 1}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+For list of numbers arbitrary condition may be used. For list of other objects one can use only conditions of the form
+`++x==constant++` or `++x!=constant++`.
+
+[.lang-zh]
+对于数字列表，可以使用任意条件。对于其他对象的列表，只能使用 `++x==constant++` 或 `++x!=constant++` 形式的条件。
+====
+
+KeepIf( <Condition>, <Variable>, <List> )::
+
+[.lang-en]
+  This syntax allows a more flexible condition.
+
+[.lang-zh]
+  此语法允许使用更灵活的条件。
+
+[EXAMPLE]
+====
+[.lang-en]
+For Points _P, Q, R_ `++KeepIf(x(A) < 3, A, {P, Q, R})++` will filter the points whose _x_-coordinate is less than _3_
+out of the list. The variable _A_ is replaced in turn with _P_ then _Q_ then _R_ for the check.
+
+[.lang-zh]
+对于点 _P, Q, R_，`++KeepIf(x(A) < 3, A, {P, Q, R})++` 将从列表中筛选出 _x_ 坐标小于 _3_ 的点。变量 _A_ 依次被替换为 _P_、_Q_、_R_ 进行检查。
+====

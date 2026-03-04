@@ -1,0 +1,77 @@
+:page-revisar:
+= Numerator Command / Numerator 命令
+:page-en: commands/Numerator
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Numerator( <Function> )::
+
+[.lang-en]
+  Returns the numerator of the function.
+
+[.lang-zh]
+  返回函数的分子。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Numerator((3x² + 1) / (2x - 1))++` yields _f(x) = 3x² + 1_.
+
+[.lang-zh]
+`++Numerator((3x² + 1) / (2x - 1))++` 得到 _f(x) = 3x² + 1_。
+====
+
+Numerator( <Number> )::
+
+[.lang-en]
+  For a rational number returns its (simplified) numerator. It uses a numerical method, which limits this command to numbers with
+  small denominator. For irrational input the numerator of its xref:/commands/ContinuedFraction.adoc[continued fraction]
+  is returned.
+
+[.lang-zh]
+  对于有理数，返回其（化简后的）分子。该命令使用数值方法，因此仅适用于分母较小的数。对于无理数输入，返回其 xref:/commands/ContinuedFraction.adoc[连分数] 的分子。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Numerator(5 / 3)++` yields 5.
+* `++Numerator(10 / 6)++` yields 5.
+* `++Numerator(15 / 3)++` yields 5.
+
+[.lang-zh]
+* `++Numerator(5 / 3)++` 得到 5。
+* `++Numerator(10 / 6)++` 得到 5。
+* `++Numerator(15 / 3)++` 得到 5。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Denominator.adoc[Denominator Command] and xref:/commands/FractionText.adoc[FractionText
+Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Denominator.adoc[Denominator 命令] 和 xref:/commands/FractionText.adoc[FractionText 命令]。
+====
+
+== CAS Syntax
+
+Numerator( <Expression> )::
+
+[.lang-en]
+  Returns the numerator of a rational number or expression.
+
+[.lang-zh]
+  返回有理数或表达式的分子。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Numerator(2/3 + 1/15)++` yields _11_.
+* If variables _a, b_ and _c_ haven't been previously defined in GeoGebra, then `++Numerator(a/b)++` yields _a_ and
+`++Numerator(Simplify(a + b/c))++` yields _a c + b_
+
+[.lang-zh]
+* `++Numerator(2/3 + 1/15)++` 得到 _11_。
+* 如果变量 _a, b_ 和 _c_ 之前未在 GeoGebra 中定义，则 `++Numerator(a/b)++` 得到 _a_，
+`++Numerator(Simplify(a + b/c))++` 得到 _a c + b_
+====

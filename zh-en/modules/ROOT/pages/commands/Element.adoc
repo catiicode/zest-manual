@@ -1,0 +1,123 @@
+:page-revisar:
+= Element Command / Element 命令
+:page-en: commands/Element
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Element( <List>, <Position of Element n> )::
+
+[.lang-en]
+  Yields the __n__^th^ element of the list.
+
+[.lang-zh]
+  返回列表中第 __n__ 个元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Element({1, 3, 2}, 2)++` yields _3_, the second element of _{1, 3, 2}_.
+
+[.lang-zh]
+`++Element({1, 3, 2}, 2)++` 返回 _3_，即 _{1, 3, 2}_ 的第二个元素。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] undefined
+variables can be used as well.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中也可以使用未定义的变量。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Element({a, b, c}, 2)++` yields _b_, the second element of _{a, b, c}_.
+
+[.lang-zh]
+`++Element({a, b, c}, 2)++` 返回 _b_，即 _{a, b, c}_ 的第二个元素。
+====
+
+
+Element( <Matrix>, <Row>, <Column> )::
+
+[.lang-en]
+  Yields the element of the matrix in the given row and column.
+
+[.lang-zh]
+  返回矩阵中指定行和列的元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Element({{1, 3, 2}, {0, 3, -2}}, 2, 3)++` yields _-2_, the third element of the second row of
+stem:[\begin{pmatrix}1&3&2\\0&3&-2\end{pmatrix}].
+
+[.lang-zh]
+`++Element({{1, 3, 2}, {0, 3, -2}}, 2, 3)++` 返回 _-2_，即矩阵
+stem:[\begin{pmatrix}1&3&2\\0&3&-2\end{pmatrix}] 第二行的第三个元素。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] undefined
+variables can be used as well.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中也可以使用未定义的变量。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Element({{a, b, c}, {d, e, f}}, 2, 3)++` yields _f_, the third element of the second row of
+stem:[\begin{pmatrix}a&b&c\\d&e&f\end{pmatrix}].
+
+[.lang-zh]
+`++Element({{a, b, c}, {d, e, f}}, 2, 3)++` 返回 _f_，即矩阵
+stem:[\begin{pmatrix}a&b&c\\d&e&f\end{pmatrix}] 第二行的第三个元素。
+====
+
+
+
+Element( <List>, <Index1>, <Index2>, ...)::
+
+[.lang-en]
+  Provided list is _n_-dimensional list, one can specify up to _n_ indices to obtain an element (or list of elements) at
+  given coordinates.
+
+[.lang-zh]
+  如果列表是 _n_ 维列表，可以指定最多 _n_ 个索引来获取给定坐标处的元素（或元素列表）。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _L = {{{1, 2}, {3, 4}}, {{5, 6}, {7, 8}}}_.
+
+Then `++Element(L, 1, 2, 1)++` yields _3_, `++Element(L, 2, 2)++` yields _{7, 8}_.
+
+[.lang-zh]
+设 _L = {{{1, 2}, {3, 4}}, {{5, 6}, {7, 8}}}_。
+
+则 `++Element(L, 1, 2, 1)++` 返回 _3_，`++Element(L, 2, 2)++` 返回 _{7, 8}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* This command only works, if the list or matrix contains elements of one object type (e. g. only numbers or only
+points).
+* {blank}
++
+See also xref:/commands/First.adoc[First Command], xref:/commands/Last.adoc[Last Command] and
+xref:/commands/RandomElement.adoc[RandomElement Command].
+
+[.lang-zh]
+* 此命令仅在列表或矩阵包含同一类型的元素时有效（例如，仅包含数字或仅包含点）。
+* {blank}
++
+另请参阅 xref:/commands/First.adoc[First 命令]、xref:/commands/Last.adoc[Last 命令] 和
+xref:/commands/RandomElement.adoc[RandomElement 命令]。
+====

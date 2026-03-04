@@ -1,0 +1,47 @@
+:page-revisar:
+= AreEqual Command / AreEqual 命令
+:page-en: commands/AreEqual
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AreEqual( <Object>, <Object> )::
+
+[.lang-en]
+  Decides if the objects are equal.
+
+[.lang-zh]
+  判断这些对象是否相等。
+
+[.lang-en]
+Normally this command computes the result numerically. This behavior can be changed by using the
+xref:/commands/Prove.adoc[Prove] command.
+
+[.lang-zh]
+通常此命令以数值方式计算结果。可以通过使用 xref:/commands/Prove.adoc[Prove] 命令来更改此行为。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AreEqual(Circle((0, 0),1),x^2+y^2=1)++` yields _true_ since the two circles have the same center and radius.
+
+[.lang-zh]
+`++AreEqual(Circle((0, 0),1),x^2+y^2=1)++` 得到 _true_，因为这两个圆具有相同的圆心和半径。
+====
+
+[NOTE]
+====
+[.lang-en]
+* `++AreEqual(Segment((1, 2), (3, 4)), Segment((3, 4), (1, 6)))++` is different from
+`++Segment((1, 2), (3, 4)) == Segment((3, 4), (1, 6))++` as the latter compares just the lengths
+* See also xref:/commands/AreCollinear.adoc[AreCollinear], xref:/commands/AreConcyclic.adoc[AreConcyclic],
+xref:/commands/AreConcurrent.adoc[AreConcurrent], xref:/commands/AreCongruent.adoc[AreCongruent],
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular], xref:/commands/AreParallel.adoc[AreParallel],
+xref:/commands/IsTangent.adoc[IsTangent] commands.
+
+[.lang-zh]
+* `++AreEqual(Segment((1, 2), (3, 4)), Segment((3, 4), (1, 6)))++` 不同于
+`++Segment((1, 2), (3, 4)) == Segment((3, 4), (1, 6))++`，因为后者仅比较长度
+* 另请参阅 xref:/commands/AreCollinear.adoc[AreCollinear]、xref:/commands/AreConcyclic.adoc[AreConcyclic]、
+xref:/commands/AreConcurrent.adoc[AreConcurrent]、xref:/commands/AreCongruent.adoc[AreCongruent]、
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular]、xref:/commands/AreParallel.adoc[AreParallel]、
+xref:/commands/IsTangent.adoc[IsTangent] 命令。
+====

@@ -1,0 +1,106 @@
+:page-revisar:
+= HyperGeometric Command / HyperGeometric 命令
+:page-en: commands/HyperGeometric
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+HyperGeometric( <Population Size>, <Number of Successes>, <Sample Size>)::
+
+[.lang-en]
+  Returns a https://en.wikipedia.org/wiki/Hypergeometric_distribution[Hypergeometric distribution] bar graph.
+
+[.lang-zh]
+  返回 https://en.wikipedia.org/wiki/Hypergeometric_distribution[超几何分布] 的条形图。
+
+[EXAMPLE]
+====
+[.lang-en]
+Parameters:
+
+* _Population size_: number of balls in an urn
+* _Number of Successes_: number of white balls in the urn
+* _Sample Size_: number of balls drawn from the urn
+
+A random sample is repeatedly extracted from an urn, without replacement. `++HyperGeometric(100, 50, 5)++` generates a bar graph showing the probability distribution of the number of white balls in the sample.
+
+[.lang-zh]
+参数：
+
+* _Population size_：罐中球的总数
+* _Number of Successes_：罐中白球的数量
+* _Sample Size_：从罐中抽取的球数
+
+从罐中反复随机抽取样本，不放回。`++HyperGeometric(100, 50, 5)++` 生成一个条形图，显示样本中白球数量的概率分布。
+====
+
+HyperGeometric( <Population Size>, <Number of Successes>, <Sample Size>, <Boolean Cumulative> )::
+
+[.lang-en]
+  When _Cumulative = false_ returns a bar graph of a Hypergeometric distribution, otherwise it returns the graph of a cumulative Hypergeometric distribution function.
+  First three parameters are same as above.
+
+[.lang-zh]
+  当 _Cumulative = false_ 时，返回超几何分布的条形图，否则返回累积超几何分布函数的图形。
+  前三个参数与上述相同。
+
+HyperGeometric( <Population Size>, <Number of Successes>, <Sample Size>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Let X be a Hypergeometric random variable and v the variable value. The first three parameters are same as above.
+  * When _Cumulative = false_ it returns P( X = _v_)
+  * When _Cumulative = true_ it returns P( X ≤ _v_)
+
+[.lang-zh]
+  设 X 为超几何随机变量，v 为变量值。前三个参数与上述相同。
+  * 当 _Cumulative = false_ 时，返回 P( X = _v_)
+  * 当 _Cumulative = true_ 时，返回 P( X ≤ _v_)
+
+
+[EXAMPLE]
+====
+[.lang-en]
+Assume you select two balls out of ten balls, two of which are white, without putting any back.
+
+* `++HyperGeometric(10, 2, 2, 0, false)++` yields stem:[\frac{28}{45}], the probability of selecting zero white balls,
+* `++HyperGeometric(10, 2, 2, 1, false)++` yields stem:[\frac{16}{45}], the probability of selecting one white ball,
+* `++HyperGeometric(10, 2, 2, 2, false)++` yields stem:[\frac{1}{45}], the probability of selecting both white balls,
+* `++HyperGeometric(10, 2, 2, 3, false)++` yields _0_, the probability of selecting three white balls.
+* `++HyperGeometric(10, 2, 2, 0, true)++` yields stem:[\frac{28}{45}], the probability of selecting zero (or less)
+white balls,
+* `++HyperGeometric(10, 2, 2, 1, true)++` yields stem:[\frac{44}{45}], the probability of selecting one or less white
+balls,
+* `++HyperGeometric(10, 2, 2, 2, true)++` yields _1_, the probability of selecting two or less white balls and
+* `++HyperGeometric(10, 2, 2, 3, true)++` yields _1_, the probability of selecting three or less white balls.
+
+[.lang-zh]
+假设从十个球中抽取两个球，其中两个是白球，不放回。
+
+* `++HyperGeometric(10, 2, 2, 0, false)++` 得到 stem:[\frac{28}{45}]，即抽到零个白球的概率，
+* `++HyperGeometric(10, 2, 2, 1, false)++` 得到 stem:[\frac{16}{45}]，即抽到一个白球的概率，
+* `++HyperGeometric(10, 2, 2, 2, false)++` 得到 stem:[\frac{1}{45}]，即抽到两个白球的概率，
+* `++HyperGeometric(10, 2, 2, 3, false)++` 得到 _0_，即抽到三个白球的概率。
+* `++HyperGeometric(10, 2, 2, 0, true)++` 得到 stem:[\frac{28}{45}]，即抽到零个（或更少）白球的概率，
+* `++HyperGeometric(10, 2, 2, 1, true)++` 得到 stem:[\frac{44}{45}]，即抽到一个或更少白球的概率，
+* `++HyperGeometric(10, 2, 2, 2, true)++` 得到 _1_，即抽到两个或更少白球的概率，
+* `++HyperGeometric(10, 2, 2, 3, true)++` 得到 _1_，即抽到三个或更少白球的概率。
+====
+
+== CAS Syntax / CAS 语法
+
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] you can use
+only the following syntax:
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，你只能使用以下语法：
+
+HyperGeometric( <Population Size>, <Number of Successes>, <Sample Size>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Let X be a Hypergeometric random variable and v the variable value.  The first three parameters are the same as above.
+ * When _Cumulative = false_ it returns P( X = _v_)
+  * When _Cumulative = true_ it returns P( X ≤ _v_)
+
+[.lang-zh]
+  设 X 为超几何随机变量，v 为变量值。前三个参数与上述相同。
+ * 当 _Cumulative = false_ 时，返回 P( X = _v_)
+  * 当 _Cumulative = true_ 时，返回 P( X ≤ _v_)

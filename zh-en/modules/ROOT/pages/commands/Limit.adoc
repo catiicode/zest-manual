@@ -1,0 +1,88 @@
+:page-revisar:
+= Limit Command / Limit 命令
+:page-en: commands/Limit
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Limit( <Function>, <Value> )::
+
+[.lang-en]
+  Computes the https://en.wikipedia.org/wiki/Limit_of_a_function[limit] of the function for the given value of the main
+  function variable. (This may also yield infinity.)
+
+[.lang-zh]
+  计算函数在主变量取给定值时的 https://en.wikipedia.org/wiki/Limit_of_a_function[极限]。（结果也可能为无穷大。）
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Limit((x^2 + x) /  x^2, +∞)++` yields _1_.
+
+[.lang-zh]
+`++Limit((x^2 + x) /  x^2, +∞)++` 得到 _1_。
+====
+
+[NOTE]
+====
+[.lang-en]
+Not all limits can be calculated by GeoGebra, so _undefined_ will be returned in those cases (as well as when the
+correct result is undefined).
+
+[.lang-zh]
+并非所有极限都能被 GeoGebra 计算，在这些情况下（以及正确结果确实为未定义时）将返回 _undefined_。
+====
+
+== CAS Syntax
+
+Limit( <Expression>, <Value> )::
+
+[.lang-en]
+  Computes the limit of the expression for the given value of the main function variable.
+
+[.lang-zh]
+  计算表达式在主变量取给定值时的极限。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Limit(a sin(x) / x, 0)++` yields _a_.
+
+[.lang-zh]
+`++Limit(a sin(x) / x, 0)++` 得到 _a_。
+====
+
+Limit( <Expression>, <Variable>, <Value> )::
+
+[.lang-en]
+  Computes the limit of the expression for the given value of the given function variable.
+
+[.lang-zh]
+  计算表达式在给定变量取给定值时的极限。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Limit(a sin(v) / v, v, 0)++` yields _a_.
+
+[.lang-zh]
+`++Limit(a sin(v) / v, v, 0)++` 得到 _a_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* Not all limits can be calculated by GeoGebra, so _?_ will be returned in those cases (as well as when the correct
+result is undefined).
+* If you want the limit of a xref:/commands/If.adoc[piecewise-defined function] you need to use
+xref:/commands/LimitAbove.adoc[LimitAbove] or xref:/commands/LimitBelow.adoc[LimitBelow], for example
+`++LimitAbove(If(x>1, x^2, -2x), 1)++`
+* See also xref:/commands/Asymptote.adoc[Asymptote Command], xref:/commands/LimitAbove.adoc[LimitAbove Command] and
+xref:/commands/LimitBelow.adoc[LimitBelow Command].
+
+[.lang-zh]
+* 并非所有极限都能被 GeoGebra 计算，在这些情况下（以及正确结果确实为未定义时）将返回 _?_。
+* 如果需要求 xref:/commands/If.adoc[分段定义函数] 的极限，您需要使用
+xref:/commands/LimitAbove.adoc[LimitAbove] 或 xref:/commands/LimitBelow.adoc[LimitBelow]，例如
+`++LimitAbove(If(x>1, x^2, -2x), 1)++`
+* 另请参阅 xref:/commands/Asymptote.adoc[Asymptote 命令]、xref:/commands/LimitAbove.adoc[LimitAbove 命令] 和
+xref:/commands/LimitBelow.adoc[LimitBelow 命令]。
+====

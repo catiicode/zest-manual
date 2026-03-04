@@ -1,0 +1,102 @@
+:page-revisar:
+= Distance Command / Distance 命令
+:page-en: commands/Distance
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Distance( <Point>, <Object> )::
+
+[.lang-en]
+  Yields the shortest distance between a point and an object.
+
+[.lang-zh]
+  返回点与对象之间的最短距离。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ Distance((2, 1), x^2 + (y - 1)^2 = 1)++` yields _1_
+* `++Distance((2, 1, 2), (1, 3, 0)) ++` yields _3_
+* Let _f_ be a function and _A_ be a point. `++Distance(A, f)++` yields the distance between _A_ and _(x(A), f(x(A)))_, that is the distance between point _A_ and `++ClosestPoint(f, A)++`.
+
+[.lang-zh]
+* `++ Distance((2, 1), x^2 + (y - 1)^2 = 1)++` 得到 _1_
+* `++Distance((2, 1, 2), (1, 3, 0)) ++` 得到 _3_
+* 设 _f_ 为函数，_A_ 为点。`++Distance(A, f)++` 返回 _A_ 与 _(x(A), f(x(A)))_ 之间的距离，即点 _A_ 与 `++ClosestPoint(f, A)++` 之间的距离。
+====
+
+[NOTE]
+====
+[.lang-en]
+The command works for points, segments, lines, conics, functions, and implicit curves. For functions, it uses a
+numerical algorithm which works better for polynomials.
+
+[.lang-zh]
+该命令适用于点、线段、直线、圆锥曲线、函数和隐式曲线。对于函数，它使用数值算法，对多项式效果更好。
+====
+
+Distance( <Line>, <Line> )::
+
+[.lang-en]
+  Yields the distance between two lines.
+
+[.lang-zh]
+  返回两条直线之间的距离。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Distance(y = x + 3, y = x + 1)++` yields _1.41_
+* `++Distance(y = 3x + 1, y = x + 1)++` yields _0_
+* Let _a: X = (-4, 0, 0) + λ*(4, 3, 0)_ and _b: X = (0, 0, 0) + λ*(0.8, 0.6, 0)_.  `++Distance(a, b)++` yields _2.4_
+
+[.lang-zh]
+* `++Distance(y = x + 3, y = x + 1)++` 得到 _1.41_
+* `++Distance(y = 3x + 1, y = x + 1)++` 得到 _0_
+* 设 _a: X = (-4, 0, 0) + λ*(4, 3, 0)_ 且 _b: X = (0, 0, 0) + λ*(0.8, 0.6, 0)_。`++Distance(a, b)++` 得到 _2.4_
+====
+
+[NOTE]
+====
+[.lang-en]
+The distance between intersecting lines is _0_. Thus, this command is only interesting for parallel lines.
+
+[.lang-zh]
+相交直线之间的距离为 _0_。因此，此命令仅对平行线有意义。
+====
+
+Distance( <Plane>, <Plane> )::
+
+[.lang-en]
+  Yields the distance between the two planes.
+
+[.lang-zh]
+  返回两个平面之间的距离。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _eq1: x + y + 2z = 1_ and _eq2: 2x + 2y + 4z = -2_.  `++Distance(eq1, eq2)++` yields _0.82_
+
+[.lang-zh]
+设 _eq1: x + y + 2z = 1_ 且 _eq2: 2x + 2y + 4z = -2_。`++Distance(eq1, eq2)++` 得到 _0.82_
+====
+
+[NOTE]
+====
+[.lang-en]
+The distance between intersecting planes is 0. Thus, this command is only meaningful for parallel planes.
+
+[.lang-zh]
+相交平面之间的距离为 0。因此，此命令仅对平行平面有意义。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:20px-Mode_distance.svg.png[Mode distance.svg,width=20,height=20]
+xref:/tools/Distance_or_Length.adoc[Distance or Length] tool .
+
+[.lang-zh]
+另请参阅 image:20px-Mode_distance.svg.png[Mode distance.svg,width=20,height=20]
+xref:/tools/Distance_or_Length.adoc[距离或长度 (Distance or Length)] 工具。
+====

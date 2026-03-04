@@ -1,0 +1,12 @@
+:page-revisar:
+= SetLevelOfDetail Command / SetLevelOfDetail 命令
+:page-en: commands/SetLevelOfDetail
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetLevelOfDetail( <Surface>, <Level of Detail> )::
+
+[.lang-en]
+  Sets whether a surface is drawn quickly with less details (Level of Detail = 0) or slowly but more accurately (Level of Detail = 1).
+
+[.lang-zh]
+  设置曲面是快速绘制但细节较少（Level of Detail = 0），还是缓慢绘制但更精确（Level of Detail = 1）。

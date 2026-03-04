@@ -1,0 +1,83 @@
+:page-revisar:
+= LeftSide Command / LeftSide 命令
+:page-en: commands/LeftSide
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LeftSide( <Equation> )::
+
+[.lang-en]
+  Gives the left-hand side of the simplified equation.
+
+[.lang-zh]
+  返回化简后等式的左边。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSide(4x = 1 - 3y)++` yields _4x_.
+
+[.lang-zh]
+`++LeftSide(4x = 1 - 3y)++` 得到 _4x_。
+====
+
+== CAS Syntax
+
+LeftSide( <Equation> )::
+
+[.lang-en]
+  Gives the left-hand side of the equation.
+
+[.lang-zh]
+  返回等式的左边。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSide(x + 2 = 3 x + 1)++` yields _x + 2_.
+
+[.lang-zh]
+`++LeftSide(x + 2 = 3 x + 1)++` 得到 _x + 2_。
+====
+
+LeftSide( <List of Equations> )::
+
+[.lang-en]
+  Gives the list of the left-hand sides of the equations.
+
+[.lang-zh]
+  返回等式列表中各等式左边的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSide({a^2 + b^2 = c^2, x + 2 = 3 x + 1})++` yields stem:[ \left\{a^2 + b^2, x + 2 \right\} ] .
+
+[.lang-zh]
+`++LeftSide({a^2 + b^2 = c^2, x + 2 = 3 x + 1})++` 得到 stem:[ \left\{a^2 + b^2, x + 2 \right\} ]。
+====
+
+LeftSide( <List of Equations>, <Index> )::
+
+[.lang-en]
+  Gives the left-hand side of the equation specified by the index.
+
+[.lang-zh]
+  返回由索引指定的等式的左边。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LeftSide({a^2 + b^2 = c^2, x + 2 = 3 x + 1}, 1)++` yields stem:[a^2 + b^2].
+
+[.lang-zh]
+`++LeftSide({a^2 + b^2 = c^2, x + 2 = 3 x + 1}, 1)++` 得到 stem:[a^2 + b^2]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/RightSide.adoc[RightSide Command].
+
+[.lang-zh]
+参见 xref:/commands/RightSide.adoc[RightSide 命令]。
+====

@@ -1,0 +1,45 @@
+:page-revisar:
+= AreConcurrent Command / AreConcurrent 命令
+:page-en: commands/AreConcurrent
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AreConcurrent( <Line>, <Line>, <Line> )::
+
+[.lang-en]
+  Decides if the lines are concurrent. If the lines are parallel, they considered to have a common point in infinity,
+  thus this command returns _true_ in this case.
+
+[.lang-zh]
+  判断这些直线是否共点。如果直线互相平行，则认为它们在无穷远处有一个公共点，因此在这种情况下此命令返回 _true_。
+
+[.lang-en]
+Normally this command computes the result numerically. This behavior can be changed by using the
+xref:/commands/Prove.adoc[Prove] command.
+
+[.lang-zh]
+通常此命令以数值方式计算结果。可以通过使用 xref:/commands/Prove.adoc[Prove] 命令来更改此行为。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AreConcurrent(Line((1, 2), (3, 4)), Line((1, 2), (3, 5)), Line((1, 2), (3, 6)))++` yields _true_ since all three
+lines contain the point (1,2).
+
+[.lang-zh]
+`++AreConcurrent(Line((1, 2), (3, 4)), Line((1, 2), (3, 5)), Line((1, 2), (3, 6)))++` 得到 _true_，因为这三条直线都经过点 (1,2)。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/AreCollinear.adoc[AreCollinear], xref:/commands/AreConcyclic.adoc[AreConcyclic],
+xref:/commands/AreCongruent.adoc[AreCongruent], xref:/commands/AreEqual.adoc[AreEqual],
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular], xref:/commands/AreParallel.adoc[AreParallel],
+xref:/commands/IsTangent.adoc[IsTangent] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/AreCollinear.adoc[AreCollinear]、xref:/commands/AreConcyclic.adoc[AreConcyclic]、
+xref:/commands/AreCongruent.adoc[AreCongruent]、xref:/commands/AreEqual.adoc[AreEqual]、
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular]、xref:/commands/AreParallel.adoc[AreParallel]、
+xref:/commands/IsTangent.adoc[IsTangent] 命令。
+====

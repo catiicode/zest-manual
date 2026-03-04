@@ -1,0 +1,50 @@
+:page-revisar:
+= StemPlot Command / StemPlot 命令
+:page-en: commands/StemPlot
+:page-aliases: commands/StemAndLeaf.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* StemPlot (US)
+* StemAndLeaf (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中名称不同：
+
+* StemPlot（美式）
+* StemAndLeaf（英式 + 澳式）
+====
+
+StemPlot( <List> )::
+
+[.lang-en]
+  Returns a stem plot of the given list of numbers. Outliers are removed from the plot and listed separately.
+  An outlier is defined as a value outside the interval [ Q1 - 1.5 (Q3 - Q1) , Q3 + 1.5 (Q3 - Q1) ].
+
+[.lang-zh]
+  返回给定数值列表的茎叶图。异常值会从图中移除并单独列出。
+  异常值定义为超出区间 [ Q1 - 1.5 (Q3 - Q1) , Q3 + 1.5 (Q3 - Q1) ] 的值。
+
+StemPlot( <List>, <Adjustment -1|0|1> )::
+
+[.lang-en]
+  Returns a stem plot of the given list of numbers.
+
+  * If _Adjustment_ = -1 the default stem unit is divided by 10
+  * If _Adjustment_ = 0 nothing is changed
+  * If _Adjustment_ = 1 the default stem unit is multiplied by 10
+
+[.lang-zh]
+  返回给定数值列表的茎叶图。
+
+  * 若 _Adjustment_ = -1，则默认茎单位除以 10
+  * 若 _Adjustment_ = 0，则不做改变
+  * 若 _Adjustment_ = 1，则默认茎单位乘以 10

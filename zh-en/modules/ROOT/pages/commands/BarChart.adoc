@@ -1,0 +1,133 @@
+:page-revisar:
+= BarChart Command / BarChart 命令
+:page-en: commands/BarChart
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+BarChart( <List of Data>, <List of Frequencies> )::
+
+[.lang-en]
+  Creates a bar chart using the list of data with corresponding frequencies.
+
+[.lang-zh]
+  使用数据列表和对应的频率列表创建柱状图。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1})++`
+* `++BarChart({5, 6, 7, 8, 9}, {1, 0, 12, 43, 3})++`
+* `++BarChart({0.3, 0.4, 0.5, 0.6}, {12, 33, 13, 4})++`
+
+[.lang-zh]
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1})++`
+* `++BarChart({5, 6, 7, 8, 9}, {1, 0, 12, 43, 3})++`
+* `++BarChart({0.3, 0.4, 0.5, 0.6}, {12, 33, 13, 4})++`
+====
+
+[NOTE]
+====
+[.lang-en]
+The numbers in the list of raw data need to be arranged in increasing order.
+
+[.lang-zh]
+原始数据列表中的数字需要按递增顺序排列。
+====
+
+BarChart( <List of Raw Data>, <Width of Bars>, <Vertical Scale Factor (optional)> )::
+
+[.lang-en]
+  Creates a bar chart using the given raw data; the bars have the given width and the height of the bars depends on the
+  vertical scale factor.
+
+[.lang-zh]
+  使用给定的原始数据创建柱状图；柱子具有给定的宽度，柱子的高度取决于垂直缩放因子。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++BarChart({1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 5, 5, 5, 5}, 1)++`
+* `++BarChart({1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 5, 5, 5, 5}, 1, 2)++`
+
+[.lang-zh]
+* `++BarChart({1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 5, 5, 5, 5}, 1)++`
+* `++BarChart({1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 5, 5, 5, 5}, 1, 2)++`
+====
+
+BarChart( <List of Data> , <List of Frequencies>, <Width of Bars> )::
+
+[.lang-en]
+  Creates a bar chart using the list of data and corresponding frequencies. Bars' width is given.
+
+[.lang-zh]
+  使用数据列表和对应的频率列表创建柱状图，并指定柱子的宽度。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1}, 0.5)++` leaves gaps between bars.
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1}, 0)++` produces a line graph.
+
+[.lang-zh]
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1}, 0.5)++` 在柱子之间留有间隔。
+* `++BarChart({10, 11, 12, 13, 14}, {5, 8, 12, 0, 1}, 0)++` 生成折线图。
+====
+
+BarChart( <Start Value>, <End Value>, <List of Heights> )::
+
+[.lang-en]
+  Creates a bar chart over the given interval: the number of bars is determined by the length of the list, whose
+  elements are the heights of the bars.
+
+[.lang-zh]
+  在给定区间上创建柱状图：柱子的数量由列表的长度决定，列表元素为柱子的高度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++BarChart(10, 20, {1, 2, 3, 4, 5})++` gives a bar chart with five bars of specified height in the interval [10,
+20].
+
+[.lang-zh]
+`++BarChart(10, 20, {1, 2, 3, 4, 5})++` 在区间 [10, 20] 内创建具有五个指定高度的柱子的柱状图。
+====
+
+BarChart( <Start Value>, <End Value> , <Expression>, <Variable>, <From Number>, <To Number> )::
+
+[.lang-en]
+  Creates a bar chart over the interval [_Start Value_, _End Value_], that calculates the bars' heights using the
+  expression of the given _Variable_ in the interval [_From number_, _To number_].
+
+[.lang-zh]
+  在区间 [_起始值_, _终止值_] 上创建柱状图，使用给定 _变量_ 在区间 [_起始数_, _终止数_] 内的表达式计算柱子的高度。
+
+[EXAMPLE]
+====
+[.lang-en]
+If _p = 0.1_, _q = 0.9_, and _n = 10_ are numbers, then
+`++BarChart(-0.5, n + 0.5, BinomialCoefficient(n,k) * p^k * q^(n-k), k, 0, n)++` gives you a bar chart in the interval
+[_-0.5, n+0.5_]. The heights of the bars depend on the probabilities calculated using the given expression.
+
+[.lang-zh]
+如果 _p = 0.1_、_q = 0.9_ 和 _n = 10_ 为数字，则
+`++BarChart(-0.5, n + 0.5, BinomialCoefficient(n,k) * p^k * q^(n-k), k, 0, n)++` 在区间
+[_-0.5, n+0.5_] 内创建柱状图。柱子的高度取决于使用给定表达式计算的概率。
+====
+
+BarChart( <Start Value>, <End Value>, <Expression>, <Variable>, <From Number>, <To Number>, <Step Width> )::
+
+[.lang-en]
+  Creates a bar chart over the interval [_Start Value_, _End Value_], that calculates the bars' heights using the
+  expression of the given _Variable_ in the interval [_From number_, _To number_] with given _Step width_.
+
+[.lang-zh]
+  在区间 [_起始值_, _终止值_] 上创建柱状图，使用给定 _变量_ 在区间 [_起始数_, _终止数_] 内以给定 _步长_ 的表达式计算柱子的高度。
+
+[NOTE]
+====
+[.lang-en]
+It is possible to specify a different color/filling for each bar in the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Object_Properties.adoc[Object Properties].
+
+[.lang-zh]
+可以在 image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Object_Properties.adoc[对象属性 (Object Properties)] 中为每个柱子指定不同的颜色/填充。
+====

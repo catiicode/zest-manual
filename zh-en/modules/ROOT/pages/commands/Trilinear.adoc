@@ -1,0 +1,71 @@
+:page-revisar:
+= Trilinear Command / Trilinear 命令
+:page-en: commands/Trilinear
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Trilinear( <Point>, <Point>, <Point>, <Number>, <Number>, <Number> )::
+
+[.lang-en]
+  creates a point whose https://en.wikipedia.org/wiki/Trilinear_coordinates[trilinear coordinates] are the given numbers
+  with respect to triangle with given points.
+
+[.lang-zh]
+  创建一个点，其关于给定点构成的三角形的 https://en.wikipedia.org/wiki/Trilinear_coordinates[三线坐标] 为给定的数值。
+
+== Some examples / 一些示例
+
+[.lang-en]
+--
+[cols=",,,",options="header",]
+|===
+|Point |<Number> |<Number> |<Number>
+|A |1 |0 |0
+
+|B |0 |1 |0
+
+|C |0 |0 |1
+
+|Circumcenter |cos(stem:[\hat{A}]) |cos(stem:[\hat{B}]) |cos(stem:[\hat{C}])
+
+|Center of Incircle |1 |1 |1
+
+|Center of excircle tangent to [BC] |-1 |1 |1
+
+|Center of excircle tangent to [AC] |1 |-1 |1
+
+|Center of excircle tangent to [AB] |1 |1 |-1
+
+|Centroid |stem:[\frac{1}{a}] |stem:[\frac{1}{b}] |stem:[\frac{1}{c}]
+
+|Orthocenter |cos(stem:[\hat{B}]) cos(stem:[\hat{C}]) |cos(stem:[\hat{A}]) cos(stem:[\hat{C}])
+|cos(stem:[\hat{A}])cos(stem:[\hat{B}])
+|===
+--
+
+[.lang-zh]
+--
+[cols=",,,",options="header",]
+|===
+|点 |<Number> |<Number> |<Number>
+|A |1 |0 |0
+
+|B |0 |1 |0
+
+|C |0 |0 |1
+
+|外心 (Circumcenter) |cos(stem:[\hat{A}]) |cos(stem:[\hat{B}]) |cos(stem:[\hat{C}])
+
+|内切圆圆心 (Center of Incircle) |1 |1 |1
+
+|与 [BC] 相切的旁切圆圆心 |-1 |1 |1
+
+|与 [AC] 相切的旁切圆圆心 |1 |-1 |1
+
+|与 [AB] 相切的旁切圆圆心 |1 |1 |-1
+
+|重心 (Centroid) |stem:[\frac{1}{a}] |stem:[\frac{1}{b}] |stem:[\frac{1}{c}]
+
+|垂心 (Orthocenter) |cos(stem:[\hat{B}]) cos(stem:[\hat{C}]) |cos(stem:[\hat{A}]) cos(stem:[\hat{C}])
+|cos(stem:[\hat{A}])cos(stem:[\hat{B}])
+|===
+--

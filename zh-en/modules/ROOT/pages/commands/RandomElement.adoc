@@ -1,0 +1,57 @@
+:page-revisar:
+= RandomElement Command / RandomElement 命令
+:page-en: commands/RandomElement
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomElement( <List> )::
+
+[.lang-en]
+  Returns randomly chosen element from the xref:/Lists.adoc[list] (with uniform probability). All elements in the list
+  must be of the same type.
+
+[.lang-zh]
+  从 xref:/Lists.adoc[列表] 中随机选取一个元素（等概率）。列表中所有元素必须是相同类型。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomElement({3, 2, -4, 7})++` yields one of _{-4, 2, 3, 7}_.
+
+[.lang-zh]
+`++RandomElement({3, 2, -4, 7})++` 得到 _{-4, 2, 3, 7}_ 中的一个。
+====
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* In the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] this command also works with symbolic input.
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，此命令也支持符号输入。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomElement({a,b,c,d})++` yields one of _{a, b, c, d}_.
+
+[.lang-zh]
+`++RandomElement({a,b,c,d})++` 得到 _{a, b, c, d}_ 中的一个。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Element.adoc[Element Command], xref:/commands/SetSeed.adoc[SetSeed Command],
+xref:/commands/RandomBetween.adoc[RandomBetween Command], xref:/commands/RandomBinomial.adoc[RandomBinomial Command],
+xref:/commands/RandomNormal.adoc[RandomNormal Command], xref:/commands/RandomPoisson.adoc[RandomPoisson Command] and
+xref:/commands/RandomUniform.adoc[RandomUniform Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Element.adoc[Element 命令]、xref:/commands/SetSeed.adoc[SetSeed 命令]、
+xref:/commands/RandomBetween.adoc[RandomBetween 命令]、xref:/commands/RandomBinomial.adoc[RandomBinomial 命令]、
+xref:/commands/RandomNormal.adoc[RandomNormal 命令]、xref:/commands/RandomPoisson.adoc[RandomPoisson 命令] 和
+xref:/commands/RandomUniform.adoc[RandomUniform 命令]。
+====

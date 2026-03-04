@@ -1,0 +1,22 @@
+:page-revisar:
+= InversePoisson Command / InversePoisson 命令
+:page-en: commands/InversePoisson
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InversePoisson( <Mean>, <Probability> )::
+
+[.lang-en]
+  Returns the least integer _n_ such that _P(X≤n) ≥ p_, where _p_ is the given _probability_ and _X_ is a Poisson random variable with
+  given _mean_.
+
+[.lang-zh]
+  返回满足 _P(X≤n) ≥ p_ 的最小整数 _n_，其中 _p_ 是给定的__概率__，_X_ 是具有给定__均值__的 Poisson 随机变量。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Poisson.adoc[Poisson Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Poisson.adoc[Poisson 命令]。
+====

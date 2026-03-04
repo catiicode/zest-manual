@@ -1,0 +1,52 @@
+:page-revisar:
+= Type Command / Type 命令
+:page-en: commands/Type
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Type( <Object> )::
+
+[.lang-en]
+  For conics and quadrics this command returns a number representing the conic/quadric type according to the table below.
+  In this context, an _empty conic_ (or quadric) is one whose coefficients are defined, but that does not contain any real
+  point, e.g. _x_^2^ + _y_^2^ = -1. For conics, GeoGebra distinguishes double line (special case of parallel lines with distance
+  0) and single line (special case of circle with infinite diameter, may result from circle inversion). For quadrics there
+  is no such distinction.
+
+[.lang-zh]
+  对于圆锥曲线和二次曲面，此命令返回一个数字，表示圆锥曲线/二次曲面的类型，对应关系见下表。
+  在此上下文中，_空圆锥曲线_（或二次曲面）是指系数已定义但不包含任何实数点的曲线，
+  例如 _x_^2^ + _y_^2^ = -1。对于圆锥曲线，GeoGebra 区分双重直线（平行线间距为 0 的特殊情况）和单直线（直径为无穷大的圆的特殊情况，可能由圆反演产生）。对于二次曲面则没有这种区分。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Type(x²+y²=1)++` yields 4 which stands for circle.
+
+[.lang-zh]
+`++Type(x²+y²=1)++` 得到 4，表示圆。
+====
+
+[cols=",,",options="header",]
+|===
+|Value / 值 |Type of conic / 圆锥曲线类型 |Type of quadric / 二次曲面类型
+|1 |Single point / 单点 |Single point / 单点
+|2 |Intersecting lines / 相交直线 |
+|3 |Ellipse / 椭圆 |Ellipsoid / 椭球
+|4 |Circle / 圆 |Sphere / 球
+|5 |Hyperbola / 双曲线 |
+|6 |Empty / 空 |Empty / 空
+|7 |Double line / 双重直线 |
+|8 |Parallel lines / 平行线 |
+|9 |Parabola / 抛物线 |Paraboloid / 抛物面
+|10 |Line / 直线 |Line / 直线
+|30 | |Cone / 锥面
+|31 | |Cylinder / 柱面
+|33 | |Plane / 平面
+|34 | |Parallel planes / 平行平面
+|35 | |Intersecting planes / 相交平面
+|36 | |Hyperboloid of one sheet / 单叶双曲面
+|37 | |Hyperboloid of two sheets / 双叶双曲面
+|38 | |Parabolic cylinder / 抛物柱面
+|39 | |Hyperbolic cylinder / 双曲柱面
+|40 | |Hyperbolic paraboloid / 双曲抛物面
+|===

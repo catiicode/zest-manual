@@ -1,0 +1,76 @@
+:page-revisar:
+= StickGraph Command / StickGraph 命令
+:page-en: commands/StickGraph
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+StickGraph( <List of Points> )::
+
+[.lang-en]
+  Draws a stick graph of the given points. For each point a vertical line segment is drawn from the x-axis to the point.
+
+[.lang-zh]
+  绘制给定点的棒形图。对于每个点，从 x 轴到该点绘制一条垂直线段。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++StickGraph({(1, 1), (3, 2), (4, 5), (5, 7)})++`
+
+[.lang-zh]
+`++StickGraph({(1, 1), (3, 2), (4, 5), (5, 7)})++`
+====
+
+StickGraph( <List of Points>, <Boolean Horizontal> )::
+
+[.lang-en]
+  Draws a stick graph of the given points. If _Horizontal = true_, then horizontal line segments are drawn from the
+  y-axis to each point. If _Horizontal = false_, then vertical line segments are drawn from the x-axis to each point.
+
+[.lang-zh]
+  绘制给定点的棒形图。如果 _Horizontal = true_，则从 y 轴到每个点绘制水平线段。如果 _Horizontal = false_，则从 x 轴到每个点绘制垂直线段。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++StickGraph({(1, 1), (3, 2), (4, 5), (5, 7)}, false)++`
+
+[.lang-zh]
+`++StickGraph({(1, 1), (3, 2), (4, 5), (5, 7)}, false)++`
+====
+
+StickGraph( <List of x-coordinates>, <List of y-coordinates> )::
+
+[.lang-en]
+  Draws a stick graph of points created from the two lists of coordinates. For each point a vertical line segment is
+  drawn from the x-axis to the point.
+
+[.lang-zh]
+  绘制由两个坐标列表创建的点的棒形图。对于每个点，从 x 轴到该点绘制一条垂直线段。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++StickGraph({1, 3, 4, 5}, {1, 2, 5, 7})++`
+
+[.lang-zh]
+`++StickGraph({1, 3, 4, 5}, {1, 2, 5, 7})++`
+====
+
+StickGraph( <List of x-coordinates>, <List of y-coordinates>, <Boolean Horizontal> )::
+
+[.lang-en]
+  Draws a stick graph of points created from the two lists of coordinates. If _Horizontal_ = _true_, then horizontal
+  line segments are drawn from the y-axis to each point. If _Horizontal_ = _false_, then vertical line segments are
+  drawn from the x-axis to each point.
+
+[.lang-zh]
+  绘制由两个坐标列表创建的点的棒形图。如果 _Horizontal_ = _true_，则从 y 轴到每个点绘制水平线段。如果 _Horizontal_ = _false_，则从 x 轴到每个点绘制垂直线段。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++StickGraph({1, 3, 4, 5}, {1, 2, 5, 7}, true)++`
+
+[.lang-zh]
+`++StickGraph({1, 3, 4, 5}, {1, 2, 5, 7}, true)++`
+====

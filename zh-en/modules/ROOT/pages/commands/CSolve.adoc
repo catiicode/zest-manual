@@ -1,0 +1,70 @@
+:page-revisar:
+= CSolve Command / CSolve 命令
+:page-en: commands/CSolve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+CSolve( <Equation> )::
+
+[.lang-en]
+  Solves a given equation for the main variable and returns a list of all solutions, allowing for complex solutions.
+
+[.lang-zh]
+  对主变量求解给定方程，并返回所有解的列表，允许复数解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CSolve(x^2 = -1)++` yields _{x = ί, x = -ί}_, the complex solutions of _x^2^ = -1_.
+
+[.lang-zh]
+`++CSolve(x^2 = -1)++` 得到 _{x = ί, x = -ί}_，即 _x^2^ = -1_ 的复数解。
+====
+
+CSolve( <Equation>, <Variable> )::
+
+[.lang-en]
+  Solves an equation for a given unknown variable and returns a list of all solutions, allowing for complex solutions.
+
+[.lang-zh]
+  对给定的未知变量求解方程，并返回所有解的列表，允许复数解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CSolve(a^2 = -1, a)++` yields _{a = ί, a = -ί}_, the complex solutions of _a^2^ = -1_.
+
+[.lang-zh]
+`++CSolve(a^2 = -1, a)++` 得到 _{a = ί, a = -ί}_，即 _a^2^ = -1_ 的复数解。
+====
+
+CSolve( <List of Equations>, <List of Variables> )::
+
+[.lang-en]
+  Solves a set of equations for a given set of unknown variables and returns a list of all solutions, allowing for
+  complex solutions.
+
+[.lang-zh]
+  对给定的未知变量集合求解方程组，并返回所有解的列表，允许复数解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CSolve({y^2 = x - 1, x = 2 * y - 1}, {x, y})++` yields _{{x = 1 - 2 ί, y = 1 - ί}, {x = 1 + 2 ί, y = 1 + ί}}_, the
+complex solutions of _y^2^ = x - 1_ and _x = 2 * y - 1_.
+
+[.lang-zh]
+`++CSolve({y^2 = x - 1, x = 2 * y - 1}, {x, y})++` 得到 _{{x = 1 - 2 ί, y = 1 - ί}, {x = 1 + 2 ί, y = 1 + ί}}_，即 _y^2^ = x - 1_ 和 _x = 2 * y - 1_ 的复数解。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/commands/CSolutions.adoc[CSolutions Command] and xref:/commands/Solve.adoc[Solve Command].
+
+[.lang-zh]
+* 复数 ί 通过按 [.kcode]#ALT# + [.kcode]#i# 获得。
+* 另见 xref:/commands/CSolutions.adoc[CSolutions 命令] 和 xref:/commands/Solve.adoc[Solve 命令]。
+====

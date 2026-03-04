@@ -1,0 +1,58 @@
+:page-revisar:
+= AngleBisector Command / AngleBisector 命令
+:page-en: commands/AngleBisector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AngleBisector( <Line>, <Line> )::
+
+[.lang-en]
+  Returns both angle bisectors of the lines.
+
+[.lang-zh]
+  返回两条直线的两条角平分线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AngleBisector(x + y = 1, x - y = 2)++` yields _a: x = 1.5_ and _b: y = -0.5_.
+
+[.lang-zh]
+`++AngleBisector(x + y = 1, x - y = 2)++` 得到 _a: x = 1.5_ 和 _b: y = -0.5_。
+====
+
+AngleBisector( <Point>, <Point>, <Point> )::
+
+[.lang-en]
+  Returns the angle bisector of the angle defined by the three points.
+
+[.lang-zh]
+  返回由三个点定义的角的角平分线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AngleBisector((1, 1), (4, 4), (7, 1))++` yields _a: x = 4_.
+
+[.lang-zh]
+`++AngleBisector((1, 1), (4, 4), (7, 1))++` 得到 _a: x = 4_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The second point is apex of this angle.
+
+[.lang-zh]
+第二个点是该角的顶点。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:20px-Mode_angularbisector.svg.png[Mode angularbisector.svg,width=20,height=20]
+xref:/tools/Angle_Bisector.adoc[Angle Bisector] tool .
+
+[.lang-zh]
+另请参阅 image:20px-Mode_angularbisector.svg.png[Mode angularbisector.svg,width=20,height=20]
+xref:/tools/Angle_Bisector.adoc[角平分线 (Angle Bisector)] 工具。
+====

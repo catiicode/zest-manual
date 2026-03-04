@@ -1,0 +1,65 @@
+:page-revisar:
+= ExtendedGCD Command / ExtendedGCD 命令
+:page-en: commands/ExtendedGCD
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+ExtendedGCD( <Integer>,<Integer> )::
+
+[.lang-en]
+  Returns a list containing the integer coefficients stem:[s, t] of Bezout's identity stem:[as+bt= GCD(a,b)] and the
+  greatest common divisor of the given integers stem:[a] and stem:[b].
+  Results are calculated by applying the https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm[Extended Euclidean
+  algorithm].
+
+[.lang-zh]
+  返回一个列表，包含贝祖等式 (Bezout's identity) stem:[as+bt= GCD(a,b)] 的整数系数 stem:[s, t] 以及给定整数 stem:[a] 和 stem:[b] 的最大公因数。
+  结果通过 https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm[扩展欧几里得算法 (Extended Euclidean algorithm)] 计算得到。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ExtendedGCD(240,46)++` yields {stem:[-9,47,2]}. (Plugging the result into the Bezout's identity we have: stem:[-9
+\cdot 240+47 \cdot 46=2]).
+
+[.lang-zh]
+`++ExtendedGCD(240,46)++` 得到 {stem:[-9,47,2]}。（将结果代入贝祖等式可得：stem:[-9
+\cdot 240+47 \cdot 46=2]）。
+====
+
+ExtendedGCD( <Polynomial>, <Polynomial> )::
+
+[.lang-en]
+  Returns a list containing the polynomial coefficients stem:[S(x), T(x)] of Bezout's identity for polynomials
+  stem:[A(x)S(x) + B(x)T(x) = GCD(A(x), B(x))] and the greatest common divisor of the given polynomials stem:[A(x)] and
+  stem:[B(x)].
+  Results are calculated by applying the https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm[Extended Euclidean
+  algorithm].
+
+[.lang-zh]
+  返回一个列表，包含多项式的贝祖等式 (Bezout's identity)
+  stem:[A(x)S(x) + B(x)T(x) = GCD(A(x), B(x))] 的多项式系数 stem:[S(x), T(x)] 以及给定多项式 stem:[A(x)] 和
+  stem:[B(x)] 的最大公因式。
+  结果通过 https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm[扩展欧几里得算法 (Extended Euclidean algorithm)] 计算得到。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ExtendedGCD(x^2-1,x+4)++` yields {stem:[1,-x+4,15]}. (Plugging the result into the Bezout's identity for polynomials
+we have: stem:[1 \cdot (x^2-1) + (-x+4) \cdot (x+4) = 15]).
+
+[.lang-zh]
+`++ExtendedGCD(x^2-1,x+4)++` 得到 {stem:[1,-x+4,15]}。（将结果代入多项式的贝祖等式可得：stem:[1 \cdot (x^2-1) + (-x+4) \cdot (x+4) = 15]）。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The GCD of two polynomials is not unique (it's unique up to a scalar multiple).
+* See also xref:/commands/GCD.adoc[GCD Command].
+
+[.lang-zh]
+* 两个多项式的最大公因式不是唯一的（在相差一个常数倍数的意义下是唯一的）。
+* 参见 xref:/commands/GCD.adoc[GCD 命令]。
+====

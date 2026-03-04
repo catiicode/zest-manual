@@ -1,0 +1,33 @@
+:page-revisar:
+= Eliminate Command / Eliminate 命令
+:page-en: commands/Eliminate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+Eliminate( <List of Polynomials>, <List of Variables> )::
+
+[.lang-en]
+  Considers the algebraic equation system defined by the polynomials, and computes an equivalent system after
+  eliminating all variables in the given list.
+
+[.lang-zh]
+  将多项式定义的代数方程组进行处理，消去给定列表中的所有变量后，计算等价的方程组。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Eliminate({x^2 + x, y^2 - x}, {x})++` yields {stem:[ y^{4} + y^{2} ]}.
+
+[.lang-zh]
+`++Eliminate({x^2 + x, y^2 - x}, {x})++` 得到 {stem:[ y^{4} + y^{2} ]}。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/GroebnerLexDeg.adoc[GroebnerLexDeg] command.
+
+[.lang-zh]
+参见 xref:/commands/GroebnerLexDeg.adoc[GroebnerLexDeg] 命令。
+====

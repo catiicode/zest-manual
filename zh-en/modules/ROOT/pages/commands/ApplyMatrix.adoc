@@ -1,0 +1,61 @@
+:page-revisar:
+= ApplyMatrix Command / ApplyMatrix 命令
+:page-en: commands/ApplyMatrix
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ApplyMatrix( <xref:/Matrices.adoc[Matrix]>, <xref:/Geometric_Objects.adoc[Object]> )::
+
+[.lang-en]
+  Transforms the object _O_ so that point _P_ of _O_ is mapped to:
++
+* point _M*P_, if _P_ is a _2D_ point and _M_ is a 2 x 2 matrix
+* point _project(M*(x(P), y(P), 1))_, if _P_ is a _2D_ point and _M_ a 3 x 3 matrix: _project_ is a projection, mapping
+point _(x, y, z)_ to _(x/z, y/z)_.
+* point _M*P_, if _P_ is a _3D_ point and _M_ a 3 x 3 matrix
+* point _N*P_, if _P_ is a _3D_ point and _M_ a 2 x 2 matrix: the matrix _N_ is the _completion or order 3_ of _M_:
+given _M_ = stem:[\begin{pmatrix}a&b\\ c&d \end{pmatrix}] then _N_ = stem:[\begin{pmatrix}a&b&0\\ c&d&0\\0&0&1
+\end{pmatrix}]
+
+[.lang-zh]
+  对对象 _O_ 进行变换，使得 _O_ 的点 _P_ 映射到：
++
+* 点 _M*P_，如果 _P_ 是 _2D_ 点且 _M_ 是 2 x 2 矩阵
+* 点 _project(M*(x(P), y(P), 1))_，如果 _P_ 是 _2D_ 点且 _M_ 是 3 x 3 矩阵：_project_ 是一个投影，将点 _(x, y, z)_ 映射为 _(x/z, y/z)_。
+* 点 _M*P_，如果 _P_ 是 _3D_ 点且 _M_ 是 3 x 3 矩阵
+* 点 _N*P_，如果 _P_ 是 _3D_ 点且 _M_ 是 2 x 2 矩阵：矩阵 _N_ 是 _M_ 的 _3 阶补全_：
+给定 _M_ = stem:[\begin{pmatrix}a&b\\ c&d \end{pmatrix}] 则 _N_ = stem:[\begin{pmatrix}a&b&0\\ c&d&0\\0&0&1
+\end{pmatrix}]
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++M={{cos(π/2),-sin(π/2)}, {sin(π/2), cos(π/2)}}++` be the transformation matrix and `++u = (2,1)++` a given vector
+(object). `++ApplyMatrix(M,u)++` yields the vector _u'=(-1,2)_, i.e. the result of a mathematically positive rotation by
+90° of vector _u_.
+
+[.lang-zh]
+设 `++M={{cos(π/2),-sin(π/2)}, {sin(π/2), cos(π/2)}}++` 为变换矩阵，`++u = (2,1)++` 为给定向量（对象）。`++ApplyMatrix(M,u)++` 得到向量 _u'=(-1,2)_，即向量 _u_ 经数学正方向旋转 90° 的结果。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++M={{1,1,0},{0,1,1},{1,0,1}}++` be a matrix and `++u=(2,1)++` a given vector. `++ApplyMatrix(M,u)++` yields vector
+_u'=(1,0.67)_. In effect stem:[\begin{pmatrix}1&1&0\\ 0&1&1\\1&0&1 \end{pmatrix}] stem:[\begin{pmatrix}2\\ 1\\1
+\end{pmatrix}] = stem:[\begin{pmatrix}3\\ 2\\3 \end{pmatrix}], and (3/3 = 1, 2/3 ≈ 0.67) (rounding to 2 decimal
+places)
+
+[.lang-zh]
+设 `++M={{1,1,0},{0,1,1},{1,0,1}}++` 为矩阵，`++u=(2,1)++` 为给定向量。`++ApplyMatrix(M,u)++` 得到向量
+_u'=(1,0.67)_。实际上 stem:[\begin{pmatrix}1&1&0\\ 0&1&1\\1&0&1 \end{pmatrix}] stem:[\begin{pmatrix}2\\ 1\\1
+\end{pmatrix}] = stem:[\begin{pmatrix}3\\ 2\\3 \end{pmatrix}]，且 (3/3 = 1, 2/3 ≈ 0.67)（四舍五入到小数点后 2 位）
+====
+
+[NOTE]
+====
+[.lang-en]
+This command also works with quadrics and xref:../tools/Image.adoc[images].
+
+[.lang-zh]
+此命令也适用于二次曲面和 xref:../tools/Image.adoc[图像 (Image)]。
+====

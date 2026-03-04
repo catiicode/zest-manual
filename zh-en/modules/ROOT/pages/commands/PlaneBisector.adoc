@@ -1,0 +1,20 @@
+:page-revisar:
+= PlaneBisector Command / PlaneBisector 命令
+:page-en: commands/PlaneBisector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PlaneBisector( <Point> , <Point> )::
+
+[.lang-en]
+  Creates the plane orthogonal bisector between the two points.
+
+[.lang-zh]
+  创建两点之间的垂直平分面。
+
+PlaneBisector( <Segment> )::
+
+[.lang-en]
+  Creates the plane orthogonal bisector of the segment.
+
+[.lang-zh]
+  创建线段的垂直平分面。

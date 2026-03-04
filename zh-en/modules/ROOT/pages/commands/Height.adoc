@@ -1,0 +1,25 @@
+:page-revisar:
+= Height Command / Height 命令
+:page-en: commands/Height
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Height( <Solid> )::
+
+[.lang-en]
+  Calculates the "oriented" height of the given solid.
+
+[.lang-zh]
+  计算给定立体的"有向"高度。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Height( <Cone> )++` calculates the "oriented" height of the given cone.
+* `++Height( <Cylinder> )++` calculates the "oriented" height of the given cylinder.
+* `++Height( <Polyhedron> )++` calculates the "oriented" height of the given solid polyhedron.
+
+[.lang-zh]
+* `++Height( <Cone> )++` 计算给定圆锥的"有向"高度。
+* `++Height( <Cylinder> )++` 计算给定圆柱的"有向"高度。
+* `++Height( <Polyhedron> )++` 计算给定多面体的"有向"高度。
+====

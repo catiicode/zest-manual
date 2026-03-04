@@ -1,0 +1,40 @@
+:page-revisar:
+= Translate Command / Translate 命令
+:page-en: commands/Translate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Translate( <Object>, <Vector> )::
+
+[.lang-en]
+  Translates the xref:/Geometric_Objects.adoc[geometric object] by the vector.
+
+[.lang-zh]
+  按给定向量平移 xref:/Geometric_Objects.adoc[几何对象 (geometric object)]。
+
+[NOTE]
+====
+[.lang-en]
+When translating a polygon, the transformed new vertices and segments are created as well.
+
+[.lang-zh]
+在平移多边形时，也会创建变换后的新顶点和线段。
+====
+
+Translate( <Vector>, <Start Point> )::
+
+[.lang-en]
+  Translates the vector to the start point.
+
+[.lang-zh]
+  将向量平移到给定起点。
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_translatebyvector.svg.png[Mode
+translatebyvector.svg,width=24,height=24]xref:/tools/Translate_by_Vector.adoc[Translate by Vector] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_translatebyvector.svg.png[Mode
+translatebyvector.svg,width=24,height=24]xref:/tools/Translate_by_Vector.adoc[按向量平移 (Translate by Vector)] 工具。
+====

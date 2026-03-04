@@ -1,0 +1,21 @@
+:page-revisar:
+= AffineRatio Command / AffineRatio 命令
+:page-en: commands/AffineRatio
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AffineRatio( <Point A>, <Point B>, <Point C> )::
+
+[.lang-en]
+  Returns the affine ratio _λ_ of three collinear points _A_, _B_ and _C_, where _C = A + λ * AB_.
+
+[.lang-zh]
+  返回三个共线点 _A_、_B_ 和 _C_ 的仿射比 _λ_，其中 _C = A + λ * AB_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AffineRatio((-1, 1), (1, 1), (4, 1))++` yields _2.5_
+
+[.lang-zh]
+`++AffineRatio((-1, 1), (1, 1), (4, 1))++` 得到 _2.5_
+====

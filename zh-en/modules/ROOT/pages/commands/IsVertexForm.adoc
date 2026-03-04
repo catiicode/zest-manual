@@ -1,0 +1,30 @@
+:page-revisar:
+= IsVertexForm Command / IsVertexForm 命令
+:page-en: commands/IsVertexForm
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IsVertexForm(<function>)::
+
+[.lang-en]
+  Checks if a function is written in vertex form.
+
+[.lang-zh]
+  检查函数是否以顶点式 (vertex form) 书写。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IsVertexForm((x+2/3)^2-(2/3)^2)++` yields _true_
+
+[.lang-zh]
+`++IsVertexForm((x+2/3)^2-(2/3)^2)++` 得到 _true_
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IsVertexForm(2*(3 x-2)^(2)+1)++` yields _false_
+
+[.lang-zh]
+`++IsVertexForm(2*(3 x-2)^(2)+1)++` 得到 _false_
+====

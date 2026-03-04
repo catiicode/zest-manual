@@ -1,0 +1,12 @@
+:page-revisar:
+= Syy Command / Syy 命令
+:page-en: commands/Syy
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Syy( <List of Points> )::
+
+[.lang-en]
+  Calculates the statistic stem:[ \sum y^2 -\frac{ (\sum y)^2}{n}] using the _y_-coordinates of the given points.
+
+[.lang-zh]
+  使用给定点的 _y_ 坐标计算统计量 stem:[ \sum y^2 -\frac{ (\sum y)^2}{n}]。

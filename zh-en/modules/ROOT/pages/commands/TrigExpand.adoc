@@ -1,0 +1,128 @@
+:page-revisar:
+= TrigExpand Command / TrigExpand 命令
+:page-en: commands/TrigExpand
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TrigExpand( <Expression> )::
+
+[.lang-en]
+  Expands trigonometric functions of a sum of variables into trigonometric functions of a single variable, or expands products of trigonometric functions into linear expressions.
+
+[.lang-zh]
+  将变量和的三角函数展开为单个变量的三角函数，或将三角函数的乘积展开为线性表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigExpand(tan(x + y))++` gives stem:[\frac{\frac{\sin(x)}{\cos(x)}+\frac{\sin(y)}{\cos(y)}}
+{1-\frac{\sin(x)}{\cos(x)} \cdot \frac{\sin(y)}{\cos(y)}} ].
+
+
+`++TrigExpand(sin(x)sin(x/3))++` gives stem:[\frac{1}{2} \; \cos \left( 2 \cdot \frac{x}{3} \right) -
+\frac{1}{2} \; \cos \left( 4 \cdot \frac{x}{3} \right) ].
+
+[.lang-zh]
+`++TrigExpand(tan(x + y))++` 得到 stem:[\frac{\frac{\sin(x)}{\cos(x)}+\frac{\sin(y)}{\cos(y)}}
+{1-\frac{\sin(x)}{\cos(x)} \cdot \frac{\sin(y)}{\cos(y)}} ]。
+
+
+`++TrigExpand(sin(x)sin(x/3))++` 得到 stem:[\frac{1}{2} \; \cos \left( 2 \cdot \frac{x}{3} \right) -
+\frac{1}{2} \; \cos \left( 4 \cdot \frac{x}{3} \right) ]。
+====
+
+TrigExpand( <Expression>, <Target Function> )::
+
+[.lang-en]
+  Expands trigonometric functions of a sum of variables into expressions containing (when possible) the given target function of a single variable.
+
+[.lang-zh]
+  将变量和的三角函数展开为（尽可能）包含给定单变量目标函数的表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigExpand(tan(x + y), tan(x))++` gives stem:[\frac{-\tan(x) - \tan(y)}{\tan(x) \tan(y) - 1}].
+
+[.lang-zh]
+`++TrigExpand(tan(x + y), tan(x))++` 得到 stem:[\frac{-\tan(x) - \tan(y)}{\tan(x) \tan(y) - 1}]。
+====
+
+== CAS Syntax
+
+[.lang-en]
+CAS syntaxes may show different results, depending on the selected output mode:
+
+[.lang-zh]
+CAS 语法可能会根据所选的输出模式显示不同的结果：
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigExpand(tan(x + y))++` in image:32px-Mode_evaluate.svg.png[Mode evaluate.svg,width=32,height=32] _Evaluate_ mode
+gives stem:[\frac{\frac{\sin(x)}{\cos(x)}+\frac{\sin(y)}{\cos(y)}} {1-\frac{\sin(x)}{\cos(x)} \cdot
+\frac{\sin(y)}{\cos(y)}} ] in image:32px-Mode_numeric.svg.png[Mode numeric.svg,width=32,height=32] _Numeric_ mode gives
+stem:[\frac{\sin(x) \cos(y) + \sin(y) \cos(x)}{- \sin(x) \sin(y) +\cos(x) \cos(y) }] .
+
+[.lang-zh]
+`++TrigExpand(tan(x + y))++` 在 image:32px-Mode_evaluate.svg.png[Mode evaluate.svg,width=32,height=32] _求值 (Evaluate)_ 模式下
+得到 stem:[\frac{\frac{\sin(x)}{\cos(x)}+\frac{\sin(y)}{\cos(y)}} {1-\frac{\sin(x)}{\cos(x)} \cdot
+\frac{\sin(y)}{\cos(y)}} ]，在 image:32px-Mode_numeric.svg.png[Mode numeric.svg,width=32,height=32] _数值 (Numeric)_ 模式下得到
+stem:[\frac{\sin(x) \cos(y) + \sin(y) \cos(x)}{- \sin(x) \sin(y) +\cos(x) \cos(y) }]。
+====
+
+[.lang-en]
+The following commands are only available in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View]:
+
+[.lang-zh]
+以下命令仅在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中可用：
+
+TrigExpand( <Expression>, <Target Function>, <Target Variable> )::
+
+[.lang-en]
+  Expands trigonometric expressions into expressions containing (when possible) only the given target function and variable.
+
+[.lang-zh]
+  将三角表达式展开为（尽可能）仅包含给定目标函数和变量的表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++TrigExpand(sin(x), sin(x), x/2)++` gives stem:[2\cos \left( \frac{x}{2} \right) \sin \left( \frac{x}{2} \right) ]
+* `++TrigExpand(sin(x)/(1+cos(x)), tan(x), x/2)++` gives stem:[\tan \left( \frac{x}{2} \right)].
+
+[.lang-zh]
+* `++TrigExpand(sin(x), sin(x), x/2)++` 得到 stem:[2\cos \left( \frac{x}{2} \right) \sin \left( \frac{x}{2} \right) ]
+* `++TrigExpand(sin(x)/(1+cos(x)), tan(x), x/2)++` 得到 stem:[\tan \left( \frac{x}{2} \right)]。
+====
+
+TrigExpand( <Expression>, <Target Function>, <Target Variable>, <Target Variable> )::
+
+[.lang-en]
+  Expands trigonometric expressions into expressions containing (when possible) only the given target function and variables.
+
+[.lang-zh]
+  将三角表达式展开为（尽可能）仅包含给定目标函数和变量的表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigExpand(csc(x) - cot(x) + csc(y) - cot(y), tan(x), x/2, y/2)++` gives stem:[\tan \left( \frac{x}{2} \right) +\tan
+\left( \frac{y}{2} \right) ].
+
+[.lang-zh]
+`++TrigExpand(csc(x) - cot(x) + csc(y) - cot(y), tan(x), x/2, y/2)++` 得到 stem:[\tan \left( \frac{x}{2} \right) +\tan
+\left( \frac{y}{2} \right) ]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/TrigSimplify.adoc[TrigSimplify Command] and xref:/commands/TrigCombine.adoc[TrigCombine
+Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/TrigSimplify.adoc[TrigSimplify 命令] 和 xref:/commands/TrigCombine.adoc[TrigCombine
+命令]。
+====

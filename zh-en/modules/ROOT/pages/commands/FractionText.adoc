@@ -1,0 +1,82 @@
+:page-revisar:
+= FractionText Command / FractionText 命令
+:page-en: commands/FractionText
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FractionText( <Number> )::
+
+[.lang-en]
+  Creates and shows in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] a LaTeX text containing the fraction form of the given number.
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中创建并显示包含给定数值分数形式的 LaTeX 文本。
+
+[EXAMPLE]
+====
+[.lang-en]
+Given line _a: y = 1.5 x + 2_, `++FractionText(Slope(a))++` creates the LaTeX text stem:[\frac{3}{2}].
+
+[.lang-zh]
+给定直线 _a: y = 1.5 x + 2_，`++FractionText(Slope(a))++` 创建 LaTeX 文本 stem:[\frac{3}{2}]。
+====
+
+FractionText( <Point> )::
+
+[.lang-en]
+  Creates and shows in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] a LaTeX text containing the fraction form of the coordinates of the given
+  point.
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中创建并显示包含给定点坐标分数形式的 LaTeX 文本。
+
+[EXAMPLE]
+====
+[.lang-en]
+Given point _A=(1.33,0.8)_, `++FractionText(A)++` creates the LaTeX text _stem:[ \left( \frac{133}{100} ,\frac{4}{5}
+\right) ]_.
+
+[.lang-zh]
+给定点 _A=(1.33,0.8)_，`++FractionText(A)++` 创建 LaTeX 文本 _stem:[ \left( \frac{133}{100} ,\frac{4}{5}
+\right) ]_。
+====
+
+FractionText( <Number>, <Boolean Single fraction>)::
+
+[.lang-en]
+  Creates and shows in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] a LaTeX text containing the fraction form of the given number.
+  The boolean sets the position of a possible negative sign of the fraction. If _true_, the minus sign will be displayed
+  in the numerator, if _false_ the minus sign will be displayed in front of the fraction.
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中创建并显示包含给定数值分数形式的 LaTeX 文本。
+  布尔值设定分数负号的位置。若为 _true_，负号显示在分子中；若为 _false_，负号显示在分数前面。
+
+[EXAMPLE]
+====
+[.lang-en]
+Given the number _n = -0.8_ , then
+
+* `++FractionText(n, true)++` creates the LaTeX text stem:[\frac{- 4}{5}].
+* `++FractionText(n, false)++` creates the LaTeX text stem:[-\frac{4}{5}].
+
+[.lang-zh]
+给定数值 _n = -0.8_，则
+
+* `++FractionText(n, true)++` 创建 LaTeX 文本 stem:[\frac{- 4}{5}]。
+* `++FractionText(n, false)++` 创建 LaTeX 文本 stem:[-\frac{4}{5}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SurdText.adoc[SurdText] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/SurdText.adoc[SurdText] 命令。
+====

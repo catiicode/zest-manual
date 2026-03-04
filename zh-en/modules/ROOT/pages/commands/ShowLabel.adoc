@@ -1,0 +1,23 @@
+:page-revisar:
+= ShowLabel Command / ShowLabel 命令
+:page-en: commands/ShowLabel
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ShowLabel( <Object>, <Boolean> )::
+
+[.lang-en]
+  Shows or hides the label in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] for the given object.
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[绘图区] 中显示或隐藏给定对象的标签。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++f(x) = x^2++`. `++ShowLabel(f, true)++` shows the label of the function.
+
+[.lang-zh]
+设 `++f(x) = x^2++`。`++ShowLabel(f, true)++` 显示该函数的标签。
+====

@@ -1,0 +1,65 @@
+:page-revisar:
+= FillCells Command / FillCells 命令
+:page-en: commands/FillCells
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FillCells( <CellRange>, <Object> )::
+
+[.lang-en]
+  Copies the value/equation etc. of the object to the given cellrange. Resulting cells are
+  xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free objects], i.e. independent of object.
+
+[.lang-zh]
+  将对象的值/方程等复制到给定的单元格范围中。生成的单元格是
+  xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (free objects)]，即独立于原对象。
+
+[NOTE]
+====
+[.lang-en]
+* _CellRange_ has to be entered like this: e.g.: _B2:D5_.
+* _Object_ can be anything, e.g.: _3_, _RandomBetween(0, 10)_, _Circle(A, B)_.
+* Cells are labelled by column and row, e.g.: _B2_.
+
+[.lang-zh]
+* _CellRange_ 必须按如下方式输入，例如：_B2:D5_。
+* _Object_ 可以是任何对象，例如：_3_、_RandomBetween(0, 10)_、_Circle(A, B)_。
+* 单元格由列和行标识，例如：_B2_。
+====
+
+FillCells( <Cell>, <List> )::
+
+[.lang-en]
+  Copies values from the list to the first cells on the right of the given cell. Resulting cells are ([Free, Dependent
+  and Auxiliary Objects|free objects)], i.e. independent of the list.
+
+[.lang-zh]
+  将列表中的值复制到给定单元格右侧的第一批单元格中。生成的单元格是自由对象，即独立于原列表。
+
+FillCells( <Cell>, <Matrix> )::
+
+[.lang-en]
+  Copies values from the matrix into the spreadsheet. The upper left corner of the matrix is matched to the given cell.
+  Resulting cells are xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free objects], i.e. independent of the matrix.
+
+[.lang-zh]
+  将矩阵中的值复制到电子表格中。矩阵的左上角与给定单元格对齐。
+  生成的单元格是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (free objects)]，即独立于原矩阵。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/FillRow.adoc[FillRow] and xref:/commands/FillColumn.adoc[FillColumn] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/FillRow.adoc[FillRow] 和 xref:/commands/FillColumn.adoc[FillColumn] 命令。
+====
+
+[NOTE]
+====
+[.lang-en]
+You can use `++FillCell(cell, Transpose({list}))++` to fill vertically. The extra braces convert the list into a matrix
+thus `++{list}++`
+
+[.lang-zh]
+您可以使用 `++FillCell(cell, Transpose({list}))++` 进行纵向填充。额外的花括号将列表转换为矩阵，即 `++{list}++`。
+====

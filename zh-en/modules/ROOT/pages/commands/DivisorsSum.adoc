@@ -1,0 +1,49 @@
+:page-revisar:
+= DivisorsSum Command / DivisorsSum 命令
+:page-en: commands/DivisorsSum
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+DivisorsSum( <Number> )::
+
+[.lang-en]
+  Calculates the sum of all the positive divisors, including the number itself.
+
+[.lang-zh]
+  计算所有正因数的和，包括该数本身。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DivisorsSum(15)++` yields _24_, the sum _1 + 3 + 5 + 15_.
+
+[.lang-zh]
+`++DivisorsSum(15)++` 得到 _24_，即 _1 + 3 + 5 + 15_ 的和。
+====
+
+== CAS Syntax
+
+DivisorsSum( <Number> )::
+
+[.lang-en]
+  Calculates the sum of all the positive divisors, including the number itself.
+
+[.lang-zh]
+  计算所有正因数的和，包括该数本身。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DivisorsSum(15)++` yields _24_, the sum _1 + 3 + 5 + 15_.
+
+[.lang-zh]
+`++DivisorsSum(15)++` 得到 _24_，即 _1 + 3 + 5 + 15_ 的和。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Divisors.adoc[Divisors Command] and xref:/commands/DivisorsList.adoc[DivisorsList Command].
+
+[.lang-zh]
+参见 xref:/commands/Divisors.adoc[Divisors 命令] 和 xref:/commands/DivisorsList.adoc[DivisorsList 命令]。
+====

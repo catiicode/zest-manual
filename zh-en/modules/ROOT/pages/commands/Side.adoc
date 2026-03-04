@@ -1,0 +1,32 @@
+:page-revisar:
+= Side Command / Side 命令
+:page-en: commands/Side
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Side( <Quadric> )::
+
+[.lang-en]
+  Creates the side of the limited quadric.
+
+[.lang-zh]
+  创建有限二次曲面的侧面。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Side( cylinder )++` creates the curved surface area of the cylinder.
+
+[.lang-zh]
+`++Side( cylinder )++` 创建圆柱的曲面侧面积。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Top.adoc[Top Command], xref:/commands/Bottom.adoc[Bottom Command] and
+xref:/commands/Ends.adoc[Ends Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Top.adoc[Top 命令]、xref:/commands/Bottom.adoc[Bottom 命令] 和
+xref:/commands/Ends.adoc[Ends 命令]。
+====

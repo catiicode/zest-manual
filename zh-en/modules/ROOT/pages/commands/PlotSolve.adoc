@@ -1,0 +1,22 @@
+:page-revisar:
+= PlotSolve Command / PlotSolve 命令
+:page-en: commands/PlotSolve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PlotSolve( <Equation in x> )::
+
+[.lang-en]
+  Solves a given equation for the main variable and returns a list of all solutions and the graphical output in the
+  Graphics View.
+
+[.lang-zh]
+  求解关于主变量的给定方程，并返回所有解的列表以及在绘图区 (Graphics View) 中的图形输出。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PlotSolve(x^2 = 4x)++` yields _{(0, 0), (4, 0)}_ and displays the points _(0, 0)_ and _(4, 0)_ in the Graphics View.
+
+[.lang-zh]
+`++PlotSolve(x^2 = 4x)++` 得到 _{(0, 0), (4, 0)}_，并在绘图区 (Graphics View) 中显示点 _(0, 0)_ 和 _(4, 0)_。
+====

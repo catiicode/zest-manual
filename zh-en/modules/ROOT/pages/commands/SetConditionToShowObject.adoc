@@ -1,0 +1,12 @@
+:page-revisar:
+= SetConditionToShowObject Command / SetConditionToShowObject 命令
+:page-en: commands/SetConditionToShowObject
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetConditionToShowObject( <Object>, <Condition> )::
+
+[.lang-en]
+  Sets the xref:/Conditional_Visibility.adoc[condition to show] given object.
+
+[.lang-zh]
+  设置给定对象的 xref:/Conditional_Visibility.adoc[显示条件]。

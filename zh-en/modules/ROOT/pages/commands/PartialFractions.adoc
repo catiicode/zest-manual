@@ -1,0 +1,52 @@
+:page-revisar:
+= PartialFractions Command / PartialFractions 命令
+:page-en: commands/PartialFractions
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PartialFractions( <Function> )::
+
+[.lang-en]
+  Yields, if possible, the https://en.wikipedia.org/wiki/Partial_fraction[partial fraction] of the given function for the
+  main function variable. The graph of the function is plotted in the image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+  如果可能，返回给定函数关于主函数变量的 https://en.wikipedia.org/wiki/Partial_fraction[部分分式]。函数图像绘制在 image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区 (Graphics View)] 中。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PartialFractions(x^2 / (x^2 - 2x + 1))++` yields _1 + stem:[\frac{1}{(x - 1)²}] + stem:[\frac{2}{x-1}]_.
+
+[.lang-zh]
+`++PartialFractions(x^2 / (x^2 - 2x + 1))++` 得到 _1 + stem:[\frac{1}{(x - 1)²}] + stem:[\frac{2}{x-1}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] Hint:* In the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] you can also use the following syntax:
+
+[.lang-zh]
+*image:18px-Bulbgraph.png[Note,title="Note",width=18,height=22] 提示：* 在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，您还可以使用以下语法：
+====
+
+PartialFractions( <Function>, <Variable> )::
+
+[.lang-en]
+  Yields, if possible, the partial fraction of the given function for the given function variable.
+
+[.lang-zh]
+  如果可能，返回给定函数关于给定函数变量的部分分式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PartialFractions(a^2 / (a^2 - 2a + 1), a)++` yields _1 + stem:[\frac{1}{(a - 1)²}] + stem:[\frac{2}{(a-1)}]_.
+
+[.lang-zh]
+`++PartialFractions(a^2 / (a^2 - 2a + 1), a)++` 得到 _1 + stem:[\frac{1}{(a - 1)²}] + stem:[\frac{2}{(a-1)}]_。
+====

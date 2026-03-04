@@ -1,0 +1,33 @@
+:page-revisar:
+= FromBase Command / FromBase 命令
+:page-en: commands/FromBase
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FromBase( "<Number as Text>", <Base> )::
+
+[.lang-en]
+  Converts given number from given https://en.wikipedia.org/wiki/Radix[base] into decimal base. The base must be between
+  2 and 36. The number must be an integer.
+
+[.lang-zh]
+  将给定的数从指定的 https://en.wikipedia.org/wiki/Radix[进制 (base)] 转换为十进制。进制必须在 2 到 36 之间。该数必须为整数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++FromBase("FF", 16)++` returns 255.
+* `++FromBase("100000000", 2)++` returns 256.
+
+[.lang-zh]
+* `++FromBase("FF", 16)++` 返回 255。
+* `++FromBase("100000000", 2)++` 返回 256。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ToBase.adoc[ToBase] command
+
+[.lang-zh]
+参见 xref:/commands/ToBase.adoc[ToBase] 命令
+====

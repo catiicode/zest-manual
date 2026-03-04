@@ -1,0 +1,58 @@
+:page-revisar:
+= ParseToNumber Command / ParseToNumber 命令
+:page-en: commands/ParseToNumber
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ParseToNumber( <Number>, <Text> )::
+
+[.lang-en]
+  Parses the text and stores the result to a xref:/Numbers_and_Angles.adoc[number] _a_, which must be defined and
+  xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] before the command is used.
+
+[.lang-zh]
+  解析文本并将结果存储到 xref:/Numbers_and_Angles.adoc[数值] _a_ 中，该数值必须在使用命令前已定义且为 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象]。
+
+[EXAMPLE]
+====
+[.lang-en]
+Define `++ a = 3++` and `++ text1 = "6"++`. `++ ParseToNumber(a, text1)++` returns _a = 6_.
+
+[.lang-zh]
+定义 `++ a = 3++` 和 `++ text1 = "6"++`。`++ ParseToNumber(a, text1)++` 返回 _a = 6_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This is a xref:/commands/Scripting_Commands.adoc[scripting command] which only sets the value of a number once. To
+convert a text _text1_ into a number which is updated dynamically, use xref:/commands/FromBase.adoc[FromBase](text1,10).
+
+[.lang-zh]
+这是一个 xref:/commands/Scripting_Commands.adoc[脚本命令]，仅设置数值一次。若要将文本 _text1_ 转换为动态更新的数值，请使用 xref:/commands/FromBase.adoc[FromBase](text1,10)。
+====
+
+ParseToNumber( <Text> )::
+
+[.lang-en]
+  Parses the text and stores the result to a xref:/Numbers_and_Angles.adoc[number].
+
+[.lang-zh]
+  解析文本并将结果存储为一个 xref:/Numbers_and_Angles.adoc[数值]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ParseToNumber("1+2+5-pi")++` creates the number _a = 4.86_.
+
+[.lang-zh]
+`++ParseToNumber("1+2+5-pi")++` 创建数值 _a = 4.86_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ParseToFunction.adoc[ParseToFunction] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/ParseToFunction.adoc[ParseToFunction] 命令。
+====

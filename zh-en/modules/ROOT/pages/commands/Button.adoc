@@ -1,0 +1,31 @@
+:page-revisar:
+= Button Command / Button 命令
+:page-en: commands/Button
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Button( )::
+
+[.lang-en]
+  Creates a new xref:/Action_Objects.adoc[button].
+
+[.lang-zh]
+  创建一个新的 xref:/Action_Objects.adoc[按钮 (Button)]。
+
+Button( <Caption> )::
+
+[.lang-en]
+  Creates a new xref:/Action_Objects.adoc[button] with given xref:/Labels_and_Captions.adoc[caption].
+
+[.lang-zh]
+  创建一个具有给定 xref:/Labels_and_Captions.adoc[标题 (Caption)] 的新 xref:/Action_Objects.adoc[按钮 (Button)]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Button("Ok")++` creates a button in the left upper corner of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View] with the caption _Ok_.
+
+[.lang-zh]
+`++Button("Ok")++` 在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的左上角创建一个标题为 _Ok_ 的按钮。
+====

@@ -1,0 +1,49 @@
+:page-revisar:
+= PieChart Command / PieChart 命令
+:page-en: commands/PieChart
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PieChart(< List of Frequencies >)::
+
+[.lang-en]
+  Creates a pie chart using a list of frequencies. The whole pie gives 100%, the provided data is shown as pie slices.
+
+[.lang-zh]
+  使用频率列表创建饼图。整个饼图表示 100%，提供的数据显示为饼图扇区。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PieChart({20, 15, 40, 5, 10, 20})++` creates a pie chart with default center (0,0) and radius 3.
+
+[.lang-zh]
+`++PieChart({20, 15, 40, 5, 10, 20})++` 创建以默认圆心 (0,0) 和半径 3 的饼图。
+====
+
+PieChart(< List of Frequencies >, < Center >, < Radius >)::
+
+[.lang-en]
+  Creates a pie chart with a given center and radius using a list of frequencies. The whole pie gives 100%, the provided
+  data is shown as pie slices.
+
+[.lang-zh]
+  使用频率列表创建具有给定圆心和半径的饼图。整个饼图表示 100%，提供的数据显示为饼图扇区。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PieChart({20, 15, 40, 5, 10, 20},(3,3),5)++` creates a pie chart with center (3,3) and radius 5.
+
+[.lang-zh]
+`++PieChart({20, 15, 40, 5, 10, 20},(3,3),5)++` 创建以 (3,3) 为圆心、半径为 5 的饼图。
+====
+
+[NOTE]
+====
+[.lang-en]
+Select the _Color_ tab of the _Properties_ dialog window of the pie chart to choose among a wide selection of colors to
+customize each slice, and the _Style_ tab to set the filling of each slice.
+
+[.lang-zh]
+选择饼图的 _属性 (Properties)_ 对话框中的 _颜色 (Color)_ 选项卡以从多种颜色中选择来自定义每个扇区，选择 _样式 (Style)_ 选项卡以设置每个扇区的填充。
+====

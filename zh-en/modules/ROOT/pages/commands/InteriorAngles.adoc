@@ -1,0 +1,23 @@
+:page-revisar:
+= InteriorAngles Command / InteriorAngles 命令
+:page-en: commands/InteriorAngles
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InteriorAngles( <Polygon> )::
+
+[.lang-en]
+  Creates all the interior angles of the given polygon.
+
+[.lang-zh]
+  创建给定多边形的所有内角。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Angle.adoc[Angle command] and xref:/tools/Angle.adoc[image:32px-Mode_angle.svg.png[Mode
+angle.svg,width=32,height=32]] Angle tool.
+
+[.lang-zh]
+另请参阅 xref:/commands/Angle.adoc[Angle 命令] 和 xref:/tools/Angle.adoc[image:32px-Mode_angle.svg.png[Mode
+angle.svg,width=32,height=32]] 角度 (Angle) 工具。
+====

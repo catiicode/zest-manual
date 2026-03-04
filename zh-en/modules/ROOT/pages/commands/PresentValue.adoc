@@ -1,0 +1,71 @@
+:page-revisar:
+= PresentValue Command / PresentValue 命令
+:page-en: commands/PresentValue
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PresentValue( <Rate>, <Number of Periods>, <Payment>, <Future Value (optional)>, <Type (optional)> )::
+
+[.lang-en]
+  Returns the total amount of payments of an investment.
+
+[.lang-zh]
+  返回投资的现值（付款总额的当前价值）。
+
+[.lang-en]
+* *<Rate>* Interest rate per period.
+* *<Number of Periods>* Total number of payments for the loan.
+* *<Payment>* The amount paid in each period.
+* *<Future Value (optional)>* A cash balance you want to attain after the last payment. If you do not enter a future
+value, it is assumed to be 0.
+* *<Type (optional)>* Indicates when payments are due. If you do not enter a value or you enter 0 the payment is due at
+the end of the period. If you enter 1 it is due at the beginning of the period.
+
+[.lang-zh]
+* *<Rate>* 每期利率。
+* *<Number of Periods>* 贷款的总付款期数。
+* *<Payment>* 每期支付的金额。
+* *<Future Value (optional)>* 最后一次付款后希望达到的现金余额。如果不输入终值，则默认为 0。
+* *<Type (optional)>* 指示付款到期时间。如果不输入值或输入 0，则付款在期末到期。如果输入 1，则在期初到期。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PresentValue(12%/12, 4*12, -100, 5000, 0)++` yields a present value of 696.06.
+
+`++PresentValue(12%/12, 4*12, -100, 5000, 1)++` yields a present value of 734.07.
+
+[.lang-zh]
+`++PresentValue(12%/12, 4*12, -100, 5000, 0)++` 得到现值 696.06。
+
+`++PresentValue(12%/12, 4*12, -100, 5000, 1)++` 得到现值 734.07。
+====
+
+[NOTE]
+====
+[.lang-en]
+Make sure that you are consistent about the units you use for `++<Rate>++` and `++<Number of Periods>++`. If you make
+monthly payments on a four-year loan at an annual interest rate of 12 percent, use 12%/12 for rate and 4*12 for number
+of payments.
+
+[.lang-zh]
+请确保 `++<Rate>++` 和 `++<Number of Periods>++` 使用的单位一致。如果您按月支付年利率为 12% 的四年期贷款，请使用 12%/12 作为利率，4*12 作为付款期数。
+====
+
+[NOTE]
+====
+[.lang-en]
+For all arguments, cash paid out is represented by negative numbers and cash received by positive numbers.
+
+[.lang-zh]
+对于所有参数，支出用负数表示，收入用正数表示。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Payment.adoc[Payment], xref:/commands/Periods.adoc[Periods], xref:/commands/Rate.adoc[Rate] and
+xref:/commands/FutureValue.adoc[Future Value] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Payment.adoc[Payment]、xref:/commands/Periods.adoc[Periods]、xref:/commands/Rate.adoc[Rate] 和 xref:/commands/FutureValue.adoc[FutureValue] 命令。
+====

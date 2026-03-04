@@ -1,0 +1,40 @@
+:page-revisar:
+= InflectionPoint Command / InflectionPoint 命令
+:page-en: commands/InflectionPoint
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InflectionPoint( <Polynomial> )::
+
+[.lang-en]
+  Yields all inflection points of the polynomial as points on the function graph.
+
+[.lang-zh]
+  求多项式的所有拐点，结果为函数图像上的点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++InflectionPoint[x^3]++` yields _(0, 0)_.
+
+[.lang-zh]
+`++InflectionPoint[x^3]++` 得到 _(0, 0)_。
+====
+
+== CAS Syntax
+
+InflectionPoint( <Function> )::
+
+[.lang-en]
+  Yields all inflection points of the function (where possible) as a list.
+
+[.lang-zh]
+  求函数的所有拐点（如果可能），结果以列表形式返回。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++InflectionPoint[x exp(-x)]++` yields stem:[ \left\{ \left(2, \frac{2}{\textit{e}^{2}} \right) \right\} ].
+
+[.lang-zh]
+`++InflectionPoint[x exp(-x)]++` 得到 stem:[ \left\{ \left(2, \frac{2}{\textit{e}^{2}} \right) \right\} ]。
+====

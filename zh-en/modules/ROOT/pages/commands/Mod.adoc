@@ -1,0 +1,47 @@
+:page-revisar:
+= Mod Command / Mod 命令
+:page-en: commands/Mod
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Mod( <Dividend Number>, <Divisor Number> )::
+
+[.lang-en]
+  Yields the remainder when dividend number is divided by divisor number.
+
+[.lang-zh]
+  返回被除数除以除数后的余数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Mod(9, 4)++` yields _1_.
+
+[.lang-zh]
+`++Mod(9, 4)++` 得到 _1_。
+====
+
+Mod( <Dividend Polynomial>, <Divisor Polynomial> )::
+
+[.lang-en]
+  Yields the remainder when the dividend polynomial is divided by the divisor polynomial.
+
+[.lang-zh]
+  返回被除多项式除以除数多项式后的余式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Mod(x^3 + x^2 + x + 6, x^2 - 3)++` yields _4 x + 9_.
+
+[.lang-zh]
+`++Mod(x^3 + x^2 + x + 6, x^2 - 3)++` 得到 _4 x + 9_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If you want a function to do this, you can define it yourself, e.g. `++mod(x, y) = y (x / y - floor(x / y))++`.
+
+[.lang-zh]
+如果需要一个函数来实现此功能，可以自行定义，例如 `++mod(x, y) = y (x / y - floor(x / y))++`。
+====

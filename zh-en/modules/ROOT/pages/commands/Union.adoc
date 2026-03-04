@@ -1,0 +1,30 @@
+:page-revisar:
+= Union Command / Union 命令
+:page-en: commands/Union
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Union( <List>, <List> )::
+
+[.lang-en]
+  Joins the two lists and removes elements that appear multiple times.
+
+[.lang-zh]
+  合并两个列表并移除多次出现的元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Union( {1, 2, 3, 4, 5}, {3, 2, 1, 7} )++` yields `++{1, 2, 3, 4, 5, 7}++`.
+
+[.lang-zh]
+`++Union( {1, 2, 3, 4, 5}, {3, 2, 1, 7} )++` 得到 `++{1, 2, 3, 4, 5, 7}++`。
+====
+
+Union( <Polygon>, <Polygon> )::
+
+[.lang-en]
+  Finds the union of the two polygons. Works only for where the polygons are not self-intersecting, and where the union
+  is a single polygon.
+
+[.lang-zh]
+  求两个多边形的并集。仅适用于多边形不自相交且并集为单个多边形的情况。

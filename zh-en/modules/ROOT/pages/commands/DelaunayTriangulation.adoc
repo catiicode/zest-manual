@@ -1,0 +1,13 @@
+:page-revisar:
+= DelaunayTriangulation Command / DelaunayTriangulation 命令
+:page-en: commands/DelaunayTriangulation
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+DelaunayTriangulation( <List of Points> )::
+
+[.lang-en]
+  Creates a https://en.wikipedia.org/wiki/Delaunay_Triangulation[Delaunay Triangulation] of the list of points. Returned
+  object is a xref:/commands/Locus.adoc[locus], so it is xref:/Free_Dependent_and_Auxiliary_Objects.adoc[auxiliary].
+
+[.lang-zh]
+  创建点列表的 https://en.wikipedia.org/wiki/Delaunay_Triangulation[Delaunay 三角剖分]。返回的对象是一个 xref:/commands/Locus.adoc[轨迹]，因此它是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[辅助对象]。

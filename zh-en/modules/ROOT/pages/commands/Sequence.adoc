@@ -1,0 +1,132 @@
+:page-revisar:
+= Sequence Command / Sequence 命令
+:page-en: commands/Sequence
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+
+Sequence( <End Value > )::
+
+[.lang-en]
+  Creates a list of integers from 1 to the given end value.
+
+[.lang-zh]
+  创建从 1 到给定终值的整数列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Sequence(4)++` creates the list _{1, 2, 3, 4}_.
+* `++2^Sequence(4)++` creates the list _{2, 4, 8, 16}_.
+
+[.lang-zh]
+* `++Sequence(4)++` 创建列表 _{1, 2, 3, 4}_。
+* `++2^Sequence(4)++` 创建列表 _{2, 4, 8, 16}_。
+====
+
+
+Sequence( <Start value k >, <End value n > )::
+
+[.lang-en]
+  Creates a list of integers from _k_ to _n_ (increasing or decreasing).
+
+[.lang-zh]
+  创建从 _k_ 到 _n_ 的整数列表（递增或递减）。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Sequence(7,13)++` creates the list {_7, 8, 9, 10, 11, 12, 13_}
+* `++Sequence(18,14)++` creates the list {_18, 17, 16, 15, 14_}
+* `++Sequence(-5, 5)++` creates the list {_-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5_}.
+
+[.lang-zh]
+* `++Sequence(7,13)++` 创建列表 {_7, 8, 9, 10, 11, 12, 13_}
+* `++Sequence(18,14)++` 创建列表 {_18, 17, 16, 15, 14_}
+* `++Sequence(-5, 5)++` 创建列表 {_-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5_}。
+====
+
+[NOTE]
+====
+[.lang-en]
+This syntax can be further simplified: instead of using e.g. the formal `++Sequence(7,13)++` it is possible to obtain
+the same result by typing in the input bar `++7..13++` .
+
+[.lang-zh]
+此语法可以进一步简化：例如，不必使用正式的 `++Sequence(7,13)++`，可以在输入栏中输入 `++7..13++` 获得相同的结果。
+====
+
+Sequence( <Start value k>, <End value n>, <Increment> )::
+
+[.lang-en]
+  Creates a list of integers from _k_ to _n_ using the given increment.
+
+[.lang-zh]
+  使用给定的步长创建从 _k_ 到 _n_ 的整数列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Sequence(7,13,2)++` creates the list {7, 9, 11, 13}
+* `++Sequence(7,13,4)++` creates the list {7, 11}
+
+[.lang-zh]
+* `++Sequence(7,13,2)++` 创建列表 {7, 9, 11, 13}
+* `++Sequence(7,13,4)++` 创建列表 {7, 11}
+====
+
+Sequence( <Expression>, <Variable k>, <Start Value a>, <End Value b> )::
+
+[.lang-en]
+  Yields a list of objects created using the given expression and the index _k_ that ranges from start value _a_ to end
+  value _b_.
+
+[.lang-zh]
+  使用给定表达式和索引 _k_（从起始值 _a_ 到终止值 _b_）生成对象列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Sequence((2, k), k, 1, 5)++` creates a list of points whose _y_-coordinates range from 1 to 5: _{(2, 1), (2, 2),
+(2, 3), (2, 4), (2, 5)}_
+* `++Sequence(x^k, k, 1, 10)++` creates the list {_x, x², x³, x⁴, x⁵, x⁶, x⁷, x⁸, x⁹, x¹⁰_}
+
+[.lang-zh]
+* `++Sequence((2, k), k, 1, 5)++` 创建 _y_ 坐标从 1 到 5 的点列表：_{(2, 1), (2, 2),
+(2, 3), (2, 4), (2, 5)}_
+* `++Sequence(x^k, k, 1, 10)++` 创建列表 {_x, x², x³, x⁴, x⁵, x⁶, x⁷, x⁸, x⁹, x¹⁰_}
+====
+
+Sequence( <Expression>, <Variable k>, <Start Value a>, <End Value b>, <Increment> )::
+
+[.lang-en]
+  Yields a list of objects created using the given expression and the index _k_ that ranges from start value _a_ to end
+  value _b_ with given increment.
+
+[.lang-zh]
+  使用给定表达式和索引 _k_（从起始值 _a_ 到终止值 _b_，按给定步长递增）生成对象列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Sequence((2, k), k, 1, 3, 0.5)++` creates a list of points whose _y_-coordinates range from 1 to 3 with an
+increment of _0.5_: _{(2, 1), (2, 1.5), (2, 2), (2, 2.5), (2, 3)}_
+* `++Sequence(x^k, k, 1, 10, 2)++` creates the list {_x, x³, x⁵, x⁷, x⁹_}.
+
+[.lang-zh]
+* `++Sequence((2, k), k, 1, 3, 0.5)++` 创建 _y_ 坐标从 1 到 3、步长为 _0.5_ 的点列表：_{(2, 1), (2, 1.5), (2, 2), (2, 2.5), (2, 3)}_
+* `++Sequence(x^k, k, 1, 10, 2)++` 创建列表 {_x, x³, x⁵, x⁷, x⁹_}。
+====
+
+
+[NOTE]
+====
+[.lang-en]
+* Since the parameters _a_ and _b_ are dynamic you could use xref:/tools/Slider.adoc[slider] variables in both cases above as well.
+
+* See xref:/Lists.adoc[Lists] for more information on list operations.
+
+[.lang-zh]
+* 由于参数 _a_ 和 _b_ 是动态的，在上述两种情况下也可以使用 xref:/tools/Slider.adoc[滑动条] 变量。
+
+* 有关列表操作的更多信息，请参阅 xref:/Lists.adoc[列表]。
+====

@@ -1,0 +1,62 @@
+:page-revisar:
+= DotPlot Command / DotPlot 命令
+:page-en: commands/DotPlot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+DotPlot( <List of Raw Data> )::
+
+[.lang-en]
+  Returns a dot plot for the given list of numbers, as well as the list of the dot plot points. If a number _n_ appears
+  in the list of raw data _k_ times, the returned list contains points _(n, 1), (n, 2), ..., (n, k)_.
+
+[.lang-zh]
+  返回给定数值列表的点图以及点图中的点列表。如果数值 _n_ 在原始数据列表中出现 _k_ 次，则返回的列表包含点 _(n, 1), (n, 2), ..., (n, k)_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DotPlot({2, 5, 3, 4, 3, 5, 3})++` yields _{(2, 1), (3, 1), (3, 2), (3, 3), (4, 1), (5, 1), (5, 2)}_.
+
+[.lang-zh]
+`++DotPlot({2, 5, 3, 4, 3, 5, 3})++` 得到 _{(2, 1), (3, 1), (3, 2), (3, 3), (4, 1), (5, 1), (5, 2)}_。
+====
+
+DotPlot( <List of Raw Data>, <Stack Adjacent Dots (optional)>, <Scale Factor (optional)> )::
+
+[.lang-en]
+  Returns a dot plot for the given list of data, as well as the list of the dot plot points. If a data _n_ appears in
+  the list of raw data _k_ times, the returned list contains points _(n, 1), (n, 2),..., (n, k)_.
+  If you choose a _Scale Factor s_, the returned list contains points _(n, 1s), (n, 2s), ..., (n, ks)_.
+  _Stack Adjacent Dots_ means a Boolean Value (true or false): If you choose _true_, points (which are close to each
+  other) are stacked. If you choose _false_, the result will be the same as without _<Stack Adjacent Dots (optional)>_.
+
+[.lang-zh]
+  返回给定数据列表的点图以及点图中的点列表。如果数据 _n_ 在原始数据列表中出现 _k_ 次，则返回的列表包含点 _(n, 1), (n, 2),..., (n, k)_。
+  如果选择 _Scale Factor s_（缩放因子 s），则返回的列表包含点 _(n, 1s), (n, 2s), ..., (n, ks)_。
+  _Stack Adjacent Dots_ 是一个布尔值（true 或 false）：如果选择 _true_，相邻的点会堆叠在一起。如果选择 _false_，结果与不使用 _<Stack Adjacent Dots (optional)>_ 参数相同。
+
+[.lang-en]
+The command DotPlot will also work with a list of text.
+
+[.lang-zh]
+DotPlot 命令也可以处理文本列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++DotPlot({"Red", "Red", "Red", "Blue", "Blue"})++` yields _{(1, 1), (1, 2), (2, 1), (2, 2), (2, 3)}_.
+
+[.lang-zh]
+`++DotPlot({"Red", "Red", "Red", "Blue", "Blue"})++` 得到 _{(1, 1), (1, 2), (2, 1), (2, 2), (2, 3)}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If you use a list of text the DotPlot command will put the result in alphabetical order. (e.g. _Blue_ appears two times,
+_Red_ three times and B comes before R in the alphabet, so you get _(1, 1), (1, 2)_ for _Blue_ and _(2, 1), (2, 2), (2,
+3)_ for _Red_.)
+
+[.lang-zh]
+如果使用文本列表，DotPlot 命令会按字母顺序排列结果。（例如 _Blue_ 出现两次，_Red_ 出现三次，且字母表中 B 在 R 之前，因此 _Blue_ 对应 _(1, 1), (1, 2)_，_Red_ 对应 _(2, 1), (2, 2), (2, 3)_。）
+====

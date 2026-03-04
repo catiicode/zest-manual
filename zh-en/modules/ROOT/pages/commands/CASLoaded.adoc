@@ -1,0 +1,27 @@
+:page-revisar:
+= CASLoaded Command / CASLoaded 命令
+:page-en: commands/CASLoaded
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CASLoaded() ::
+
+[.lang-en]
+  Returns a boolean value: `true` if CAS commands were already loaded, `false` otherwise.
+  The value is dynamic (changes to `true` when CAS commands are loaded)
+
+[.lang-zh]
+  返回一个布尔值：如果 CAS 命令已加载则返回 `true`，否则返回 `false`。
+  该值是动态的（当 CAS 命令加载完成时变为 `true`）
+
+[NOTE]
+====
+[.lang-en]
+This commands is useful in the web version of GeoGebra where CAS commands are loaded with
+a delay after the app is started. You can use this command together with
+xref:Conditional_Visibility.adoc[Conditional Visibility] to hide some construction elements while
+CAS is loading.
+
+[.lang-zh]
+此命令在 GeoGebra 网页版中非常有用，因为在网页版中 CAS 命令会在应用启动后延迟加载。您可以将此命令与
+xref:Conditional_Visibility.adoc[条件可见性 (Conditional Visibility)] 结合使用，以便在 CAS 加载期间隐藏某些作图元素。
+====

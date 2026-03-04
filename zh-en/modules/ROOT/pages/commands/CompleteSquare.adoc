@@ -1,0 +1,40 @@
+:page-revisar:
+= CompleteSquare Command / CompleteSquare 命令
+:page-en: commands/CompleteSquare
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CompleteSquare( <Quadratic Function> )::
+
+[.lang-en]
+  Returns the quadratic function in the form: stem:[a (x - h)^2 + k].
+
+[.lang-zh]
+  将二次函数化为以下形式：stem:[a (x - h)^2 + k]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CompleteSquare(x^2 - 4x + 7)++` yields _1 (x - 2)^2^ + 3_.
+
+[.lang-zh]
+`++CompleteSquare(x^2 - 4x + 7)++` 得到 _1 (x - 2)^2^ + 3_。
+====
+
+== CAS Syntax
+
+CompleteSquare( <Quadratic Function> )::
+
+[.lang-en]
+  Returns the quadratic function in the form: stem:[a(x-h)^2+k].
+
+[.lang-zh]
+  将二次函数化为以下形式：stem:[a(x-h)^2+k]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++CompleteSquare(x^2 - 4x + 7)++` yields _(x - 2)^2^ + 3_.
+
+[.lang-zh]
+`++CompleteSquare(x^2 - 4x + 7)++` 得到 _(x - 2)^2^ + 3_。
+====

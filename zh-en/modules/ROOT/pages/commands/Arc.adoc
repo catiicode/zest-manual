@@ -1,0 +1,65 @@
+:page-revisar:
+= Arc Command / Arc 命令
+:page-en: commands/Arc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Arc( <Circle>, <Point M >, <Point N> )::
+
+[.lang-en]
+  Returns the directed arc (counterclockwise) of the given circle, with endpoints M and N.
+
+[.lang-zh]
+  返回给定圆的有向弧（逆时针），端点为 M 和 N。
+
+Arc( <Ellipse>, <Point M>, <Point N> )::
+
+[.lang-en]
+  Returns the directed arc (counterclockwise) of the given ellipse, with endpoints M and N.
+
+[.lang-zh]
+  返回给定椭圆的有向弧（逆时针），端点为 M 和 N。
+
+Arc( <Circle>, <Parameter Value>, <Parameter Value> )::
+
+[.lang-en]
+  Returns the circle arc of the given circle, whose endpoints are identified by the specified values of the parameter.
+
+[.lang-zh]
+  返回给定圆的圆弧，其端点由指定的参数值确定。
+
+[NOTE]
+====
+[.lang-en]
+Internally the following parametric forms are used:Circle: (_r_ cos(_t_), _r_ sin(_t_)) where _r_ is the circle's
+radius.
+
+[.lang-zh]
+内部使用以下参数形式：圆：(_r_ cos(_t_), _r_ sin(_t_))，其中 _r_ 是圆的半径。
+====
+
+Arc( <Ellipse>, <Parameter Value>, <Parameter Value> )::
+
+[.lang-en]
+  Returns the circle arc of the given ellipse, whose endpoints are identified by the specified values of the parameter.
+
+[.lang-zh]
+  返回给定椭圆的弧，其端点由指定的参数值确定。
+
+[NOTE]
+====
+[.lang-en]
+Internally the following parametric forms are used:Ellipse: (_a_ cos(_t_), _b_ sin(_t_)) where _a_ and _b_ are the
+lengths of the semimajor and semiminor axes.
+
+[.lang-zh]
+内部使用以下参数形式：椭圆：(_a_ cos(_t_), _b_ sin(_t_))，其中 _a_ 和 _b_ 分别是半长轴和半短轴的长度。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/CircumcircularArc.adoc[CircumcircularArc] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/CircumcircularArc.adoc[CircumcircularArc] 命令。
+====

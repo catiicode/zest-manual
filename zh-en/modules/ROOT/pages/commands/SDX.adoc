@@ -1,0 +1,21 @@
+:page-revisar:
+= SDX Command / SDX 命令
+:page-en: commands/SDX
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SDX( <List of Points> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Standard_deviation[standard deviation] of the _x_-coordinates of the points in the given xref:/Lists.adoc[list].
+
+[.lang-zh]
+  返回给定 xref:/Lists.adoc[列表] 中各点 _x_ 坐标的 https://en.wikipedia.org/wiki/Standard_deviation[标准差]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SDX({(1, 1), (2, 2), (3, 1), (3, 3), (4, 2), (3, -1)})++` yields _a = 0.94_.
+
+[.lang-zh]
+`++SDX({(1, 1), (2, 2), (3, 1), (3, 3), (4, 2), (3, -1)})++` 得到 _a = 0.94_。
+====

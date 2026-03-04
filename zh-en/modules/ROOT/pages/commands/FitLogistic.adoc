@@ -1,0 +1,41 @@
+:page-revisar:
+= FitLogistic Command / FitLogistic 命令
+:page-en: commands/FitLogistic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FitLogistic( <List of Points> )::
+
+[.lang-en]
+  Calculates the regression curve in the form stem:[\frac{a}{1+b e^{-kx}}].
+
+[.lang-zh]
+  计算形如 stem:[\frac{a}{1+b e^{-kx}}] 的回归曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitLogistic({(-6, 2), (0, 2), (3, 4), (3.4, 8)})++` yields stem:[ \frac{1.98}{1 - 0.03 e^{1x}}].
+
+[.lang-zh]
+`++FitLogistic({(-6, 2), (0, 2), (3, 4), (3.4, 8)})++` 得到 stem:[ \frac{1.98}{1 - 0.03 e^{1x}}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The first and last data points should be fairly close to the curve. The list should have at least 3 points, preferably
+more. All points should have positive y-coordinates
+* See also xref:/commands/Fit.adoc[Fit], xref:/commands/FitExp.adoc[FitExp], xref:/commands/FitGrowth.adoc[FitGrowth],
+xref:/commands/FitLine.adoc[FitLine], xref:/commands/FitLineX.adoc[FitLineX], xref:/commands/FitLog.adoc[FitLog],
+xref:/commands/FitPoly.adoc[FitPoly], xref:/commands/FitPow.adoc[FitPow] and xref:/commands/FitSin.adoc[FitSin].
+* If you work with big/small numbers, you should consider normalizing them for a more accurate result, see
+xref:/commands/Normalize.adoc[Normalize Command].
+
+[.lang-zh]
+* 第一个和最后一个数据点应尽可能接近曲线。列表中至少需要 3 个点，最好更多。所有点的 y 坐标应为正值。
+* 另请参阅 xref:/commands/Fit.adoc[Fit]、xref:/commands/FitExp.adoc[FitExp]、xref:/commands/FitGrowth.adoc[FitGrowth]、
+xref:/commands/FitLine.adoc[FitLine]、xref:/commands/FitLineX.adoc[FitLineX]、xref:/commands/FitLog.adoc[FitLog]、
+xref:/commands/FitPoly.adoc[FitPoly]、xref:/commands/FitPow.adoc[FitPow] 和 xref:/commands/FitSin.adoc[FitSin]。
+* 如果处理的数值很大或很小，建议先进行标准化以获得更精确的结果，参见
+xref:/commands/Normalize.adoc[Normalize 命令]。
+====

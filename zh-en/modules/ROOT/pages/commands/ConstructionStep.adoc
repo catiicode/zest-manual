@@ -1,0 +1,20 @@
+:page-revisar:
+= ConstructionStep Command / ConstructionStep 命令
+:page-en: commands/ConstructionStep
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ConstructionStep()::
+
+[.lang-en]
+  Returns the current xref:/Construction_Protocol.adoc[Construction Protocol] step as a number.
+
+[.lang-zh]
+  以数字形式返回当前的 xref:/Construction_Protocol.adoc[作图步骤 (Construction Protocol)] 步骤编号。
+
+ConstructionStep( <Object> )::
+
+[.lang-en]
+  Returns the xref:/Construction_Protocol.adoc[Construction Protocol] step for the given object as a number.
+
+[.lang-zh]
+  以数字形式返回给定对象在 xref:/Construction_Protocol.adoc[作图步骤 (Construction Protocol)] 中的步骤编号。

@@ -1,0 +1,115 @@
+:page-revisar:
+= SetImage Command / SetImage 命令
+:page-en: commands/SetImage
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetImage( <Object>, <Image> )::
+
+[.lang-en]
+  Fills the given object with an image.
+
+[.lang-zh]
+  用图片填充给定对象。
+
+[NOTE]
+====
+[.lang-en]
+The object needs to allow filling, e.g. polygons, closed conics, buttons...
+
+[.lang-zh]
+对象需要支持填充，例如多边形、封闭的圆锥曲线、按钮等...
+====
+
+SetImage( <Object>, <Text> )::
+
+[.lang-en]
+  Fills the object with one of the GeoGebra's predefined action images, identified by the texts listed below.
+
+[.lang-zh]
+  用 GeoGebra 预定义的动作图标之一填充对象，通过下方列出的文本标识。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SetImage(button1,"pause")++` shows the GeoGebra's predefined  Pause icon on button1.
+
+[.lang-zh]
+`++SetImage(button1,"pause")++` 在 button1 上显示 GeoGebra 预定义的暂停图标。
+====
+
+[NOTE]
+====
+[.lang-en]
+The current version of the command supports only button objects. The names of the images (Text parameter) need
+to be enclosed in " ".
+
+[.lang-zh]
+当前版本的命令仅支持按钮对象。图片名称（Text 参数）需要用 " " 括起来。
+====
+
+GeoGebra's predefined action images / GeoGebra 预定义的动作图标
+
+[width="100%",cols="50%,50%",options="header",]
+|===
+|Text / 文本 |Image / 图标
+|pause a|
+image:20px-Pause.svg.png[link,width=20,height=20]
+
+|play a|
+image:20px-Play.svg.png[link,width=20,height=20]
+
+|stop a|
+image:20px-Stop.svg.png[link,width=20,height=20]
+
+|replay a|
+image:20px-Replay.svg.png[link,width=20,height=20]
+
+|skip_next a|
+image:20px-Skip_next.svg.png[link,width=20,height=20]
+
+|skip_previous a|
+image:20px-Skip_previous.svg.png[link,width=20,height=20]
+
+|loop a|
+image:20px-Loop.svg.png[loop,width=20,height=20]
+
+|zoom_in a|
+image:20px-Zoom_in.svg.png[link,width=20,height=20]
+
+|zoom_out a|
+image:20px-Zoom_out.svg.png[link,width=20,height=20]
+
+|close a|
+image:20px-Close.svg.png[link,width=20,height=20]
+
+|arrow_up a|
+image:20px-Arrow_upward.svg.png[link,width=20,height=20]
+
+|arrow_down a|
+image:20px-Arrow_downward.svg.png[link,width=20,height=20]
+
+|arrow_forward a|
+image:20px-Arrowforward.svg.png[link,width=20,height=20]
+
+|arrow_back a|
+image:20px-Arrow_forward.svg.png[link,width=20,height=20]
+
+|fast_forward a|
+image:20px-Fast_forward.svg.png[link,width=20,height=20]
+
+|fast_rewind a|
+image:20px-Fast_rewind.svg.png[link,width=20,height=20]
+
+|zoom_to_fit a|
+image:20px-Zoom_to_fit.svg.png[link,width=20,height=20]
+
+|center_view a|
+image:20px-Filter_center_focus.svg.png[link,width=20,height=20]
+
+|help a|
+image:20px-Question_mark.svg.png[link,width=20,height=20]
+
+|settings a|
+image:20px-Settings.svg.png[link,width=20,height=20]
+
+|===

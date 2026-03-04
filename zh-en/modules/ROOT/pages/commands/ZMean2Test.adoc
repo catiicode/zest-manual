@@ -1,0 +1,35 @@
+:page-revisar:
+= ZMean2Test Command / ZMean2Test 命令
+:page-en: commands/ZMean2Test
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZMean2Test( <List of Sample Data 1>, <σ1>, <List of Sample Data 2>, <σ2>, <Tail> )::
+
+[.lang-en]
+  Performs a https://en.wikipedia.org/wiki/Z-test[Z test] of the difference between two population means using the given
+  lists of sample data and the population standard deviations. Tail has possible values "<", ">" , "≠" that determine
+  the following alternative hypotheses: +
+  "<" = difference in population means < 0 +
+  ">" = difference in population means > 0 +
+  "≠" = difference in population means ≠ 0
+
+[.lang-zh]
+  使用给定的样本数据列表和总体标准差，对两个总体均值之差执行 https://en.wikipedia.org/wiki/Z-test[Z 检验]。Tail 的可能值为 "<"、">"、"≠"，分别对应以下备择假设： +
+  "<" = 总体均值之差 < 0 +
+  ">" = 总体均值之差 > 0 +
+  "≠" = 总体均值之差 ≠ 0
+
+[.lang-en]
+Results are returned in list form as {Probability value, Z test statistic}.
+
+[.lang-zh]
+结果以列表形式返回：{概率值, Z 检验统计量}。
+
+ZMean2Test( <Sample Mean 1 >, <σ1>, <Sample Size 1>, <Sample Mean 2 >, <σ2>, <Sample Size 2>, <Tail> )::
+
+[.lang-en]
+  Performs a Z test of the difference between two population means using the given sample statistics and population
+  standard deviations. _Tail_ is defined as above.
+
+[.lang-zh]
+  使用给定的样本统计量和总体标准差，对两个总体均值之差执行 Z 检验。_Tail_ 的定义同上。

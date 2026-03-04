@@ -1,0 +1,36 @@
+:page-revisar:
+= LUDecomposition Command / LUDecomposition 命令
+:page-en: commands/LUDecomposition
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+LUDecomposition( <Matrix> )::
+
+[.lang-en]
+  Calculates the https://en.wikipedia.org/wiki/LU_decomposition[LU decomposition] of the given matrix.
+
+[.lang-zh]
+  计算给定矩阵的 https://en.wikipedia.org/wiki/LU_decomposition[LU 分解]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++LUDecomposition({{2,0},{1,1}})++` returns the matrices
+stem:[\begin{pmatrix}0&1\\1&0\end{pmatrix}],stem:[\begin{pmatrix}1&0\\2&1\end{pmatrix}] and
+stem:[\begin{pmatrix}1&1\\0&-2\end{pmatrix}].
+
+[.lang-zh]
+`++LUDecomposition({{2,0},{1,1}})++` 返回矩阵
+stem:[\begin{pmatrix}0&1\\1&0\end{pmatrix}]、stem:[\begin{pmatrix}1&0\\2&1\end{pmatrix}] 和
+stem:[\begin{pmatrix}1&1\\0&-2\end{pmatrix}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/QRDecomposition.adoc[QRDecomposition] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/QRDecomposition.adoc[QRDecomposition] 命令。
+====

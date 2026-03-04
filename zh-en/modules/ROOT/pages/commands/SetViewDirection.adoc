@@ -1,0 +1,76 @@
+:page-revisar:
+= SetViewDirection Command / SetViewDirection 命令
+:page-en: commands/SetViewDirection
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetViewDirection( <Direction> )::
+
+[.lang-en]
+  Sets the direction of the 3D view orientation depending on the given object.
+
+[.lang-zh]
+  根据给定对象设置三维视图的朝向方向。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SetViewDirection(Vector((0, 0, 1)))++`
+* `++SetViewDirection((0, 0, 1))++`
+* `++SetViewDirection(x + y + z = 1)++`
+
+[.lang-zh]
+* `++SetViewDirection(Vector((0, 0, 1)))++`
+* `++SetViewDirection((0, 0, 1))++`
+* `++SetViewDirection(x + y + z = 1)++`
+====
+
+SetViewDirection( )::
+
+[.lang-en]
+  Sets the direction of the 3D view orientation to the default position.
+
+[.lang-zh]
+  将三维视图的朝向方向重置为默认位置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SetViewDirection()++`
+
+[.lang-zh]
+`++SetViewDirection()++`
+====
+
+SetViewDirection( <Direction>, <Boolean animated> )::
+
+[.lang-en]
+  Sets the direction of the 3D view orientation depending on the given object, with optional animation.
+
+[.lang-zh]
+  根据给定对象设置三维视图的朝向方向，可选择是否使用动画效果。
+
+[EXAMPLE]
+====
+[.lang-en]
+In order to obtain the rotation of the 3D view, depending on the values of a previously created slider _α_, use the
+command `++SetViewDirection(Vector((1; α; -30°)), false)++` in the _OnUpdate_ scripting tab of slider _α_.
+
+[.lang-zh]
+若要根据先前创建的滑动条 _α_ 的值来旋转三维视图，请在滑动条 _α_ 的 _OnUpdate_ 脚本选项卡中使用命令 `++SetViewDirection(Vector((1; α; -30°)), false)++`。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The view direction can be set towards a line, segment, plane, etc.
+* If you do eg `++SetViewDirection(x + y + z = 1)++` twice then there are two possible outcomes and the _second_ one
+will rotate the view 180°. To avoid ambiguity use eg `++SetViewDirection(Vector((0, 0, 1)))++`
+* See also image:24px-Mode_viewinfrontof.png[Mode viewinfrontof.png,width=24,height=24]
+xref:/tools/View_in_front_of.adoc[View in front of] tool.
+
+[.lang-zh]
+* 视图方向可以设置为朝向直线、线段、平面等。
+* 如果执行两次 `++SetViewDirection(x + y + z = 1)++`，则有两种可能的结果，_第二次_会将视图旋转 180°。为避免歧义，请使用例如 `++SetViewDirection(Vector((0, 0, 1)))++`
+* 另请参阅 image:24px-Mode_viewinfrontof.png[Mode viewinfrontof.png,width=24,height=24]
+xref:/tools/View_in_front_of.adoc[正视] 工具。
+====

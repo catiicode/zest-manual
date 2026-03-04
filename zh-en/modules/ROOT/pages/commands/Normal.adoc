@@ -1,0 +1,59 @@
+:page-revisar:
+= Normal Command / Normal 命令
+:page-en: commands/Normal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Normal( <Mean>, <Standard Deviation>, <Variable Value> )::
+
+[.lang-en]
+  Evaluates the function stem:[\Phi \left(\frac{x- \mu}{\sigma} \right) ] at _variable value v_, where _Φ_ is the cumulative
+  distribution function of _N(0,1)_ with given _mean μ_ and _standard deviation σ_.
+
+[.lang-zh]
+  计算函数 stem:[\Phi \left(\frac{x- \mu}{\sigma} \right) ] 在__变量值 v__ 处的值，其中 _Φ_ 是具有给定__均值 μ__ 和__标准差 σ__ 的 _N(0,1)_ 的累积分布函数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Normal(2, 0.5, 1)++` yields _0.02_ in the image:16px-Menu_view_algebra.svg.png[links=,width=16,height=16]
+xref:/Algebra_View.adoc[Algebra View] and stem:[\frac{erf(-\sqrt{2})+1}{2}] in the
+image:16px-Menu_view_cas.svg.png[links=,width=16,height=16] xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+`++Normal(2, 0.5, 1)++` 在 image:16px-Menu_view_algebra.svg.png[links=,width=16,height=16]
+xref:/Algebra_View.adoc[代数区 (Algebra View)] 中得到 _0.02_，在
+image:16px-Menu_view_cas.svg.png[links=,width=16,height=16] xref:/CAS_View.adoc[CAS 运算区 (CAS View)] 中得到 stem:[\frac{erf(-\sqrt{2})+1}{2}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given value, that is the area under the normal distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值处的概率，即正态分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+Normal( <Mean>, <Standard Deviation>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, evaluates the cumulative distribution function of a https://en.wikipedia.org/wiki/Normal_distribution[normal distribution] with given _mean_ and _standard deviation_ at the given _variable value_, otherwise it evaluates the probability density function of the distribution at _variable value_.
+
+[.lang-zh]
+  若 _Cumulative = true_，则计算具有给定__均值__和__标准差__的 https://en.wikipedia.org/wiki/Normal_distribution[正态分布] 在给定__变量值__处的累积分布函数值；否则计算该分布在__变量值__处的概率密度函数值。
+
+Normal( <Mean>, <Standard Deviation>, <Variable Value u> , <Variable Value v>)::
+
+[.lang-en]
+  Computes the probability of a normal random variable in the interval [_u_, _v_], given the mean and the standard deviation. In other words, the syntax `Normal(_m_, _s_, _u_, _v_)` is equivalent to `Normal(_m_, _s_, _v_, true) - Normal(_m_, _s_, _u_, true)`
+
+[.lang-zh]
+  计算在给定均值和标准差下，正态随机变量在区间 [_u_, _v_] 内的概率。换言之，语法 `Normal(_m_, _s_, _u_, _v_)` 等价于 `Normal(_m_, _s_, _v_, true) - Normal(_m_, _s_, _u_, true)`
+
+Normal( <Mean>, <Standard Deviation>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of a normal distribution with given _mean_ and _standard deviation_, otherwise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  若 _Cumulative = true_，则创建具有给定__均值__和__标准差__的正态分布的累积分布函数 (cdf)；否则创建该分布的概率密度函数 (pdf)。

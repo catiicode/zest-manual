@@ -1,0 +1,39 @@
+:page-revisar:
+= Gamma Command / Gamma 命令
+:page-en: commands/Gamma
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Gamma( <Alpha>, <Beta>, <Variable Value> )::
+
+[.lang-en]
+  Calculates the value of the cumulative distribution function of a https://en.wikipedia.org/wiki/Gamma_distribution[Gamma distribution] at _variable value v_, i.e. the
+  probability _P(X ≤ v)_ where _X_ is a random variable with a Gamma distribution defined by the parameters _alpha_ and _beta_.
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/Gamma_distribution[Gamma 分布] 在 _变量值 v_ 处的累积分布函数值，即概率 _P(X ≤ v)_，其中 _X_ 是由参数 _alpha_ 和 _beta_ 定义的 Gamma 分布随机变量。
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given value, that is the area under the Gamma distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值处的概率，即 Gamma 分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+
+Gamma( <Alpha>, <Beta>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, calculates the value of the cumulative distribution function of a Gamma distribution with given _alpha_ and _beta_ at the given _variable value_, otherwise it calculates the probability density function of the distribution at _variable value_.
+
+[.lang-zh]
+  如果 _Cumulative = true_，计算具有给定 _alpha_ 和 _beta_ 的 Gamma 分布在给定 _variable value_ 处的累积分布函数值，否则计算该分布在 _variable value_ 处的概率密度函数值。
+
+Gamma( <Alpha>, <Beta>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of a Gamma distribution with given _alpha_ and _beta_, othewise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  如果 _Cumulative = true_，创建具有给定 _alpha_ 和 _beta_ 的 Gamma 分布的累积分布函数 (cdf)，否则创建该分布的概率密度函数 (pdf)。

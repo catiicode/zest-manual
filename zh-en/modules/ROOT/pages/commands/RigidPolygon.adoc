@@ -1,0 +1,41 @@
+:page-revisar:
+= RigidPolygon Command / RigidPolygon 命令
+:page-en: commands/RigidPolygon
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RigidPolygon( <Polygon> )::
+
+[.lang-en]
+  Creates a copy of any polygon that can only be translated by dragging its first vertex and rotated by dragging its
+  second vertex.
+
+[.lang-zh]
+  创建任意多边形的副本，只能通过拖动其第一个顶点进行平移，通过拖动其第二个顶点进行旋转。
+
+RigidPolygon( <Polygon>, <Offset x>, <Offset y> )::
+
+[.lang-en]
+  Creates a copy of any polygon with the given offset that can only be translated by dragging its first vertex and
+  rotated by dragging its second vertex.
+
+[.lang-zh]
+  创建具有给定偏移量的任意多边形的副本，只能通过拖动其第一个顶点进行平移，通过拖动其第二个顶点进行旋转。
+
+RigidPolygon( <Free Point>, ..., <Free Point> )::
+
+[.lang-en]
+  Creates polygon whose shape cannot be changed. This polygon can be translated by dragging its first vertex and rotated
+  by dragging its second vertex.
+
+[.lang-zh]
+  创建形状不可改变的多边形。该多边形可以通过拖动其第一个顶点进行平移，通过拖动其第二个顶点进行旋转。
+
+[NOTE]
+====
+[.lang-en]
+The copy will join in every change of the original polygon. If you want to change the shape of the copy, you have to
+change the original.
+
+[.lang-zh]
+副本会跟随原始多边形的每一次变化。如果要改变副本的形状，必须改变原始多边形。
+====

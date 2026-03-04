@@ -1,0 +1,24 @@
+= Spreadsheet Commands / 电子表格命令
+:page-en: commands/Spreadsheet_Commands
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+These commands are designed for referencing data from image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[Spreadsheet View] and copying data into it.
+--
+
+[.lang-zh]
+--
+这些命令用于从 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 引用数据以及向其中复制数据。
+--
+
+* xref:/commands/Cell.adoc[Cell]
+* xref:/commands/CellRange.adoc[CellRange]
+* xref:/commands/Column.adoc[Column]
+* xref:/commands/ColumnName.adoc[ColumnName]
+* xref:/commands/FillCells.adoc[FillCells]
+* xref:/commands/FillColumn.adoc[FillColumn]
+* xref:/commands/FillRow.adoc[FillRow]
+* xref:/commands/Row.adoc[Row]

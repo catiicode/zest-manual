@@ -1,0 +1,32 @@
+:page-revisar:
+= Ray Command / Ray 命令
+:page-en: commands/Ray
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Ray( <Start Point>, <Point> )::
+
+[.lang-en]
+  Creates a ray starting at a point through a point.
+
+[.lang-zh]
+  创建从一个点出发并经过另一个点的射线。
+
+Ray( <Start Point>, <Direction Vector> )::
+
+[.lang-en]
+  Creates a ray starting at the given point which has the direction vector.
+
+[.lang-zh]
+  创建从给定点出发且具有给定方向向量的射线。
+
+[NOTE]
+====
+[.lang-en]
+* When computing intersections with other objects, only intersections lying on the ray are considered. To change this,
+you can use xref:/tools/Intersect.adoc[Outlying Intersections] option.
+* See also image:24px-Mode_ray.svg.png[Mode ray.svg,width=24,height=24] xref:/tools/Ray.adoc[Ray] tool.
+
+[.lang-zh]
+* 在计算与其他对象的交点时，仅考虑位于射线上的交点。要更改此设置，可以使用 xref:/tools/Intersect.adoc[外部交点 (Outlying Intersections)] 选项。
+* 另请参阅 image:24px-Mode_ray.svg.png[Mode ray.svg,width=24,height=24] xref:/tools/Ray.adoc[射线 (Ray)] 工具。
+====

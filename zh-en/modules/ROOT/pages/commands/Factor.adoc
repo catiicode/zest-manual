@@ -1,0 +1,102 @@
+:page-revisar:
+= Factor Command / Factor 命令
+:page-en: commands/Factor
+:page-aliases: commands/Factorise.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] This command differs among variants of English:
+
+* Factor (US)
+* Factorise (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left] 此命令在不同英语变体中有所不同：
+
+* Factor（美式英语）
+* Factorise（英式英语 + 澳大利亚英语）
+====
+
+Factor( <Polynomial> )::
+
+[.lang-en]
+  Factors the polynomial.
+
+[.lang-zh]
+  对多项式进行因式分解。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Factor(x^2 + x - 6)++` yields _(x - 2) (x + 3)_.
+
+[.lang-zh]
+`++Factor(x^2 + x - 6)++` 得到 _(x - 2) (x + 3)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command needs to load the Computer Algebra System, so can be slow on some computers.
+
+[.lang-zh]
+此命令需要加载计算机代数系统，因此在某些计算机上可能较慢。
+====
+
+== CAS Syntax
+
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] you can also
+use the following syntax:
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，您还可以使用以下语法：
+
+Factor( <Number> )::
+
+[.lang-en]
+  Expresses a number in its prime factorization
+
+[.lang-zh]
+  将一个数表示为其质因数分解形式
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Factor(360)++` yields _2³ 3² 5_.
+
+[.lang-zh]
+`++Factor(360)++` 得到 _2³ 3² 5_。
+====
+
+Factor( <Expression>, <Variable> )::
+
+[.lang-en]
+  Factors an expression with respect to a given variable.
+
+[.lang-zh]
+  对给定变量进行表达式的因式分解。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Factor(x^2 - y^2, x)++` yields _(x - y) (x + y)_, the factorization of _x^2^ - y^2^_ with respect to _x_,
+* `++Factor(x^2 - y^2, y)++` yields _-(y - x) (y + x)_, the factorization of _x^2^ - y^2^_ with respect to _y_.
+
+[.lang-zh]
+* `++Factor(x^2 - y^2, x)++` 得到 _(x - y) (x + y)_，即 _x^2^ - y^2^_ 关于 _x_ 的因式分解，
+* `++Factor(x^2 - y^2, y)++` 得到 _-(y - x) (y + x)_，即 _x^2^ - y^2^_ 关于 _y_ 的因式分解。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command factors expressions over the https://en.wikipedia.org/wiki/Rational_number[Rational Numbers]. To factor over
+irrational real numbers, see the xref:/commands/IFactor.adoc[IFactor Command]. To factor over complex numbers, see the
+xref:/commands/CFactor.adoc[CFactor Command] and xref:/commands/CIFactor.adoc[CIFactor Command].
+
+[.lang-zh]
+此命令在 https://en.wikipedia.org/wiki/Rational_number[有理数] 范围内进行因式分解。若要在无理实数范围内分解，请参阅 xref:/commands/IFactor.adoc[IFactor 命令]。若要在复数范围内分解，请参阅 xref:/commands/CFactor.adoc[CFactor 命令] 和 xref:/commands/CIFactor.adoc[CIFactor 命令]。
+====

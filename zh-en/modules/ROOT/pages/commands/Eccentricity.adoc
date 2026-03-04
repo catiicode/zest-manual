@@ -1,0 +1,21 @@
+:page-revisar:
+= Eccentricity Command / Eccentricity 命令
+:page-en: commands/Eccentricity
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Eccentricity( <Conic> )::
+
+[.lang-en]
+  Calculates the eccentricity of the conic section.
+
+[.lang-zh]
+  计算圆锥曲线的离心率。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Eccentricity(x^2/9 + y^2/4 = 1)++` returns _a_ = 0.75
+
+[.lang-zh]
+`++Eccentricity(x^2/9 + y^2/4 = 1)++` 返回 _a_ = 0.75
+====

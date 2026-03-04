@@ -1,0 +1,32 @@
+:page-revisar:
+= SolveQuartic Command / SolveQuartic 命令
+:page-en: commands/SolveQuartic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+This page is about a feature that is supported only in link:https://beta.geogebra.org/cas[GeoGebra beta].
+
+[.lang-zh]
+此页面介绍的功能仅在 link:https://beta.geogebra.org/cas[GeoGebra 测试版] 中支持。
+====
+
+== CAS Syntax
+
+SolveQuartic( <Quartic Polynomial> )::
+
+[.lang-en]
+  Solves a given https://en.wikipedia.org/wiki/Quartic_function[quartic polynomial] and returns a list of all solutions.
+
+[.lang-zh]
+  求解给定的 https://en.wikipedia.org/wiki/Quartic_function[四次多项式]，并返回所有解的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SolveQuartic( x^4 + x^3 + x^2 + x )++` yields {0, -1, _i_, -_i_ }
+
+[.lang-zh]
+`++SolveQuartic( x^4 + x^3 + x^2 + x )++` 得到 {0, -1, _i_, -_i_ }
+====

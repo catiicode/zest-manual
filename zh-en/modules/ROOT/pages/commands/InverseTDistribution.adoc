@@ -1,0 +1,14 @@
+:page-revisar:
+= InverseTDistribution Command / InverseTDistribution 命令
+:page-en: commands/InverseTDistribution
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseTDistribution( <Degrees of Freedom>, <Probability> )::
+
+[.lang-en]
+  Evaluates at _p_ the inverse of the cumulative distribution function of a
+  https://en.wikipedia.org/wiki/T-distribution[t-distribution] with the given number of _degrees of freedom_. In other words, it finds _r_ such that _P(X≤r)=p_, where X is a random variable with a t-distribution. Probability
+  _p_ must be a value in the closed interval [0,1].
+
+[.lang-zh]
+  计算具有给定__自由度__的 https://en.wikipedia.org/wiki/T-distribution[t 分布] 的累积分布函数的逆函数在 _p_ 处的值。换言之，它求出满足 _P(X≤r)=p_ 的 _r_，其中 X 是服从 t 分布的随机变量。概率 _p_ 必须是闭区间 [0,1] 内的值。

@@ -1,0 +1,21 @@
+:page-revisar:
+= Row Command / Row 命令
+:page-en: commands/Row
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Row( <Spreadsheet Cell> )::
+
+[.lang-en]
+  Returns the row number of the xref:/Spreadsheet_View.adoc[spreadsheet] cell (starting at 1).
+
+[.lang-zh]
+  返回 xref:/Spreadsheet_View.adoc[电子表格] 单元格的行号（从 1 开始）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++r = Row(B3)++` yields _r = 3_.
+
+[.lang-zh]
+`++r = Row(B3)++` 得到 _r = 3_。
+====

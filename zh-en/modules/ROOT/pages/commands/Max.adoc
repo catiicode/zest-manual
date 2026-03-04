@@ -1,0 +1,155 @@
+:page-revisar:
+= Max Command / Max 命令
+:page-en: commands/Max
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Max( <List> )::
+
+[.lang-en]
+  Returns the maximum of the numbers within the list.
+
+[.lang-zh]
+  返回列表中数值的最大值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Max({-2, 12, -23, 17, 15})++` yields _17_.
+
+[.lang-zh]
+`++Max({-2, 12, -23, 17, 15})++` 得到 _17_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the input consists of non-numeric objects, then this command considers the numbers associated with those objects. If
+you have a list of segments for example, the command _Max( <List> )_ will yield the maximum segment length.
+
+[.lang-zh]
+如果输入由非数值对象组成，则此命令会考虑与这些对象关联的数值。例如，如果有一个线段列表，命令 _Max( <List> )_ 将返回最大线段长度。
+====
+
+Max( <Interval> )::
+
+[.lang-en]
+  Returns the upper bound of the interval.
+
+[.lang-zh]
+  返回区间的上界。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Max(2 < x < 3)++` yields _3_.
+
+[.lang-zh]
+`++Max(2 < x < 3)++` 得到 _3_。
+====
+
+[NOTE]
+====
+[.lang-en]
+Open and closed intervals are treated the same.
+
+[.lang-zh]
+开区间和闭区间的处理方式相同。
+====
+
+Max( <Number>, <Number> )::
+
+[.lang-en]
+  Returns the maximum of the two given numbers.
+
+[.lang-zh]
+  返回两个给定数值中的最大值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Max(12, 15)++` yields _15_.
+
+[.lang-zh]
+`++Max(12, 15)++` 得到 _15_。
+====
+
+
+Max( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Calculates (numerically) the *local* maximum point of the function in the given interval. The function should be
+  continuous and have only one _local_ maximum point in the interval (and no local minimum).
+
+[.lang-zh]
+  （数值方法）计算函数在给定区间内的 *局部* 最大值点。函数应是连续的，并且在区间内只有一个 _局部_ 最大值点（没有局部最小值）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Max(exp(x)x^2,-3,-1)++` creates the point (-2, 0.54134).
+
+[.lang-zh]
+`++Max(exp(x)x^2,-3,-1)++` 创建点 (-2, 0.54134)。
+====
+
+[NOTE]
+====
+[.lang-en]
+For polynomials you should use the xref:/commands/Extremum.adoc[Extremum Command].
+
+[.lang-zh]
+对于多项式，应使用 xref:/commands/Extremum.adoc[Extremum 命令]。
+====
+
+Max(<List of Data>, <List of Frequencies> )::
+
+[.lang-en]
+  Returns the maximum of the list of data with corresponding frequencies.
+
+[.lang-zh]
+  返回具有对应频率的数据列表中的最大值。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Max({1, 2, 3, 4, 5}, {5, 3, 4, 2, 0})++` yields 4, the highest number of the list whose frequency is greater than 0.
+
+[.lang-zh]
+`++Max({1, 2, 3, 4, 5}, {5, 3, 4, 2, 0})++` 得到 4，即列表中频率大于 0 的最大数值。
+====
+
+[NOTE]
+====
+[.lang-en]
+* If you want the maximum of two functions `++f(x)++` and `++g(x)++` then you can define
+`++(f(x) + g(x) + abs(f(x) - g(x)))/2++`
+* See also xref:/commands/Extremum.adoc[Extremum Command], xref:/commands/Min.adoc[Min Command] and
+xref:/tools/Function_Inspector.adoc[Function Inspector Tool].
+
+[.lang-zh]
+* 如果要求两个函数 `++f(x)++` 和 `++g(x)++` 的最大值，可以定义
+`++(f(x) + g(x) + abs(f(x) - g(x)))/2++`
+* 另请参阅 xref:/commands/Extremum.adoc[Extremum 命令]、xref:/commands/Min.adoc[Min 命令] 和
+xref:/tools/Function_Inspector.adoc[函数检查器工具]。
+====
+
+== CAS Syntax
+
+Max( <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Unlike in the Algebra View, this syntax will give the maximum over the interval, including endpoints
+
+[.lang-zh]
+  与代数视图不同，此语法将给出区间（包括端点）上的最大值
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Max(x^2,-1,2)++` yields the point _(2,4)_
+* `++Max(-x^2,-1,2)++` yields the point _(0,0)_
+
+[.lang-zh]
+* `++Max(x^2,-1,2)++` 得到点 _(2,4)_
+* `++Max(-x^2,-1,2)++` 得到点 _(0,0)_
+====

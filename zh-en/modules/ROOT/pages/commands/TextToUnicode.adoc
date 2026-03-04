@@ -1,0 +1,36 @@
+:page-revisar:
+= TextToUnicode Command / TextToUnicode 命令
+:page-en: commands/TextToUnicode
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TextToUnicode( "<Text>" )::
+
+[.lang-en]
+  Turns the text into a list of Unicode numbers, one for each character.
+
+[.lang-zh]
+  将文本转换为 Unicode 编号列表，每个字符对应一个编号。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++TextToUnicode("Some text")++` gives you the list of Unicode numbers _{83, 111, 109, 101, 32, 116, 101, 120, 116}_.
+* If _text1_ is _"hello"_, then `++TextToUnicode(text1)++` gives you the list of Unicode numbers _{104, 101, 108, 108,
+111}_.
+
+[.lang-zh]
+* `++TextToUnicode("Some text")++` 得到 Unicode 编号列表 _{83, 111, 109, 101, 32, 116, 101, 120, 116}_。
+* 如果 _text1_ 为 _"hello"_，则 `++TextToUnicode(text1)++` 得到 Unicode 编号列表 _{104, 101, 108, 108,
+111}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/UnicodeToText.adoc[UnicodeToText Command] and
+xref:/commands/LetterToUnicode.adoc[LetterToUnicode Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/UnicodeToText.adoc[UnicodeToText 命令] 和
+xref:/commands/LetterToUnicode.adoc[LetterToUnicode 命令]。
+====

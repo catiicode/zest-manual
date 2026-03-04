@@ -1,0 +1,73 @@
+:page-revisar:
+= Numeric Command / Numeric 命令
+:page-en: commands/Numeric
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+Numeric( <Expression> )::
+
+[.lang-en]
+  Tries to determine a numerical approximation of the given expression. The number of decimals depends on the global
+  rounding you choose in the xref:/Options_Menu.adoc[Options Menu].
+
+[.lang-zh]
+  尝试对给定表达式进行数值近似。小数位数取决于在 xref:/Options_Menu.adoc[选项菜单 (Options Menu)] 中选择的全局舍入设置。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Numeric(3 / 2)++` yields _1.5_.
+
+[.lang-zh]
+`++Numeric(3 / 2)++` 得到 _1.5_。
+====
+
+Numeric( <Expression>, <Significant Figures> )::
+
+[.lang-en]
+  Tries to determine a numerical approximation of the given expression, using the entered number of significant figures.
+
+[.lang-zh]
+  尝试对给定表达式进行数值近似，使用指定的有效数字位数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Numeric(sin(1), 20)++` yields _0.84147098480789650665_.
+
+[.lang-zh]
+`++Numeric(sin(1), 20)++` 得到 _0.84147098480789650665_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If you don't specify enough digits then you can get an apparently wrong answer due to
+http://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html[floating point cancelation].
+
+[.lang-zh]
+如果指定的有效数字位数不够，可能会因 http://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html[浮点抵消] 而得到看似错误的结果。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Numeric(-500000000/785398163*sin(785398163/500000000)*1258025227.19^2+500000000/785398163*1258025227.19^2,10)++` will
+give _4096_ but
+`++Numeric(-500000000/785398163*sin(785398163/500000000)*1258025227.19^2+500000000/785398163*1258025227.19^2,30)++` will
+give _0.318309886345536696694580314215_.
+
+[.lang-zh]
+`++Numeric(-500000000/785398163*sin(785398163/500000000)*1258025227.19^2+500000000/785398163*1258025227.19^2,10)++` 将得到 _4096_，但
+`++Numeric(-500000000/785398163*sin(785398163/500000000)*1258025227.19^2+500000000/785398163*1258025227.19^2,30)++` 将得到 _0.318309886345536696694580314215_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_numeric.svg.png[width=24,height=24] xref:/tools/Numeric.adoc[Numeric] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_numeric.svg.png[width=24,height=24] xref:/tools/Numeric.adoc[Numeric] 工具。
+====

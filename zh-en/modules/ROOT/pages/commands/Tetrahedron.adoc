@@ -1,0 +1,71 @@
+:page-revisar:
+= Tetrahedron Command / Tetrahedron 命令
+:page-en: commands/Tetrahedron
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Tetrahedron( <Equilateral Triangle> )::
+
+[.lang-en]
+  Creates a tetrahedron having as base the given equilateral triangle.
+
+[.lang-zh]
+  创建以给定等边三角形为底面的正四面体。
+
+Tetrahedron( <Point>, <Point>, <Direction> )::
+
+[.lang-en]
+  Creates a tetrahedron having the segment between the two points as an edge.
+  The other vertices are univocally determined by the given direction, that needs to be:
+  * a vector, a segment, a line, a ray *orthogonal* to the segment, or
+  * a polygon, a plane *parallel* to the segment.
+  The created tetrahedron will have:
+  * a face with the segment as an edge in a plane orthogonal to the given vector/segment/line/ray, or
+  * a face with the segment as an edge in a plane parallel to the polygon/plane.
+
+[.lang-zh]
+  创建以两点之间的线段为棱的正四面体。
+  其余顶点由给定方向唯一确定，该方向需要是：
+  * 与该线段**正交**的向量、线段、直线或射线，或
+  * 与该线段**平行**的多边形或平面。
+  所创建的正四面体将具有：
+  * 以该线段为棱的面，位于与给定向量/线段/直线/射线正交的平面内，或
+  * 以该线段为棱的面，位于与给定多边形/平面平行的平面内。
+
+Tetrahedron( <Point>, <Point>, <Point>)::
+
+[.lang-en]
+  Creates a tetrahedron with the three points of the first face. The points have to draw an equilateral triangle for the
+  tetrahedron to be defined.
+
+[.lang-zh]
+  创建以三个点为第一个面的正四面体。这三个点必须构成一个等边三角形，才能定义正四面体。
+
+Tetrahedron( <Point>, <Point>)::
+
+[.lang-en]
+  Creates a tetrahedron with the two points of the first face, and the third point automatically created on a circle, so
+  that the tetrahedron can rotate around its first edge.
+
+[.lang-zh]
+  创建以两个点为第一个面的正四面体，第三个点自动在圆上生成，使正四面体可以绕其第一条棱旋转。
+
+[NOTE]
+====
+[.lang-en]
+`Tetrahedron(A, B)` is a shortcut for `Tetrahedron(A, B, C)` with `C = Point(Circle(Midpoint(A, B), Distance(A, B) sqrt(3) /
+2, Segment(A, B)))`.
+
+[.lang-zh]
+`Tetrahedron(A, B)` 是 `Tetrahedron(A, B, C)` 的简写，其中 `C = Point(Circle(Midpoint(A, B), Distance(A, B) sqrt(3) /
+2, Segment(A, B)))`。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Cube.adoc[Cube], xref:/commands/Octahedron.adoc[Octahedron],
+xref:/commands/Icosahedron.adoc[Icosahedron], xref:/commands/Dodecahedron.adoc[Dodecahedron] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Cube.adoc[Cube]、xref:/commands/Octahedron.adoc[Octahedron]、xref:/commands/Icosahedron.adoc[Icosahedron]、xref:/commands/Dodecahedron.adoc[Dodecahedron] 命令。
+====

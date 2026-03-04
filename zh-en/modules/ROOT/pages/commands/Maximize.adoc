@@ -1,0 +1,72 @@
+:page-revisar:
+= Maximize Command / Maximize 命令
+:page-en: commands/Maximize
+:page-aliases: commands/Maximise.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* Maximize (US)
+* Maximise (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中拼写不同：
+
+* Maximize（美式英语）
+* Maximise（英式/澳式英语）
+====
+
+Maximize( <Dependent number>, <Free number> )::
+
+[.lang-en]
+  Calculates the free number which gives the maximal value of the dependent number. The free number must be a slider and
+  the slider interval will be used as the search interval. The relationship should be continuous and have only one
+  _local_ maximum point in the interval. If the construction is complicated, this command might return ? to avoid using
+  too much processor time.
+
+[.lang-zh]
+  计算使因变量取得最大值的自变量值。自变量必须是滑动条，滑动条区间将用作搜索区间。函数关系应为连续的，且在区间内只有一个局部最大值点。如果构造较复杂，此命令可能返回 ? 以避免占用过多处理器时间。
+
+[Example]
+====
+[.lang-en]
+Let _a_ be a slider in [0,10] and _t1_ the right triangle with vertices _C_=(_a_, 0), _A_=(0, 0) and _B_=(0,10 - _a_).
+`++Maximize(t1,a)++` gives 5, the value of _a_ that maximizes the area of _t1_.
+
+[.lang-zh]
+设 _a_ 为区间 [0,10] 上的滑动条，_t1_ 为顶点为 _C_=(_a_, 0)、_A_=(0, 0) 和 _B_=(0,10 - _a_) 的直角三角形。
+`++Maximize(t1,a)++` 得到 5，即使 _t1_ 面积最大化的 _a_ 值。
+====
+
+Maximize( <Dependent Number>, <Point on Path> )::
+
+[.lang-en]
+  Calculates the position of the point which gives the maximal value of the dependent number. The point must be a point on a path and the path will be used as the search interval. The relationship should be continuous and have only one local maximum point in the interval. If the construction is complicated, this command might return ? to avoid using too much processor time.
+
+[.lang-zh]
+  计算使因变量取得最大值的点的位置。该点必须是路径上的点，路径将用作搜索区间。函数关系应为连续的，且在区间内只有一个局部最大值点。如果构造较复杂，此命令可能返回 ? 以避免占用过多处理器时间。
+
+[Example]
+====
+[.lang-en]
+Let _c_ be a circle, _C_ a point on it and _D_ a point outside the circle. If _f_ = Segment(C,D) then `++Maximize(f,C)++` creates the point on _c_ having maximum distance from _D_.
+
+[.lang-zh]
+设 _c_ 为一个圆，_C_ 为圆上的一个点，_D_ 为圆外的一个点。若 _f_ = Segment(C,D)，则 `++Maximize(f,C)++` 创建圆 _c_ 上与 _D_ 距离最大的点。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Minimize.adoc[Minimize] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Minimize.adoc[Minimize] 命令。
+====

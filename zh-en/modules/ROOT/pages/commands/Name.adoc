@@ -1,0 +1,25 @@
+:page-revisar:
+= Name Command / Name 命令
+:page-en: commands/Name
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Name( <Object> )::
+
+[.lang-en]
+  Returns the name of an object as a text in the image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+  在 image:16px-Menu_view_graphics.svg.png[Menu view
+  graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中以文本形式返回对象的名称。
+
+[NOTE]
+====
+[.lang-en]
+* This command works properly only in dynamic text for objects (so that they work after objects are renamed).
+* The *Name* command is the opposite of the xref:/commands/Object.adoc[Object] command.
+
+[.lang-zh]
+* 此命令仅在对象的动态文本中才能正常工作（这样在对象重命名后仍然有效）。
+* *Name* 命令与 xref:/commands/Object.adoc[Object] 命令相反。
+====

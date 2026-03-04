@@ -1,0 +1,100 @@
+:page-revisar:
+= Midpoint Command / Midpoint 命令
+:page-en: commands/Midpoint
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Midpoint( <Segment> )::
+
+[.lang-en]
+  Returns the midpoint of the segment.
+
+[.lang-zh]
+  返回线段的中点。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++s = Segment((1, 1), (1, 5))++`. `++Midpoint(s)++` yields _(1, 3)_.
+
+[.lang-zh]
+设 `++s = Segment((1, 1), (1, 5))++`。`++Midpoint(s)++` 得到 _(1, 3)_。
+====
+
+Midpoint( <Conic> )::
+
+[.lang-en]
+  Returns the center of the conic.
+
+[.lang-zh]
+  返回圆锥曲线的中心。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Midpoint(x^2 + y^2 = 4)++` yields _(0, 0)_.
+
+[.lang-zh]
+`++Midpoint(x^2 + y^2 = 4)++` 得到 _(0, 0)_。
+====
+
+Midpoint( <Interval> )::
+
+[.lang-en]
+  Returns the midpoint of the interval (as number).
+
+[.lang-zh]
+  返回区间的中点（以数值形式）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Midpoint(2 < x < 4)++` yields _3_.
+
+[.lang-zh]
+`++Midpoint(2 < x < 4)++` 得到 _3_。
+====
+
+Midpoint( <Point>, <Point> )::
+
+[.lang-en]
+  Returns the midpoint of two points.
+
+[.lang-zh]
+  返回两点的中点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Midpoint((1, 1), (5, 1))++` yields _(3, 1)_.
+
+[.lang-zh]
+`++Midpoint((1, 1), (5, 1))++` 得到 _(3, 1)_。
+====
+
+Midpoint( <Quadric> )::
+
+[.lang-en]
+  Returns the midpoint of the given quadric (e.g. sphere, cone, etc.)
+
+[.lang-zh]
+  返回给定二次曲面的中心（例如球体、圆锥等）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Midpoint(x^2 + y^2 + z^2 = 1)++` yields _(0, 0, 0)_.
+
+[.lang-zh]
+`++Midpoint(x^2 + y^2 + z^2 = 1)++` 得到 _(0, 0, 0)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_midpoint.svg.png[Mode midpoint.svg,width=24,height=24]
+xref:/tools/Midpoint_or_Center.adoc[Midpoint or Center] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_midpoint.svg.png[Mode midpoint.svg,width=24,height=24]
+xref:/tools/Midpoint_or_Center.adoc[中点或中心 (Midpoint or Center)] 工具。
+====

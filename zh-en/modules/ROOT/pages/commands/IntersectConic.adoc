@@ -1,0 +1,38 @@
+:page-revisar:
+= IntersectConic Command / IntersectConic 命令
+:page-en: commands/IntersectConic
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IntersectConic( <Plane>, <Quadric> )::
+
+[.lang-en]
+  Intersects the plane with the quadric.
+
+[.lang-zh]
+  求平面与二次曲面的交线。
+
+IntersectConic( <Quadric>, <Quadric> )::
+
+[.lang-en]
+  Returns a conic defined in case where the intersection is actually a conic.
+
+[.lang-zh]
+  当交集实际上是圆锥曲线时，返回该圆锥曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IntersectConic(sphere1, sphere2)++` creates the intersection conic of two spheres.
+
+[.lang-zh]
+`++IntersectConic(sphere1, sphere2)++` 创建两个球体的交圆锥曲线。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Intersect.adoc[Intersect] and xref:/commands/IntersectPath.adoc[IntersectPath] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Intersect.adoc[Intersect] 和 xref:/commands/IntersectPath.adoc[IntersectPath] 命令。
+====

@@ -1,0 +1,52 @@
+:page-revisar:
+= Iteration Command / Iteration 命令
+:page-en: commands/Iteration
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Iteration( <Function>, <Start Value>, <Number of Iterations> )::
+
+[.lang-en]
+  Iterates the function _n_ times (_n_ = number of iterations) using the given start value.
+
+[.lang-zh]
+  使用给定的初始值对函数迭代 _n_ 次（_n_ = 迭代次数）。
+
+[EXAMPLE]
+====
+[.lang-en]
+* After defining `++f(x) = x^2++` the command `++Iteration(f, 3, 2)++` gives you the result (3^2^)^2^ = 81.
+* _Repeated addition_: To obtain the repeated addition of 7 to the number 3, define `++g(x) = x + 7++`, then
+`++Iteration(g, 3, 4)++` yields (((3+7) +7) +7) +7 = 31.
+
+[.lang-zh]
+* 定义 `++f(x) = x^2++` 后，命令 `++Iteration(f, 3, 2)++` 得到结果 (3^2^)^2^ = 81。
+* _重复加法_：要将数字 3 重复加 7，定义 `++g(x) = x + 7++`，则
+`++Iteration(g, 3, 4)++` 得到 (((3+7) +7) +7) +7 = 31。
+====
+
+Iteration( <Expression>, <Variable Name>, ..., <Start Values>, <Number of Iterations> )::
+
+[.lang-en]
+  Iterates the expression _n_ times (_n_ = number of iterations) using the given start value. The result is then the
+  last element of the output of xref:/commands/IterationList.adoc[IterationList Command], with the same parameters.
+
+[.lang-zh]
+  使用给定的初始值对表达式迭代 _n_ 次（_n_ = 迭代次数）。结果为使用相同参数的 xref:/commands/IterationList.adoc[IterationList 命令] 输出的最后一个元素。
+
+[EXAMPLE]
+====
+[.lang-en]
+ `++Iteration(a^2+1,a,{(1+ί)/(sqrt(2))},5)++` will do a repeated iteration on a complex number
+
+[.lang-zh]
+ `++Iteration(a^2+1,a,{(1+ί)/(sqrt(2))},5)++` 将对一个复数进行重复迭代
+====
+
+[NOTE]
+====
+[.lang-en]
+See xref:/commands/IterationList.adoc[IterationList Command] for further details.
+
+[.lang-zh]
+更多详情请参阅 xref:/commands/IterationList.adoc[IterationList 命令]。
+====

@@ -1,0 +1,47 @@
+:page-revisar:
+= Vector Command / Vector 命令
+:page-en: commands/Vector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Vector( <Point> )::
+
+[.lang-en]
+  Returns the position vector of the given point.
+
+[.lang-zh]
+  返回给定点的位置向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Vector((3, 2))++` yields _u = stem:[\begin{pmatrix}3\\2\end{pmatrix}]_.
+
+[.lang-zh]
+`++Vector((3, 2))++` 得到 _u = stem:[\begin{pmatrix}3\\2\end{pmatrix}]_。
+====
+
+Vector( <Start Point>, <End Point> )::
+
+[.lang-en]
+  Creates a vector from _Start Point_ to _End Point_.
+
+[.lang-zh]
+  创建从 _起点 (Start Point)_ 到 _终点 (End Point)_ 的向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Vector((1, 1), (3, 4))++` yields _u = stem:[\begin{pmatrix}2\\3\end{pmatrix}]_.
+
+[.lang-zh]
+`++Vector((1, 1), (3, 4))++` 得到 _u = stem:[\begin{pmatrix}2\\3\end{pmatrix}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_vector.svg.png[Mode vector.svg,width=24,height=24] xref:/tools/Vector.adoc[Vector] tool.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_vector.svg.png[Mode vector.svg,width=24,height=24] xref:/tools/Vector.adoc[向量 (Vector)] 工具。
+====

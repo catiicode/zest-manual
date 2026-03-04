@@ -1,0 +1,51 @@
+:page-revisar:
+= SetDecoration Command / SetDecoration 命令
+:page-en: commands/SetDecoration
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetDecoration( <Object>, <Number> )::
+
+[.lang-en]
+  Sets the decoration of the given object (see also the _Style_ tab in the _Properties_ window of the object). The
+  object must be an angle, a segment or a "fillable object". The second argument in the command is the numeric code of
+  the decoration / fill-style, as described in the following table.
+
+[.lang-zh]
+  设置给定对象的装饰样式（另请参阅对象 _属性_ 窗口中的 _样式_ 选项卡）。对象必须是角、线段或"可填充对象"。命令中的第二个参数是装饰/填充样式的数字代码，如下表所述。
+
+[cols=",,,",options="header",]
+|===
+|Value / 值 |Segment decoration / 线段装饰 |Angle decoration / 角装饰 |Fill-style / 填充样式
+|0 |Remove decoration / 移除装饰 |Remove decoration / 移除装饰 |Solid fill / 实心填充
+|1 |One tick / 一条刻度 |Two arcs / 两条弧线 |Hatched / 斜线填充
+|2 |Two ticks / 两条刻度 |Three arcs / 三条弧线 |Cross-hatched / 交叉线填充
+|3 |Three ticks / 三条刻度 |One tick / 一条刻度 |Chessboard / 棋盘格
+|4 |One arrow / 一个箭头 |Two ticks / 两条刻度 |Dotted / 点状填充
+|5 |Two arrows / 两个箭头 |Three ticks / 三条刻度 |Honeycomb / 蜂巢状
+|6 |Three arrows / 三个箭头 |Clockwise arrow / 顺时针箭头 |Brick / 砖块状
+|7 |(None) / （无） |Anticlockwise arrow / 逆时针箭头 |Weave pattern / 编织图案
+|===
+
+SetDecoration(<Segment>, <Number>, <Number>)::
+
+[.lang-en]
+  Sets the aspect of the line start and end of a segment. In order to view the decoration, it's necessary to hide the
+  two points that define the vertices of the segment. The segment decoration can also be set in the _Style_ tab of the
+  _Properties_ window of the segment. The first number used as command parameter defines the style of the line segment
+  start, and the second number sets the style of the line segment end, as described in the following table.
+
+[.lang-zh]
+  设置线段起点和终点的外观样式。为了查看装饰效果，需要隐藏定义线段端点的两个点。线段装饰也可以在线段 _属性_ 窗口的 _样式_ 选项卡中设置。作为命令参数的第一个数字定义线段起点的样式，第二个数字设置线段终点的样式，如下表所述。
+
+[cols=",",options="header",]
+|===
+|Value / 值 |Decoration / 装饰
+|0 |No decoration / 无装饰
+|1 |vertical bar / 竖线
+|2 |empty square / 空心方块
+|3 |filled square / 实心方块
+|4 |arrow / 箭头
+|5 |filled arrow / 实心箭头
+|6 |empty dot / 空心圆点
+|7 |filled dot / 实心圆点
+|===

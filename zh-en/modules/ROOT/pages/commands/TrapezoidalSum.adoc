@@ -1,0 +1,58 @@
+:page-revisar:
+= TrapezoidalSum Command / TrapezoidalSum 命令
+:page-en: commands/TrapezoidalSum
+:page-aliases: commands/TrapeziumSum.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* TrapezoidalSum (US)
+* TrapeziumSum (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* TrapezoidalSum（美式英语）
+* TrapeziumSum（英式英语 + 澳大利亚英语）
+====
+
+TrapezoidalSum( <Function>, <Start x-Value>, <End x-Value>, <Number of Trapezoids> )::
+
+[.lang-en]
+  Calculates the trapezoidal sum of the function in the interval [_Start x-Value, End x-Value_] using _n_ trapezoids.
+
+[.lang-zh]
+  使用 _n_ 个梯形计算函数在区间 [_Start x-Value, End x-Value_] 上的梯形和。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrapezoidalSum(x^2, -2, 3, 5)++` yields _12.5_.
+
+[.lang-zh]
+`++TrapezoidalSum(x^2, -2, 3, 5)++` 得到 _12.5_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command draws the trapezoids of the trapezoidal sum as well.
+
+* This command is designed as a visual aid so won't give accurate answers if the number of rectangles is too large.
+* See also the commands: xref:/commands/LowerSum.adoc[LowerSum], xref:/commands/LeftSum.adoc[LeftSum],
+xref:/commands/RectangleSum.adoc[RectangleSum] and xref:/commands/UpperSum.adoc[UpperSum].
+
+[.lang-zh]
+此命令同时绘制梯形和的梯形图形。
+
+* 此命令旨在作为可视化辅助工具，因此如果矩形数量过大，将不会给出精确结果。
+* 另请参阅以下命令：xref:/commands/LowerSum.adoc[LowerSum]、xref:/commands/LeftSum.adoc[LeftSum]、
+xref:/commands/RectangleSum.adoc[RectangleSum] 和 xref:/commands/UpperSum.adoc[UpperSum]。
+====

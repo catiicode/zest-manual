@@ -1,0 +1,62 @@
+:page-revisar:
+= Function Command / Function 命令
+:page-en: commands/Function
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Function( <List of Numbers> )::
+
+[.lang-en]
+  Yields the following function: The first two numbers determine the start _x_-value and the end _x_-value. The rest of
+  the numbers are the _y_-values of the function in between in equal distances.
+
+[.lang-zh]
+  生成以下函数：前两个数确定起始 _x_ 值和终止 _x_ 值。其余数值是函数在等距分布的各点处的 _y_ 值。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Function[{2, 4, 0, 1, 0, 1, 0}]++` yields a triangular wave between _x = 2_ and _x = 4_.
+* `++Function[{-3, 3, 0, 1, 2, 3, 4, 5}]++` yields a linear equation with slope _= 1_ between _x = -3_ and _x = 3_.
+
+[.lang-zh]
+* `++Function[{2, 4, 0, 1, 0, 1, 0}]++` 得到 _x = 2_ 到 _x = 4_ 之间的三角波函数。
+* `++Function[{-3, 3, 0, 1, 2, 3, 4, 5}]++` 得到 _x = -3_ 到 _x = 3_ 之间斜率 _= 1_ 的线性方程。
+====
+
+Function(Function, Start x-value, End x-value)::
+
+[.lang-en]
+  Restricts the visualization of the given function to the interval [_Start x-value_, _End x-value_].
+
+[.lang-zh]
+  将给定函数的图像显示限制在区间 [_Start x-value_, _End x-value_] 内。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Function(x + 2, 1, 2)++` restricts the visualization of the graph of the function _y_ = _x_ + 2 to the interval [1, 2].
+
+[.lang-zh]
+* `++Function(x + 2, 1, 2)++` 将函数 _y_ = _x_ + 2 的图像显示限制在区间 [1, 2] 内。
+====
+
+Function( <Expression>, <Parameter Variable 1>, <Start Value>, <End Value>, <Parameter Variable 2>, <Start Value>, <End Value> )::
+
+[.lang-en]
+  Restricts the visualization of the representative surface of a function of two variables in 3D space.
+
+[.lang-zh]
+  限制二元函数在三维空间中代表曲面的显示范围。
+
+[EXAMPLE]
+====
+[.lang-en]
+The expression `++a(x, y) = x + 0y++` creates a function of two variables, whose graph in 3D space is the
+*[.underline]#plane#* _z_ = _a_(_x_, _y_) = _x_.`++Function[u, u, 0, 3, v, 0, 2] ++` creates the function of two
+variables _b_(_u_, _v_) = _u_, whose graph in 3D space is the *[.underline]#rectangle#* Polygon[(0, 0, 0), (3, 0, 3),
+(3, 2, 3), (0, 2, 0)] contained in plane _z_ = _a_(_x_,_y_) = _x_.
+
+[.lang-zh]
+表达式 `++a(x, y) = x + 0y++` 创建一个二元函数，其在三维空间中的图像是 *[.underline]#平面#* _z_ = _a_(_x_, _y_) = _x_。`++Function[u, u, 0, 3, v, 0, 2] ++` 创建二元函数 _b_(_u_, _v_) = _u_，其在三维空间中的图像是包含在平面 _z_ = _a_(_x_,_y_) = _x_ 中的 *[.underline]#矩形#* Polygon[(0, 0, 0), (3, 0, 3),
+(3, 2, 3), (0, 2, 0)]。
+====

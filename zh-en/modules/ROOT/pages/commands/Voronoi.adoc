@@ -1,0 +1,13 @@
+:page-revisar:
+= Voronoi Command / Voronoi 命令
+:page-en: commands/Voronoi
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Voronoi( <List of Points> )::
+
+[.lang-en]
+  Draws the https://en.wikipedia.org/wiki/Voronoi_diagram[Voronoi diagram] for given list of points. Returned object is a
+  xref:/commands/Locus.adoc[locus], so it is xref:/Free_Dependent_and_Auxiliary_Objects.adoc[auxiliary].
+
+[.lang-zh]
+  绘制给定点列表的 https://en.wikipedia.org/wiki/Voronoi_diagram[Voronoi 图]。返回的对象是一个 xref:/commands/Locus.adoc[轨迹]，因此它是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[辅助对象]。

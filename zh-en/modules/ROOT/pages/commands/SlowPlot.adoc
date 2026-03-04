@@ -1,0 +1,24 @@
+:page-revisar:
+= SlowPlot Command / SlowPlot 命令
+:page-en: commands/SlowPlot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SlowPlot( <Function> )::
+
+[.lang-en]
+  Creates an animated graph of the given function, that is plotted from left to right. The animation is controlled by a
+  xref:/tools/Slider.adoc[slider], which is also created by this command.
+
+[.lang-zh]
+  创建给定函数的动画图形，从左到右逐步绘制。动画由一个 xref:/tools/Slider.adoc[滑动条] 控制，该滑动条也由此命令同时创建。
+
+SlowPlot( <Function >, <Boolean Repeat >)::
+
+[.lang-en]
+  Creates an animated graph of the given function, that is plotted from left to right. The animation is controlled by a
+  xref:/tools/Slider.adoc[slider], which is also created by this command: if _Repeat_ is _false_, the graph is plotted
+  only once - corresponding to the slider setting _Increasing (once)_, if _Repeat_ is _true_ or omitted, the graph is
+  plotted continuously - corresponding to the slider setting _Increasing_.
+
+[.lang-zh]
+  创建给定函数的动画图形，从左到右逐步绘制。动画由一个 xref:/tools/Slider.adoc[滑动条] 控制，该滑动条也由此命令同时创建：如果 _Repeat_ 为 _false_，则图形只绘制一次——对应滑动条设置 _递增（一次）_；如果 _Repeat_ 为 _true_ 或省略，则图形连续绘制——对应滑动条设置 _递增_。

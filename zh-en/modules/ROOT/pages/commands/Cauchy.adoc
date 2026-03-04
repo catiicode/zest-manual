@@ -1,0 +1,51 @@
+:page-revisar:
+= Cauchy Command / Cauchy 命令
+:page-en: commands/Cauchy
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Cauchy( <Median>, <Scale>, <Variable value> )::
+
+[.lang-en]
+  Calculates the value of the cumulative density function (cdf) at the given _variable value v_ of a https://en.wikipedia.org/wiki/Cauchy_distribution[Cauchy distribution], that is the probability _P(X≤v)_ where _X_ is a random variable of a Cauchy distribution of given parameters _median_ and _scale_.
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/Cauchy_distribution[Cauchy 分布] 在给定 _变量值 v_ 处的累积分布函数 (cdf) 值，即概率 _P(X≤v)_，其中 _X_ 是参数为 _median_ 和 _scale_ 的 Cauchy 分布随机变量。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Cauchy(1, 2, 3)++` yields _0.75_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] and _stem:[\frac{3}{4}]_ in the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+`++Cauchy(1, 2, 3)++` 在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图] 中得到 _0.75_，在
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中得到 _stem:[\frac{3}{4}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability for a given value, that is the area under the Cauchy distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值的概率，即 Cauchy 分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+Cauchy( <Median>, <Scale>, <Variable value>, <Boolean Cumulative>)::
+
+[.lang-en]
+  If _Cumulative_ is _true_, calculates the value of a cumulative distribution function of a Cauchy distribution at _variable value_, otherwise it calculates the value of the probability density function (pdf) at _variable value_ of the given Cauchy distribution of parameters _median_ and _scale_.
+
+[.lang-zh]
+  如果 _Cumulative_ 为 _true_，计算参数为 _median_ 和 _scale_ 的 Cauchy 分布在 _variable value_ 处的累积分布函数值，否则计算该 Cauchy 分布在 _variable value_ 处的概率密度函数 (pdf) 值。
+
+
+Cauchy( <Median>, <Scale>, x, <Boolean Cumulative>)::
+
+[.lang-en]
+  If _Cumulative_ is _true_, creates the cumulative distribution function of a Cauchy distribution, otherwise creates the probability density function of the given Cauchy distribution of parameters _median_ and _scale_.
+
+[.lang-zh]
+  如果 _Cumulative_ 为 _true_，创建 Cauchy 分布的累积分布函数，否则创建参数为 _median_ 和 _scale_ 的 Cauchy 分布的概率密度函数。

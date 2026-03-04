@@ -1,0 +1,12 @@
+:page-revisar:
+= SetLineThickness Command / SetLineThickness 命令
+:page-en: commands/SetLineThickness
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetLineThickness( <Object>, <Number> )::
+
+[.lang-en]
+  Sets the line thickness for the given object to stem:[\frac{N}2] pixels, where _N_ is the given number.
+
+[.lang-zh]
+  将给定对象的线条粗细设置为 stem:[\frac{N}2] 像素，其中 _N_ 为给定数字。

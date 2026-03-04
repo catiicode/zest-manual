@@ -1,0 +1,44 @@
+:page-revisar:
+= AreCongruent Command / AreCongruent 命令
+:page-en: commands/AreCongruent
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AreCongruent( <Object>, <Object> )::
+
+[.lang-en]
+  Decides if the objects are congruent.
+
+[.lang-zh]
+  判断这些对象是否全等。
+
+[.lang-en]
+Normally this command computes the result numerically. This behavior can be changed by using the
+xref:/commands/Prove.adoc[Prove] command.
+
+[.lang-zh]
+通常此命令以数值方式计算结果。可以通过使用 xref:/commands/Prove.adoc[Prove] 命令来更改此行为。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++AreCongruent(Circle((0, 0),1),x^2+y^2=1)++` and `++AreCongruent(Circle((1, 1),1),x^2+y^2=1)++` yield _true_ since the
+two circles have the same radius.
+
+[.lang-zh]
+`++AreCongruent(Circle((0, 0),1),x^2+y^2=1)++` 和 `++AreCongruent(Circle((1, 1),1),x^2+y^2=1)++` 都得到 _true_，因为这两个圆具有相同的半径。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/AreEqual.adoc[AreEqual], xref:/commands/AreCollinear.adoc[AreCollinear],
+xref:/commands/AreConcyclic.adoc[AreConcyclic], xref:/commands/AreConcurrent.adoc[AreConcurrent],
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular], xref:/commands/AreParallel.adoc[AreParallel],
+xref:/commands/IsTangent.adoc[IsTangent] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/AreEqual.adoc[AreEqual]、xref:/commands/AreCollinear.adoc[AreCollinear]、
+xref:/commands/AreConcyclic.adoc[AreConcyclic]、xref:/commands/AreConcurrent.adoc[AreConcurrent]、
+xref:/commands/ArePerpendicular.adoc[ArePerpendicular]、xref:/commands/AreParallel.adoc[AreParallel]、
+xref:/commands/IsTangent.adoc[IsTangent] 命令。
+====

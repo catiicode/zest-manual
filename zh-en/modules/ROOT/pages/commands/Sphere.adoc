@@ -1,0 +1,44 @@
+:page-revisar:
+= Sphere Command / Sphere 命令
+:page-en: commands/Sphere
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Sphere( <Point>, <Radius> )::
+
+[.lang-en]
+  Creates a sphere with center and radius.
+
+[.lang-zh]
+  创建具有给定圆心和半径的球体。
+
+Sphere( <Point>, <Point> )::
+
+[.lang-en]
+  Creates a sphere with center in the first point through the second point.
+
+[.lang-zh]
+  创建以第一个点为圆心、经过第二个点的球体。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Sphere((0, 0, 0), (1, 1, 1))++` yields _x² + y² + z² = 3_
+
+[.lang-zh]
+`++Sphere((0, 0, 0), (1, 1, 1))++` 得到 _x² + y² + z² = 3_
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:22px-Mode_sphere2.svg.png[Mode
+sphere2.svg,width=22,height=22]xref:/tools/Sphere_with_Center_through_Point.adoc[Sphere with Center through Point] Tool
+and image:22px-Mode_spherepointradius.svg.png[Mode spherepointradius.svg,width=22,height=22]
+xref:/tools/Sphere_with_Center_and_Radius.adoc[Sphere with Center and Radius] Tool.
+
+[.lang-zh]
+另请参阅 image:22px-Mode_sphere2.svg.png[Mode
+sphere2.svg,width=22,height=22]xref:/tools/Sphere_with_Center_through_Point.adoc[过圆心和一点的球体 (Sphere with Center through Point)] 工具和
+image:22px-Mode_spherepointradius.svg.png[Mode spherepointradius.svg,width=22,height=22]
+xref:/tools/Sphere_with_Center_and_Radius.adoc[过圆心和半径的球体 (Sphere with Center and Radius)] 工具。
+====

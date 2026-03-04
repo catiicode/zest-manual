@@ -1,0 +1,16 @@
+:page-revisar:
+= ShortestDistance Command / ShortestDistance 命令
+:page-en: commands/ShortestDistance
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ShortestDistance( <List of Segments>, <Start Point>, <End Point>, <Boolean Weighted> )::
+
+[.lang-en]
+  Finds shortest path between start point and endpoint in a https://en.wikipedia.org/wiki/Graph_(mathematics)[graph]
+  given by list of segments. If weighted is false,
+  https://en.wikipedia.org/wiki/Weighted_graph#Weighted_graphs_and_networks[weight] of each edge is supposed to be 1
+  (i.e. we are looking for the path with least number of edges), otherwise it is the length of given segment (we are
+  looking for the geometrically shortest path).
+
+[.lang-zh]
+  在由线段列表给出的 https://en.wikipedia.org/wiki/Graph_(mathematics)[图] 中，查找起点和终点之间的最短路径。如果 weighted 为 false，则每条边的 https://en.wikipedia.org/wiki/Weighted_graph#Weighted_graphs_and_networks[权重] 视为 1（即寻找边数最少的路径），否则权重为给定线段的长度（即寻找几何最短路径）。

@@ -1,0 +1,66 @@
+:page-revisar:
+= ShowGrid Command / ShowGrid 命令
+:page-en: commands/ShowGrid
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ShowGrid( )::
+
+[.lang-en]
+  Shows the grid in the active View.
+
+[.lang-zh]
+  在当前活动视图中显示网格。
+
+ShowGrid( <Boolean> )::
+
+[.lang-en]
+  Shows/hides the grid in the active View.
+
+[.lang-zh]
+  在当前活动视图中显示/隐藏网格。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ShowGrid(true)++` shows the grid in the active View.
+* `++ShowGrid(false)++` hides the grid in the active View.
+
+[.lang-zh]
+* `++ShowGrid(true)++` 在当前活动视图中显示网格。
+* `++ShowGrid(false)++` 在当前活动视图中隐藏网格。
+====
+
+ShowGrid( <View>, <Boolean> )::
+
+[.lang-en]
+  Shows/hides the grid in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _Graphics
+  View_ specified by the number 1 or 2 (or 3 for image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _3D View_).
+
+[.lang-zh]
+  在由数字 1 或 2 指定的 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _绘图区_ 中显示/隐藏网格（数字 3 表示 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _三维视图_）。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++ShowGrid(1, true)++` shows the grid in image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _Graphics View_.
+* `++ShowGrid(2, false)++` hides the grid in image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] _Graphics 2 View_.
+
+[.lang-zh]
+* `++ShowGrid(1, true)++` 在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] _绘图区_ 中显示网格。
+* `++ShowGrid(2, false)++` 在 image:16px-Menu_view_graphics2.svg.png[Menu view
+graphics2.svg,width=16,height=16] _绘图区 2_ 中隐藏网格。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/ShowAxes.adoc[ShowAxes command].
+
+[.lang-zh]
+另请参阅 xref:/commands/ShowAxes.adoc[ShowAxes 命令]。
+====

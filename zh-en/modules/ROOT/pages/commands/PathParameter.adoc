@@ -1,0 +1,111 @@
+:page-revisar:
+= PathParameter Command / PathParameter 命令
+:page-en: commands/PathParameter
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PathParameter( <Point On Path> )::
+
+[.lang-en]
+  Returns the parameter (i.e. a number ranging from _0_ to _1_) of the point that belongs to a
+  xref:/Geometric_Objects.adoc[path].
+
+[.lang-zh]
+  返回属于 xref:/Geometric_Objects.adoc[路径] 的点的参数（即一个从 _0_ 到 _1_ 的数值）。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++f(x) = x² + x - 1++` and  _A_ is a point attached to this function with coordinates (1,1) (you can create such point using the point on object tool or `A=Point(f)`, `SetCoords(A,1,1)` commands). Then `++PathParameter(A)++` yields _a
+= 0.47_.
+
+[.lang-zh]
+设 `++f(x) = x² + x - 1++`，_A_ 是附着在该函数上坐标为 (1,1) 的点（你可以使用对象上的点工具或 `A=Point(f)`、`SetCoords(A,1,1)` 命令创建该点）。则 `++PathParameter(A)++` 得到 _a
+= 0.47_。
+====
+
+[.lang-en]
+In the following table stem:[f(x)=\frac{x}{1+|x|}] is a function used to map all real numbers into interval (-1,1) and
+stem:[\phi(X,A,B)=\frac{\overrightarrow{AX}\cdot\overrightarrow{AB}}{|AB|^2}] is a linear map from line AB to reals
+which sends A to 0 and B to 1.
+
+[.lang-zh]
+在下表中，stem:[f(x)=\frac{x}{1+|x|}] 是一个将所有实数映射到区间 (-1,1) 的函数，
+stem:[\phi(X,A,B)=\frac{\overrightarrow{AX}\cdot\overrightarrow{AB}}{|AB|^2}] 是从直线 AB 到实数的线性映射，
+将 A 映射为 0，B 映射为 1。
+
+[.lang-en]
+--
+[cols=",",]
+|===
+
+|Line AB |stem:[\frac{f(\phi(X,A,B))+1}2]
+
+|Ray AB |stem:[f(\phi(X,A,B))]
+
+|Segment AB |stem:[\phi(X,A,B)]
+
+|Circle with center _C_ and radius _r_ |Point stem:[X=C+(r\cdot \cos(\alpha),r\cdot \sin(\alpha))], where stem:[\alpha\in \]-\pi,\pi\]] has path parameter stem:[\frac{\alpha+\pi}{2\pi}]
+
+|Ellipse with center _C_ and semiaxes stem:[\vec{a}], stem:[\vec{b}] |Point stem:[X=C+ \vec{a} \cdot \cos(\alpha) + \vec{b} \cdot \sin(\alpha) ] , where stem:[\alpha\in \]-\pi,\pi\]] has path parameter
+stem:[\frac{\alpha+\pi}{2\pi}]
+
+|Hyperbola |Point stem:[X = C \pm \vec{a} · \cosh(t) + \vec{b} · \sinh(t)] has path parameter stem:[ \frac{f(t)+1}{4}]
+or stem:[\frac{f(t)+3}{4}]
+
+|Parabola with vertex V and direction of axis stem:[\vec{v}]. |Point stem:[V+\frac{1}{2}p\cdot t^2\cdot
+\vec{v}+p\cdot t \cdot \vec{v}^{\perp}] has path parameter stem:[\frac{f(t)+1}2].
+
+|Polyline A~1~...A~n~ |If X lies on A~k~A~k+1~, path parameter of _X_ is stem:[\frac{k-1+\phi(X,A,B)}{n-1}]
+
+|Polygon A~1~...A~n~ |If X lies on A~k~A~k+1~ (using A~n+1~=A~1~), path parameter of _X_ is
+stem:[\frac{k-1+\phi(X,A,B)}{n}]
+
+|List of paths L={p~1~,...,p~n~} |If X lies on p~k~ and path parameter of X w.r.t. p~k~ is _t_, path parameter of _X_
+w.r.t._L_ is stem:[\frac{k-1+t}{n}]
+
+|List of points L={A~1~,...,A~n~} |Path parameter of A~k~ is stem:[\frac{k-1}{n}]. Point[L,t] returns
+stem:[A_{\lfloor tn\rfloor+1}].
+
+|Locus |
+
+|Implicit polynomial |No formula available.
+|===
+--
+
+[.lang-zh]
+--
+[cols=",",]
+|===
+
+|直线 AB |stem:[\frac{f(\phi(X,A,B))+1}2]
+
+|射线 AB |stem:[f(\phi(X,A,B))]
+
+|线段 AB |stem:[\phi(X,A,B)]
+
+|以 _C_ 为圆心、_r_ 为半径的圆 |点 stem:[X=C+(r\cdot \cos(\alpha),r\cdot \sin(\alpha))]，其中 stem:[\alpha\in \]-\pi,\pi\]] 的路径参数为 stem:[\frac{\alpha+\pi}{2\pi}]
+
+|以 _C_ 为中心、半轴为 stem:[\vec{a}]、stem:[\vec{b}] 的椭圆 |点 stem:[X=C+ \vec{a} \cdot \cos(\alpha) + \vec{b} \cdot \sin(\alpha) ]，其中 stem:[\alpha\in \]-\pi,\pi\]] 的路径参数为
+stem:[\frac{\alpha+\pi}{2\pi}]
+
+|双曲线 |点 stem:[X = C \pm \vec{a} · \cosh(t) + \vec{b} · \sinh(t)] 的路径参数为 stem:[ \frac{f(t)+1}{4}]
+或 stem:[\frac{f(t)+3}{4}]
+
+|以 V 为顶点、轴方向为 stem:[\vec{v}] 的抛物线 |点 stem:[V+\frac{1}{2}p\cdot t^2\cdot
+\vec{v}+p\cdot t \cdot \vec{v}^{\perp}] 的路径参数为 stem:[\frac{f(t)+1}2]。
+
+|折线 A~1~...A~n~ |若 X 在 A~k~A~k+1~ 上，则 _X_ 的路径参数为 stem:[\frac{k-1+\phi(X,A,B)}{n-1}]
+
+|多边形 A~1~...A~n~ |若 X 在 A~k~A~k+1~ 上（其中 A~n+1~=A~1~），则 _X_ 的路径参数为
+stem:[\frac{k-1+\phi(X,A,B)}{n}]
+
+|路径列表 L={p~1~,...,p~n~} |若 X 在 p~k~ 上且 X 关于 p~k~ 的路径参数为 _t_，则 _X_ 关于 _L_ 的路径参数为 stem:[\frac{k-1+t}{n}]
+
+|点列表 L={A~1~,...,A~n~} |A~k~ 的路径参数为 stem:[\frac{k-1}{n}]。Point[L,t] 返回
+stem:[A_{\lfloor tn\rfloor+1}]。
+
+|轨迹 |
+
+|隐式多项式 |无可用公式。
+|===
+--

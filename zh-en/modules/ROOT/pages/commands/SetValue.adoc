@@ -1,0 +1,67 @@
+:page-revisar:
+= SetValue Command / SetValue 命令
+:page-en: commands/SetValue
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetValue( <Boolean>, <0|1> )::
+
+[.lang-en]
+  Sets the state of a boolean / check box : 1 = true, 0 = false
+
+[.lang-zh]
+  设置布尔值/复选框的状态：1 = true，0 = false
+
+[EXAMPLE]
+====
+[.lang-en]
+If _b_ is a boolean, `++ SetValue(b,1)++` sets the boolean _b_ as _true_.
+
+[.lang-zh]
+如果 _b_ 是一个布尔值，`++ SetValue(b,1)++` 将布尔值 _b_ 设置为 _true_。
+====
+
+SetValue( <Object>, <Object> )::
+
+[.lang-en]
+  Let _A_ be the first and _B_ the second object. If _A_ is a xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free
+  object] or a xref:/Points_and_Vectors.adoc[Point] restricted to xref:/Geometric_Objects.adoc[Path or Region], its
+  value is set to current value of _B_ (i.e. _A_ doesn't change value if _B_ is changed afterwards).
+
+[.lang-zh]
+  设 _A_ 为第一个对象，_B_ 为第二个对象。如果 _A_ 是 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象] 或限制在 xref:/Geometric_Objects.adoc[路径或区域] 上的 xref:/Points_and_Vectors.adoc[点]，则其值将被设置为 _B_ 的当前值（即，之后更改 _B_ 不会影响 _A_ 的值）。
+
+[EXAMPLE]
+====
+[.lang-en]
+If _f_ is a function, `++SetValue(f, RandomElement({cos(x), 3x+2, ln(x)}))++` defines, at random, f as being one of the
+functions proposed in the list.
+
+[.lang-zh]
+如果 _f_ 是一个函数，`++SetValue(f, RandomElement({cos(x), 3x+2, ln(x)}))++` 会随机将 f 定义为列表中的某个函数。
+====
+
+SetValue( <List>, <Number>, <Object> )::
+
+[.lang-en]
+  Let _n_ be the _<Number>_. The command SetValue sets the n-th element of a free list to the current value of the
+  object. Number _n_ can be at most 1 + length of L.
+
+[.lang-zh]
+  设 _n_ 为 _<Number>_。SetValue 命令将自由列表的第 n 个元素设置为该对象的当前值。数字 _n_ 最大为 L 的长度 + 1。
+
+SetValue( <Dependent Object>, ? )::
+
+[.lang-en]
+  This is a special syntax that will set a dependent object to undefined without needing to fully redefine it using
+  `++=++`.
+
+[.lang-zh]
+  这是一种特殊语法，可以将因变对象设置为未定义状态，而无需使用 `++=++` 完全重新定义它。
+
+SetValue( <xref:/Action_Objects.adoc[drop-down list]>, <Number n > )::
+
+[.lang-en]
+  Set _n_ as xref:/commands/SelectedIndex.adoc[the index of the selected element] in the drop-down list.
+
+[.lang-zh]
+  将 _n_ 设置为下拉列表中 xref:/commands/SelectedIndex.adoc[所选元素的索引]。

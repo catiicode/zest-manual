@@ -1,0 +1,25 @@
+:page-revisar:
+= CurvatureVector Command / CurvatureVector 命令
+:page-en: commands/CurvatureVector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+CurvatureVector( <Point>, <Object> )::
+
+[.lang-en]
+  Yields the curvature vector of the object (function, curve, conic) in the given point.
+
+[.lang-zh]
+  返回对象（函数、曲线、圆锥曲线）在给定点处的曲率向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++CurvatureVector((0, 0), x^2)++` yields vector _(0, 2)_
+* `++CurvatureVector((0, 0), Curve(cos(t), sin(2t), t, 0, π))++` yields vector _(0, 0)_
+* `++CurvatureVector((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` yields vector _(0, -2)_
+
+[.lang-zh]
+* `++CurvatureVector((0, 0), x^2)++` 得到向量 _(0, 2)_
+* `++CurvatureVector((0, 0), Curve(cos(t), sin(2t), t, 0, π))++` 得到向量 _(0, 0)_
+* `++CurvatureVector((-1, 0), Conic({1, 1, 1, 2, 2, 3}))++` 得到向量 _(0, -2)_
+====

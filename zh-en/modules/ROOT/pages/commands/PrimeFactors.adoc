@@ -1,0 +1,53 @@
+:page-revisar:
+= PrimeFactors Command / PrimeFactors 命令
+:page-en: commands/PrimeFactors
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PrimeFactors( <Number> )::
+
+[.lang-en]
+  Returns the list of https://en.wikipedia.org/wiki/Prime_number[primes] whose product is equal to the given number.
+
+[.lang-zh]
+  返回乘积等于给定数的 https://en.wikipedia.org/wiki/Prime_number[素数] 列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++PrimeFactors(1024)++` yields _{2, 2, 2, 2, 2, 2, 2, 2, 2, 2}_.
+* `++PrimeFactors(42)++` yields _{2, 3, 7}_.
+
+[.lang-zh]
+* `++PrimeFactors(1024)++` 得到 _{2, 2, 2, 2, 2, 2, 2, 2, 2, 2}_。
+* `++PrimeFactors(42)++` 得到 _{2, 3, 7}_。
+====
+
+== CAS Syntax
+
+PrimeFactors( <Number> )::
+
+[.lang-en]
+  Returns the list of https://en.wikipedia.org/wiki/Prime_number[primes] whose product is equal to the given number.
+
+[.lang-zh]
+  返回乘积等于给定数的 https://en.wikipedia.org/wiki/Prime_number[素数] 列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++PrimeFactors(1024)++` yields _{2, 2, 2, 2, 2, 2, 2, 2, 2, 2}_.
+* `++PrimeFactors(42)++` yields _{2, 3, 7}_.
+
+[.lang-zh]
+* `++PrimeFactors(1024)++` 得到 _{2, 2, 2, 2, 2, 2, 2, 2, 2, 2}_。
+* `++PrimeFactors(42)++` 得到 _{2, 3, 7}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Factors.adoc[Factor] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Factors.adoc[Factor] 命令。
+====

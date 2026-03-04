@@ -1,0 +1,21 @@
+:page-revisar:
+= RootMeanSquare Command / RootMeanSquare 命令
+:page-en: commands/RootMeanSquare
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RootMeanSquare( <List of Numbers> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Root_mean_square[root mean square] of given list of numbers.
+
+[.lang-zh]
+  返回给定数值列表的 https://en.wikipedia.org/wiki/Root_mean_square[均方根]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RootMeanSquare({3, 4, 5, 3, 2, 3, 4})++` yields _3.5456_.
+
+[.lang-zh]
+`++RootMeanSquare({3, 4, 5, 3, 2, 3, 4})++` 得到 _3.5456_。
+====

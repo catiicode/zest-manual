@@ -1,0 +1,38 @@
+:page-revisar:
+= Append Command / Append 命令
+:page-en: commands/Append
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Append( <List>, <Object> )::
+
+[.lang-en]
+  Appends the object to the list and yields the results in a new list.
+
+[.lang-zh]
+  将对象追加到列表末尾，并在新列表中返回结果。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Append({1, 2, 3}, 4)++` creates the list _{1, 2, 3, 4}_.
+
+[.lang-zh]
+`++Append({1, 2, 3}, 4)++` 创建列表 _{1, 2, 3, 4}_。
+====
+
+Append( <Object>, <List> )::
+
+[.lang-en]
+  Appends the list to the object and yields the results in a new list.
+
+[.lang-zh]
+  将列表追加到对象之后，并在新列表中返回结果。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Append(4, {1, 2, 3})++` creates the list _{4, 1, 2, 3}_.
+
+[.lang-zh]
+`++Append(4, {1, 2, 3})++` 创建列表 _{4, 1, 2, 3}_。
+====

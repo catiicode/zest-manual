@@ -1,0 +1,103 @@
+:page-revisar:
+= UnitPerpendicularVector Command / UnitPerpendicularVector 命令
+:page-en: commands/UnitPerpendicularVector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+UnitPerpendicularVector( <Line>)::
+
+[.lang-en]
+  Returns the perpendicular vector with length 1 of the given line.
+
+[.lang-zh]
+  返回给定直线的单位垂直向量（长度为 1）。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++UnitPerpendicularVector(3x + 4y = 5)++` yields _stem:[\begin{pmatrix}0.6\\0.8\end{pmatrix}]_.
+
+[.lang-zh]
+`++UnitPerpendicularVector(3x + 4y = 5)++` 得到 _stem:[\begin{pmatrix}0.6\\0.8\end{pmatrix}]_。
+====
+
+UnitPerpendicularVector( <Segment> )::
+
+[.lang-en]
+  Returns the perpendicular vector with length 1 of the given segment.
+
+[.lang-zh]
+  返回给定线段的单位垂直向量（长度为 1）。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++s = Segment((1,1), (4,5))++`.
+
+`++UnitPerpendicularVector(s)++` yields _stem:[\begin{pmatrix}-0.8\\0.6\end{pmatrix}]_.
+
+[.lang-zh]
+设 `++s = Segment((1,1), (4,5))++`。
+
+`++UnitPerpendicularVector(s)++` 得到 _stem:[\begin{pmatrix}-0.8\\0.6\end{pmatrix}]_。
+====
+
+UnitPerpendicularVector( <Vector> )::
+
+[.lang-en]
+  Returns the perpendicular vector with length 1 of the given vector. The vector must be defined first.
+
+[.lang-zh]
+  返回给定向量的单位垂直向量（长度为 1）。该向量必须预先定义。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let v=stem:[\begin{pmatrix}3\\4\end{pmatrix}]. `++UnitPerpendicularVector(v)++` yields
+_stem:[\begin{pmatrix}-0.8\\0.6\end{pmatrix}]_.
+
+[.lang-zh]
+设 v=stem:[\begin{pmatrix}3\\4\end{pmatrix}]。`++UnitPerpendicularVector(v)++` 得到
+_stem:[\begin{pmatrix}-0.8\\0.6\end{pmatrix}]_。
+====
+
+
+== CAS Syntax / CAS 语法
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] vectors with
+undefined variables are also valid input.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，包含未定义变量的向量也是有效输入。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++UnitPerpendicularVector((a, b))++` yields _(stem:[\frac{-b}{\sqrt{a^2 +
+b^2}}],stem:[\frac{a}{\sqrt{a^2+ b^2}}])_.
+
+[.lang-zh]
+`++UnitPerpendicularVector((a, b))++` 得到 _(stem:[\frac{-b}{\sqrt{a^2 +
+b^2}}],stem:[\frac{a}{\sqrt{a^2+ b^2}}])_。
+====
+
+
+UnitPerpendicularVector( <Plane> )::
+
+[.lang-en]
+  Creates a unit vector orthogonal to the plane.
+
+[.lang-zh]
+  创建与平面正交的单位向量。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/PerpendicularVector.adoc[PerpendicularVector Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/PerpendicularVector.adoc[PerpendicularVector 命令]。
+====

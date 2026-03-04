@@ -1,0 +1,30 @@
+:page-revisar:
+= NDerivative Command / NDerivative 命令
+:page-en: commands/NDerivative
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+NDerivative( <Function> )::
+
+[.lang-en]
+  Plots the 1st derivative of the given function, calculated numerically.
+
+[.lang-zh]
+  绘制给定函数的一阶导数图像，通过数值方法计算。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++NDerivative(x^4+2x^3-2x+1)++` plots in _Graphics View_ the graph of the function f(x) = 4x^3^ + 6x^2^ - 2, which is the
+first derivative of the given function. However, the equation of the plotted function is not shown in _Algebra View_.
+
+[.lang-zh]
+`++NDerivative(x^4+2x^3-2x+1)++` 在_绘图区 (Graphics View)_ 中绘制函数 f(x) = 4x^3^ + 6x^2^ - 2 的图像，即给定函数的一阶导数。但所绘函数的方程不会显示在_代数区 (Algebra View)_ 中。
+====
+
+NDerivative( <Function>, <Order n> )::
+
+[.lang-en]
+  Plots the nth derivative of the given function, calculated numerically.
+
+[.lang-zh]
+  绘制给定函数的 n 阶导数图像，通过数值方法计算。

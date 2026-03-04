@@ -1,0 +1,50 @@
+:page-revisar:
+= FDistribution Command / FDistribution 命令
+:page-en: commands/FDistribution
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FDistribution( <Numerator Degrees of Freedom>, <Denominator Degrees of Freedom>, <Variable Value> )::
+
+[.lang-en]
+  Calculates the value of the cumulative distribution function of an https://en.wikipedia.org/wiki/F-distribution[F-distribution] at _variable value v_, i.e. the probability
+  _P(X≤v)_ where _X_ is a random variable with F-distribution with given _numerator_ and _denominator degrees of freedom_.
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/F-distribution[F 分布] 在 _变量值 v_ 处的累积分布函数值，即概率 _P(X≤v)_，其中 _X_ 是具有给定 _分子自由度_ 和 _分母自由度_ 的 F 分布随机变量。
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given value, that is the area under the F-distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值处的概率，即 F 分布曲线在给定 _x_ 坐标左侧的面积。
+====
+
+
+FDistribution( <Numerator Degrees of Freedom>, <Denominator Degrees of Freedom>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+ If _Cumulative = true_, calculates the value of the cumulative distribution function of an F-distribution with given _numerator_ and _denominator degrees of freedom_ at the given _variable value_, otherwise it calculates the probability density function of the F-distribution at _variable value_.
+
+[.lang-zh]
+ 如果 _Cumulative = true_，计算具有给定 _分子自由度_ 和 _分母自由度_ 的 F 分布在给定 _variable value_ 处的累积分布函数值，否则计算 F 分布在 _variable value_ 处的概率密度函数值。
+
+FDistribution( <Numerator Degrees of Freedom>, <Denominator Degrees of Freedom>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of an F-distribution with given _numerator_ and _denominator degrees of freedom_, othewise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  如果 _Cumulative = true_，创建具有给定 _分子自由度_ 和 _分母自由度_ 的 F 分布的累积分布函数 (cdf)，否则创建该分布的概率密度函数 (pdf)。
+
+[NOTE]
+====
+[.lang-en]
+This command is also available in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+此命令也可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图] 中使用。
+====

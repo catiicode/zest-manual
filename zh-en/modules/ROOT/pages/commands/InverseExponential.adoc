@@ -1,0 +1,18 @@
+:page-revisar:
+= InverseExponential Command / InverseExponential 命令
+:page-en: commands/InverseExponential
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseExponential( <Lambda>, <Probability> )::
+
+[.lang-en]
+  Computes the inverse of the cumulative distribution function of an
+  https://en.wikipedia.org/wiki/Exponential_distribution[Exponential distribution] at probability _p_, where the
+  Exponential distribution is defined by the given parameter _lambda_.
+  In other words, finds _t_ such that _P(X ≤ t) = p_, where _X_ is an Exponential random variable.
+  Probability _p_ must be a value in the closed interval [0,1].
+
+[.lang-zh]
+  计算由给定参数 _lambda_ 定义的 https://en.wikipedia.org/wiki/Exponential_distribution[指数分布] 在概率 _p_ 处的累积分布函数的逆函数值。
+  换言之，找到 _t_ 使得 _P(X ≤ t) = p_，其中 _X_ 是指数分布随机变量。
+  概率 _p_ 必须是闭区间 [0,1] 内的值。

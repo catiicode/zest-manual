@@ -1,0 +1,23 @@
+:page-revisar:
+= InputBox Command / InputBox 命令
+:page-en: commands/InputBox
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InputBox( <Linked Object> )::
+
+[.lang-en]
+  Create a new xref:/Action_Objects.adoc[Input Box] and associate a Linked Object with it.
+
+[.lang-zh]
+  创建一个新的 xref:/Action_Objects.adoc[输入框 (Input Box)] 并将一个关联对象与之关联。
+
+[NOTE]
+====
+[.lang-en]
+See also image:23px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=23,height=23]
+xref:/tools/Input_Box.adoc[Input Box Tool].
+
+[.lang-zh]
+另请参阅 image:23px-Mode_textfieldaction.svg.png[Mode textfieldaction.svg,width=23,height=23]
+xref:/tools/Input_Box.adoc[输入框 (Input Box)] 工具。
+====

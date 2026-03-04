@@ -1,0 +1,70 @@
+:page-revisar:
+= TrigCombine Command / TrigCombine 命令
+:page-en: commands/TrigCombine
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TrigCombine( <Expression> )::
+
+[.lang-en]
+  Combines products of trigonometric terms into sums, or combines sums of trigonometric terms into an expression containing only a trigonometric function.
+
+[.lang-zh]
+  将三角函数项的乘积合并为和，或将三角函数项的和合并为仅包含一个三角函数的表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++TrigCombine(sin(x) cos(3x))++` gives stem:[\frac{1}{2} \sin \left( 4 x \right) - \frac{1}{2} \sin \left( 2 x \right)]
+* `++TrigCombine(sin(x) + cos(x))++` gives stem:[\sqrt{2} \cos \left( x - \frac{1}{4} \pi \right)].
+
+[.lang-zh]
+* `++TrigCombine(sin(x) cos(3x))++` 得到 stem:[\frac{1}{2} \sin \left( 4 x \right) - \frac{1}{2} \sin \left( 2 x \right)]
+* `++TrigCombine(sin(x) + cos(x))++` 得到 stem:[\sqrt{2} \cos \left( x - \frac{1}{4} \pi \right)]。
+====
+
+TrigCombine( <Expression>, <Target Function> )::
+
+[.lang-en]
+  Combines the terms of a trigonometric expression into an equivalent expression, containing only the given target function.
+
+[.lang-zh]
+  将三角表达式的各项合并为仅包含给定目标函数的等价表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigCombine(sin(x) + cos(x), sin(x))++` gives stem:[\sqrt{2} \sin \left( x + \frac{1}{4} \pi \right)].
+
+[.lang-zh]
+`++TrigCombine(sin(x) + cos(x), sin(x))++` 得到 stem:[\sqrt{2} \sin \left( x + \frac{1}{4} \pi \right)]。
+====
+
+[NOTE]
+====
+[.lang-en]
+* In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] undefined
+variables can be used as well.
+
+[.lang-zh]
+* 在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中也可以使用未定义的变量。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TrigCombine(sin(p) cos(3p))++` gives stem:[\frac{1}{2} \sin \left( 4 p \right) - \frac{1}{2} \sin \left( 2 p \right)].
+
+[.lang-zh]
+`++TrigCombine(sin(p) cos(3p))++` 得到 stem:[\frac{1}{2} \sin \left( 4 p \right) - \frac{1}{2} \sin \left( 2 p \right)]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/TrigExpand.adoc[TrigExpand Command] and xref:/commands/TrigSimplify.adoc[TrigSimplify
+Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/TrigExpand.adoc[TrigExpand 命令] 和 xref:/commands/TrigSimplify.adoc[TrigSimplify
+命令]。
+====

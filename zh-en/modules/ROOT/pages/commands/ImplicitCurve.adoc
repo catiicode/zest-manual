@@ -1,0 +1,21 @@
+:page-revisar:
+= ImplicitCurve Command / ImplicitCurve 命令
+:page-en: commands/ImplicitCurve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ImplicitCurve( <List of Points> )::
+
+[.lang-en]
+  Creates xref:/Curves.adoc[implicit curve] through given set of points. The length of the list must be
+  stem:[\frac{n(n+3)}2] for implicit curve of degree stem:[n].
+
+[.lang-zh]
+  通过给定的点集创建 xref:/Curves.adoc[隐式曲线]。对于 stem:[n] 次隐式曲线，列表长度必须为 stem:[\frac{n(n+3)}2]。
+
+ImplicitCurve( <f(x,y)> )::
+
+[.lang-en]
+  Creates the xref:/Curves.adoc[implicit curve] f(x,y) = 0.
+
+[.lang-zh]
+  创建隐式曲线 f(x,y) = 0，即满足方程 xref:/Curves.adoc[f(x,y) = 0] 的曲线。

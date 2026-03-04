@@ -1,0 +1,21 @@
+:page-revisar:
+= SampleSDY Command / SampleSDY 命令
+:page-en: commands/SampleSDY
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SampleSDY( <List of Points> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Standard_deviation#Estimation[sample standard deviation] of the _y_-coordinates of the xref:/Points_and_Vectors.adoc[points] in the given xref:/Lists.adoc[list].
+
+[.lang-zh]
+  返回给定 xref:/Lists.adoc[列表] 中 xref:/Points_and_Vectors.adoc[点] 的 _y_ 坐标的 https://en.wikipedia.org/wiki/Standard_deviation#Estimation[样本标准差]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SampleSDY({(2, 3), (1, 5), (3, 6), (4, 2), (1, 1), (2, 5)})++` yields _a = 1.97_.
+
+[.lang-zh]
+`++SampleSDY({(2, 3), (1, 5), (3, 6), (4, 2), (1, 1), (2, 5)})++` 得到 _a = 1.97_。
+====

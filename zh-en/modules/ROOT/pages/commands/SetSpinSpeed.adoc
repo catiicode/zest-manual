@@ -1,0 +1,25 @@
+:page-revisar:
+= SetSpinSpeed Command / SetSpinSpeed 命令
+:page-en: commands/SetSpinSpeed
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetSpinSpeed( <Number> )::
+
+[.lang-en]
+  Sets the rotational speed of image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _xref:/3D_Graphics_View.adoc[3D view]_ about the axis currently displayed in vertical
+  position. The sign and value of the entered _Number_ define the rotation as follows:
+
+[.lang-zh]
+  设置 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+  3Dgraphics.svg,width=16,height=16] _xref:/3D_Graphics_View.adoc[三维视图]_ 围绕当前显示在垂直位置的轴的旋转速度。输入的 _Number_ 的符号和数值定义旋转方式如下：
+
+[.lang-en]
+* if _Number_ is _greater than 1_, then the _3D view_ rotates counter clockwise.
+* if _Number_ is _less than -1_, then the _3D view_ rotates clockwise.
+* if _Number_ is _between -1 and 1_ then the rotation will be cancelled.
+
+[.lang-zh]
+* 如果 _Number_ _大于 1_，则_三维视图_逆时针旋转。
+* 如果 _Number_ _小于 -1_，则_三维视图_顺时针旋转。
+* 如果 _Number_ _介于 -1 和 1 之间_，则取消旋转。

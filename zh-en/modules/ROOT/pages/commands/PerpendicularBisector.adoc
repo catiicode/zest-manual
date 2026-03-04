@@ -1,0 +1,41 @@
+:page-revisar:
+= PerpendicularBisector Command / PerpendicularBisector 命令
+:page-en: commands/PerpendicularBisector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PerpendicularBisector( <Segment> )::
+
+[.lang-en]
+  Yields the perpendicular bisector of a segment.
+
+[.lang-zh]
+  返回线段的垂直平分线（中垂线）。
+
+PerpendicularBisector( <Point>, <Point> )::
+
+[.lang-en]
+  Yields the perpendicular bisector of a line segment between two points.
+
+[.lang-zh]
+  返回两点之间线段的垂直平分线（中垂线）。
+
+PerpendicularBisector( <Point>, <Point>, <Direction>)::
+
+[.lang-en]
+  Yields the perpendicular bisector of a line segment between two points which is perpendicular to the direction.
+  <Direction> can either be a vector, an axis, a line or a segment.
+
+[.lang-zh]
+  返回两点之间线段的垂直平分线，该垂直平分线垂直于给定方向。
+  <Direction>（方向）可以是向量、坐标轴、直线或线段。
+
+[NOTE]
+====
+[.lang-en]
+See also image:22px-Mode_linebisector.svg.png[Mode linebisector.svg,width=22,height=22]
+xref:/tools/Perpendicular_Bisector.adoc[Perpendicular Bisector] tool.
+
+[.lang-zh]
+另请参阅 image:22px-Mode_linebisector.svg.png[Mode linebisector.svg,width=22,height=22]
+xref:/tools/Perpendicular_Bisector.adoc[垂直平分线 (Perpendicular Bisector)] 工具。
+====

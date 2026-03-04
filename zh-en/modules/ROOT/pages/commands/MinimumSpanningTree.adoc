@@ -1,0 +1,13 @@
+:page-revisar:
+= MinimumSpanningTree Command / MinimumSpanningTree 命令
+:page-en: commands/MinimumSpanningTree
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+MinimumSpanningTree( <List of Points> )::
+
+[.lang-en]
+  Returns the minimum spanning tree of a complete graph on given vertices in which weight of edge _(u,v)_ is the
+  Euclidian distance between _u_ and _v_. The resulting object is a xref:./Locus.adoc[locus].
+
+[.lang-zh]
+  返回以给定顶点构成的完全图的最小生成树，其中边 _(u,v)_ 的权重为 _u_ 和 _v_ 之间的欧几里得距离。结果对象是一个 xref:./Locus.adoc[轨迹]。

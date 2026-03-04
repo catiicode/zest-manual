@@ -1,0 +1,47 @@
+:page-revisar:
+= Quartile3 Command / Quartile3 命令
+:page-en: commands/Quartile3
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Quartile3( <List of Raw Data> )::
+
+[.lang-en]
+  Determines the upper quartile of the list elements.
+
+[.lang-zh]
+  求列表元素的上四分位数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Quartile3({1, 2, 3, 4})++` yields _3.5_.
+
+[.lang-zh]
+`++Quartile3({1, 2, 3, 4})++` 得到 _3.5_。
+====
+
+Quartile3( <List of Numbers>, <List of Frequencies> )::
+
+[.lang-en]
+  Determines the upper quartile of the list elements considering the frequencies.
+
+[.lang-zh]
+  根据频率求列表元素的上四分位数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Quartile3({1, 2, 3, 4}, {3, 2, 4, 2})++` yields _3_.
+
+[.lang-zh]
+`++Quartile3({1, 2, 3, 4}, {3, 2, 4, 2})++` 得到 _3_。
+====
+
+[NOTE]
+====
+[.lang-en]
+GeoGebra uses the *Moore & McCabe (2002)* method to calculate quartiles, see https://mathworld.wolfram.com/Quartile.html
+
+[.lang-zh]
+GeoGebra 使用 *Moore & McCabe (2002)* 方法计算四分位数，参见 https://mathworld.wolfram.com/Quartile.html
+====

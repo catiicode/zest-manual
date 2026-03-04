@@ -1,0 +1,56 @@
+:page-revisar:
+= Segment Command / Segment 命令
+:page-en: commands/Segment
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:64px-Globe.png[Globe.png,width=64,height=64]
+
+a|
+[.lang-en]
+This command differs among variants of English:
+
+* Interval (Aus)
+* Segment (UK + US)
+
+[.lang-zh]
+此命令在不同英语变体中名称不同：
+
+* Interval（澳大利亚）
+* Segment（英国 + 美国）
+
+|===
+
+Segment( <Point>, <Point> )::
+
+[.lang-en]
+  Creates a segment between two points.
+
+[.lang-zh]
+  创建连接两点的线段。
+
+Segment( <Point>, <Length> )::
+
+[.lang-en]
+  Creates a segment with the given starting point and length, as well as the end point of the segment.
+
+[.lang-zh]
+  创建具有给定起点和长度的线段，同时生成线段的终点。
+
+[NOTE]
+====
+[.lang-en]
+* When computing intersections with other objects, only intersections lying on the segment are considered. To change
+this, you can use xref:/tools/Intersect.adoc[Outlying Intersections] option.
+* See also image:24px-Mode_segment.svg.png[Mode segment.svg,width=24,height=24] xref:/tools/Segment.adoc[Segment] and
+image:24px-Mode_segmentfixed.svg.png[Mode segmentfixed.svg,width=24,height=24]
+xref:/tools/Segment_with_Given_Length.adoc[Segment_with_Given_Length] tools.
+
+[.lang-zh]
+* 在计算与其他对象的交点时，仅考虑位于线段上的交点。要更改此设置，可以使用 xref:/tools/Intersect.adoc[外部交点 (Outlying Intersections)] 选项。
+* 另请参阅 image:24px-Mode_segment.svg.png[Mode segment.svg,width=24,height=24] xref:/tools/Segment.adoc[线段 (Segment)] 和
+image:24px-Mode_segmentfixed.svg.png[Mode segmentfixed.svg,width=24,height=24]
+xref:/tools/Segment_with_Given_Length.adoc[已知长度的线段 (Segment with Given Length)] 工具。
+====

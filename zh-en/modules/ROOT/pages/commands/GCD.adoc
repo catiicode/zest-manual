@@ -1,0 +1,112 @@
+:page-revisar:
+= GCD Command / GCD 命令
+:page-en: commands/GCD
+:page-aliases: commands/HCF.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+This command differs among variants of English:
+
+* GCD (US)
+* HCF (UK + Aus)
+
+[.lang-zh]
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+此命令在不同英语变体中有所不同：
+
+* GCD（美式英语，Greatest Common Divisor，最大公约数）
+* HCF（英式英语 + 澳大利亚英语，Highest Common Factor，最大公因数）
+====
+
+GCD( <Number>, <Number> )::
+
+[.lang-en]
+  Calculates the greatest common divisor of the two numbers .
+
+[.lang-zh]
+  计算两个数的最大公约数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GCD(12, 15)++` yields _3_.
+
+[.lang-zh]
+`++GCD(12, 15)++` 得到 _3_。
+====
+
+GCD( <List of Numbers> )::
+
+[.lang-en]
+  Calculates the greatest common divisor of the list of numbers.
+
+[.lang-zh]
+  计算数值列表的最大公约数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GCD({12, 30, 18})++` yields _6_.
+
+[.lang-zh]
+`++GCD({12, 30, 18})++` 得到 _6_。
+====
+
+== CAS Syntax
+
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] you can also use the following syntax:
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view
+cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中，您还可以使用以下语法：
+
+
+GCD( <Polynomial>, <Polynomial> )::
+
+[.lang-en]
+  Calculates the greatest common divisor of the two polynomials.
+
+[.lang-zh]
+  计算两个多项式的最大公因式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GCD(x^2 + 4 x + 4, x^2 - x - 6)++` yields _x + 2_.
+
+[.lang-zh]
+`++GCD(x^2 + 4 x + 4, x^2 - x - 6)++` 得到 _x + 2_。
+====
+
+GCD( <List of Polynomials> )::
+
+[.lang-en]
+  Calculates the greatest common divisor of the list of polynomials.
+
+[.lang-zh]
+  计算多项式列表的最大公因式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GCD({x^2 + 4 x + 4, x^2 - x - 6, x^3 - 4 x^2 - 3 x + 18})++` yields _x + 2_.
+
+[.lang-zh]
+`++GCD({x^2 + 4 x + 4, x^2 - x - 6, x^3 - 4 x^2 - 3 x + 18})++` 得到 _x + 2_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/LCM.adoc[LCM Command] and xref:/commands/ExtendedGCD.adoc[ExtendedGCD Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/LCM.adoc[LCM 命令] 和 xref:/commands/ExtendedGCD.adoc[ExtendedGCD 命令]。
+====

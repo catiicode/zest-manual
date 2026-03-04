@@ -1,0 +1,68 @@
+:page-revisar:
+= Pyramid Command / Pyramid 命令
+:page-en: commands/Pyramid
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Pyramid( <Point>, <Point>, ...)::
+
+[.lang-en]
+  Returns a pyramid defined by the given points.
+
+[.lang-zh]
+  返回由给定点定义的棱锥。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Pyramid(A, B, C, D)++` creates the pyramid with base _ABC_ and apex _D_.
+
+[.lang-zh]
+`++Pyramid(A, B, C, D)++` 创建底面为 _ABC_、顶点为 _D_ 的棱锥。
+====
+
+Pyramid( <Polygon>, <Point> )::
+
+[.lang-en]
+  Creates a pyramid with the given polygon as base and the point as apex.
+
+[.lang-zh]
+  创建以给定多边形为底面、给定点为顶点的棱锥。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Pyramid(poly1, A)++` creates a pyramid with base _poly1_ and apex _A_.
+
+[.lang-zh]
+`++Pyramid(poly1, A)++` 创建底面为 _poly1_、顶点为 _A_ 的棱锥。
+====
+
+Pyramid( <Polygon>, <Height> )::
+
+[.lang-en]
+  Returns a centered pyramid defined by the polygon as base and given height.
+
+[.lang-zh]
+  返回以多边形为底面、给定高度的中心棱锥。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Pyramid(poly1, 3)++` creates a centered pyramid with base _poly1_ and height 3.
+
+[.lang-zh]
+`++Pyramid(poly1, 3)++` 创建底面为 _poly1_、高度为 3 的中心棱锥。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_pyramid.svg.png[Mode pyramid.svg,width=24,height=24] xref:/tools/Pyramid.adoc[Pyramid] and
+image:24px-Mode_conify.svg.png[Mode conify.svg,width=24,height=24] xref:/tools/Extrude_to_Pyramid_or_Cone.adoc[Extrude
+to Pyramid] tools.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_pyramid.svg.png[Mode pyramid.svg,width=24,height=24] xref:/tools/Pyramid.adoc[棱锥 (Pyramid)] 和
+image:24px-Mode_conify.svg.png[Mode conify.svg,width=24,height=24] xref:/tools/Extrude_to_Pyramid_or_Cone.adoc[拉伸为棱锥 (Extrude
+to Pyramid)] 工具。
+====

@@ -1,0 +1,23 @@
+:page-revisar:
+= ColumnName Command / ColumnName 命令
+:page-en: commands/ColumnName
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ColumnName( <Spreadsheet Cell> )::
+
+[.lang-en]
+  Returns the column name of the cell as a text.
+
+[.lang-zh]
+  以文本形式返回单元格所在列的列名。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++r = ColumnName(A1)++` creates _r = A_ and shows such text - A - in the image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+`++r = ColumnName(A1)++` 创建 _r = A_，并在 image:16px-Menu_view_graphics.svg.png[Menu
+view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示文本 A。
+====

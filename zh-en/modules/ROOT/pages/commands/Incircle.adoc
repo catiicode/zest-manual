@@ -1,0 +1,26 @@
+:page-revisar:
+= Incircle Command / Incircle 命令
+:page-en: commands/Incircle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Incircle( <Point>, <Point>, <Point> )::
+
+[.lang-en]
+  Returns https://en.wikipedia.org/wiki/Incircle_and_excircles_of_a_triangle[Incircle] of the triangle formed by the
+  three Points.
+
+[.lang-zh]
+  返回由三个点构成的三角形的 https://en.wikipedia.org/wiki/Incircle_and_excircles_of_a_triangle[内切圆 (Incircle)]。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _O=(0, 0)_, _A=(3, 0)_ and _B=(0, 5)_ be three points: `++Incircle(O, A, B)++` yields _(x - 1.08)² + (y - 1.08)² =
+1.18_ in image:20px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=20,height=20] _Algebra View_ and draws the
+corresponding circle in image:20px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=20,height=20] _Graphics
+View_.
+
+[.lang-zh]
+设 _O=(0, 0)_、_A=(3, 0)_ 和 _B=(0, 5)_ 为三个点：`++Incircle(O, A, B)++` 在 image:20px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=20,height=20] _代数区 (Algebra View)_ 中得到 _(x - 1.08)² + (y - 1.08)² =
+1.18_，并在 image:20px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=20,height=20] _绘图区 (Graphics View)_ 中绘制相应的圆。
+====

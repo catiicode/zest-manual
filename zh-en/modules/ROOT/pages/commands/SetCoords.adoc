@@ -1,0 +1,39 @@
+:page-revisar:
+= SetCoords Command / SetCoords 命令
+:page-en: commands/SetCoords
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetCoords( <Object>, <x>, <y> )::
+
+[.lang-en]
+  Sets the cartesian coordinates of xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] objects in a 2D View as the given coordinates. This command uses
+  the coordinates values, not their definitions, therefore the object stays free.
+
+[.lang-zh]
+  将二维视图中 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由] 对象的直角坐标设置为给定坐标。此命令使用坐标值而非其定义，因此对象保持自由状态。
+
+SetCoords( <Object>, <x>, <y>, <z> )::
+
+[.lang-en]
+  Sets the cartesian coordinates of xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] objects in the 3D View as the given coordinates. This command uses
+  the coordinates values, not their definitions, therefore the object stays free.
+
+[.lang-zh]
+  将三维视图中 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由] 对象的直角坐标设置为给定坐标。此命令使用坐标值而非其定义，因此对象保持自由状态。
+
+[NOTE]
+====
+[.lang-en]
+* This also works for points on paths and in regions. The point will be moved to the closest possible position.
+
+* This command works also for sliders, buttons, checkboxes, input Boxes and Images.
+
+* If the option "Absolute Screen Position" is selected, then _x_, _y_ and _z_ are in screen pixels.
+
+[.lang-zh]
+* 此命令也适用于路径上和区域中的点。点将被移动到最近的可行位置。
+
+* 此命令也适用于滑动条、按钮、复选框、输入框和图片。
+
+* 如果选中了"绝对屏幕位置"选项，则 _x_、_y_ 和 _z_ 的单位为屏幕像素。
+====

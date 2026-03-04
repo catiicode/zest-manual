@@ -1,0 +1,21 @@
+:page-revisar:
+= RemovableDiscontinuity Command / RemovableDiscontinuity 命令
+:page-en: commands/RemovableDiscontinuity
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RemovableDiscontinuity( <Function> )::
+
+[.lang-en]
+  Computes the removable discontinuity at a point for broken rational functions (also for previews).
+
+[.lang-zh]
+  计算有理函数（包括预览）在某点的可去间断点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RemovableDiscontinuity((3-x)/(2 x^(2)-6 x))++` yields _(3,-0.17)_.
+
+[.lang-zh]
+`++RemovableDiscontinuity((3-x)/(2 x^(2)-6 x))++` 得到 _(3,-0.17)_。
+====

@@ -1,0 +1,39 @@
+:page-revisar:
+= FitSin Command / FitSin 命令
+:page-en: commands/FitSin
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FitSin( <List of Points> )::
+
+[.lang-en]
+  Calculates the regression curve in the form _a + b sin (c x + d)_.
+
+[.lang-zh]
+  计算形如 _a + b sin (c x + d)_ 的回归曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitSin({(1, 1), (2, 2), (3, 1), (4, 0), (5, 1), (6, 2)})++` yields _f(x) = 1 + 1 sin (1.57 x - 1.57)_.
+
+[.lang-zh]
+`++FitSin({(1, 1), (2, 2), (3, 1), (4, 0), (5, 1), (6, 2)})++` 得到 _f(x) = 1 + 1 sin (1.57 x - 1.57)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The list should have at least four points, preferably more. The list should cover at least two extremal points. The
+first two local extremal points should not be too different from the absolute extremal points of the curve.
+* See also xref:/commands/FitExp.adoc[FitExp Command], xref:/commands/FitLog.adoc[FitLog Command],
+xref:/commands/FitPoly.adoc[FitPoly Command] and xref:/commands/FitPow.adoc[FitPow Command].
+* If you work with big/small numbers, you should consider normalizing them for a more accurate result, see
+xref:/commands/Normalize.adoc[Normalize Command].
+
+[.lang-zh]
+* 列表应至少包含四个点，最好更多。列表应覆盖至少两个极值点。前两个局部极值点不应与曲线的绝对极值点相差太大。
+* 另请参阅 xref:/commands/FitExp.adoc[FitExp 命令]、xref:/commands/FitLog.adoc[FitLog 命令]、
+xref:/commands/FitPoly.adoc[FitPoly 命令] 和 xref:/commands/FitPow.adoc[FitPow 命令]。
+* 如果使用较大/较小的数字，应考虑对其进行归一化以获得更精确的结果，参见
+xref:/commands/Normalize.adoc[Normalize 命令]。
+====

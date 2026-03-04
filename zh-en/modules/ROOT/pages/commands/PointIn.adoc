@@ -1,0 +1,23 @@
+:page-revisar:
+= PointIn Command / PointIn 命令
+:page-en: commands/PointIn
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PointIn( <Region> )::
+
+[.lang-en]
+  Returns a point restricted to given xref:/Geometric_Objects.adoc[region].
+
+[.lang-zh]
+  返回限制在给定 xref:/Geometric_Objects.adoc[区域] 内的点。
+
+[NOTE]
+====
+[.lang-en]
+See also image:22px-Mode_attachdetachpoint.svg.png[Mode attachdetachpoint.svg,width=22,height=22]
+xref:/tools/Attach_Detach_Point.adoc[Attach / Detach Point Tool].
+
+[.lang-zh]
+另请参阅 image:22px-Mode_attachdetachpoint.svg.png[Mode attachdetachpoint.svg,width=22,height=22]
+xref:/tools/Attach_Detach_Point.adoc[附着/分离点工具 (Attach / Detach Point Tool)]。
+====

@@ -1,0 +1,36 @@
+:page-revisar:
+= SetSeed Command / SetSeed 命令
+:page-en: commands/SetSeed
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetSeed( <Integer> )::
+
+[.lang-en]
+  Seeds the random number generator so that subsequent random numbers will be determined by the seed.
+
+[.lang-zh]
+  设置随机数生成器的种子，使后续的随机数由该种子决定。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SetSeed(33)++`
+
+[.lang-zh]
+`++SetSeed(33)++`
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/RandomBetween.adoc[RandomBetween command], xref:/commands/RandomElement.adoc[RandomElement
+command], xref:/commands/RandomBinomial.adoc[RandomBinomial command], xref:/commands/RandomNormal.adoc[RandomNormal
+command], xref:/commands/RandomPoisson.adoc[RandomPoisson command], xref:/commands/RandomUniform.adoc[RandomUniform
+command].
+
+[.lang-zh]
+另请参阅 xref:/commands/RandomBetween.adoc[RandomBetween 命令]、xref:/commands/RandomElement.adoc[RandomElement
+命令]、xref:/commands/RandomBinomial.adoc[RandomBinomial 命令]、xref:/commands/RandomNormal.adoc[RandomNormal
+命令]、xref:/commands/RandomPoisson.adoc[RandomPoisson 命令]、xref:/commands/RandomUniform.adoc[RandomUniform
+命令]。
+====

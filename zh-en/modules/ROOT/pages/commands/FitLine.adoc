@@ -1,0 +1,55 @@
+:page-revisar:
+= FitLine Command / FitLine 命令
+:page-en: commands/FitLine
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+FitLine( <List of Points> )::
+
+[.lang-en]
+  Calculates the _y_ on _x_ regression line of the points.
+
+[.lang-zh]
+  计算各点的 _y_ 关于 _x_ 的回归直线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitLine({(-2, 1), (1, 2), (2, 4), (4, 3), (5, 4)})++` yields _0.4x + 2_.
+
+[.lang-zh]
+`++FitLine({(-2, 1), (1, 2), (2, 4), (4, 3), (5, 4)})++` 得到 _0.4x + 2_。
+====
+
+== CAS Syntax / CAS 语法
+
+FitLine( <List of Points> )::
+
+[.lang-en]
+  Calculates the _y_ on _x_ regression line of the points.
+
+[.lang-zh]
+  计算各点的 _y_ 关于 _x_ 的回归直线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++FitLine({(-2, 1), (1, 2), (2, 4), (4, 3), (5, 4)})++` yields _0.4x + 2_.
+
+[.lang-zh]
+`++FitLine({(-2, 1), (1, 2), (2, 4), (4, 3), (5, 4)})++` 得到 _0.4x + 2_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* See alsoimage:24px-Mode_fitline.svg.png[Mode fitline.svg,width=24,height=24] xref:/tools/Best_Fit_Line.adoc[Best Fit
+Line] tool and xref:/commands/FitLineX.adoc[FitLineX Command]
+* If you work with big/small numbers, you should consider normalizing them for a more accurate result, see
+xref:/commands/Normalize.adoc[Normalize Command].
+
+[.lang-zh]
+* 另请参阅 image:24px-Mode_fitline.svg.png[Mode fitline.svg,width=24,height=24] xref:/tools/Best_Fit_Line.adoc[最佳拟合线 (Best Fit
+Line)] 工具和 xref:/commands/FitLineX.adoc[FitLineX 命令]
+* 如果处理的数值很大或很小，建议先进行标准化以获得更精确的结果，参见
+xref:/commands/Normalize.adoc[Normalize 命令]。
+====

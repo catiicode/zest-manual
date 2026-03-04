@@ -1,0 +1,74 @@
+:page-revisar:
+= Pascal Command / Pascal 命令
+:page-en: commands/Pascal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Pascal( <n>, <p> )::
+
+[.lang-en]
+  Returns a bar graph of a https://en.wikipedia.org/wiki/Negative_binomial_distribution[Pascal distribution].
+
+[.lang-zh]
+  返回 https://en.wikipedia.org/wiki/Negative_binomial_distribution[Pascal 分布（负二项分布）] 的条形图。
+
+[.lang-en]
+The Pascal distribution models the number of failures before the __n__th success in repeated mutually independent
+Bernoulli trials, each with probability of success _p_.
+
+[.lang-zh]
+Pascal 分布用于建模在重复的相互独立的 Bernoulli 试验中，第 __n__ 次成功之前的失败次数，其中每次试验的成功概率为 _p_。
+
+Pascal( <n>, <p>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Returns a bar graph of a Pascal distribution when _Cumulative_ = false.
+  Returns a graph of a cumulative Pascal distribution when _Cumulative_ = true.
+  First two parameters are same as above.
+
+[.lang-zh]
+  当 _Cumulative_ = false 时，返回 Pascal 分布的条形图。
+  当 _Cumulative_ = true 时，返回 Pascal 累积分布的图形。
+  前两个参数同上。
+
+Pascal( <n>, <p>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  Let X be a Pascal random variable and _v_ the variable value.
+  Returns P( X = _v_) when _Cumulative_ = false.
+  Returns P( X ≤ _v_) when _Cumulative_ = true.
+  First two parameters are same as above.
+
+[.lang-zh]
+  设 X 为 Pascal 随机变量，_v_ 为变量值。
+  当 _Cumulative_ = false 时，返回 P( X = _v_)。
+  当 _Cumulative_ = true 时，返回 P( X ≤ _v_)。
+  前两个参数同上。
+
+[EXAMPLE]
+====
+[.lang-en]
+If the number of independent Bernoulli trials that must be successful is n = 1, the probability of success in one trial
+is p = stem:[\frac{1}{6}], then the probability of 2 failures before the success is given by
+
+`++ Pascal(1, 1/6, 2, false)++` which yields _0.12_ in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View] and _25/216_ in the
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+若必须成功的独立 Bernoulli 试验次数为 n = 1，单次试验的成功概率为 p = stem:[\frac{1}{6}]，则成功之前出现 2 次失败的概率为
+
+`++ Pascal(1, 1/6, 2, false)++`，在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数区 (Algebra View)] 中得到 _0.12_，在
+image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 运算区 (CAS View)] 中得到 _25/216_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command also works in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View].
+
+[.lang-zh]
+此命令也适用于 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 运算区 (CAS View)]。
+====

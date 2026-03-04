@@ -1,0 +1,61 @@
+:page-revisar:
+= Execute Command / Execute 命令
+:page-en: commands/Execute
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The _Execute_ command works only if the *commands in the list are written in English (US)*, regardless the language chosen for your GeoGebra interface.
+
+[.lang-zh]
+_Execute_ 命令仅在*列表中的命令使用英语（美式）编写*时有效，与您选择的 GeoGebra 界面语言无关。
+====
+
+Execute( <List of Texts> )::
+
+[.lang-en]
+  Executes a list of commands entered as texts.
+
+[.lang-zh]
+  执行以文本形式输入的命令列表。
+
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Execute({"A=(1,1)","B=(3,3)","C = Midpoint(A, B)"})++` creates points _A, B_ and their midpoint _C_.
+* `++Execute(Join({"f_{1} = 1", "f_{2} = 1"}, Sequence("f_{"+(i + 2) + "} = f_{" + (i+1) + "} + f_{"+ i +"}", i, 1, 10)))++`
+creates the first 10 elements of the https://en.wikipedia.org/wiki/Fibonacci_sequence[Fibonacci sequence].
+
+[.lang-zh]
+* `++Execute({"A=(1,1)","B=(3,3)","C = Midpoint(A, B)"})++` 创建点 _A、B_ 及其中点 _C_。
+* `++Execute(Join({"f_{1} = 1", "f_{2} = 1"}, Sequence("f_{"+(i + 2) + "} = f_{" + (i+1) + "} + f_{"+ i +"}", i, 1, 10)))++`
+创建 https://en.wikipedia.org/wiki/Fibonacci_sequence[斐波那契数列] 的前 10 个元素。
+====
+
+Execute( <List of Texts>, <Parameter>, ... , <Parameter> )::
+
+[.lang-en]
+  Use the placeholders %1, %2 and so on as arguments of the commands in the list. The placeholders will be respectively replaced with the parameters used in the _Execute_ command. Up to 9 parameters can be specified. After the replacement, the resulting scripts will be executed.
+
+[.lang-zh]
+  在列表中的命令中使用占位符 %1、%2 等作为参数。占位符将分别被 _Execute_ 命令中使用的参数替换。最多可指定 9 个参数。替换完成后，将执行生成的脚本。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Execute({"Segment(%1,%2)","Midpoint(%1,%2)"}, A, B)++` creates the segment _AB_ and its midpoint.
+
+[.lang-zh]
+`++Execute({"Segment(%1,%2)","Midpoint(%1,%2)"}, A, B)++` 创建线段 _AB_ 及其中点。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the quote symbol (`++"++`) is not available in your keyboard, use the virtual keyboard of GeoGebra or the command `++UnicodeToLetter(34)++`
+
+[.lang-zh]
+如果您的键盘上没有引号符号 (`++"++`)，请使用 GeoGebra 的虚拟键盘或命令 `++UnicodeToLetter(34)++`
+====

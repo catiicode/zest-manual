@@ -1,0 +1,30 @@
+:page-revisar:
+= Circumference Command / Circumference 命令
+:page-en: commands/Circumference
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Circumference( <Conic> )::
+
+[.lang-en]
+  If the given conic is a circle or ellipse, this command returns its circumference. Otherwise the result is undefined.
+
+[.lang-zh]
+  如果给定的圆锥曲线是圆或椭圆，此命令返回其周长。否则结果为未定义。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Circumference(x^2 + 2y^2 = 1)++` yields _5.4_.
+
+[.lang-zh]
+`++Circumference(x^2 + 2y^2 = 1)++` 得到 _5.4_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Perimeter.adoc[Perimeter] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Perimeter.adoc[Perimeter] 命令。
+====

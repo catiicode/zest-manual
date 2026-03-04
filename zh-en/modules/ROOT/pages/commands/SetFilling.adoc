@@ -1,0 +1,13 @@
+:page-revisar:
+= SetFilling Command / SetFilling 命令
+:page-en: commands/SetFilling
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetFilling( <Object>, <Number> )::
+
+[.lang-en]
+  Changes the opacity of given object. Number must be from interval [0,1], where 0 means transparent and 1 means 100%
+  opaque. Other numbers are ignored.
+
+[.lang-zh]
+  更改给定对象的不透明度。数字必须在区间 [0,1] 内，其中 0 表示透明，1 表示 100% 不透明。其他数字将被忽略。

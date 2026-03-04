@@ -1,0 +1,60 @@
+:page-revisar:
+= Join Command / Join 命令
+:page-en: commands/Join
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Join( <List>, <List>, ... )::
+
+[.lang-en]
+  Joins the two (or more) lists.
+
+[.lang-zh]
+  合并两个（或多个）列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Join({5, 4, 3}, {1, 2, 3})++` creates the list _{5, 4, 3, 1, 2, 3}_.
+
+[.lang-zh]
+`++Join({5, 4, 3}, {1, 2, 3})++` 创建列表 _{5, 4, 3, 1, 2, 3}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The new list contains all elements of the initial lists even if they are the same. The elements of the new list are not
+re-ordered.
+
+[.lang-zh]
+新列表包含初始列表的所有元素，即使它们相同。新列表的元素不会重新排序。
+====
+
+Join( <List of Lists> )::
+
+[.lang-en]
+  Joins the sub-lists into one longer list.
+
+[.lang-zh]
+  将子列表合并为一个更长的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Join({{1, 2}})++` creates the list _{1, 2}_.
+* `++Join({{1, 2, 3}, {3, 4}, {8, 7}})++` creates the list _{1, 2, 3, 3, 4, 8, 7}_.
+
+[.lang-zh]
+* `++Join({{1, 2}})++` 创建列表 _{1, 2}_。
+* `++Join({{1, 2, 3}, {3, 4}, {8, 7}})++` 创建列表 _{1, 2, 3, 3, 4, 8, 7}_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The new list contains all elements of the initial lists even if they are the same. The elements of the new list are not
+re-ordered.
+
+[.lang-zh]
+新列表包含初始列表的所有元素，即使它们相同。新列表的元素不会重新排序。
+====

@@ -1,0 +1,36 @@
+:page-revisar:
+= MixedNumber Command / MixedNumber 命令
+:page-en: commands/MixedNumber
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax
+
+MixedNumber( <Number> )::
+
+[.lang-en]
+  Converts the given number to a mixed number.
+
+[.lang-zh]
+  将给定的数转换为带分数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++MixedNumber(3.5)++` yields stem:[3 + \frac{1}{2}].
+* `++MixedNumber(12 / 3)++` yields _4_.
+* `++MixedNumber(12 / 14)++` yields stem:[\frac{6}{7}].
+
+[.lang-zh]
+* `++MixedNumber(3.5)++` 得到 stem:[3 + \frac{1}{2}]。
+* `++MixedNumber(12 / 3)++` 得到 _4_。
+* `++MixedNumber(12 / 14)++` 得到 stem:[\frac{6}{7}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Rationalize.adoc[Rationalize Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Rationalize.adoc[Rationalize 命令]。
+====

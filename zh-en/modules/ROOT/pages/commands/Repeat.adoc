@@ -1,0 +1,33 @@
+:page-revisar:
+= Repeat Command / Repeat 命令
+:page-en: commands/Repeat
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Repeat( <Number>, <Scripting Command>, <Scripting Command>, ... )::
+
+[.lang-en]
+  Repeats the execution of scripting commands _n_ times, where _n_ is the given _Number_.
+
+[.lang-zh]
+  重复执行脚本命令 _n_ 次，其中 _n_ 为给定的 _Number_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Turtle()++`.
+
+Click the image:Animate_Play.png[Animate Play.png,width=16,height=16] "Play" button displayed at bottom left.
+
+`++ Repeat(8, TurtleForward(turtle1, 1), TurtleRight(turtle1, 45°))++`
+
+The turtle moves and draws a regular octagon.
+
+[.lang-zh]
+`++Turtle()++`。
+
+点击左下角显示的 image:Animate_Play.png[Animate Play.png,width=16,height=16] "播放"按钮。
+
+`++ Repeat(8, TurtleForward(turtle1, 1), TurtleRight(turtle1, 45°))++`
+
+海龟移动并绘制一个正八边形。
+====

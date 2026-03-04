@@ -1,0 +1,17 @@
+:page-revisar:
+= LineGraph Command / LineGraph 命令
+:page-en: commands/LineGraph
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LineGraph (<List of x-coordinates>, <List of y-coordinates>)::
+
+[.lang-en]
+  Creates a chart, connecting with line segments the points whose coordinates are defined in the lists, to visualize
+  given data.
+  <List of x-coordinates> is a list containing the _x_ values, defined as numbers in increasing order,
+  <List of y-coordinates> is a list containing the _y_ values, defined as numbers.
+
+[.lang-zh]
+  创建图表，用线段连接由列表中定义坐标的各个点，以可视化给定数据。
+  <List of x-coordinates> 是包含按递增顺序排列的 _x_ 值的列表，
+  <List of y-coordinates> 是包含 _y_ 值的列表。

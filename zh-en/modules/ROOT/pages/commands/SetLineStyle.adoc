@@ -1,0 +1,22 @@
+:page-revisar:
+= SetLineStyle Command / SetLineStyle 命令
+:page-en: commands/SetLineStyle
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SetLineStyle( <Line>, <Number> )::
+
+[.lang-en]
+  Changes the line style of given object according to following table (numbers out of range [0,4] are treated as 0).
+
+[.lang-zh]
+  根据下表更改给定对象的线条样式（超出 [0,4] 范围的数字将被视为 0）。
+
+[cols=",",options="header",]
+|===
+|Number / 数字 |Style / 样式
+|0 |Full / 实线
+|1 |Dashed long / 长虚线
+|2 |Dashed short / 短虚线
+|3 |Dotted / 点线
+|4 |Dash-dot / 点划线
+|===

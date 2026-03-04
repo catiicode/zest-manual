@@ -1,0 +1,82 @@
+:page-revisar:
+= SampleSD Command / SampleSD 命令
+:page-en: commands/SampleSD
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SampleSD( <List of Raw Data> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Standard_deviation#Estimation[sample standard deviation] of the given
+  xref:/Lists.adoc[list] of numbers.
+
+[.lang-zh]
+  返回给定数值 xref:/Lists.adoc[列表] 的 https://en.wikipedia.org/wiki/Standard_deviation#Estimation[样本标准差]。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdev( <List of Raw Data> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdev( <List of Raw Data> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SampleSD({1, 2, 3})++` yields _1_.
+
+* `++stdev({1, 2, 3})++` yields _1_.
+
+[.lang-zh]
+* `++SampleSD({1, 2, 3})++` 得到 _1_。
+
+* `++stdev({1, 2, 3})++` 得到 _1_。
+====
+
+SampleSD( <List of Numbers>, <List of Frequencies> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Standard_deviation#Estimation[sample standard deviation] of the numbers in the given _list_, having the specified frequencies.
+
+[.lang-zh]
+  返回给定 _列表_ 中数值按指定频率计算的 https://en.wikipedia.org/wiki/Standard_deviation#Estimation[样本标准差]。
+
+[NOTE]
+====
+[.lang-en]
+This command has also the equivalent syntax `stdev( <List of Numbers>, <List of Frequencies> )`.
+
+[.lang-zh]
+此命令也有等价语法 `stdev( <List of Numbers>, <List of Frequencies> )`。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++SampleSD({1, 2, 3, 4},{1, 1, 1, 2})++` yields _1.3_.
+* `++stdev({1, 2, 3, 4},{1, 1, 1, 2})++` yields _1.3_.
+
+[.lang-zh]
+* `++SampleSD({1, 2, 3, 4},{1, 1, 1, 2})++` 得到 _1.3_。
+* `++stdev({1, 2, 3, 4},{1, 1, 1, 2})++` 得到 _1.3_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If the list contains undefined variables in the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View], the command yields
+a formula for the _sample standard deviation_.
+
+[.lang-zh]
+如果列表在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图] 中包含未定义的变量，则该命令会给出_样本标准差_的公式。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++SampleSD({1, 2, a})++` yields stem:[\frac{\sqrt{a²-3a+3}}{\sqrt{3}}].
+
+[.lang-zh]
+`++SampleSD({1, 2, a})++` 得到 stem:[\frac{\sqrt{a²-3a+3}}{\sqrt{3}}]。
+====

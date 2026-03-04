@@ -1,0 +1,23 @@
+:page-revisar:
+= InverseBeta Command / InverseBeta 命令
+:page-en: commands/InverseBeta
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseBeta( <Number α>, <Number β>, <Probability> )::
+
+[.lang-en]
+  Computes the inverse of the Beta cumulative distribution with parameters _α_ and _β_ for a given probability _p_.
+  In other words, the command finds t such that _P(X ≤ t) = p_, where _X_ is a random variable with a Beta distribution. Probability _p_ is any value in the interval _[0,1]_.
+
+[.lang-zh]
+  计算参数为 _α_ 和 _β_ 的 Beta 累积分布在给定概率 _p_ 处的逆函数值。
+  换言之，该命令找到 t 使得 _P(X ≤ t) = p_，其中 _X_ 是 Beta 分布随机变量。概率 _p_ 是区间 _[0,1]_ 内的任意值。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:./BetaDist.adoc[BetaDist] command.
+
+[.lang-zh]
+另请参阅 xref:./BetaDist.adoc[BetaDist] 命令。
+====

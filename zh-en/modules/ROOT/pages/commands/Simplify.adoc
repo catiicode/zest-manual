@@ -1,0 +1,95 @@
+:page-revisar:
+= Simplify Command / Simplify 命令
+:page-en: commands/Simplify
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Simplify( <Function> )::
+
+[.lang-en]
+  Simplifies the terms of the given function, if possible.
+
+[.lang-zh]
+  尽可能化简给定函数的各项。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Simplify(x + x + x)++` yields the function _f(x) = 3x_.
+
+[.lang-zh]
+`++Simplify(x + x + x)++` 得到函数 _f(x) = 3x_。
+====
+
+Simplify( <Text> )::
+
+[.lang-en]
+  Attempts to tidy up text expressions by removing repeated negatives etc.
+
+[.lang-zh]
+  尝试通过消除重复的负号等方式整理文本表达式。
+
+[EXAMPLE]
+====
+[.lang-en]
+For _a_ = _b_ = _c_ = -1 `++Simplify("f(x) = " + a + "x² + " + b + "x + " + c)++` yields the text _f(x) = -x^2^ - x -
+1_.
+
+[.lang-zh]
+当 _a_ = _b_ = _c_ = -1 时，`++Simplify("f(x) = " + a + "x² + " + b + "x + " + c)++` 得到文本 _f(x) = -x^2^ - x -
+1_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The xref:/commands/FormulaText.adoc[FormulaText Command] normally produces better results and is simpler.
+
+[.lang-zh]
+xref:/commands/FormulaText.adoc[FormulaText 命令] 通常能产生更好的结果且更简单。
+====
+
+[NOTE]
+====
+[.lang-en]
+This command needs to load the Computer Algebra System, so can be slow on some computers. Try using the
+xref:/commands/Polynomial.adoc[Polynomial Command] instead.
+
+[.lang-zh]
+此命令需要加载计算机代数系统，因此在某些计算机上可能较慢。可以尝试使用 xref:/commands/Polynomial.adoc[Polynomial 命令] 代替。
+====
+
+== CAS Syntax
+
+Simplify( <Function> )::
+
+[.lang-en]
+  Simplifies the terms of the given function, if possible. Undefined variables can be included in the terms.
+
+[.lang-zh]
+  尽可能化简给定函数的各项。各项中可以包含未定义的变量。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Simplify(3 * x + 4 * x + a * x)++` yields `++ a x + 7x++`.
+* `++Assume(x<2,Simplify(sqrt(x-2sqrt(x-1))))++` yields `++-sqrt(abs(x - 1)) + 1++`
+* `++Assume(x>2,Simplify(sqrt(x-2sqrt(x-1))))++` yields `++sqrt(x - 1) + 1++`
+
+[.lang-zh]
+* `++Simplify(3 * x + 4 * x + a * x)++` 得到 `++ a x + 7x++`。
+* `++Assume(x<2,Simplify(sqrt(x-2sqrt(x-1))))++` 得到 `++-sqrt(abs(x - 1)) + 1++`
+* `++Assume(x>2,Simplify(sqrt(x-2sqrt(x-1))))++` 得到 `++sqrt(x - 1) + 1++`
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Factor.adoc[Factor Command], xref:/commands/Assume.adoc[Assume Command],
+xref:/commands/PartialFractions.adoc[PartialFractions Command], xref:/commands/Expand.adoc[Expand Command],
+xref:/commands/Polynomial.adoc[Polynomial Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/Factor.adoc[Factor 命令]、xref:/commands/Assume.adoc[Assume 命令]、
+xref:/commands/PartialFractions.adoc[PartialFractions 命令]、xref:/commands/Expand.adoc[Expand 命令]、
+xref:/commands/Polynomial.adoc[Polynomial 命令]。
+====

@@ -1,0 +1,39 @@
+:page-revisar:
+= LogNormal Command / LogNormal 命令
+:page-en: commands/LogNormal
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+LogNormal( <Mean>, <Standard Deviation>, <Variable Value> )::
+
+[.lang-en]
+  Evaluates the cumulative distribution function of a log-normal distribution at _variable value_, i.e. calculates the
+  probability _P(X ≤ v)_ where _X_ is a random variable with a log-normal distribution defined by the given parameters _mean_ and
+  _standard deviation_.
+
+[.lang-zh]
+  计算对数正态分布在__变量值__处的累积分布函数值，即计算概率 _P(X ≤ v)_，其中 _X_ 是由给定参数__均值__和__标准差__定义的对数正态分布随机变量。
+
+LogNormal( <Mean>, <Standard Deviation>, <Variable Value>, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, evaluates the cumulative distribution function of a log-normal distribution with given _mean_ and _standard deviation_ at the given _variable value_, otherwise it evaluates the probability density function of the distribution at _variable value_.
+
+[.lang-zh]
+  若 _Cumulative = true_，则计算具有给定__均值__和__标准差__的对数正态分布在给定__变量值__处的累积分布函数值；否则计算该分布在__变量值__处的概率密度函数值。
+
+LogNormal( <Mean>, <Standard Deviation>, x, <Boolean Cumulative> )::
+
+[.lang-en]
+  If _Cumulative = true_, creates the cumulative density function (cdf) of a log-normal distribution with given _mean_ and _standard deviation_, otherwise it creates the probability density function (pdf) of the distribution.
+
+[.lang-zh]
+  若 _Cumulative = true_，则创建具有给定__均值__和__标准差__的对数正态分布的累积分布函数 (cdf)；否则创建该分布的概率密度函数 (pdf)。
+
+[NOTE]
+====
+[.lang-en]
+This syntax returns the probability at a given value, that is the area under the log-normal distribution curve to the left of the given _x_-coordinate.
+
+[.lang-zh]
+此语法返回给定值处的概率，即对数正态分布曲线在给定 _x_ 坐标左侧的面积。
+====

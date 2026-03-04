@@ -1,0 +1,40 @@
+:page-revisar:
+= ZMeanTest Command / ZMeanTest 命令
+:page-en: commands/ZMeanTest
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZMeanTest( <List of Sample Data>, <σ>, <Hypothesized Mean>, <Tail> )::
+
+[.lang-en]
+  Performs a one sample https://en.wikipedia.org/wiki/Z-test[Z test] of a population mean using the given list of sample
+  data and the population standard deviation. _Hypothesized Mean_ is the population mean assumed in the null hypothesis.
+  _Tail_ has possible values "<", ">" , "≠". These specify the alternative hypothesis as follows:
+
+  "<" = population mean < _Hypothesized Mean_
+  ">" = population mean > _Hypothesized Mean_
+  "≠" = population mean ≠ _Hypothesized Mean_
+
+[.lang-zh]
+  使用给定的样本数据列表和总体标准差，对总体均值执行单样本 https://en.wikipedia.org/wiki/Z-test[Z 检验]。_Hypothesized Mean_ 是零假设中假定的总体均值。
+  _Tail_ 的可能值为 "<"、">"、"≠"，分别指定以下备择假设：
+
+  "<" = 总体均值 < _Hypothesized Mean_
+  ">" = 总体均值 > _Hypothesized Mean_
+  "≠" = 总体均值 ≠ _Hypothesized Mean_
+
+[.lang-en]
+Results are returned in list form as {Probability value, Z test statistic}.
+
+[.lang-zh]
+结果以列表形式返回：{概率值, Z 检验统计量}。
+
+ZMeanTest( <Sample Mean>, <σ>, <Sample Size>, <Hypothesized Mean>, <Tail> )::
+
+[.lang-en]
+  Performs a _one sample Z test_ of a population mean using the given sample statistics and the population standard
+  deviation. _Hypothesized Mean_ and _Tail_ are defined as above.
+  Results are returned in list form as {Probability value, Z test statistic}.
+
+[.lang-zh]
+  使用给定的样本统计量和总体标准差，对总体均值执行 _单样本 Z 检验_。_Hypothesized Mean_ 和 _Tail_ 的定义同上。
+  结果以列表形式返回：{概率值, Z 检验统计量}。

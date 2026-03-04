@@ -1,0 +1,24 @@
+:page-revisar:
+= DataFunction Command / DataFunction 命令
+:page-en: commands/DataFunction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+DataFunction( <List of Numbers>, <List of Numbers> )::
+
+[.lang-en]
+  Yields a function that connects points (x~1~, y~1~), (x~2~, y~2~),...,(x~n~, y~n~) where {x~1~, ..., x~n~}, {y~1~,
+  ..., y~n~} are the input lists. In between these points linear interpolation is used. This command is used by Sensors.
+
+[.lang-zh]
+  返回一个连接点 (x~1~, y~1~), (x~2~, y~2~),...,(x~n~, y~n~) 的函数，其中 {x~1~, ..., x~n~}、{y~1~,
+  ..., y~n~} 为输入列表。在这些点之间使用线性插值。此命令由传感器 (Sensors) 使用。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++DataFunction({0, 1, 2, 4}, {0, 1, 4, 16})++` yields a function that goes through points (0, 0), (1,1), (2, 4), (4,
+16).
+
+[.lang-zh]
+* `++DataFunction({0, 1, 2, 4}, {0, 1, 4, 16})++` 得到一个经过点 (0, 0)、(1, 1)、(2, 4)、(4, 16) 的函数。
+====

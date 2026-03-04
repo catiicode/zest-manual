@@ -1,0 +1,55 @@
+:page-revisar:
+= Perimeter Command / Perimeter 命令
+:page-en: commands/Perimeter
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Perimeter( <Polygon> )::
+
+[.lang-en]
+  Returns the perimeter of the polygon.
+
+[.lang-zh]
+  返回多边形的周长。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Perimeter(Polygon((1, 2), (3, 2), (4, 3)))++` yields _6.58_.
+
+[.lang-zh]
+`++Perimeter(Polygon((1, 2), (3, 2), (4, 3)))++` 得到 _6.58_。
+====
+
+Perimeter( <Conic> )::
+
+[.lang-en]
+  If the given conic is a circle or ellipse, this command returns its perimeter. Otherwise the result is undefined.
+
+[.lang-zh]
+  如果给定的圆锥曲线是圆或椭圆，此命令返回其周长。否则结果为未定义。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Perimeter(x^2 + 2y^2 = 1)++` yields _5.4_.
+
+[.lang-zh]
+`++Perimeter(x^2 + 2y^2 = 1)++` 得到 _5.4_。
+====
+
+Perimeter( <Locus> )::
+
+[.lang-en]
+  If the given locus is finite, this command returns its approximate perimeter. Otherwise the result is undefined.
+
+[.lang-zh]
+  如果给定的轨迹是有限的，此命令返回其近似周长。否则结果为未定义。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Circumference.adoc[Circumference] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Circumference.adoc[Circumference] 命令。
+====

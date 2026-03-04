@@ -1,0 +1,44 @@
+:page-revisar:
+= UpdateConstruction Command / UpdateConstruction 命令
+:page-en: commands/UpdateConstruction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+UpdateConstruction( )::
+
+[.lang-en]
+  Recomputes all objects (random numbers are regenerated). Same as [.kcode]#F9# or [.kcode]#Ctrl# + [.kcode]#R#.
+
+[.lang-zh]
+  重新计算所有对象（随机数会重新生成）。等同于 [.kcode]#F9# 或 [.kcode]#Ctrl# + [.kcode]#R#。
+
+[NOTE]
+====
+[.lang-en]
+If you want to refresh the view (e.g. to remove xref:/Tracing.adoc[traces] from
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View]) you can use `++ZoomIn(1)++` instead, which is the same as [.kcode]#Ctrl# + [.kcode]#F#. You may also need
+xref:/commands/SetActiveView.adoc[SetActiveView(1)] or xref:/commands/SetActiveView.adoc[SetActiveView(2)] first to activate the View to update if you
+are using two Graphics Views.
+
+[.lang-zh]
+如果您想刷新视图（例如从 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics
+View)] 中移除 xref:/Tracing.adoc[轨迹 (traces)]），可以使用 `++ZoomIn(1)++` 代替，这等同于 [.kcode]#Ctrl# + [.kcode]#F#。如果您使用了两个图形视图，可能还需要先执行
+xref:/commands/SetActiveView.adoc[SetActiveView(1)] 或 xref:/commands/SetActiveView.adoc[SetActiveView(2)] 来激活要更新的视图。
+====
+
+UpdateConstruction( <Number of times> )::
+
+[.lang-en]
+  Performs the command `++UpdateConstruction()++` several times.
+
+[.lang-zh]
+  多次执行 `++UpdateConstruction()++` 命令。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++UpdateConstruction(2)++` updates the construction twice (e.g. to record several dice throws to the spreadsheet).
+
+[.lang-zh]
+`++UpdateConstruction(2)++` 更新构造两次（例如将多次掷骰子的结果记录到电子表格中）。
+====

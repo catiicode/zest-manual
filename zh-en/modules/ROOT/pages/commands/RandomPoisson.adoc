@@ -1,0 +1,34 @@
+:page-revisar:
+= RandomPoisson Command / RandomPoisson 命令
+:page-en: commands/RandomPoisson
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+RandomPoisson( <Mean> )::
+
+[.lang-en]
+  Generates a random number from a Poisson distribution with given mean.
+
+[.lang-zh]
+  从具有给定均值的泊松分布中生成一个随机数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++RandomPoisson(3)++` yields a random value from a Poisson distribution with a mean of _3_.
+
+[.lang-zh]
+`++RandomPoisson(3)++` 得到一个来自均值为 _3_ 的泊松分布的随机值。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/SetSeed.adoc[SetSeed command], xref:/commands/RandomBetween.adoc[RandomBetween command],
+xref:/commands/RandomElement.adoc[RandomElement command], xref:/commands/RandomBinomial.adoc[RandomBinomial command],
+xref:/commands/RandomNormal.adoc[RandomNormal command], xref:/commands/RandomUniform.adoc[RandomUniform command].
+
+[.lang-zh]
+另请参阅 xref:/commands/SetSeed.adoc[SetSeed 命令]、xref:/commands/RandomBetween.adoc[RandomBetween 命令]、
+xref:/commands/RandomElement.adoc[RandomElement 命令]、xref:/commands/RandomBinomial.adoc[RandomBinomial 命令]、
+xref:/commands/RandomNormal.adoc[RandomNormal 命令]、xref:/commands/RandomUniform.adoc[RandomUniform 命令]。
+====

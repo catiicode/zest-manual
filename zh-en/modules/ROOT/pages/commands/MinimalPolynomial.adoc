@@ -1,0 +1,23 @@
+:page-revisar:
+= MinimalPolynomial Command / MinimalPolynomial 命令
+:page-en: commands/MinimalPolynomial
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+MinimalPolynomial( <Matrix> )::
+
+[.lang-en]
+  Returns the https://en.wikipedia.org/wiki/Minimal_polynomial_(linear_algebra)[minimal polynomial] of the given matrix.
+
+[.lang-zh]
+  返回给定矩阵的 https://en.wikipedia.org/wiki/Minimal_polynomial_(linear_algebra)[最小多项式]。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++MinimalPolynomial({{1,0},{0,1}})++` yields stem:[x-1].
+
+[.lang-zh]
+`++MinimalPolynomial({{1,0},{0,1}})++` 得到 stem:[x-1]。
+====

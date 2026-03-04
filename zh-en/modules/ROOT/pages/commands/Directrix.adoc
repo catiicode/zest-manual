@@ -1,0 +1,30 @@
+:page-revisar:
+= Directrix Command / Directrix 命令
+:page-en: commands/Directrix
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Directrix( <Conic> )::
+
+[.lang-en]
+  Yields the directrix of the conic.
+
+[.lang-zh]
+  返回圆锥曲线的准线。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Directrix(x^2 - 3x + 3y = 9)++` yields the line _y_ = 4.5
+
+[.lang-zh]
+`++Directrix(x^2 - 3x + 3y = 9)++` 得到直线 _y_ = 4.5
+====
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Focus.adoc[Focus] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Focus.adoc[Focus] 命令。
+====

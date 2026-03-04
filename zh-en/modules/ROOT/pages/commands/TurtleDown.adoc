@@ -1,0 +1,21 @@
+:page-revisar:
+= TurtleDown Command / TurtleDown 命令
+:page-en: commands/TurtleDown
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TurtleDown( <Turtle> )::
+
+[.lang-en]
+  Authorizes the turtle named to trace its movement from now.
+
+[.lang-zh]
+  允许指定的海龟从现在起记录其移动轨迹。
+
+[NOTE]
+====
+[.lang-en]
+See also command xref:/commands/TurtleUp.adoc[TurtleUp]
+
+[.lang-zh]
+另请参阅 xref:/commands/TurtleUp.adoc[TurtleUp] 命令。
+====

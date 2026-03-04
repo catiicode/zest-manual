@@ -1,0 +1,53 @@
+:page-revisar:
+= GroebnerDegRevLex Command / GroebnerDegRevLex 命令
+:page-en: commands/GroebnerDegRevLex
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== CAS Syntax / CAS 语法
+
+GroebnerDegRevLex( <List of Polynomials> )::
+
+[.lang-en]
+  Computes the Groebner basis of the list of the polynomials with respect to graded reverse lexicographical ordering of
+  the variables (also known as _total degree reverse lexicographic ordering_, _degrevlex_ or _grevlex_ ordering).
+
+[.lang-zh]
+  计算多项式列表关于变量的分级逆字典序（也称为总次数逆字典序、_degrevlex_ 或 _grevlex_ 排序）的 Groebner 基。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GroebnerDegRevLex({x^3 - y - 2, x^2 + y + 1})++` yields {stem:[ y^{2} - x + 3 y + 3, x y + x + y + 2, x^{2} + y +
+1 ]}.
+
+[.lang-zh]
+`++GroebnerDegRevLex({x^3 - y - 2, x^2 + y + 1})++` 得到 {stem:[ y^{2} - x + 3 y + 3, x y + x + y + 2, x^{2} + y +
+1 ]}。
+====
+
+GroebnerDegRevLex( <List of Polynomials>, <List of Variables> )::
+
+[.lang-en]
+  Computes the Groebner basis of the list of the polynomials with respect to graded reverse lexicographical ordering of
+  the given variables (also known as _total degree reverse lexicographic ordering_, _degrevlex_ or _grevlex_ ordering).
+
+[.lang-zh]
+  计算多项式列表关于给定变量的分级逆字典序（也称为总次数逆字典序、_degrevlex_ 或 _grevlex_ 排序）的 Groebner 基。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++GroebnerDegRevLex({x^3 - y - 2, x^2 + y + 1}, {y, x})++` yields {stem:[ x^{2} + y + 1, y x + y + x + 2, y^{2} + 3y - x + 3]}.
+
+[.lang-zh]
+`++GroebnerDegRevLex({x^3 - y - 2, x^2 + y + 1}, {y, x})++` 得到 {stem:[ x^{2} + y + 1, y x + y + x + 2, y^{2} + 3y - x + 3]}。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/GroebnerLex.adoc[GroebnerLex] and xref:/commands/GroebnerLexDeg.adoc[GroebnerLexDeg] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/GroebnerLex.adoc[GroebnerLex] 和 xref:/commands/GroebnerLexDeg.adoc[GroebnerLexDeg] 命令。
+====

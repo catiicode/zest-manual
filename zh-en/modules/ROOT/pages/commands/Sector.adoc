@@ -1,0 +1,68 @@
+:page-revisar:
+= Sector Command / Sector 命令
+:page-en: commands/Sector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Sector( <Conic>, <Point>, <Point> )::
+
+[.lang-en]
+  Yields a conic sector between two points on the conic section and calculates its area.
+
+[.lang-zh]
+  生成圆锥曲线上两点之间的扇形区域并计算其面积。
+
+[EXAMPLE]
+====
+[.lang-en]
+* Let `++c: x^2 + 2y^2 = 8++` be an ellipse, `++D = (-2.83, 0)++` and `++E = (0, -2)++` two points on the ellipse.
+`++Sector(c, D, E)++` yields _d = 4.44_.
+* Let `++c: x^2 + y^2 = 9++` be a circle, `++A = (3, 0)++` and `++B = (0, 3)++` two points on the circle.
+`++Sector(c, A, B)++` yields _d = 7.07_
+
+[.lang-zh]
+* 设 `++c: x^2 + 2y^2 = 8++` 为椭圆，`++D = (-2.83, 0)++` 和 `++E = (0, -2)++` 为椭圆上的两个点。
+`++Sector(c, D, E)++` 得到 _d = 4.44_。
+* 设 `++c: x^2 + y^2 = 9++` 为圆，`++A = (3, 0)++` 和 `++B = (0, 3)++` 为圆上的两个点。
+`++Sector(c, A, B)++` 得到 _d = 7.07_。
+====
+
+[NOTE]
+====
+[.lang-en]
+This works only for a circle or ellipse.
+
+[.lang-zh]
+此命令仅适用于圆或椭圆。
+====
+
+Sector( <Conic>, <Parameter Value>, <Parameter Value> )::
+
+[.lang-en]
+  Yields a conic sector between two parameter values between _0_ and _2π_ on the conic section and calculates its area.
+
+[.lang-zh]
+  生成圆锥曲线上介于 _0_ 和 _2π_ 之间的两个参数值所确定的扇形区域并计算其面积。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++c: x^2 + y^2 = 9++` be a circle. `++Sector(c, 0, 3/4 π)++` yields _d = 10.6_
+
+[.lang-zh]
+设 `++c: x^2 + y^2 = 9++` 为圆。`++Sector(c, 0, 3/4 π)++` 得到 _d = 10.6_。
+====
+
+[NOTE]
+====
+[.lang-en]
+Internally the following parametric forms are used:
+
+* Circle: _(r cos(t), r sin(t))_ where _r_ is the circle's radius.
+* Ellipse: _(a cos(t), b sin(t))_ where _a_ and _b_ are the lengths of the semimajor and semiminor axes.
+
+[.lang-zh]
+内部使用以下参数形式：
+
+* 圆：_(r cos(t), r sin(t))_，其中 _r_ 为圆的半径。
+* 椭圆：_(a cos(t), b sin(t))_，其中 _a_ 和 _b_ 分别为半长轴和半短轴的长度。
+====

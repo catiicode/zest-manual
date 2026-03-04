@@ -1,0 +1,72 @@
+:page-revisar:
+= AttachCopyToView Command / AttachCopyToView 命令
+:page-en: commands/AttachCopyToView
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AttachCopyToView( <Object>, <View 0|1|2> )::
+
+[.lang-en]
+  If _View = 0_, a copy of given object is created. For _View = 1_ or _View = 2_ this command creates a dependent copy
+  of given object whose size in given image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] is constant.
+
+[.lang-zh]
+  如果 _View = 0_，则创建给定对象的副本。当 _View = 1_ 或 _View = 2_ 时，此命令创建给定对象的从属副本，
+  其在给定 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中的大小保持不变。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++poly = Polygon((0, 0), (1, 0), (1, 1), (0, 1))++`. If Graphics View 1 is active, `++AttachCopyToView(poly, 1)++`
+creates a square with the same size at the same position.
+
+[.lang-zh]
+设 `++poly = Polygon((0, 0), (1, 0), (1, 1), (0, 1))++`。如果图形视图 1 处于活动状态，`++AttachCopyToView(poly, 1)++`
+将在相同位置创建一个相同大小的正方形。
+====
+
+[NOTE]
+====
+[.lang-en]
+Once the copy is created, four more arguments are added to the command definition.
+
+[.lang-zh]
+副本创建后，命令定义中会添加四个额外参数。
+====
+
+AttachCopyToView( <Object>, <View 0|1|2>, <Point 1>, <Point 2>, <Screen Point 1>, <Screen Point 2> )::
+
+[.lang-en]
+  If _View = 0_, a copy of given object is created. For _View = 1_ or _View = 2_ this command creates a dependent copy of
+  given object whose size in given image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] is transformed using the affine transform that maps _Point 1_ to a point whose
+  screen coordinates (in pixels) are equal to _Screen Point 1_, and _Point 2_ to a point with screen coordinates equal to
+  _Screen Point 2_.
+
+[.lang-zh]
+  如果 _View = 0_，则创建给定对象的副本。当 _View = 1_ 或 _View = 2_ 时，此命令创建给定对象的从属副本，
+  其在给定 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中通过仿射变换进行变换，该变换将 _Point 1_ 映射到屏幕坐标（以像素为单位）等于
+  _Screen Point 1_ 的点，将 _Point 2_ 映射到屏幕坐标等于 _Screen Point 2_ 的点。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++poly = Polygon((0, 0), (1, 0), (1, 1), (0, 1))++`. If Graphics View 1 is active,
+`++AttachCopyToView(poly, 1, (0, 0), (1, 1), (0, 0), (100, 100))++` creates a _100px x 100px_ square in the top left
+corner of the Graphics View.
+
+[.lang-zh]
+设 `++poly = Polygon((0, 0), (1, 0), (1, 1), (0, 1))++`。如果图形视图 1 处于活动状态，
+`++AttachCopyToView(poly, 1, (0, 0), (1, 1), (0, 0), (100, 100))++` 在图形视图的左上角创建一个 _100px x 100px_ 的正方形。
+====
+
+[NOTE]
+====
+[.lang-en]
+All points of the object are copied, even if they lie outside the view.
+
+[.lang-zh]
+对象的所有点都会被复制，即使它们位于视图之外。
+====

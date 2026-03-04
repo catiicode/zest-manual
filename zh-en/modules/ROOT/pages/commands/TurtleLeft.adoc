@@ -1,0 +1,45 @@
+:page-revisar:
+= TurtleLeft Command / TurtleLeft 命令
+:page-en: commands/TurtleLeft
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TurtleLeft( <Turtle>, <Angle> )::
+
+[.lang-en]
+  The turtle turns to the left by a given angle.
+
+[.lang-zh]
+  海龟向左转动给定的角度。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TurtleLeft(turtle, 1)++` turns the turtle to the left by 1 rad, if image:Animate_Pause.png[Animate
+Pause.png,width=16,height=16] _Pause_ button is displayed. Otherwise you must press the image:Animate_Play.png[Animate
+Play.png,width=16,height=16] _Play_ button so that the rotation is effected.
+
+[.lang-zh]
+如果显示了 image:Animate_Pause.png[Animate
+Pause.png,width=16,height=16] _暂停 (Pause)_ 按钮，`++TurtleLeft(turtle, 1)++` 会将海龟向左转动 1 弧度。否则，您需要按下 image:Animate_Play.png[Animate
+Play.png,width=16,height=16] _播放 (Play)_ 按钮才能执行旋转。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+If you enter `++TurtleLeft(turtle, 1°)++` the turtle turns to the left by 1 degree.
+
+[.lang-zh]
+如果输入 `++TurtleLeft(turtle, 1°)++`，海龟将向左转动 1 度。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Turtle.adoc[Turtle], xref:/commands/TurtleBack.adoc[TurtleBack],
+xref:/commands/TurtleForward.adoc[TurtleForward] and xref:/commands/TurtleRight.adoc[TurtleRight] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Turtle.adoc[Turtle]、xref:/commands/TurtleBack.adoc[TurtleBack]、
+xref:/commands/TurtleForward.adoc[TurtleForward] 和 xref:/commands/TurtleRight.adoc[TurtleRight] 命令。
+====

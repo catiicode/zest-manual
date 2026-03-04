@@ -1,0 +1,15 @@
+:page-revisar:
+= Bernoulli Command / Bernoulli 命令
+:page-en: commands/Bernoulli
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Bernoulli( <Probability p>, <Boolean Cumulative> )::
+
+[.lang-en]
+  For _Cumulative = false_ returns the bar graph of https://en.wikipedia.org/wiki/Bernoulli_distribution[Bernoulli
+  distribution] where probability of success is equal to _p_.
+  For _Cumulative = true_ returns the bar graph of cumulative Bernoulli distribution.
+
+[.lang-zh]
+  当 _Cumulative = false_ 时，返回成功概率等于 _p_ 的 https://en.wikipedia.org/wiki/Bernoulli_distribution[Bernoulli 分布] 的条形图。
+  当 _Cumulative = true_ 时，返回累积 Bernoulli 分布的条形图。

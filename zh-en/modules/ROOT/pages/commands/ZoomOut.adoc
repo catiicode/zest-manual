@@ -1,0 +1,59 @@
+:page-revisar:
+= ZoomOut Command / ZoomOut 命令
+:page-en: commands/ZoomOut
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ZoomOut( <Scale Factor> )::
+
+[.lang-en]
+  Zooms the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] out by given factor with respect to current zoom, center of the screen is used
+  as center point for the zoom.
+
+[.lang-zh]
+  以给定的缩放因子缩小 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)]（相对于当前缩放），以屏幕中心为缩放中心点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomOut(2)++` zooms the view out.
+
+[.lang-zh]
+`++ZoomOut(2)++` 缩小视图。
+====
+
+ZoomOut( <Scale Factor>, <Center Point> )::
+
+[.lang-en]
+  Zooms the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[Graphics View] out by given factor with respect to current zoom, second parameter specifies
+  center point for the zoom.
+
+[.lang-zh]
+  以给定的缩放因子缩小 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+  xref:/Graphics_View.adoc[图形视图 (Graphics View)]（相对于当前缩放），第二个参数指定缩放中心点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ZoomOut(2, (0, 0))++`
+
+[.lang-zh]
+`++ZoomOut(2, (0, 0))++`
+====
+
+[NOTE]
+====
+[.lang-en]
+* `++ZoomOut(t)++` and `++ZoomOut(t, A)++` are equivalent to `++ZoomIn(1/t)++` and `++ZoomIn(1/t, A)++` respectively.
+* If multiple _Graphics Views_ are present, the active one is used.
+* See also xref:/commands/ZoomIn.adoc[ZoomIn], xref:/commands/SetActiveView.adoc[SetActiveView],
+xref:/commands/Pan.adoc[Pan] commands.
+
+[.lang-zh]
+* `++ZoomOut(t)++` 和 `++ZoomOut(t, A)++` 分别等价于 `++ZoomIn(1/t)++` 和 `++ZoomIn(1/t, A)++`。
+* 如果存在多个 _图形视图 (Graphics View)_，则使用当前活动的视图。
+* 另请参阅 xref:/commands/ZoomIn.adoc[ZoomIn]、xref:/commands/SetActiveView.adoc[SetActiveView]、
+xref:/commands/Pan.adoc[Pan] 命令。
+====

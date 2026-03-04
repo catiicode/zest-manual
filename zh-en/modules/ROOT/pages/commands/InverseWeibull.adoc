@@ -1,0 +1,15 @@
+:page-revisar:
+= InverseWeibull Command / InverseWeibull 命令
+:page-en: commands/InverseWeibull
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+InverseWeibull( <Shape>, <Scale>, <Probability> )::
+
+[.lang-en]
+  Evaluates the inverse of the cumulative distribution function of a https://en.wikipedia.org/wiki/Weibull_distribution[Weibull
+  distribution] at given _p_, where the Weibull distribution is defined by the given parameters _shape_ and _scale_. In other
+  words, it finds _t_ such that _P(X ≤ t) = p_, where _X_ is a random variable with Weibull distribution. Probability _p_
+  must be a value in the closed interval [0,1].
+
+[.lang-zh]
+  计算 https://en.wikipedia.org/wiki/Weibull_distribution[Weibull 分布（威布尔分布）] 的累积分布函数的逆函数在给定 _p_ 处的值，其中 Weibull 分布由给定的参数__形状__和__尺度__定义。换言之，它求出满足 _P(X ≤ t) = p_ 的 _t_，其中 _X_ 是服从 Weibull 分布的随机变量。概率 _p_ 必须是闭区间 [0,1] 内的值。

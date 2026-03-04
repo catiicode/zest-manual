@@ -1,0 +1,41 @@
+:page-revisar:
+= Determinant Command / Determinant 命令
+:page-en: commands/Determinant
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Determinant( <Matrix> )::
+
+[.lang-en]
+  Gives the determinant of the matrix.
+
+[.lang-zh]
+  求矩阵的行列式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Determinant({{1, 2}, {3, 4}})++` yields _a = -2_.
+
+[.lang-zh]
+`++Determinant({{1, 2}, {3, 4}})++` 得到 _a = -2_。
+====
+
+== CAS Syntax / CAS 语法
+
+Determinant( <Matrix> )::
+
+[.lang-en]
+  Gives the determinant of the matrix. If the matrix contains undefined variables, it yields a formula for the
+  determinant.
+
+[.lang-zh]
+  求矩阵的行列式。如果矩阵包含未定义的变量，则给出行列式的公式。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Determinant({{1, a}, {b, 4}})++` yields _-a b + 4_.
+
+[.lang-zh]
+`++Determinant({{1, a}, {b, 4}})++` 得到 _-a b + 4_。
+====

@@ -1,0 +1,77 @@
+:page-revisar:
+= Polygon Command / Polygon 命令
+:page-en: commands/Polygon
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Polygon( <Point>, ..., <Point> )::
+
+[.lang-en]
+  Returns a polygon defined by the given points.
+
+[.lang-zh]
+  返回由给定点定义的多边形。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polygon((1, 1), (3, 0), (3, 2), (0, 4))++` yields a quadrilateral.
+
+[.lang-zh]
+`++Polygon((1, 1), (3, 0), (3, 2), (0, 4))++` 得到一个四边形。
+====
+
+Polygon( <Point>, <Point>, <Number of Vertices> )::
+
+[.lang-en]
+  Creates a regular polygon with _n_ vertices.
+
+[.lang-zh]
+  创建具有 _n_ 个顶点的正多边形。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polygon((1, 1), (4, 1), 6)++` yields a hexagon.
+
+[.lang-zh]
+`++Polygon((1, 1), (4, 1), 6)++` 得到一个正六边形。
+====
+
+Polygon( <List of Points> )::
+
+[.lang-en]
+  Returns a polygon defined by the points in the list.
+
+[.lang-zh]
+  返回由列表中的点定义的多边形。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++Polygon({(0, 0), (2, 1), (1, 3)})++` yields a triangle.
+
+[.lang-zh]
+`++Polygon({(0, 0), (2, 1), (1, 3)})++` 得到一个三角形。
+====
+
+Polygon( <Point>, <Point>, <Number of Vertices n>, <Direction> )::
+
+[.lang-en]
+  Creates a regular polygon with _n_ vertices, and directed by the _direction_ (e.g. a plane to which the polygon will
+  be parallel, if possible).
+
+[.lang-zh]
+  创建具有 _n_ 个顶点的正多边形，并由__方向 (direction)__确定朝向（例如多边形将尽可能平行于的平面）。
+
+[NOTE]
+====
+[.lang-en]
+See also image:24px-Mode_polygon.svg.png[Mode polygon.svg,width=24,height=24] xref:/tools/Polygon.adoc[Polygon] and
+image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]
+xref:/tools/Regular_Polygon.adoc[Regular Polygon] tools.
+
+[.lang-zh]
+另请参阅 image:24px-Mode_polygon.svg.png[Mode polygon.svg,width=24,height=24] xref:/tools/Polygon.adoc[多边形 (Polygon)] 和
+image:24px-Mode_regularpolygon.svg.png[Mode regularpolygon.svg,width=24,height=24]
+xref:/tools/Regular_Polygon.adoc[正多边形 (Regular Polygon)] 工具。
+====

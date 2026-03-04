@@ -1,0 +1,51 @@
+:page-revisar:
+= ComplexRoot Command / ComplexRoot 命令
+:page-en: commands/ComplexRoot
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ComplexRoot( <Polynomial> )::
+
+[.lang-en]
+  Finds the complex roots of a given polynomial in _x_. Points are created in image:16px-Menu_view_graphics.svg.png[Menu
+  view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+[.lang-zh]
+  求给定关于 _x_ 的多项式的复数根。结果点在 image:16px-Menu_view_graphics.svg.png[Menu
+  view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中创建。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ComplexRoot(x^2 + 4)++` yields _(0 + 2 ί)_ and _(0 - 2 ί)_
+
+[.lang-zh]
+`++ComplexRoot(x^2 + 4)++` 得到 _(0 + 2 ί)_ 和 _(0 - 2 ί)_
+====
+
+== CAS Syntax
+
+ComplexRoot( <Polynomial> )::
+
+[.lang-en]
+  Finds the complex roots of a given polynomial in _x_.
+
+[.lang-zh]
+  求给定关于 _x_ 的多项式的复数根。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ComplexRoot(x^2 + 4)++` yields _{- 2 ί, 2 ί}_
+
+[.lang-zh]
+`++ComplexRoot(x^2 + 4)++` 得到 _{- 2 ί, 2 ί}_
+====
+
+[NOTE]
+====
+[.lang-en]
+Use xref:/commands/CSolve.adoc[CSolve Command] instead.
+
+[.lang-zh]
+建议改用 xref:/commands/CSolve.adoc[CSolve 命令]。
+====

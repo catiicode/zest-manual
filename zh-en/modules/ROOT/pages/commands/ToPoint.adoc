@@ -1,0 +1,34 @@
+:page-revisar:
+= ToPoint Command / ToPoint 命令
+:page-en: commands/ToPoint
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ToPoint( <Complex Number> )::
+
+[.lang-en]
+  Creates a point from the complex number.
+
+[.lang-zh]
+  从复数创建一个点。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++ToPoint(3 + 2ί)++` creates a point with coordinates _(3, 2)_.
+
+[.lang-zh]
+`++ToPoint(3 + 2ί)++` 创建坐标为 _(3, 2)_ 的点。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also the following commands: xref:/commands/ToComplex.adoc[ToComplex],
+xref:/commands/ToExponential.adoc[ToExponential] and xref:/commands/ToPolar.adoc[ToPolar].
+
+[.lang-zh]
+* 复数 ί 通过按 [.kcode]#ALT# + [.kcode]#i# 获得。
+* 另请参阅以下命令：xref:/commands/ToComplex.adoc[ToComplex]、
+xref:/commands/ToExponential.adoc[ToExponential] 和 xref:/commands/ToPolar.adoc[ToPolar]。
+====

@@ -1,0 +1,163 @@
+:page-revisar:
+= Intersect Command / Intersect 命令
+:page-en: commands/Intersect
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+Intersect( <Object>, <Object> )::
+
+[.lang-en]
+  Yields the intersection points of two objects.
+
+[.lang-zh]
+  返回两个对象的交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+* Let `++a: -3x + 7y = -10++` be a line and `++c: x^2 + 2y^2 = 8++` be an ellipse. `++Intersect(a, c)++` yields the
+intersection points _E_ = (-1.02, -1.87) and _F_ = (2.81, -0.22) of the line and the ellipse.
+* `++Intersect(y = x + 3, Curve(t, 2t, t, 0, 10))++` yields __A__=(3, 6).
+* `++Intersect(Curve(2s, 5s, s,-10, 10), Curve(t, 2t, t, -10, 10))++` yields __A__=(0, 0).
+
+[.lang-zh]
+* 设 `++a: -3x + 7y = -10++` 为直线，`++c: x^2 + 2y^2 = 8++` 为椭圆。`++Intersect(a, c)++` 得到直线与椭圆的交点 _E_ = (-1.02, -1.87) 和 _F_ = (2.81, -0.22)。
+* `++Intersect(y = x + 3, Curve(t, 2t, t, 0, 10))++` 得到 __A__=(3, 6)。
+* `++Intersect(Curve(2s, 5s, s,-10, 10), Curve(t, 2t, t, -10, 10))++` 得到 __A__=(0, 0)。
+====
+
+Intersect( <Object>, <Object>, <Index of Intersection Point> )::
+
+[.lang-en]
+  Yields the n^th^ intersection point of two objects. Each object must be a line, conic, polynomial function or implicit
+  curve.
+
+[.lang-zh]
+  返回两个对象的第 n 个交点。每个对象必须是直线、圆锥曲线、多项式函数或隐式曲线。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++a(x) = x^3 + x^2 - x++` be a function and `++b: -3x + 5y = 4++` be a line. `++Intersect(a, b, 2)++` yields the
+intersection point _C_ = (-0.43, 0.54) of the function and the line.
+
+[.lang-zh]
+设 `++a(x) = x^3 + x^2 - x++` 为函数，`++b: -3x + 5y = 4++` 为直线。`++Intersect(a, b, 2)++` 得到函数与直线的交点 _C_ = (-0.43, 0.54)。
+====
+
+Intersect( <Object>, <Object>, <Initial Point> )::
+
+[.lang-en]
+  Yields an intersection point of two objects by using a numerical, iterative method with initial point.
+
+[.lang-zh]
+  使用以初始点为起点的数值迭代法，返回两个对象的一个交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++a(x) = x^3 + x^2 - x++` be a function, `++b: -3x + 5y = 4++` be a line, and _C_ = (0, 0.8) be the initial point.
+`++Intersect(a, b, C)++` yields the intersection point _D_ = (-0.43, 0.54) of the function and the line by using a
+numerical, iterative method.
+
+[.lang-zh]
+设 `++a(x) = x^3 + x^2 - x++` 为函数，`++b: -3x + 5y = 4++` 为直线，_C_ = (0, 0.8) 为初始点。
+`++Intersect(a, b, C)++` 使用数值迭代法得到函数与直线的交点 _D_ = (-0.43, 0.54)。
+====
+
+Intersect( <Function>, <Function>, <Start x-Value>, <End x-Value> )::
+
+[.lang-en]
+  Yields the intersection points numerically for the two functions in the given interval.
+
+[.lang-zh]
+  在给定区间内，以数值方法返回两个函数的交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++f(x) = x^3 + x^2 - x++` and `++g(x) = 4 / 5 + 3 / 5 x++` be two functions. `++Intersect(f, g, -1, 2)++` yields
+the intersection points _A_ = (-0.43, 0.54) and _B_ = (1.1, 1.46) of the two functions in the interval [ -1, 2 ].
+
+[.lang-zh]
+设 `++f(x) = x^3 + x^2 - x++` 和 `++g(x) = 4 / 5 + 3 / 5 x++` 为两个函数。`++Intersect(f, g, -1, 2)++` 得到两个函数在区间 [ -1, 2 ] 内的交点 _A_ = (-0.43, 0.54) 和 _B_ = (1.1, 1.46)。
+====
+
+Intersect( <Curve 1>, <Curve 2>, <Parameter 1>, <Parameter 2> )::
+
+[.lang-en]
+  Finds one intersection point using a numerical, iterative method starting at the given parameters.
+
+[.lang-zh]
+  使用从给定参数开始的数值迭代法，求一个交点。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++a = Curve(cos(t), sin(t), t, 0, π)++` and `++b = Curve(cos(t) + 1, sin(t), t, 0, π)++`.
+`++Intersect(a, b, 0, 2)++` yields the intersection point _A = (0.5, 0.87)_.
+
+[.lang-zh]
+设 `++a = Curve(cos(t), sin(t), t, 0, π)++` 且 `++b = Curve(cos(t) + 1, sin(t), t, 0, π)++`。
+`++Intersect(a, b, 0, 2)++` 得到交点 _A = (0.5, 0.87)_。
+====
+
+== CAS Syntax
+
+Intersect( <Function>, <Function> )::
+
+[.lang-en]
+  Yields a list containing the intersection points of two objects.
+
+[.lang-zh]
+  返回包含两个对象交点的列表。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++f(x):= x^3 + x^2 - x++` and `++g(x):= x++` be two functions. `++Intersect(f(x), g(x))++` yields the intersection
+points list: _{(1, 1), (0, 0), (-2, -2)}_ of the two functions.
+
+[.lang-zh]
+设 `++f(x):= x^3 + x^2 - x++` 和 `++g(x):= x++` 为两个函数。`++Intersect(f(x), g(x))++` 得到两个函数的交点列表：_{(1, 1), (0, 0), (-2, -2)}_。
+====
+
+Intersect( <Object>, <Object> )::
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++Intersect( <Line> , <Object> )++` creates the intersection point(s) of a line and a plane, segment, polygon, conic,
+etc.
+* `++Intersect( <Plane> , <Object> )++` creates the intersection point(s) of a plane and segment, polygon, conic, etc.
+* `++Intersect( <Conic>, <Conic> )++` creates the intersection point(s) of two conics
+* `++Intersect( <Plane>, <Plane> )++` creates the intersection line of two planes
+* `++Intersect( <Plane>, <Polyhedron> )++` creates the polygon(s) intersection of a plane and a polyhedron.
+* `++Intersect( <Sphere>, <Sphere> )++` creates the circle intersection of two spheres
+* `++Intersect( <Plane>, <Quadric> )++` creates the conic intersection of the plane and the quadric (sphere, cone,
+cylinder, ...)
+
+[.lang-zh]
+* `++Intersect( <Line> , <Object> )++` 创建直线与平面、线段、多边形、圆锥曲线等的交点。
+* `++Intersect( <Plane> , <Object> )++` 创建平面与线段、多边形、圆锥曲线等的交点。
+* `++Intersect( <Conic>, <Conic> )++` 创建两条圆锥曲线的交点。
+* `++Intersect( <Plane>, <Plane> )++` 创建两个平面的交线。
+* `++Intersect( <Plane>, <Polyhedron> )++` 创建平面与多面体的交多边形。
+* `++Intersect( <Sphere>, <Sphere> )++` 创建两个球体的交圆。
+* `++Intersect( <Plane>, <Quadric> )++` 创建平面与二次曲面（球体、圆锥、圆柱等）的交圆锥曲线。
+====
+
+[NOTE]
+====
+[.lang-en]
+* to get all the intersection points in a list you can use eg `++{Intersect(a,b)}++`
+* See also xref:/commands/IntersectConic.adoc[IntersectConic] and xref:/commands/IntersectPath.adoc[IntersectPath]
+commands.
+* See also image:22px-Mode_intersect.svg.png[Mode intersect.svg,width=22,height=22]
+xref:/tools/Intersect.adoc[Intersect] tool.
+
+[.lang-zh]
+* 要将所有交点放入列表中，可以使用例如 `++{Intersect(a,b)}++`
+* 另请参阅 xref:/commands/IntersectConic.adoc[IntersectConic] 和 xref:/commands/IntersectPath.adoc[IntersectPath] 命令。
+* 另请参阅 image:22px-Mode_intersect.svg.png[Mode intersect.svg,width=22,height=22]
+xref:/tools/Intersect.adoc[交点 (Intersect)] 工具。
+====

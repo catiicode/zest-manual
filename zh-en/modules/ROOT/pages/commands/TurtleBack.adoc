@@ -1,0 +1,36 @@
+:page-revisar:
+= TurtleBack Command / TurtleBack 命令
+:page-en: commands/TurtleBack
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TurtleBack( <Turtle>, <Distance> )::
+
+[.lang-en]
+  The turtle moves back with given distance.
+
+[.lang-zh]
+  海龟向后移动给定的距离。
+
+[EXAMPLE]
+====
+[.lang-en]
+If the turtle is at the origin of the coordinates and the image:Animate_Pause.png[Animate Pause.png,width=16,height=16]
+_Pause_ button is displayed the command `++TurtleBack(turtle, 2)++` moves the turtle to the point (-2, 0). Otherwise you
+must press the image:Animate_Play.png[Animate Play.png,width=16,height=16] _Play_ button so that the displacement is
+effected.
+
+[.lang-zh]
+如果海龟位于坐标原点，且显示了 image:Animate_Pause.png[Animate Pause.png,width=16,height=16]
+_暂停 (Pause)_ 按钮，则命令 `++TurtleBack(turtle, 2)++` 会将海龟移动到点 (-2, 0)。否则，您需要按下 image:Animate_Play.png[Animate Play.png,width=16,height=16] _播放 (Play)_ 按钮才能执行位移。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Turtle.adoc[Turtle], xref:/commands/TurtleForward.adoc[TurtleForward],
+xref:/commands/TurtleLeft.adoc[TurtleLeft] and xref:/commands/TurtleRight.adoc[TurtleRight] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Turtle.adoc[Turtle]、xref:/commands/TurtleForward.adoc[TurtleForward]、
+xref:/commands/TurtleLeft.adoc[TurtleLeft] 和 xref:/commands/TurtleRight.adoc[TurtleRight] 命令。
+====

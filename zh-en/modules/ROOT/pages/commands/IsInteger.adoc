@@ -1,0 +1,21 @@
+:page-revisar:
+= IsInteger Command / IsInteger 命令
+:page-en: commands/IsInteger
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+IsInteger( <Number> )::
+
+[.lang-en]
+  Returns _true_ or _false_ depending whether the number is an integer or not.
+
+[.lang-zh]
+  根据该数是否为整数，返回 _true_ 或 _false_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++IsInteger(972 / 9)++` returns _true_.
+
+[.lang-zh]
+`++IsInteger(972 / 9)++` 返回 _true_。
+====

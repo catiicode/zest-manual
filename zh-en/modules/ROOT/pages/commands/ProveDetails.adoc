@@ -1,0 +1,102 @@
+:page-revisar:
+= ProveDetails Command / ProveDetails 命令
+:page-en: commands/ProveDetails
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+ProveDetails( <Boolean Expression> )::
+
+[.lang-en]
+  Returns some details of the result of the automated proof.
+
+[.lang-zh]
+  返回自动证明结果的一些详细信息。
+
+[.lang-en]
+Normally, GeoGebra decides whether a xref:/Boolean_values.adoc[boolean expression] is true or not by using numerical
+computations. However, the ProveDetails command uses https://en.wikipedia.org/wiki/Symbolic_computation[symbolic methods]
+to determine whether a statement is true or false in general. This command works like the
+xref:/commands/Prove.adoc[Prove] command, but also returns some details of the result as a xref:/Lists.adoc[list]:
+
+[.lang-zh]
+通常，GeoGebra 通过数值计算来判断 xref:/Boolean_values.adoc[布尔表达式] 是否为真。但是，ProveDetails 命令使用 https://en.wikipedia.org/wiki/Symbolic_computation[符号计算方法] 来确定一个命题在一般情况下是真还是假。此命令的工作方式类似于
+xref:/commands/Prove.adoc[Prove] 命令，但还以 xref:/Lists.adoc[列表] 的形式返回结果的一些详细信息：
+
+[.lang-en]
+--
+* An empty list *{}* if GeoGebra cannot determine the answer.
+* A list with one element: *{false}*, if the statement is not true in general.
+* A list with one element: *{true}*, if the statement is always true (in all cases when the diagram can be
+constructed).
+* A list with more elements, containing the boolean value _true_ and another list for some so-called _non-degeneracy
+conditions_, if the statement is true under certain conditions, e.g. {true, {"AreCollinear(A,B,C),AreEqual(C,D)"}}.
+This means that if none of the conditions are true (and the diagram can be constructed), then the statement will be
+true.
+* A list *{true,{"..."}}*, if the statement is true under certain conditions, but these conditions cannot be
+translated to human readable form for some reasons.
+--
+
+[.lang-zh]
+--
+* 空列表 *{}*，如果 GeoGebra 无法确定答案。
+* 包含一个元素的列表：*{false}*，如果该命题在一般情况下不为真。
+* 包含一个元素的列表：*{true}*，如果该命题总是为真（在图形可以被构造的所有情况下）。
+* 包含多个元素的列表，含有布尔值 _true_ 和另一个关于所谓__非退化条件__的列表，如果该命题在某些条件下为真，例如 {true, {"AreCollinear(A,B,C),AreEqual(C,D)"}}。
+这意味着如果这些条件都不为真（且图形可以被构造），则该命题为真。
+* 列表 *{true,{"..."}}*，如果该命题在某些条件下为真，但由于某些原因这些条件无法转换为人类可读的形式。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+Let us define a triangle with vertices _A_, _B_ and _C_, and define `++D=MidPoint(B,C)++`, `++E=MidPoint(A,C)++`,
+`++p=Line(A,B)++`, `++q=Line(D,E)++`. Now `++ProveDetails(p∥q)++` returns {true}, which means that if the diagram can
+be constructed, then the midline _DE_ of the triangle is parallel to the side _AB_.
+
+[.lang-zh]
+定义一个顶点为 _A_、_B_ 和 _C_ 的三角形，并定义 `++D=MidPoint(B,C)++`、`++E=MidPoint(A,C)++`、
+`++p=Line(A,B)++`、`++q=Line(D,E)++`。此时 `++ProveDetails(p∥q)++` 返回 {true}，这意味着如果图形可以被构造，则三角形的中位线 _DE_ 平行于边 _AB_。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _AB_ be the segment _a_, and define `++C=MidPoint(A,B)++`, `++b=PerpendicularBisector(A,B)++`,
+`++D=Intersect(a,b)++`. Now `++ProveDetails(C==D)++` returns {true,{"AreEqual(A,B)"}}: it means that if the points _A_
+and _B_ differ, then the points _C_ and _D_ will coincide.
+
+[.lang-zh]
+设 _AB_ 为线段 _a_，并定义 `++C=MidPoint(A,B)++`、`++b=PerpendicularBisector(A,B)++`、
+`++D=Intersect(a,b)++`。此时 `++ProveDetails(C==D)++` 返回 {true,{"AreEqual(A,B)"}}：这意味着如果点 _A_ 和 _B_ 不同，则点 _C_ 和 _D_ 将重合。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+Let _AB_ be the segment _a_, and define `++l=Line(A,B)++`. Let _C_ be an arbitrary point on line _l_, moreover let
+`++b=Segment(B,C)++`, `++c=Segment(A,C)++`. Now `++ProveDetails(a==b+c)++` returns {true,{"a+b==c", "b==a+c"}}: it
+means that if neither stem:[a+b=c], nor stem:[b=a+c], then stem:[a=b+c].
+
+[.lang-zh]
+设 _AB_ 为线段 _a_，并定义 `++l=Line(A,B)++`。设 _C_ 为直线 _l_ 上的任意一点，再设
+`++b=Segment(B,C)++`、`++c=Segment(A,C)++`。此时 `++ProveDetails(a==b+c)++` 返回 {true,{"a+b==c", "b==a+c"}}：这意味着如果 stem:[a+b=c] 和 stem:[b=a+c] 都不成立，则 stem:[a=b+c]。
+====
+
+[.lang-en]
+It is possible that the list of the non-degeneracy conditions is not the simplest possible set. For the above example,
+the simplest set would be the empty set.
+
+[.lang-zh]
+非退化条件的列表可能不是最简单的集合。对于上面的例子，最简单的集合应该是空集。
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Prove.adoc[Prove] command, xref:/Boolean_values.adoc[Boolean values],
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra Automated Reasoning Tools: A Tutorial] and
+http://dev.geogebra.org/trac/wiki/TheoremProving[technical details of the algorithms].
+
+[.lang-zh]
+另请参阅 xref:/commands/Prove.adoc[Prove] 命令、xref:/Boolean_values.adoc[布尔值]、
+https://github.com/kovzol/gg-art-doc/tree/master/pdf/english.pdf[GeoGebra 自动推理工具：教程] 和
+http://dev.geogebra.org/trac/wiki/TheoremProving[算法的技术细节]。
+====

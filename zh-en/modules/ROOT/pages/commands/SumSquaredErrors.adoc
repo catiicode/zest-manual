@@ -1,0 +1,27 @@
+:page-revisar:
+= SumSquaredErrors Command / SumSquaredErrors 命令
+:page-en: commands/SumSquaredErrors
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+SumSquaredErrors( <List of Points>, <Function> )::
+
+[.lang-en]
+  Calculates the sum of squared errors, SSE, between the y-values of the points in the list and the function values of
+  the x-values in the list.
+
+[.lang-zh]
+  计算列表中各点的 y 值与列表中 x 值对应的函数值之间的残差平方和 (SSE)。
+
+[EXAMPLE]
+====
+[.lang-en]
+If we have a list of points `++L={(1, 2), (3, 5),(2, 2), (5, 2), (5, 5)}++` and have calculated for example:
+`++f(x)=FitPoly(L,1)++` and `++g(x)=FitPoly(L,2)++`. `++SumSquaredErrors(L,f)++` yields _9_ and
+`++SumSquaredErrors(L,g)++` yields _6.99_, and therefore we can see, that _g(x)_ offers the best fit, in the sense of
+the least sum of squared errors (Gauss).
+
+[.lang-zh]
+假设有点的列表 `++L={(1, 2), (3, 5),(2, 2), (5, 2), (5, 5)}++`，并且已经计算了：
+`++f(x)=FitPoly(L,1)++` 和 `++g(x)=FitPoly(L,2)++`。`++SumSquaredErrors(L,f)++` 得到 _9_，
+`++SumSquaredErrors(L,g)++` 得到 _6.99_，因此可以看出 _g(x)_ 在残差平方和最小（高斯）的意义下提供了最佳拟合。
+====
