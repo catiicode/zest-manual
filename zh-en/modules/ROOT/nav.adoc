@@ -67,9 +67,14 @@
 ** xref:Tooltips.adoc[工具提示 / Tooltips]
 ** xref:LaTeX.adoc[LaTeX]
 ** xref:Predefined_Functions_and_Operators.adoc[预定义函数和运算符 / Predefined Functions and Operators]
+** xref:Imaginary_Function.adoc[虚部函数 / Imaginary Function]
+** xref:Real_Function.adoc[实部函数 / Real Function]
+** xref:nCr_Function.adoc[nCr 函数 / nCr Function]
+** xref:nPr_Function.adoc[nPr 函数 / nPr Function]
 ** xref:Accessibility.adoc[无障碍功能 / Accessibility]
 * 其他 / Other
 ** xref:Animation.adoc[动画 / Animation]
+** xref:GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App.adoc[GeoGebra 5.0 桌面版与网页版和平板版 / GeoGebra 5.0 Desktop vs. Web and Tablet App]
 * 工具 / Tools
 ** xref:Tools.adoc[工具 / Tools]
 ** xref:tools/Graphics_Tools.adoc[图形工具 / Graphics Tools]
@@ -77,6 +82,8 @@
 ** xref:tools/CAS_Tools.adoc[CAS 工具 / CAS Tools]
 ** xref:tools/Spreadsheet_Tools.adoc[电子表格工具 / Spreadsheet Tools]
 ** xref:tools/Custom_Tools.adoc[自定义工具 / Custom Tools]
+** xref:Tool_Creation_Dialog.adoc[工具创建对话框 / Tool Creation Dialog]
+** xref:Tool_Manager_Dialog.adoc[工具管理对话框 / Tool Manager Dialog]
 ** 工具分类 / Tool Categories
 *** xref:tools/Movement_Tools.adoc[移动工具 / Movement Tools]
 *** xref:tools/Point_Tools.adoc[点工具 / Point Tools]
@@ -341,6 +348,9 @@
 *** xref:commands/Type.adoc[Type 命令 / Type Command]
 *** xref:commands/Union.adoc[Union 命令 / Union Command]
 *** xref:commands/Vertex.adoc[Vertex 命令 / Vertex Command]
+*** xref:commands/AxisStepX.adoc[AxisStepX 命令 / AxisStepX Command]
+*** xref:commands/AxisStepY.adoc[AxisStepY 命令 / AxisStepY Command]
+*** xref:commands/PerpendicularVector.adoc[PerpendicularVector 命令 / PerpendicularVector Command]
 ** 代数命令详情 / Algebra Commands
 *** xref:commands/Assume.adoc[Assume 命令 / Assume Command]
 *** xref:commands/CFactor.adoc[CFactor 命令 / CFactor Command]
@@ -483,6 +493,12 @@
 *** xref:commands/Syy.adoc[Syy 命令 / Syy Command]
 *** xref:commands/TiedRank.adoc[TiedRank 命令 / TiedRank Command]
 *** xref:commands/Variance.adoc[Variance 命令 / Variance Command]
+*** xref:commands/RSquare.adoc[RSquare 命令 / RSquare Command]
+*** xref:commands/TMean2Estimate.adoc[TMean2Estimate 命令 / TMean2Estimate Command]
+*** xref:commands/TMeanEstimate.adoc[TMeanEstimate 命令 / TMeanEstimate Command]
+*** xref:commands/TTest.adoc[TTest 命令 / TTest Command]
+*** xref:commands/TTest2.adoc[TTest2 命令 / TTest2 Command]
+*** xref:commands/TTestPaired.adoc[TTestPaired 命令 / TTestPaired Command]
 ** 概率命令详情 / Probability Commands
 *** xref:commands/Bernoulli.adoc[Bernoulli 命令 / Bernoulli Command]
 *** xref:commands/BetaDist.adoc[BetaDist 命令 / BetaDist Command]

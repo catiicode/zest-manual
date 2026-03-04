@@ -1,0 +1,267 @@
+= GeoGebra 5.0 Desktop vs. Web and Tablet App / GeoGebra 5.0 桌面版与网页版和平板版
+:page-en: GeoGebra_5_0_Desktop_vs_Web_and_Tablet_App
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== One Software in Different Packages / 同一软件的不同版本
+
+[.lang-en]
+--
+Depending on your hardware and preferences, you can currently choose between two versions of GeoGebra 5.0,
+image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14]
+http://www.geogebra.org/cms/en/download/%7CGeoGebra[5.0 Desktop] and the
+image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23]
+http://www.geogebra.org/cms/en/download/%7CGeoGebra[5.0 Web and Tablet Apps]. While all versions provide the full power
+of GeoGebra, their user interfaces are slightly different.
+--
+
+[.lang-zh]
+--
+根据您的硬件和偏好，您目前可以在两个版本的 GeoGebra 5.0 之间进行选择：
+image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14]
+http://www.geogebra.org/cms/en/download/%7CGeoGebra[5.0 桌面版 (Desktop)] 和
+image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23]
+http://www.geogebra.org/cms/en/download/%7CGeoGebra[5.0 网页版和平板版 (Web and Tablet Apps)]。虽然所有版本都提供了 GeoGebra 的全部功能，但它们的用户界面略有不同。
+--
+
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:387px-Algebra-View-Desktop.png[Algebra-View-Desktop.png,width=387,height=250]
+
+image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] GeoGebra 5.0 Desktop
+
+a|
+image:384px-Algebra-View.png[Algebra-View.png,width=384,height=250]
+
+image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] GeoGebra 5.0 Web and
+Tablet Apps
+
+|===
+
+== Selecting a xref:/Perspectives.adoc[Perspective] / 选择 xref:/Perspectives.adoc[视图布局]
+
+[.lang-en]
+--
+When you open image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra
+5.0 Desktop* on your computer, by default the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _Algebra Perspective_ is displayed, consisting of the
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[_Algebra View_],
+the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[_Graphics
+View_], and the xref:/Input_Bar.adoc[_Input Bar_] at the bottom of the screen. You may switch to another _Perspective_
+at any time by clicking on the arrow on the right side of the GeoGebra window and selecting the _Perspective_ you want
+from the _Perspectives_ sidebar.
+--
+
+[.lang-zh]
+--
+当您在计算机上打开 image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra
+5.0 桌面版*时，默认显示 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] _代数视图布局 (Algebra Perspective)_，由
+image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[_代数视图 (Algebra View)_]、
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[_绘图区 (Graphics View)_]
+以及屏幕底部的 xref:/Input_Bar.adoc[_输入栏 (Input Bar)_] 组成。您可以随时通过点击 GeoGebra 窗口右侧的箭头，从 _视图布局 (Perspectives)_ 侧边栏中选择您想要的 _视图布局_ 进行切换。
+--
+
+[.lang-en]
+--
+When you open the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23]
+*GeoGebra 5.0 Web and Tablet Apps*, the _Perspectives Start Screen_ appears, allowing you to select the
+xref:/Perspectives.adoc[_Perspective_] that best fits the mathematical topic you want to work with. You can switch to
+another _Perspective_ at any time by clicking on the
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _Menu_ button in the upper right
+corner of the GeoGebra window and selecting the _Perspective_ you want from the
+image:14px-Perspectives.svg.png[Perspectives.svg,width=14,height=14] _Perspectives_ menu.
+--
+
+[.lang-zh]
+--
+当您打开 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23]
+*GeoGebra 5.0 网页版和平板版*时，会出现 _视图布局启动屏幕 (Perspectives Start Screen)_，允许您选择最适合您要处理的数学主题的
+xref:/Perspectives.adoc[_视图布局_]。您可以随时通过点击 GeoGebra 窗口右上角的
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _菜单 (Menu)_ 按钮，从
+image:14px-Perspectives.svg.png[Perspectives.svg,width=14,height=14] _视图布局_ 菜单中选择您想要的 _视图布局_ 进行切换。
+--
+
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:372px-Algebra-View-Desktop-Perspectives-Sidebar.png[Algebra-View-Desktop-Perspectives-Sidebar.png,width=372,height=240]
+
+image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] GeoGebra 5.0 Desktop
+
+a|
+image:369px-Algebra-View-Perspectives-Menu.png[Algebra-View-Perspectives-Menu.png,width=369,height=240]
+
+image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] GeoGebra 5.0 Web and
+Tablet Apps
+
+|===
+
+== xref:/Menubar.adoc[Menubar] / xref:/Menubar.adoc[菜单栏]
+
+[.lang-en]
+--
+In image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+Desktop* the xref:/Menubar.adoc[_Menubar_] is displayed at the top of the GeoGebra window.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+桌面版*中，xref:/Menubar.adoc[_菜单栏 (Menubar)_] 显示在 GeoGebra 窗口的顶部。
+--
+
+[.lang-en]
+--
+In the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+Web and Tablet Apps* you need to select the
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _Menu_ button in the upper right
+corner of the GeoGebra window in order to open the xref:/Menubar.adoc[_Menu_].
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+网页版和平板版*中，您需要选择 GeoGebra 窗口右上角的
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _菜单 (Menu)_ 按钮来打开 xref:/Menubar.adoc[_菜单_]。
+--
+
+== xref:/Input_Bar.adoc[Input Bar and Input Field] / xref:/Input_Bar.adoc[输入栏和输入框]
+
+[.lang-en]
+--
+In image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+Desktop*, the _Input Bar_ is displayed at the bottom of the GeoGebra window by default. This can be changed by clicking
+on the image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _Preferences_ button and selecting the
+image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _Layout_ option.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+桌面版*中，_输入栏 (Input Bar)_ 默认显示在 GeoGebra 窗口的底部。可以通过点击
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] _偏好设置 (Preferences)_ 按钮并选择
+image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _布局 (Layout)_ 选项来更改此设置。
+--
+
+[.lang-en]
+--
+In the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+Web and Tablet Apps*, an _Input Field_ is integrated in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[_Algebra View_]. However, you may display the _Input Bar_ using
+the image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _View_ menu. Just select the
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _Menu_ button in the upper right
+corner of the GeoGebra window and check _Input Bar_ in the
+image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _View_ menu.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+网页版和平板版*中，_输入框 (Input Field)_ 集成在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[_代数视图_] 中。不过，您可以使用
+image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _视图 (View)_ 菜单来显示 _输入栏_。只需选择 GeoGebra 窗口右上角的
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _菜单_ 按钮，然后在
+image:16px-Menu-view.svg.png[Menu-view.svg,width=16,height=16] _视图_ 菜单中勾选 _输入栏 (Input Bar)_ 即可。
+--
+
+== xref:/Style_Bar.adoc[Style Bar] / xref:/Style_Bar.adoc[样式栏]
+
+[.lang-en]
+--
+In image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+Desktop*, select the object you want to change and click on the little arrow in the upper left corner of a
+xref:/Views.adoc[_View_] in order to open the _xref:/Style_Bar.adoc[Style Bar]_. If no object is selected, the
+xref:/Style_Bar.adoc[_Style Bar_ for the corresponding _View_] is displayed.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+桌面版*中，选择您想要更改的对象，然后点击 xref:/Views.adoc[_视图_] 左上角的小箭头以打开 _xref:/Style_Bar.adoc[样式栏 (Style Bar)]_。如果没有选中任何对象，则显示 xref:/Style_Bar.adoc[对应 _视图_ 的 _样式栏_]。
+--
+
+[.lang-en]
+--
+In the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+Web and Tablet Apps*, select the object you want to change and click on the
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _Style Bar Button_ in the upper
+right corner of a xref:/Views.adoc[_View_] in order to open the _Style Bar_. If no object is selected, the
+xref:/Style_Bar.adoc[_Style Bar_ for the corresponding _View_] is displayed. Please note that a button to display
+additional xref:/Views.adoc[_Views_] in the GeoGebra window is also part of the xref:/Style_Bar.adoc[_Style Bar_].
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+网页版和平板版*中，选择您想要更改的对象，然后点击 xref:/Views.adoc[_视图_] 右上角的
+image:16px-Menu-button-open-menu.svg.png[Menu-button-open-menu.svg,width=16,height=16] _样式栏按钮 (Style Bar Button)_ 以打开 _样式栏_。如果没有选中任何对象，则显示 xref:/Style_Bar.adoc[对应 _视图_ 的 _样式栏_]。请注意，用于在 GeoGebra 窗口中显示其他 xref:/Views.adoc[_视图_] 的按钮也是 xref:/Style_Bar.adoc[_样式栏_] 的一部分。
+--
+
+[width="100%",cols="50%,50%",]
+|===
+a|
+image:372px-Stylebar-open-Desktop.png[Stylebar-open-Desktop.png,width=372,height=240]
+
+image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] GeoGebra 5.0 Desktop
+
+a|
+image:369px-Stylebar-open.png[Stylebar-open.png,width=369,height=240]
+
+image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] GeoGebra 5.0 Web and
+Tablet Apps
+
+|===
+
+== Customizing the Layout of the User Interface / 自定义用户界面布局
+
+[.lang-en]
+--
+In image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+Desktop*, you may use the image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _Layout_ option
+in order to change the positions of the _xref:/Views.adoc[Views]_ and other user interface components (e.g.
+_xref:/Toolbar.adoc[Toolbar]_, _xref:/Sidebar.adoc[Sidebar]_). You may access the
+image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _Layout_ option using the
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Settings_Dialog.adoc[_Preferences Dialog_] or
+the _xref:/View_Menu.adoc[View Menu]_.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-screen.png[Download-icons-device-screen.png,width=20,height=14] *GeoGebra 5.0
+桌面版*中，您可以使用 image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _布局 (Layout)_ 选项来更改 _xref:/Views.adoc[视图]_ 和其他用户界面组件（例如
+_xref:/Toolbar.adoc[工具栏]_、_xref:/Sidebar.adoc[侧边栏]_）的位置。您可以通过
+image:16px-Menu-options.svg.png[Menu-options.svg,width=16,height=16] xref:/Settings_Dialog.adoc[_偏好设置对话框 (Preferences Dialog)_] 或
+_xref:/View_Menu.adoc[视图菜单 (View Menu)]_ 来访问
+image:16px-Menu-perspectives.svg.png[Menu-perspectives.svg,width=16,height=16] _布局_ 选项。
+--
+
+[.lang-en]
+--
+In the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+Web App*, you may use the image:18px-Stylingbar_drag_view.svg.png[Stylingbar drag view.svg,width=18,height=18] _Drag
+View Button_ in order to change the positions of the _xref:/Views.adoc[Views]_ within the GeoGebra window. The
+image:18px-Stylingbar_drag_view.svg.png[Stylingbar drag view.svg,width=18,height=18] _Drag View Button_ appears in the
+upper right corner of each xref:/Views.adoc[_View_] whenever either the _xref:/Perspectives_Menu.adoc[Perspectives
+Menu]_ or the _xref:/View_Menu.adoc[View Menu]_ is open.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+网页版*中，您可以使用 image:18px-Stylingbar_drag_view.svg.png[Stylingbar drag view.svg,width=18,height=18] _拖动视图按钮 (Drag
+View Button)_ 来更改 GeoGebra 窗口内 _xref:/Views.adoc[视图]_ 的位置。每当打开 _xref:/Perspectives_Menu.adoc[视图布局菜单 (Perspectives
+Menu)]_ 或 _xref:/View_Menu.adoc[视图菜单]_ 时，image:18px-Stylingbar_drag_view.svg.png[Stylingbar drag view.svg,width=18,height=18] _拖动视图按钮_ 就会出现在每个 xref:/Views.adoc[_视图_] 的右上角。
+--
+
+[.lang-en]
+--
+In the image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+Tablet App*, customizing the layout of the user interface is currently not possible.
+--
+
+[.lang-zh]
+--
+在 image:20px-Download-icons-device-tablet.png[Download-icons-device-tablet.png,width=20,height=23] *GeoGebra 5.0
+平板版*中，目前不支持自定义用户界面布局。
+--

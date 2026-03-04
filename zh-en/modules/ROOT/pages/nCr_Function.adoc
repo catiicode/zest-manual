@@ -1,0 +1,59 @@
+= nCr Function / nCr 函数
+:page-en: nCr_Function
+:page-aliases: commands/BinomialCoefficient.adoc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+This command is autocompleted in GeoGebra input line as command `nCr(n, r)`.
+
+[.lang-zh]
+此命令在 GeoGebra 输入栏中会自动补全为命令 `nCr(n, r)`。
+====
+
+nCr( <Number n>, <Number r> )::
+
+[.lang-en]
+  Calculates the binomial coefficient stem:[ n \choose r ], i.e. it counts the number of ways to choose _r_ objects out of _n_ without repetitions (combinations).
+  As an alias, `BinomialCoefficient(n, r)` can be also used.
+
+[.lang-zh]
+  计算二项式系数 stem:[ n \choose r ]，即从 _n_ 个对象中不重复地选取 _r_ 个对象的方式数（组合数）。
+  也可以使用别名 `BinomialCoefficient(n, r)`。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++nCr(5, 3)++` yields _10_.
+
+[.lang-zh]
+`++nCr(5, 3)++` 的结果为 _10_。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] it is possible to use variables as command arguments: in this case the command returns a formula for the binomial coefficient.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中，可以使用变量作为命令参数：此时命令返回二项式系数的公式。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++nCr(n, 3)++` yields stem:[\frac{n^3 - 3 n^2 + 2 n}{6}].
+
+[.lang-zh]
+`++nCr(n, 3)++` 的结果为 stem:[\frac{n^3 - 3 n^2 + 2 n}{6}]。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/nPr_Function.adoc[nPr function].
+
+[.lang-zh]
+另见 xref:/nPr_Function.adoc[nPr 函数 (nPr function)]。
+====

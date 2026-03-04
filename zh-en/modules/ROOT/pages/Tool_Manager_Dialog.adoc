@@ -1,0 +1,79 @@
+= Tool Manager Dialog / 工具管理对话框
+:page-en: Tool_Manager_Dialog
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+Tools management is fully functional only in Classic v.5.
+
+[.lang-zh]
+工具管理功能仅在经典版 v.5 中完全可用。
+====
+
+[.lang-en]
+--
+In the
+image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] xref:/Tools_Menu.adoc[Tools Menu], select
+image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] _Manage Tools_ to open a panel containing
+the list of the custom tools currently available in the construction, editable info about their main properties
+(related command name, help, and icon), and the following management options:
+--
+
+[.lang-zh]
+--
+在
+image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] xref:/Tools_Menu.adoc[工具菜单 (Tools Menu)] 中，选择
+image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] _管理工具 (Manage Tools)_ 以打开一个面板，其中包含当前构造中可用的自定义工具列表、其主要属性的可编辑信息（相关命令名称、帮助和图标），以及以下管理选项：
+--
+
+[.lang-en]
+--
+* *Delete:* +
+ Select a tool from the list and press Delete to remove the selected tool from the construction.
+
+* *Open:* +
+ Select a tool from the list and press Open to open the tool in a separate GeoGebra window. The tool can be modified and saved such that changes are automatically applied to the construction.
+--
+
+[.lang-zh]
+--
+* *删除 (Delete)：* +
+ 从列表中选择一个工具，然后按"删除"将所选工具从构造中移除。
+
+* *打开 (Open)：* +
+ 从列表中选择一个工具，然后按"打开"在单独的 GeoGebra 窗口中打开该工具。可以对工具进行修改和保存，更改会自动应用到构造中。
+--
+
+[NOTE]
+====
+[.lang-en]
+After modifying the tool, select image:18px-Menu-tools-new.svg.png[Menu-tools-new.svg,width=18,height=18] _Create new tool_
+in image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] xref:/Tools_Menu.adoc[Tools Menu] to save it.
+Keeping the same name results in overwriting the existing tool, while giving it a new name saves it as a new tool.
+To overwrite a tool that is already in use, the types of input and output objects must remain the same.
+
+[.lang-zh]
+修改工具后，在 image:18px-Menu-tools.svg.png[Menu-tools.svg,width=18,height=18] xref:/Tools_Menu.adoc[工具菜单] 中选择 image:18px-Menu-tools-new.svg.png[Menu-tools-new.svg,width=18,height=18] _创建新工具 (Create new tool)_ 来保存。保持相同名称将覆盖现有工具，而使用新名称则将其保存为新工具。要覆盖一个正在使用中的工具，输入和输出对象的类型必须保持不变。
+====
+
+[.lang-en]
+--
+* *Save as... :* +
+Select a tool from the list and press Save as... to save the tool on the computer as a .ggt file. This file can be opened in other constructions.
+--
+
+[.lang-zh]
+--
+* *另存为... (Save as...) ：* +
+从列表中选择一个工具，然后按"另存为..."将该工具以 .ggt 文件的形式保存到计算机上。此文件可以在其他构造中打开。
+--
+
+[NOTE]
+====
+[.lang-en]
+Use the xref:/Toolbar.adoc[toolbar] customization options to add a loaded tool to the toolbar.
+
+[.lang-zh]
+使用 xref:/Toolbar.adoc[工具栏] 自定义选项将已加载的工具添加到工具栏。
+====

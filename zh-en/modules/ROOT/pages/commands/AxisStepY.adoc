@@ -1,0 +1,27 @@
+:page-revisar:
+= AxisStepY Command / AxisStepY 命令
+:page-en: commands/AxisStepY
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+AxisStepY( )::
+
+[.lang-en]
+  Returns the current step width for the _y_-axis.
+
+[.lang-zh]
+  返回 _y_ 轴的当前步长。
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/AxisStepX.adoc[AxisStepX] command.
+* Together with the xref:/commands/Corner.adoc[Corner] and xref:/commands/Sequence.adoc[Sequence] commands, the
+AxisStepX and AxisStepY commands allow you to create custom axes (also see section
+xref:/Customizing_the_Graphics_View.adoc[Customizing Coordinate Axes and Grid]).
+
+[.lang-zh]
+* 另请参阅 xref:/commands/AxisStepX.adoc[AxisStepX] 命令。
+* 结合 xref:/commands/Corner.adoc[Corner] 和 xref:/commands/Sequence.adoc[Sequence] 命令，
+AxisStepX 和 AxisStepY 命令可用于创建自定义坐标轴（另请参阅
+xref:/Customizing_the_Graphics_View.adoc[自定义坐标轴和网格 (Customizing Coordinate Axes and Grid)] 章节）。
+====

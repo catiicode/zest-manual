@@ -1,0 +1,30 @@
+:page-revisar:
+= TMean2Estimate Command / TMean2Estimate 命令
+:page-en: commands/TMean2Estimate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TMean2Estimate( <List of Sample Data 1>, <List of Sample Data 2>, <Confidence Level>, <Boolean Pooled> )::
+
+[.lang-en]
+  Calculates a _t_ confidence interval estimate of the difference between two population means using the given sample data
+  sets and _confidence level_.
+  If _Pooled_ = true, then population variances are assumed equal and sample standard deviations are combined in
+  calculation.
+  If _Pooled_ = false, then population variances are not assumed equal and sample standard deviations are not combined.
+  Results are returned in list form as _{lower confidence limit, upper confidence limit}_.
+
+[.lang-zh]
+  使用给定的样本数据集和__置信水平 (confidence level)__，计算两个总体均值之差的 _t_ 置信区间估计。
+  如果 _Pooled_ = true，则假设总体方差相等，并在计算中合并样本标准差。
+  如果 _Pooled_ = false，则不假设总体方差相等，且不合并样本标准差。
+  结果以列表形式返回：_{置信下限, 置信上限}_。
+
+TMean2Estimate( <Sample Mean 1>, <Sample Standard Deviation 1>, <Sample Size 1>, <Sample Mean 2>, <Sample Standard Deviation 2>, <Sample Size 2>, <Confidence Level>, <Boolean Pooled> )::
+
+[.lang-en]
+  Calculates a _t_ confidence interval estimate of the difference between two population means using the given sample
+  statistics and _confidence level_. _Pooled_ is defined as above. Results are returned in list form as _{lower
+  confidence limit, upper confidence limit}_.
+
+[.lang-zh]
+  使用给定的样本统计量和__置信水平 (confidence level)__，计算两个总体均值之差的 _t_ 置信区间估计。_Pooled_ 的定义同上。结果以列表形式返回：_{置信下限, 置信上限}_。

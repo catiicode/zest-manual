@@ -1,0 +1,50 @@
+= nPr Function / nPr 函数
+:page-en: nPr_Function
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+nPr ( <Number n>, <Number r> )::
+
+[.lang-en]
+  Returns the number of possible permutations without repetition of _r_ elements out of a list of _n_ elements.
+
+[.lang-zh]
+  返回从 _n_ 个元素中不重复地排列 _r_ 个元素的排列数。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++nPr(10, 2)++` yields _90_.
+
+[.lang-zh]
+`++nPr(10, 2)++` 的结果为 _90_。
+====
+
+== CAS Syntax / CAS 语法
+
+nPr ( <Number n>, <Number r> )::
+
+[.lang-en]
+  Returns the number of possible permutations without repetition of _r_ elements out of a list of _n_ elements.
+
+[.lang-zh]
+  返回从 _n_ 个元素中不重复地排列 _r_ 个元素的排列数。
+
+[EXAMPLE]
+====
+[.lang-en]
+* `++nPr(10, 2)++` yields _90_.
+* `++nPr(n, 3)++` yields _stem:[\frac{n!}{(n-3)!}]_.
+
+[.lang-zh]
+* `++nPr(10, 2)++` 的结果为 _90_。
+* `++nPr(n, 3)++` 的结果为 _stem:[\frac{n!}{(n-3)!}]_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/BinomialCoefficient.adoc[BinomialCoefficient command].
+
+[.lang-zh]
+另见 xref:/commands/BinomialCoefficient.adoc[BinomialCoefficient 命令 (BinomialCoefficient command)]。
+====

@@ -1,0 +1,31 @@
+= Real Function / 实部函数
+:page-en: Real_Function
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+real( <Complex Number> )::
+
+[.lang-en]
+  Returns the real part of a given xref:/Complex_Numbers.adoc[complex number].
+
+[.lang-zh]
+  返回给定 xref:/Complex_Numbers.adoc[复数] 的实部。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++real(17 + 3 ί)++` yields _17_, the real part of the complex number _17 + 3 ί_.
+
+[.lang-zh]
+`++real(17 + 3 ί)++` 的结果为 _17_，即复数 _17 + 3 ί_ 的实部。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/Imaginary_Function.adoc[imaginary Function].
+
+[.lang-zh]
+* 复数 ί 可通过按 [.kcode]#ALT# + [.kcode]#i# 输入。
+* 另见 xref:/Imaginary_Function.adoc[imaginary 函数 (imaginary Function)]。
+====

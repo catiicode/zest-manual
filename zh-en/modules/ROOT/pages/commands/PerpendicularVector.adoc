@@ -1,0 +1,131 @@
+:page-revisar:
+= PerpendicularVector Command / PerpendicularVector 命令
+:page-en: commands/PerpendicularVector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+PerpendicularVector( <Line> )::
+
+[.lang-en]
+  Returns one of the perpendicular vector to the line.
+
+[.lang-zh]
+  返回该直线的一个垂直向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++Line((1, 4), (5, -3))++` be the line _j_. `++PerpendicularVector(j)++` yields vector _u=(7, 4)_.
+
+[.lang-zh]
+设 `++Line((1, 4), (5, -3))++` 为直线 _j_。`++PerpendicularVector(j)++` 得到向量 _u=(7, 4)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+The components of the perpendicular vector to a line of equation _ax + by = c_ are _(a, b)_.
+
+[.lang-zh]
+方程为 _ax + by = c_ 的直线，其垂直向量的分量为 _(a, b)_。
+====
+
+PerpendicularVector( <Segment> )::
+
+[.lang-en]
+  Returns one of the perpendicular vector to the segment, having the same length.
+
+[.lang-zh]
+  返回该线段的一个垂直向量，且长度相同。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++Segment((3, 2), (14, 5))++` be the segment _k_. `++PerpendicularVector(k)++` yields vector _u=(-3, 11)_.
+
+[.lang-zh]
+设 `++Segment((3, 2), (14, 5))++` 为线段 _k_。`++PerpendicularVector(k)++` 得到向量 _u=(-3, 11)_。
+====
+
+PerpendicularVector( <Vector> )::
+
+[.lang-en]
+  Returns one of the perpendicular vector to the given vector.
+
+[.lang-zh]
+  返回给定向量的一个垂直向量。
+
+[EXAMPLE]
+====
+[.lang-en]
+Let `++Vector((-12, 8))++` be the vector _u_. `++PerpendicularVector(u)++` yields vector _v=(-8, -12)_.
+
+[.lang-zh]
+设 `++Vector((-12, 8))++` 为向量 _u_。`++PerpendicularVector(u)++` 得到向量 _v=(-8, -12)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+If a point is specified in the definition of the line, segment, or vector, the perpendicular vector will originate from that point. Otherwise, the origin will be at (0, 0).
+
+[.lang-zh]
+如果在直线、线段或向量的定义中指定了一个点，则垂直向量将以该点为起点。否则，起点为 (0, 0)。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+* If point A is _(1, 4)_ and point B is _(5, -3)_, let `++Line(A, B)++` be the line _i_,`++PerpendicularVector(i)++` will have its origin at A.
+
+* Let `++Line((1, 4), (5, -3))++` be the line _j_. `++PerpendicularVector(j)++` will have its origin at (0, 0).
+
+[.lang-zh]
+* 如果点 A 为 _(1, 4)_，点 B 为 _(5, -3)_，设 `++Line(A, B)++` 为直线 _i_，则 `++PerpendicularVector(i)++` 的起点在 A 处。
+
+* 设 `++Line((1, 4), (5, -3))++` 为直线 _j_。`++PerpendicularVector(j)++` 的起点在 (0, 0)。
+====
+
+[NOTE]
+====
+[.lang-en]
+In the image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS View] undefined
+variables are allowed as well.
+
+[.lang-zh]
+在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中，也允许使用未定义的变量。
+====
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PerpendicularVector((a, b))++` yields the vector _{-b, a}_.
+
+[.lang-zh]
+`++PerpendicularVector((a, b))++` 得到向量 _{-b, a}_。
+====
+
+PerpendicularVector( <Plane> )::
+
+[.lang-en]
+  Creates a vector orthogonal to the plane, with starting point at (0,0,0).
+
+[.lang-zh]
+  创建一个与平面正交的向量，起点为 (0,0,0)。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++PerpendicularVector(xOyPlane)++` yields the perpendicular vector _u=(0, 0, 1)_ to the xOy plane.
+
+[.lang-zh]
+`++PerpendicularVector(xOyPlane)++` 得到 xOy 平面的垂直向量 _u=(0, 0, 1)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/UnitPerpendicularVector.adoc[UnitPerpendicularVector Command].
+
+[.lang-zh]
+另请参阅 xref:/commands/UnitPerpendicularVector.adoc[UnitPerpendicularVector 命令]。
+====

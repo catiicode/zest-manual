@@ -1,0 +1,53 @@
+:page-revisar:
+= TTest Command / TTest 命令
+:page-en: commands/TTest
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+TTest( <List of Sample Data>, <Hypothesized Mean>, <Tail> )::
+
+[.lang-en]
+  Performs a one-sample t-test of a population mean using the given list of sample data. _Hypothesized Mean_ is the
+  population mean assumed in the null hypothesis. _Tail_ has possible values "<", ">" , "≠". These specify the
+  alternative hypothesis as follows. +
+  "<" = population mean < _Hypothesized Mean_ +
+  ">" = population mean > _Hypothesized Mean_ +
+  "≠" = population mean ≠ _Hypothesized Mean_
+
+[.lang-zh]
+  使用给定的样本数据列表，对总体均值执行单样本 t 检验。__假设均值 (Hypothesized Mean)__是零假设中假定的总体均值。_Tail_ 的可能取值为 "<"、">"、"≠"，分别指定如下备择假设： +
+  "<" = 总体均值 < __假设均值__ +
+  ">" = 总体均值 > __假设均值__ +
+  "≠" = 总体均值 ≠ __假设均值__
+
+[.lang-en]
+  Results are returned in list form as _{Probability value, t-test statistic}_.
+
+[.lang-zh]
+  结果以列表形式返回：_{概率值, t 检验统计量}_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TTest({1, 2, 3, 4, 5}, 3, "<")++` yields _{0.5, 0}_.
+
+[.lang-zh]
+`++TTest({1, 2, 3, 4, 5}, 3, "<")++` 得到 _{0.5, 0}_。
+====
+
+TTest( <Sample Mean>, <Sample Standard Deviation>, <Sample Size>, <Hypothesized Mean>, <Tail> )::
+
+[.lang-en]
+  Performs a one-sample t-test of a population mean using the given sample statistics. _Hypothesized Mean_ and _Tail_
+  are defined as above. Results are returned in list form as _{Probability value, t-test statistic}_.
+
+[.lang-zh]
+  使用给定的样本统计量，对总体均值执行单样本 t 检验。__假设均值 (Hypothesized Mean)__和 _Tail_ 的定义同上。结果以列表形式返回：_{概率值, t 检验统计量}_。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++TTest(4, 1, 12, 4, "≠")++` yields _{1, 0}_.
+
+[.lang-zh]
+`++TTest(4, 1, 12, 4, "≠")++` 得到 _{1, 0}_。
+====

@@ -1,0 +1,31 @@
+= Imaginary Function / 虚部函数
+:page-en: Imaginary_Function
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+imaginary( <Complex Number> )::
+
+[.lang-en]
+  Returns the imaginary part of a given xref:/Complex_Numbers.adoc[complex number].
+
+[.lang-zh]
+  返回给定 xref:/Complex_Numbers.adoc[复数] 的虚部。
+
+[EXAMPLE]
+====
+[.lang-en]
+`++imaginary(17 + 3 ί)++` yields _3_.
+
+[.lang-zh]
+`++imaginary(17 + 3 ί)++` 的结果为 _3_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* The complex ί is obtained by pressing [.kcode]#ALT# + [.kcode]#i#.
+* See also xref:/Real_Function.adoc[real Function].
+
+[.lang-zh]
+* 复数 ί 可通过按 [.kcode]#ALT# + [.kcode]#i# 输入。
+* 另见 xref:/Real_Function.adoc[real 函数 (real Function)]。
+====
