@@ -1,0 +1,24 @@
+= Prism Tool / 棱柱工具
+:page-en: tools/Prism
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create a polygon as bottom base, then select or create a vertex of the top base.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建一个多边形作为底面，然后选择或创建顶面的一个顶点。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The vertex selected for the top base will be connected to the vertex of the bottom base that has been created or selected as first.
+* See also the xref:/commands/Prism.adoc[Prism] command.
+
+[.lang-zh]
+* 为顶面选择的顶点将与底面中最先创建或选择的顶点相连。
+* 另请参阅 xref:/commands/Prism.adoc[Prism] 命令。
+====

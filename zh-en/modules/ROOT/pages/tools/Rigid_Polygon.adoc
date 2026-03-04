@@ -1,0 +1,36 @@
+= Rigid Polygon Tool / 刚性多边形工具
+:page-en: tools/Rigid_Polygon
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select consecutively at least three existing points (or click at least three distinct positions in the Graphics View) which will be the vertices of the rigid polygon. Click the first vertex again to "close" the polygon.
+
+The generated polygon will display in the _Graphics View_ only two of its vertices: one can be dragged to move the polygon in the plane, and the other one allows to rotate the polygon around the first vertex. The polygon will keep its shape and size.
+
+Holding down the [.kcode]#Alt# (MacOS : [.kcode]##option##) key after selecting a vertex of the rigid polygon creates the next vertex such that the side between these two points makes with the preceding side an angle that is a multiple of 15°.
+--
+
+[.lang-zh]
+--
+激活该工具，然后依次选择至少三个已有的点（或在 _图形视图 (Graphics View)_ 中点击至少三个不同的位置），这些点将作为刚性多边形的顶点。再次点击第一个顶点以"闭合"多边形。
+
+生成的多边形在 _图形视图_ 中只显示两个顶点：一个可以拖动以在平面内移动多边形，另一个可以围绕第一个顶点旋转多边形。多边形将保持其形状和大小不变。
+
+选择刚性多边形的一个顶点后，按住 [.kcode]#Alt# 键（MacOS：[.kcode]##option## 键）可以创建下一个顶点，使得这两点之间的边与前一条边所成的角度为 15° 的倍数。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The polygon's area is displayed in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+xref:/Algebra_View.adoc[Algebra View].
+* All the vertices of the polygon are listed in the _Algebra View_.
+* See also the xref:/commands/RigidPolygon.adoc[Rigid Polygon] command.
+
+[.lang-zh]
+* 多边形的面积显示在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中。
+* 多边形的所有顶点都列在 _代数视图_ 中。
+* 另请参阅 xref:/commands/RigidPolygon.adoc[Rigid Polygon] 命令。
+====

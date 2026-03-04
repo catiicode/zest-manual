@@ -1,0 +1,25 @@
+= Extrude to Prism or Cylinder Tool / 拉伸为棱柱或圆柱工具
+:page-en: tools/Extrude_to_Prism_or_Cylinder
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select and drag a polygon or a circle to create a right prism or cylinder.
+
+or
+
+* Select a polygon or a circle, then enter the value of the altitude in the appearing input box to create a right prism or cylinder. In Classic v.5, the checkbox "Positive values follow the view" is active by default and sets the positive direction of the altitude of the prism or cylinder towards the user.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择并拖动一个多边形或圆，以创建一个直棱柱或圆柱。
+
+或
+
+* 选择一个多边形或圆，然后在弹出的输入框中输入高度值，以创建一个直棱柱或圆柱。在经典版 v.5 中，复选框 "正值跟随视图 (Positive values follow the view)" 默认处于激活状态，它将棱柱或圆柱的正高度方向设置为朝向用户。
+--

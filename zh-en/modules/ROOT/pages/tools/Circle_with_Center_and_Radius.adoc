@@ -1,0 +1,43 @@
+= Circle with Center and Radius Tool / 圆心与半径画圆工具
+:page-en: tools/Circle_with_Center_and_Radius
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+[.lang-en]
+This tool has different names in different variants of English:
+
+* Circle with Center and Radius (US)
+* Circle with Centre and Radius (UK)
+
+[.lang-zh]
+此工具在不同英语变体中有不同的名称：
+
+* Circle with Center and Radius（美国）
+* Circle with Centre and Radius（英国）
+====
+
+[.lang-en]
+--
+Activate the tool, then select an existing point (or click at a position in the _Graphics View_ to create one) that will be the center of the circle.
+
+Enter the radius value in the appearing input box to generate the circle with given center and radius.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个已有的点（或在 _图形视图 (Graphics View)_ 中点击某个位置来创建一个点），该点将作为圆心。
+
+在弹出的输入框中输入半径值，以生成具有给定圆心和半径的圆。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Circle.adoc[Circle] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Circle.adoc[Circle] 命令。
+====

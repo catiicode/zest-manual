@@ -1,0 +1,15 @@
+= Complex Number Tool / 复数工具
+:page-en: tools/Complex_Number
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then tap or click into the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to create a point representing a complex number, whose value is fixed when the mouse button is released or the finger is lifted from the touch screen of a mobile device.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中轻触或点击，以创建一个表示复数的点，当松开鼠标按钮或在移动设备的触摸屏上抬起手指时，该复数的值即被固定。
+--

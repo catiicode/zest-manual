@@ -1,0 +1,43 @@
+= Polyline Tool / 折线工具
+:page-en: tools/Polyline
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Graphics View / 图形视图
+
+[.lang-en]
+--
+Activate the tool, then select consecutively at least three existing points (or click/tap at least three distinct positions in the _Graphics View_) which will be the vertices of the polyline (polygonal chain). End the creation of the polyline by clicking its first vertex again.
+
+Holding down the [.kcode]#Alt# (MacOS : [.kcode]##option##) key when drawing a polyline allows to get angles between segments that are multiple of 15°.
+--
+
+[.lang-zh]
+--
+激活该工具，然后依次选择至少三个已有的点（或在 _图形视图 (Graphics View)_ 中点击/轻触至少三个不同的位置），这些点将作为折线（多边形链）的顶点。再次点击第一个顶点以结束折线的创建。
+
+绘制折线时按住 [.kcode]#Alt# 键（MacOS：[.kcode]##option## 键），可以使线段之间的角度为 15° 的倍数。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The polyline length is displayed in the image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra
+View].
+* See also the xref:/commands/Polyline.adoc[Polyline] command
+
+[.lang-zh]
+* 折线的长度显示在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中。
+* 另请参阅 xref:/commands/Polyline.adoc[Polyline] 命令
+====
+
+== Spreadsheet View / 电子表格视图
+
+[.lang-en]
+--
+Select a set of spreadsheet cells that define ordered pairs across rows or columns. Then select the tool to open a dialog for naming, modifying and creating the polyline with vertices at the points with given ordered pairs.
+--
+
+[.lang-zh]
+--
+选择一组定义了跨行或跨列有序对的电子表格单元格。然后选择该工具，打开一个对话框，用于命名、修改和创建以给定有序对所确定的点为顶点的折线。
+--

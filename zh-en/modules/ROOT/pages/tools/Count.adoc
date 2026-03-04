@@ -1,0 +1,25 @@
+= Count Tool / 计数工具
+:page-en: tools/Count
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+This tool is available only in the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[Spreadsheet View], and it can be used in two possible ways:
+
+* Select a destination cell, select the tool, then select a cell range. The count of the number of cells in the range containing data will be displayed in the destination cell.
+* Select a cell range containing more than one cell, then select the tool.
+** If the range has multiple rows, the count of the number of cells in each column containing data will be displayed below each column. If you need to count the cells containing data in each row, hold [.kcode]#Shift# while selecting the tool: the count for each row will be displayed to the right of the selected data.
+** If the range has only one row, the count of the number of cells in the range containing data will be displayed in the first free cell to the right of the selected data.
+--
+
+[.lang-zh]
+--
+此工具仅在 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 中可用，有两种使用方式：
+
+* 选择一个目标单元格，选择该工具，然后选择一个单元格范围。范围内包含数据的单元格数量将显示在目标单元格中。
+* 选择包含多个单元格的范围，然后选择该工具。
+** 如果范围有多行，每列中包含数据的单元格数量将显示在每列下方。如果需要计算每行中包含数据的单元格数量，请在选择工具时按住 [.kcode]#Shift# 键：每行的计数将显示在所选数据的右侧。
+** 如果范围只有一行，范围内包含数据的单元格数量将显示在所选数据右侧的第一个空闲单元格中。
+--

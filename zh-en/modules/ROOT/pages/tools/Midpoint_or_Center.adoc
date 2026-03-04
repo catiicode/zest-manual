@@ -1,0 +1,47 @@
+= Midpoint or Center Tool / 中点或中心工具
+:page-en: tools/Midpoint_or_Center
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+[.lang-en]
+This tool has different names in different variants of English:
+
+* Midpoint or Center (US)
+* Midpoint or Centre (UK + Aus)
+
+[.lang-zh]
+此工具在不同英语变体中有不同的名称：
+
+* Midpoint or Center（美国）
+* Midpoint or Centre（英国 + 澳大利亚）
+====
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select two points or a segment to create their midpoint.
+* Select a closed conic section (circle or ellipse) to create its center point.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择两个点或一条线段，以创建它们的中点。
+* 选择一个封闭的圆锥曲线（圆或椭圆），以创建其中心点。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Center.adoc[Center] (image:24px-Gb.png[Gb.png,width=24,height=12],
+image:24px-Au.png[Au.png,width=24,height=12]: xref:/commands/Center.adoc[Centre]) and
+xref:/commands/Midpoint.adoc[Midpoint] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Center.adoc[Center]（image:24px-Gb.png[Gb.png,width=24,height=12]、image:24px-Au.png[Au.png,width=24,height=12]：xref:/commands/Center.adoc[Centre]）和 xref:/commands/Midpoint.adoc[Midpoint] 命令。
+====

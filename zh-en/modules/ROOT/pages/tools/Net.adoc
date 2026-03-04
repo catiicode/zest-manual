@@ -1,0 +1,29 @@
+= Net Tool / 展开图工具
+:page-en: tools/Net
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a polyhedron to obtain its net into the plane containing its bottom base.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个多面体，以在包含其底面的平面上获得其展开图。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The polyhedron opening and its net can be animated using a slider, which is automatically created in image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+_xref:/Algebra_View.adoc[Algebra View]_ and image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _xref:/Graphics_View.adoc[Graphics
+View]_.
+* For cubes, the generated net is a Latin cross.
+* See also xref:/commands/Net.adoc[Net] command.
+
+[.lang-zh]
+* 多面体的展开过程及其展开图可以使用滑动条进行动画演示，该滑动条会自动创建在 image:16px-Menu_view_algebra.svg.png[Menu view algebra.svg,width=16,height=16]
+_xref:/Algebra_View.adoc[代数视图 (Algebra View)]_ 和 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] _xref:/Graphics_View.adoc[图形视图 (Graphics View)]_ 中。
+* 对于正方体，生成的展开图为拉丁十字形。
+* 另请参阅 xref:/commands/Net.adoc[Net] 命令。
+====

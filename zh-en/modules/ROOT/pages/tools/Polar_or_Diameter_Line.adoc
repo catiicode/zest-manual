@@ -1,0 +1,29 @@
+= Polar or Diameter Line Tool / 极线或共轭直径工具
+:page-en: tools/Polar_or_Diameter_Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a point and a conic section to get the https://en.wikipedia.org/wiki/Pole_and_polar[polar line] of the selected point with respect to the selected conic.
+* Select a line or a vector and a conic section to get the https://en.wikipedia.org/wiki/Conjugate_diameters[conjugate
+diameter] of the diameter of the conic parallel to the selected line or vector.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择一个点和一条圆锥曲线，以获得所选点相对于所选圆锥曲线的 https://en.wikipedia.org/wiki/Pole_and_polar[极线]。
+* 选择一条直线或一个向量和一条圆锥曲线，以获得平行于所选直线或向量的圆锥曲线直径的 https://en.wikipedia.org/wiki/Conjugate_diameters[共轭直径]。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Polar.adoc[Polar] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Polar.adoc[Polar] 命令。
+====

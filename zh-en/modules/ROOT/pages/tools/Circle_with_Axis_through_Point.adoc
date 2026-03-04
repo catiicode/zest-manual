@@ -1,0 +1,24 @@
+= Circle with Axis through Point Tool / 过点按轴画圆工具
+:page-en: tools/Circle_with_Axis_through_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select the axis (that may be a line, a ray or a segment) and a point on the circle.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择轴（可以是直线、射线或线段）和圆上的一个点。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The selection order (axis-point or point-axis) makes no difference.
+* See also xref:/commands/Circle.adoc[Circle] command.
+
+[.lang-zh]
+* 选择的顺序（轴-点 或 点-轴）没有影响。
+* 另请参阅 xref:/commands/Circle.adoc[Circle] 命令。
+====

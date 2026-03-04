@@ -1,0 +1,24 @@
+= Rotate 3D Graphics View Tool / 旋转 3D 图形视图工具
+:page-en: tools/Rotate_3D_Graphics_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then drag the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D Graphics View] while keeping any mouse button pressed.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在按住任意鼠标按钮的同时拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra
+3Dgraphics.svg,width=16,height=16] xref:/3D_Graphics_View.adoc[3D 图形视图 (3D Graphics View)]。
+--
+
+[NOTE]
+====
+[.lang-en]
+Regardless of the currently selected tool, the 3D Graphics View can be rotated by dragging it while keeping the right mouse button pressed.
+
+[.lang-zh]
+无论当前选择了哪个工具，都可以通过按住鼠标右键并拖动来旋转 3D 图形视图。
+====

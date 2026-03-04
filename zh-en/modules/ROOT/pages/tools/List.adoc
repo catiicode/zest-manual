@@ -1,0 +1,44 @@
+= List Tool / 列表工具
+:page-en: tools/List
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== Graphics View / 绘图区
+
+[.lang-en]
+--
+Activate the tool, then in image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] drag a selection rectangle and enclose the objects that must be in the list. Objects must be of the same type.
+The order of the selection-activation operations is irrelevant.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[绘图区 (Graphics View)] 中拖动选择框，框住需要加入列表的对象。对象必须是同一类型。
+选择和激活操作的顺序无关紧要。
+--
+
+== Spreadsheet View / 电子表格视图
+
+[.lang-en]
+--
+Select a group of cells containing objects of the same type in the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View], then activate the tool. The appearing dialog window allows to assign a name to the list, order the objects by rows or columns, and decide whether the objects in the list will be _dependent_ or _free_. The default option is _dependent_: this means that any change to the content of the cells will be applied also to the list of the contents of these cells.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 中选择一组包含相同类型对象的单元格，然后激活该工具。弹出的对话框窗口允许你为列表命名、按行或列排列对象，以及决定列表中的对象是 _从属的 (dependent)_ 还是 _自由的 (free)_。默认选项是 _从属的_：这意味着对单元格内容的任何更改也将应用于这些单元格内容的列表。
+--
+
+[NOTE]
+====
+[.lang-en]
+xref:/Lists.adoc[Lists] created using this tool are displayed in the image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[Algebra View]
+
+[.lang-zh]
+使用此工具创建的 xref:/Lists.adoc[列表] 显示在 image:16px-Menu_view_algebra.svg.png[Menu view
+algebra.svg,width=16,height=16] xref:/Algebra_View.adoc[代数视图 (Algebra View)] 中
+====

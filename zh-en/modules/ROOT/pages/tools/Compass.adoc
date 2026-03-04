@@ -1,0 +1,34 @@
+= Compass Tool / 圆规工具
+:page-en: tools/Compass
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+image:64px-Globe.png[Globe.png,width=64,height=64,role=left]
+
+[.lang-en]
+This tool has different names in different variants of English:
+
+* Compass (US)
+* Compasses (UK + Aus)
+
+[.lang-zh]
+此工具在不同英语变体中有不同的名称：
+
+* Compass（美国）
+* Compasses（英国 + 澳大利亚）
+====
+
+[.lang-en]
+--
+Activate the tool, then select an existing segment or two existing points to define the length of the radius: a circle with that radius length will be displayed.
+
+Drag the circle and fix the position of the center by selecting an existing point or clicking at a position in the _Graphics View_.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一条已有的线段或两个已有的点来定义半径的长度：将显示一个具有该半径长度的圆。
+
+拖动圆并通过选择一个已有的点或在 _图形视图 (Graphics View)_ 中点击某个位置来固定圆心的位置。
+--

@@ -1,0 +1,32 @@
+= Move around Point Tool / 绕点移动工具
+:page-en: tools/Move_around_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+This tool is only available in the GeoGebra Desktop Version.
+
+[.lang-zh]
+此工具仅在 GeoGebra 桌面版中可用。
+====
+
+[.lang-en]
+--
+Select the center point of the rotation first. Then, select the xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free
+objects] to rotate and drag them with the mouse around the center point.
+--
+
+[.lang-zh]
+--
+首先选择旋转的中心点。然后选择要旋转的 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (free objects)]，并用鼠标围绕中心点拖动它们。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Rotate.adoc[Rotate] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Rotate.adoc[Rotate] 命令。
+====

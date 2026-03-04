@@ -1,0 +1,22 @@
+= Roots Tool / 求根工具
+:page-en: tools/Roots
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a function to find its roots. GeoGebra finds all the roots of polynomial functions, while for all the other functions it finds only the roots belonging to the visible interval of the Graphics View.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个函数以查找其根。GeoGebra 会找到多项式函数的所有根，而对于其他函数，则仅查找属于绘图区 (Graphics View) 可见区间内的根。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Roots.adoc[Roots] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Roots.adoc[Roots] 命令。
+====

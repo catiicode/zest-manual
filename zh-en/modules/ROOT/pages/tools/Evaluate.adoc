@@ -1,0 +1,18 @@
+= Evaluate Tool / 求值工具
+:page-en: tools/Evaluate
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use this tool in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS
+View] only.
+
+After choosing the tool, enter the expression you want to evaluate and press the [.kcode]#Enter#-key.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。
+
+选择该工具后，输入要求值的表达式并按 [.kcode]#Enter# 键。
+--

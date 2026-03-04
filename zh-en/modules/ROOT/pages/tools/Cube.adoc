@@ -1,0 +1,42 @@
+= Cube Tool / 正方体工具
+:page-en: tools/Cube
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select or create two points in the _xOy_ plane to obtain a cube with one edge defined by the two given points, and lying on the _xOy_ plane.
+
+or
+
+* Select two points having the same _z_-coordinate, _z=c_, to obtain a cube with one edge of the base defined by the two given points, and lying on the plane _z = c_. The cube can be rotated around the specified edge by dragging the free vertex of the base, created automatically.
+
+or
+
+* Select two points having different z-coordinates to obtain a cube with the edge of one face defined by the two given points and some edges parallel to the _xOy_ plane. The cube can be rotated around the specified edge by dragging the free vertex of the base, created automatically.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择或创建 _xOy_ 平面上的两个点，以获得一条棱由这两个给定点定义、且位于 _xOy_ 平面上的正方体。
+
+或
+
+* 选择两个具有相同 _z_ 坐标 _z=c_ 的点，以获得底面的一条棱由这两个给定点定义、且位于平面 _z = c_ 上的正方体。可以通过拖动自动创建的底面自由顶点来绕指定棱旋转正方体。
+
+或
+
+* 选择两个具有不同 z 坐标的点，以获得一个面的一条棱由这两个给定点定义、且部分棱平行于 _xOy_ 平面的正方体。可以通过拖动自动创建的底面自由顶点来绕指定棱旋转正方体。
+--
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Cube.adoc[Cube] command.
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Cube.adoc[Cube] 命令。
+====

@@ -1,0 +1,29 @@
+= Numeric Tool / 数值工具
+:page-en: tools/Numeric
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use this tool in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS
+View] only.
+
+After choosing the tool, enter the expression you want a numerical approximation of and press the [.kcode]#Enter#-key.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。
+
+选择该工具后，输入要进行数值近似的表达式并按 [.kcode]#Enter# 键。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The number of decimals depends on the global rounding you choose in the xref:/Options_Menu.adoc[Options Menu].
+* See also xref:/commands/Numeric.adoc[Numeric] command.
+
+[.lang-zh]
+* 小数位数取决于你在 xref:/Options_Menu.adoc[选项菜单 (Options Menu)] 中选择的全局四舍五入设置。
+* 另请参阅 xref:/commands/Numeric.adoc[Numeric] 命令。
+====

@@ -1,0 +1,26 @@
+= Circumcircular Sector Tool / 过三点扇形工具
+:page-en: tools/Circumcircular_Sector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select three existing points or click three distinct positions in the _Graphics View_ to create the circular sector through these points.
+
+The first point is the initial point of the sector, the second point belongs to the arc that defines the sector, and the third point is the endpoint of the sector.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择三个已有的点或在 _图形视图 (Graphics View)_ 中点击三个不同的位置，以创建过这三个点的扇形。
+
+第一个点是扇形的起点，第二个点在定义扇形的弧上，第三个点是扇形的终点。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/CircumcircularSector.adoc[CircumcircularSector] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/CircumcircularSector.adoc[CircumcircularSector] 命令。
+====

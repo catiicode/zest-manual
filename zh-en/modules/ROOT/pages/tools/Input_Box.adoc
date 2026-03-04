@@ -1,0 +1,28 @@
+= Input Box Tool / 输入框工具
+:page-en: tools/Input_Box
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then click or tap the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to insert an xref:/Action_Objects.adoc[input box], that allows you to modify the value of an existing object.
+
+In the appearing dialog window enter a xref:/Labels_and_Captions.adoc[caption] in the input box on top (LaTeX format can be used for captions by enclosing the LaTeX string in $ symbols), then select the linked object from the displayed drop-down list.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中点击或轻触，以插入一个 xref:/Action_Objects.adoc[输入框 (input box)]，允许你修改现有对象的值。
+
+在弹出的对话窗口中，在顶部的输入框中输入 xref:/Labels_and_Captions.adoc[标题 (caption)]（标题可以使用 LaTeX 格式，只需将 LaTeX 字符串用 $ 符号括起来），然后从显示的下拉列表中选择关联的对象。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/InputBox.adoc[InputBox] command
+
+[.lang-zh]
+另请参阅 xref:/commands/InputBox.adoc[InputBox] 命令
+====

@@ -1,0 +1,22 @@
+= Sphere: Center & Point Tool / 球面：圆心和点工具
+:page-en: tools/Sphere_with_Center_through_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create the center point, then select or create another point to generate the sphere with center at the first point and passing through the given second point.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建圆心点，然后选择或创建另一个点，以生成以第一个点为圆心且过第二个给定点的球面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Sphere.adoc[Sphere] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Sphere.adoc[Sphere] 命令。
+====

@@ -1,0 +1,26 @@
+= Perpendicular Bisector Tool / 垂直平分线工具
+:page-en: tools/Perpendicular_Bisector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select either a segment (or interval) _s_ or two points _A_ and _B_ to create a perpendicular bisector.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一条线段（或区间）_s_，或两个点 _A_ 和 _B_，以创建垂直平分线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The bisector's direction is equivalent to the perpendicular vector of segment (or interval) _s_ or _AB_
+* See also xref:/commands/PerpendicularVector.adoc[PerpendicularVector] command
+* See also xref:/commands/PerpendicularBisector.adoc[PerpendicularBisector] command.
+
+[.lang-zh]
+* 垂直平分线的方向等同于线段（或区间）_s_ 或 _AB_ 的垂直向量
+* 另请参阅 xref:/commands/PerpendicularVector.adoc[PerpendicularVector] 命令。
+* 另请参阅 xref:/commands/PerpendicularBisector.adoc[PerpendicularBisector] 命令。
+====

@@ -1,0 +1,38 @@
+= Tangents Tool / 切线工具
+:page-en: tools/Tangents
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a point on a conic (or a function) to create all the tangents to the conic (or function) at the selected point.
+* Select a point not belonging to a conic to create all the tangents to the conic passing through the selected point.
+* Select a point not belonging to a function to create the tangent line to the function at its point with the same _x_-coordinate as the selected one. For example, given _f(x)_ and a point _A_ not on it, the tool creates the tangent line to _f(x)_ at _(x(A), f(x(A))_.
+* Select a line and a conic to create the tangent lines to the conic that are parallel to the selected line.
+* Select two circles to create their common tangent lines (up to 4).
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择圆锥曲线（或函数）上的一个点，以创建在所选点处与该圆锥曲线（或函数）相切的所有切线。
+* 选择一个不在圆锥曲线上的点，以创建经过所选点与该圆锥曲线相切的所有切线。
+* 选择一个不在函数上的点，以创建在与所选点具有相同 _x_ 坐标的函数上的点处的切线。例如，给定 _f(x)_ 和一个不在其上的点 _A_，该工具会创建 _f(x)_ 在 _(x(A), f(x(A))_ 处的切线。
+* 选择一条直线和一条圆锥曲线，以创建与所选直线平行的圆锥曲线的切线。
+* 选择两个圆，以创建它们的公切线（最多 4 条）。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Use the form stem:[ y = ... ] (e.g. stem:[ y = x^2+2x+1 ]) instead of using the functional notation stem:[ f(x) = ... ] (e.g. stem:[ f(x) = x^2 + 2x + 1 ]) if you want to work with a *conic* (parabola) rather than a *function*.
+
+* See also the xref:/commands/Tangent.adoc[Tangent] command.
+
+[.lang-zh]
+* 如果你想使用的是**圆锥曲线**（抛物线）而非**函数**，请使用 stem:[ y = ... ] 的形式（例如 stem:[ y = x^2+2x+1 ]），而不要使用函数记法 stem:[ f(x) = ... ]（例如 stem:[ f(x) = x^2 + 2x + 1 ]）。
+
+* 另请参阅 xref:/commands/Tangent.adoc[Tangent] 命令。
+====

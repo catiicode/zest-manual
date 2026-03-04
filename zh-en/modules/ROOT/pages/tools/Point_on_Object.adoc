@@ -1,0 +1,34 @@
+= Point on Object Tool / 对象上的点工具
+:page-en: tools/Point_on_Object
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select an object to create a point that will always be inside the xref:/Geometric_Objects.adoc[object].
+The point can be moved within the object using the image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool].
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个对象，以创建一个始终位于该xref:/Geometric_Objects.adoc[对象]内部的点。
+可以使用 image:22px-Mode_move.svg.png[Mode
+move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具 (Move Tool)] 在对象内移动该点。
+--
+
+[NOTE]
+====
+[.lang-en]
+* A point can be placed inside a closed curve or shape (e.g. xref:/Conic_sections.adoc[circle], xref:/Conic_sections.adoc[ellipse], polygon,...) only if the object's xref:/Object_Properties.adoc[opacity] is non 0.
+
+* Select the perimeter of a closed curve or shape (e.g. xref:/Conic_sections.adoc[circle], xref:/Conic_sections.adoc[ellipse], polygon,...), to limit the point's movement along the perimeter of the selected object.
+
+* See also the xref:/commands/PointIn.adoc[PointIn] command.
+
+[.lang-zh]
+* 只有当对象的xref:/Object_Properties.adoc[不透明度]不为 0 时，才能在封闭曲线或图形（例如xref:/Conic_sections.adoc[圆]、xref:/Conic_sections.adoc[椭圆]、多边形等）内部放置点。
+
+* 选择封闭曲线或图形（例如xref:/Conic_sections.adoc[圆]、xref:/Conic_sections.adoc[椭圆]、多边形等）的周长，可以限制点仅沿所选对象的周长移动。
+
+* 另请参阅 xref:/commands/PointIn.adoc[PointIn] 命令。
+====

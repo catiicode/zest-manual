@@ -1,0 +1,33 @@
+= Record to Spreadsheet Tool / 记录到电子表格工具
+:page-en: tools/Record_to_Spreadsheet
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Select objects and choose
+image:16px-Menu-record-to-spreadsheet.svg.png[Menu-record-to-spreadsheet.svg,width=16,height=16] *Record to Spreadsheet*
+in the xref:/Context_Menu.adoc[Context Menu], while the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_ is opened.
+
+This works for numbers, points, and vectors.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图 (Spreadsheet View)_ 打开的情况下，选择对象并在 xref:/Context_Menu.adoc[上下文菜单 (Context Menu)] 中选择
+image:16px-Menu-record-to-spreadsheet.svg.png[Menu-record-to-spreadsheet.svg,width=16,height=16] *记录到电子表格 (Record to Spreadsheet)*。
+
+此功能适用于数字、点和向量。
+--
+
+[NOTE]
+====
+[.lang-en]
+GeoGebra will use the first two empty columns of the image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _Spreadsheet View_ to record the values of the selected objects.
+
+[.lang-zh]
+GeoGebra 将使用 image:16px-Menu_view_spreadsheet.svg.png[Menu view
+spreadsheet.svg,width=16,height=16] _电子表格视图_ 的前两个空列来记录所选对象的值。
+====

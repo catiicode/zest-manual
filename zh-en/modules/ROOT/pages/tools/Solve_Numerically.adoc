@@ -1,0 +1,36 @@
+= Solve Numerically Tool / 数值求解工具
+:page-en: tools/Solve_Numerically
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+This tool can be used only in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View]. There are two methods how to use it:
+
+* Type the equation to solve, then select the tool.
+* Select an evaluated equation, then select the tool.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。有两种使用方法：
+
+* 输入要求解的方程，然后选择该工具。
+* 选择一个已求值的方程，然后选择该工具。
+--
+
+[NOTE]
+====
+[.lang-en]
+* This tool allows you to solve a system of equations as well. Type each equation in separate cells, then select them all
+and activate the tool to obtain the solution of the system.
+
+* For non-polynomial equations, a starting value for the iteration will be added, eg `++x = 1++`. See the
+xref:/commands/NSolve.adoc[NSolve Command] for more details.
+
+[.lang-zh]
+* 此工具也允许你求解方程组。在不同的单元格中输入每个方程，然后全部选中并激活该工具以获得方程组的解。
+
+* 对于非多项式方程，将添加一个迭代初始值，例如 `++x = 1++`。详情请参阅 xref:/commands/NSolve.adoc[NSolve 命令]。
+====

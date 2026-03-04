@@ -1,0 +1,13 @@
+= View in front of Tool / 正视图工具
+:page-en: tools/View_in_front_of
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a planar object to move the point of view of the construction in front of the selected object.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个平面对象，将视角移动到所选对象的正前方。
+--

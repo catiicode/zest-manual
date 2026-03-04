@@ -1,0 +1,13 @@
+= Show / Hide Label Tool / 显示 / 隐藏标签工具
+:page-en: tools/Show_Hide_Label
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select the object to show or hide its label.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择对象以显示或隐藏其标签。
+--

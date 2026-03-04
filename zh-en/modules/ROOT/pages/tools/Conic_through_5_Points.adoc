@@ -1,0 +1,24 @@
+= Conic through 5 Points Tool / 过五点圆锥曲线工具
+:page-en: tools/Conic_through_5_Points
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select five existing points or click/tap five distinct positions in the _Graphics View_ to create the conic section through these points.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择五个已有的点，或在 _图形视图 (Graphics View)_ 中点击/轻触五个不同的位置，以创建过这些点的圆锥曲线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* If four of the selected points lie on the same line, the conic section is not defined.
+* See also the xref:/commands/Conic.adoc[Conic] command.
+
+[.lang-zh]
+* 如果所选的五个点中有四个共线，则圆锥曲线无法确定。
+* 另请参阅 xref:/commands/Conic.adoc[Conic] 命令。
+====

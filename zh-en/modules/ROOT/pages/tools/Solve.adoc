@@ -1,0 +1,32 @@
+= Solve Tool / 求解工具
+:page-en: tools/Solve
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use this tool only in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS View]. There are two methods how to use it:
+
+* Type the equation to solve, then select the tool.
+* Select an evaluated equation, then select the tool.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16]
+xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。有两种使用方法：
+
+* 输入要求解的方程，然后选择该工具。
+* 选择一个已求值的方程，然后选择该工具。
+--
+
+[NOTE]
+====
+[.lang-en]
+* This tool can solve a system of equations as well. Enter each equation in separate cells, select all those cells, then select the tool to get the solutions for each variable.
+* See also the xref:/commands/Solve.adoc[Solve] command.
+
+[.lang-zh]
+* 此工具也可以求解方程组。在不同的单元格中输入每个方程，选择所有这些单元格，然后选择该工具以获得每个变量的解。
+* 另请参阅 xref:/commands/Solve.adoc[Solve] 命令。
+====

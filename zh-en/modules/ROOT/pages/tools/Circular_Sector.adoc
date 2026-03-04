@@ -1,0 +1,32 @@
+= Circular Sector Tool / 扇形工具
+:page-en: tools/Circular_Sector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click two distinct positions in the _Graphics View_ to create the center and the initial point of the circular sector, respectively.
+
+Drag to create the sector, drawn in counterclockwise direction.
+
+Select an existing point (or click in the _Graphics View_) to specify the length of the arc of the sector.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点或在 _图形视图 (Graphics View)_ 中点击两个不同的位置，分别作为扇形的圆心和起始点。
+
+拖动以创建扇形，扇形按逆时针方向绘制。
+
+选择一个已有的点（或在 _图形视图_ 中点击）以指定扇形弧的长度。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The last selected point can also be a point outside the arc.
+* See also the xref:/commands/CircularSector.adoc[CircularSector] command.
+
+[.lang-zh]
+* 最后选择的点也可以是弧外部的点。
+* 另请参阅 xref:/commands/CircularSector.adoc[CircularSector] 命令。
+====

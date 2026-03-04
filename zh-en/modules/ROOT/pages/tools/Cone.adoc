@@ -1,0 +1,22 @@
+= Cone Tool / 圆锥工具
+:page-en: tools/Cone
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create the center of the base, select or create the apex, then enter the radius of the base in the appearing input box to create the right cone having the specified base and height.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建底面的圆心，选择或创建锥尖，然后在弹出的输入框中输入底面半径，以创建具有指定底面和高度的直圆锥。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Cone.adoc[Cone] and xref:/commands/InfiniteCone.adoc[InfiniteCone] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Cone.adoc[Cone] 和 xref:/commands/InfiniteCone.adoc[InfiniteCone] 命令。
+====

@@ -1,0 +1,22 @@
+= Reflect about Plane Tool / 关于平面的反射工具
+:page-en: tools/Reflect_about_Plane
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select the object to be reflected, then select a plane to specify the mirror/plane of reflection.
+--
+
+[.lang-zh]
+--
+激活该工具，选择要反射的对象，然后选择一个平面作为反射的镜面/对称平面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Reflect.adoc[Reflect] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Reflect.adoc[Reflect] 命令。
+====

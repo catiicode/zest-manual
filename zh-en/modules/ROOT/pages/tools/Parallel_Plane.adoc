@@ -1,0 +1,22 @@
+= Parallel Plane Tool / 平行平面工具
+:page-en: tools/Parallel_Plane
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a point and a plane to create the plane through the given point and parallel to the selected plane.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个点和一个平面，以创建过该点且平行于所选平面的平面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Plane.adoc[Plane] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Plane.adoc[Plane] 命令。
+====

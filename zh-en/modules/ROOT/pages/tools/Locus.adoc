@@ -1,0 +1,51 @@
+= Locus Tool / 轨迹工具
+:page-en: tools/Locus
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Given a point _B_ that depends on another point _A_ belonging to a geometric object (e.g. line, segment, circle), activate the tool then select point _B_ and point _A_ to generate the locus of point _B_ when _A_ moves along its constraint.
+--
+
+[.lang-zh]
+--
+给定一个依赖于另一个点 _A_ 的点 _B_，其中 _A_ 属于某个几何对象（例如直线、线段、圆），激活该工具，然后依次选择点 _B_ 和点 _A_，以生成当 _A_ 沿其约束移动时点 _B_ 的轨迹。
+--
+
+[EXAMPLE]
+====
+[.lang-en]
+* Type `++f(x) = x^2 – 2 x – 1++` into the _Input Bar_ and press the [.kcode]#Enter# key.
+* Place a point _A_ on the _x_-axis (see image:22px-Mode_point.svg.png[Mode point.svg,width=22,height=22]
+xref:/tools/Point.adoc[Point] tool or xref:/commands/Point.adoc[Point] command).
+* Create the point `++B = (x(A), f'(x(A)))++` that depends on point _A_.
+* Select the tool image:22px-Mode_locus.svg.png[Mode locus.svg,width=22,height=22] _Locus_ and successively select point
+_B_ and point _A_ to create the locus.
+* Drag point _A_ along the _x_-axis to see point _B_ moving along its locus line.
+
+[.lang-zh]
+* 在 _输入栏 (Input Bar)_ 中输入 `++f(x) = x^2 – 2 x – 1++`，然后按 [.kcode]#Enter# 键。
+* 在 _x_ 轴上放置一个点 _A_（参见 image:22px-Mode_point.svg.png[Mode point.svg,width=22,height=22]
+xref:/tools/Point.adoc[点工具] 或 xref:/commands/Point.adoc[Point] 命令）。
+* 创建依赖于点 _A_ 的点 `++B = (x(A), f'(x(A)))++`。
+* 选择工具 image:22px-Mode_locus.svg.png[Mode locus.svg,width=22,height=22] _轨迹 (Locus)_，然后依次选择点 _B_ 和点 _A_ 以创建轨迹。
+* 沿 _x_ 轴拖动点 _A_，可以看到点 _B_ 沿其轨迹线移动。
+====
+
+[WARNING]
+====
+[.lang-en]
+Locus will be _undefined_ if the dependent point has been defined using the xref:/commands/Point.adoc[Point Command] with two parameters or the xref:/commands/PathParameter.adoc[PathParameter Command].
+
+[.lang-zh]
+如果依赖点是使用带有两个参数的 xref:/commands/Point.adoc[Point 命令] 或 xref:/commands/PathParameter.adoc[PathParameter 命令] 定义的，则轨迹将为 _未定义 (undefined)_。
+====
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Locus.adoc[Locus] command.
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Locus.adoc[Locus] 命令。
+====

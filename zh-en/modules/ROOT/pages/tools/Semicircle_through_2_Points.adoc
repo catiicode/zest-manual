@@ -1,0 +1,26 @@
+= Semicircle through 2 Points Tool / 过两点画半圆工具
+:page-en: tools/Semicircle_through_2_Points
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click two distinct positions in the _Graphics View_ to create the semicircle whose diameter is defined by the selected points.
+
+The semicircle is created in clockwise direction, and its length is displayed in the _Algebra View_.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点或在 _图形视图 (Graphics View)_ 中点击两个不同的位置，以创建以所选两点为直径的半圆。
+
+半圆按顺时针方向创建，其长度显示在 _代数视图 (Algebra View)_ 中。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Semicircle.adoc[Semicircle] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Semicircle.adoc[Semicircle] 命令。
+====

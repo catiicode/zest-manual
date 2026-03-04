@@ -1,0 +1,16 @@
+= Button Tool / 按钮工具
+:page-en: tools/Button
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then click or tap in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to insert a xref:/Action_Objects.adoc[button]. In the appearing dialog, specify
+its xref:/Labels_and_Captions.adoc[caption] and _OnClick_ xref:/Scripting.adoc[script].
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中点击或轻触，以插入一个 xref:/Action_Objects.adoc[按钮 (button)]。在弹出的对话框中，指定其 xref:/Labels_and_Captions.adoc[标题 (caption)] 和 _OnClick_ xref:/Scripting.adoc[脚本 (script)]。
+--

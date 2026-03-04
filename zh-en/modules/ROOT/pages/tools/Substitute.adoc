@@ -1,0 +1,19 @@
+= Substitute Tool / 替换工具
+:page-en: tools/Substitute
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use this tool in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS
+View] only.
+
+Enter the expression and choose the tool. This opens a dialog-window, where you can determine, which expression you want
+to substitute.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。
+
+输入表达式并选择该工具。这将打开一个对话框窗口，你可以在其中确定要替换的表达式。
+--

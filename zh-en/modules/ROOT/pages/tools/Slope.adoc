@@ -1,0 +1,29 @@
+= Slope Tool / 斜率工具
+:page-en: tools/Slope
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a line to display the value of the slope of the line in _Algebra View_, and the slope triangle in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View].
+
+The size of the slope triangle can be modified in the _Style_ tab of the xref:/Properties_Dialog.adoc[Properties Dialog] of the triangle.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一条直线，以在 _代数视图 (Algebra View)_ 中显示该直线的斜率值，并在
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示斜率三角形。
+
+斜率三角形的大小可以在该三角形的 xref:/Properties_Dialog.adoc[属性对话框 (Properties Dialog)] 的 _样式 (Style)_ 选项卡中修改。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Slope.adoc[Slope] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Slope.adoc[Slope] 命令。
+====

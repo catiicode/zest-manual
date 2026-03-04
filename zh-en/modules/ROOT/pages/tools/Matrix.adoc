@@ -1,0 +1,27 @@
+= Matrix Tool / 矩阵工具
+:page-en: tools/Matrix
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View], select a set of cells that will form the matrix, then activate the tool.
+
+The appearing dialog window allows you to name the matrix and select whether the matrix elements will be free or dependent objects.
+
+Matrices are created by default by rows. Select the _Transpose_ check box to create the matrix by columns.
+
+A preview panel shows the matrix created with the current settings.
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 中，选择一组将构成矩阵的单元格，然后激活该工具。
+
+弹出的对话框窗口允许你为矩阵命名，并选择矩阵元素是自由对象还是从属对象。
+
+默认情况下，矩阵按行创建。勾选 _转置 (Transpose)_ 复选框可按列创建矩阵。
+
+预览面板显示使用当前设置创建的矩阵。
+--

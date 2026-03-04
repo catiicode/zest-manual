@@ -1,0 +1,17 @@
+= Select Objects Tool / 选择对象工具
+:page-en: tools/Select_Objects
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Drag a rectangle to select multiple objects.
+
+You can also drag existing xref:/Free_Dependent_and_Auxiliary_Objects.adoc[Free Objects].
+--
+
+[.lang-zh]
+--
+拖动一个矩形来选择多个对象。
+
+你也可以拖动现有的 xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由对象 (Free Objects)]。
+--

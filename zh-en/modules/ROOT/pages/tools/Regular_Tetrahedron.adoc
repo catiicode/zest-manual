@@ -1,0 +1,42 @@
+= Tetrahedron Tool / 正四面体工具
+:page-en: tools/Regular_Tetrahedron
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select or create two points in the _xOy plane_ to obtain a regular tetrahedron with one edge defined by the two given points, and lying on the _xOy_ plane.
+
+or
+
+* Select two points having the same _z_-coordinate, _z=c_, to obtain a regular tetrahedron lying on the plane _z = c_, with one edge of the base defined by the two given points. The tetrahedron can be rotated around the specified edge by dragging the third vertex of the base, created automatically.
+
+or
+
+* Select two points having different z-coordinates to obtain a regular tetrahedron with the edge of one face defined by the two given points and the third vertex of the same face having as _z_-coordinate the average of the _z_-coordinates of the given points. The tetrahedron can be rotated around the specified edge by dragging the third vertex of the base, created automatically.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择或创建 _xOy 平面_ 上的两个点，以获得一条棱由这两个给定点定义、且位于 _xOy_ 平面上的正四面体。
+
+或
+
+* 选择两个具有相同 _z_ 坐标 _z=c_ 的点，以获得位于平面 _z = c_ 上、底面的一条棱由这两个给定点定义的正四面体。可以通过拖动自动创建的底面第三个顶点来绕指定棱旋转正四面体。
+
+或
+
+* 选择两个具有不同 z 坐标的点，以获得一个面的一条棱由这两个给定点定义、且同一面的第三个顶点的 _z_ 坐标为两个给定点 _z_ 坐标平均值的正四面体。可以通过拖动自动创建的底面第三个顶点来绕指定棱旋转正四面体。
+--
+
+[NOTE]
+====
+[.lang-en]
+* See also xref:/commands/Tetrahedron.adoc[Tetrahedron] command.
+
+[.lang-zh]
+* 另请参阅 xref:/commands/Tetrahedron.adoc[Tetrahedron] 命令。
+====

@@ -1,0 +1,26 @@
+= Circumcircular Arc Tool / 过三点圆弧工具
+:page-en: tools/Circumcircular_Arc
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select three existing points or click three distinct positions in the _Graphics View_ to create the circular arc through these points.
+
+The first point is the initial point of the arc, the second point belongs to the arc, and the third point is the endpoint of the arc.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择三个已有的点或在 _图形视图 (Graphics View)_ 中点击三个不同的位置，以创建过这三个点的圆弧。
+
+第一个点是圆弧的起点，第二个点在圆弧上，第三个点是圆弧的终点。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/CircumcircularArc.adoc[CircumcircularArc] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/CircumcircularArc.adoc[CircumcircularArc] 命令。
+====

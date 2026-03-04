@@ -1,0 +1,24 @@
+= Ellipse Tool / 椭圆工具
+:page-en: tools/Ellipse
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two existing points or click/tap two distinct positions in the _Graphics View_ to specify the foci and select a point that lies on the ellipse.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个已有的点，或在 _图形视图 (Graphics View)_ 中点击/轻触两个不同的位置以指定焦点，再选择一个位于椭圆上的点。
+--
+
+[NOTE]
+====
+[.lang-en]
+* After selecting the two foci, a preview of the resulting ellipse is shown.
+* See also the xref:/commands/Ellipse.adoc[Ellipse] command.
+
+[.lang-zh]
+* 选择两个焦点后，将显示生成的椭圆的预览。
+* 另请参阅 xref:/commands/Ellipse.adoc[Ellipse] 命令。
+====

@@ -1,0 +1,22 @@
+= Perpendicular Plane Tool / 垂直平面工具
+:page-en: tools/Perpendicular_Plane
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a point and a line to create the plane through the given point and perpendicular to the selected line.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个点和一条直线，以创建过该点且垂直于所选直线的平面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/PerpendicularPlane.adoc[PerpendicularPlane] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/PerpendicularPlane.adoc[PerpendicularPlane] 命令。
+====

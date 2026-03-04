@@ -1,0 +1,28 @@
+= Check Box Tool / 复选框工具
+:page-en: tools/Check_Box
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then click or tap in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to create a check box that can be used to show or hide one or more objects, or as a condition to trigger other actions.
+
+In the appearing dialog window, enter a _Caption_ in the input box (LaTeX format can be used for captions by enclosing the LaTeX string in $ symbols), then select the objects to be controlled by the check box from the drop down list, or directly in any active _View_.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中点击或轻触，以创建一个复选框，用于显示或隐藏一个或多个对象，或作为触发其他操作的条件。
+
+在弹出的对话窗口中，在输入框中输入 _标题 (Caption)_（标题可以使用 LaTeX 格式，只需将 LaTeX 字符串用 $ 符号括起来），然后从下拉列表中选择要由复选框控制的对象，也可以直接在任意活动 _视图_ 中选择。
+--
+
+[NOTE]
+====
+[.lang-en]
+Check boxes are the visual representation of a xref:/Boolean_values.adoc[Boolean value].
+
+[.lang-zh]
+复选框是 xref:/Boolean_values.adoc[布尔值 (Boolean value)] 的可视化表示。
+====

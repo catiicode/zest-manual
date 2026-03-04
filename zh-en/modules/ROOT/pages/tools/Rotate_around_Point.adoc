@@ -1,0 +1,23 @@
+= Rotate around Point Tool / 绕点旋转工具
+:page-en: tools/Rotate_around_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select the object to be rotated and the point to specify the center of rotation. Enter the rotation
+angle into the text field of the appearing dialog window.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择要旋转的对象和一个点作为旋转中心。在弹出的对话窗口的文本框中输入旋转角度。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Rotate.adoc[Rotate] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Rotate.adoc[Rotate] 命令。
+====

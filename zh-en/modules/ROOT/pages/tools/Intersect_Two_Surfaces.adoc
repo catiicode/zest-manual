@@ -1,0 +1,23 @@
+= Intersect Two Surfaces Tool / 两曲面相交工具
+:page-en: tools/Intersect_Two_Surfaces
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select two planes, or two spheres, or a plane and a solid (sphere, cube, prism, cone, cylinder,...) to get their
+intersection line, curve or polygon if the two objects have points in common.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择两个平面、两个球体、或一个平面和一个立体（球体、立方体、棱柱、圆锥、圆柱等），如果两个对象有公共点，则可获得它们的交线、交曲线或交多边形。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Intersect.adoc[Intersect] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Intersect.adoc[Intersect] 命令。
+====

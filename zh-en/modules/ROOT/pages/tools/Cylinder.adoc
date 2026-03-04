@@ -1,0 +1,22 @@
+= Cylinder Tool / 圆柱工具
+:page-en: tools/Cylinder
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create the center of the bottom base, select or create the center of the top base, then enter the radius of the bases in the appearing input box to create the right cylinder having the specified bases.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建底面的圆心，选择或创建顶面的圆心，然后在弹出的输入框中输入底面半径，以创建具有指定底面的直圆柱。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Cylinder.adoc[Cylinder] and xref:/commands/InfiniteCylinder.adoc[InfiniteCylinder] commands.
+
+[.lang-zh]
+另请参阅 xref:/commands/Cylinder.adoc[Cylinder] 和 xref:/commands/InfiniteCylinder.adoc[InfiniteCylinder] 命令。
+====

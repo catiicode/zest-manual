@@ -1,0 +1,38 @@
+= Freehand Shape Tool / 手绘图形工具
+:page-en: tools/Freehand_Shape
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+(Only in _GeoGebra Classic_ and in the _Graphing Calculator_ and _Geometry_ apps)
+
+Activate the tool, then sketch the graph of a xref:/Functions.adoc[function] or draw a freehand conic, a segment or a polygon that will be recognized and converted to the corresponding exact shapes.
+--
+
+[.lang-zh]
+--
+（仅在 _GeoGebra 经典版 (GeoGebra Classic)_ 以及 _图形计算器 (Graphing Calculator)_ 和 _几何 (Geometry)_ 应用中可用）
+
+激活该工具，然后绘制 xref:/Functions.adoc[函数] 的图像，或手绘圆锥曲线、线段或多边形，系统会自动识别并将其转换为对应的精确图形。
+--
+
+[NOTE]
+====
+[.lang-en]
+For functions created with this tool:
+
+* It is possible to evaluate the functions at a point.
+* It is possible to create points on them.
+* It is not possible to calculate their derivatives.
+* It is possible to apply all the curve fitting commands, e.g. xref:/commands/FitSin.adoc[FitSin_Command].
+* It is possible to apply the xref:/commands/Integral.adoc[Integral] command e.g. `++Integral(f, 1, 5)++` to shade and calculate areas defined by the functions.
+
+[.lang-zh]
+对于使用此工具创建的函数：
+
+* 可以在某一点处求函数值。
+* 可以在函数上创建点。
+* 无法计算其导数。
+* 可以应用所有曲线拟合命令，例如 xref:/commands/FitSin.adoc[FitSin 命令]。
+* 可以应用 xref:/commands/Integral.adoc[Integral] 命令，例如 `++Integral(f, 1, 5)++` 来着色并计算函数定义的面积。
+====

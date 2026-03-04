@@ -1,0 +1,18 @@
+= Copy Visual Style Tool / 复制视觉样式工具
+:page-en: tools/Copy_Visual_Style
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+This tool allows you to copy the visual xref:/Object_Properties.adoc[properties] (e.g. color, size, line style) from one
+object to one or more other objects.
+
+Activate the tool and select the object you want to copy the style from, then select all the other objects that should adopt this style to apply it.
+--
+
+[.lang-zh]
+--
+此工具允许你将一个对象的视觉 xref:/Object_Properties.adoc[属性 (properties)]（例如颜色、大小、线型）复制到一个或多个其他对象。
+
+激活该工具并选择要复制样式的源对象，然后选择所有需要采用此样式的其他对象以应用它。
+--

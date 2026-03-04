@@ -1,0 +1,26 @@
+= Vector from Point Tool / 从点出发的向量工具
+:page-en: tools/Vector_from_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a point and a vector to create the vector with the selected initial point, and direction and magnitude equal to the selected vector ones.
+
+This means that by selecting an existing point _A_ and a vector _v_, this tool creates the new point _B = A + v_ as well as the vector from _A_ to _B_.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个点和一个向量，以创建具有所选起点、且方向和大小与所选向量相同的向量。
+
+这意味着，通过选择一个已有的点 _A_ 和一个向量 _v_，此工具会创建新点 _B = A + v_ 以及从 _A_ 到 _B_ 的向量。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Vector.adoc[Vector] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Vector.adoc[Vector] 命令。
+====

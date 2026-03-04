@@ -1,0 +1,19 @@
+= Table Tool / 表格工具
+:page-en: tools/Table
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+In the image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[Spreadsheet View], select a set of cells. Then, select the tool button to open a dialog for naming, selecting free or dependent objects, and choosing the option to transpose the table.
+(The table is created as a xref:/Texts.adoc[text] in image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].)
+--
+
+[.lang-zh]
+--
+在 image:16px-Menu_view_spreadsheet.svg.png[Menu view spreadsheet.svg,width=16,height=16]
+xref:/Spreadsheet_View.adoc[电子表格视图 (Spreadsheet View)] 中，选择一组单元格。然后，选择工具按钮以打开一个对话框，用于命名、选择自由或从属对象，以及选择是否转置表格。
+（表格将作为 xref:/Texts.adoc[文本] 创建在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区 (Graphics View)] 中。）
+--

@@ -1,0 +1,20 @@
+= Expand Tool / 展开工具
+:page-en: tools/Expand
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+You can use this tool in image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS
+View] only. There are two methods how to use it:
+
+* Type the expression to expand, then select the tool.
+* Select an evaluated expression, then select the tool.
+--
+
+[.lang-zh]
+--
+此工具仅可在 image:16px-Menu_view_cas.svg.png[Menu view cas.svg,width=16,height=16] xref:/CAS_View.adoc[CAS 视图 (CAS View)] 中使用。有两种使用方法：
+
+* 输入要展开的表达式，然后选择该工具。
+* 选择一个已求值的表达式，然后选择该工具。
+--

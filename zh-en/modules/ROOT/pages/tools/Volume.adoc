@@ -1,0 +1,24 @@
+= Volume Tool / 体积工具
+:page-en: tools/Volume
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select a solid (pyramid, prism, sphere, cone, cylinder, etc. ) to calculate its volume and display it as
+a xref:/Texts.adoc[dynamic text] in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics
+View].
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择一个立体（棱锥、棱柱、球体、圆锥、圆柱等），以计算其体积，并在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图] 中以 xref:/Texts.adoc[动态文本] 的形式显示。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Volume.adoc[Volume] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Volume.adoc[Volume] 命令。
+====

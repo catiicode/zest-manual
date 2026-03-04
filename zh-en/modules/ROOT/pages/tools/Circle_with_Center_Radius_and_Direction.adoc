@@ -1,0 +1,36 @@
+= Circle with Center, Radius and Direction Tool / 圆心、半径与方向画圆工具
+:page-en: tools/Circle_with_Center_Radius_and_Direction
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a line, a ray or a segment (direction) and a point (center of the circle), then enter the radius value in the appearing input box to create the circle with given center and radius whose axis is directed as the object chosen as direction.
+
+or
+
+* Select a plane (direction) and a point (center of the circle), then enter the radius value in the appearing input box to create a circle with given center and radius in the plane through the center of the circle, parallel to the plane chosen as direction.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择一条直线、射线或线段（方向）和一个点（圆心），然后在弹出的输入框中输入半径值，以创建具有给定圆心和半径的圆，其轴的方向与所选方向对象一致。
+
+或者
+
+* 选择一个平面（方向）和一个点（圆心），然后在弹出的输入框中输入半径值，以在过圆心且平行于所选方向平面的平面内创建具有给定圆心和半径的圆。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The order of selection of the first two objects is non influential.
+* See also the xref:/commands/Circle.adoc[Circle] command.
+
+[.lang-zh]
+* 前两个对象的选择顺序没有影响。
+* 另请参阅 xref:/commands/Circle.adoc[Circle] 命令。
+====

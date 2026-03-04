@@ -1,0 +1,22 @@
+= Pyramid Tool / 棱锥工具
+:page-en: tools/Pyramid
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create a polygon as base, then select or create the apex point.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建一个多边形作为底面，然后选择或创建顶点（锥尖）。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Pyramid.adoc[Pyramid] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Pyramid.adoc[Pyramid] 命令。
+====

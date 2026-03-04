@@ -1,0 +1,25 @@
+= Surface of Revolution Tool / 旋转曲面工具
+:page-en: tools/Surface_of_Revolution
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a function (or another object, eg. a segment) to create the surface of revolution of the selected generatrix about the _x_-axis.
+
+or
+
+* Drag a function (or another object, eg. a segment) to create the desired portion of the surface of revolution of the selected generatrix about the _x_-axis.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择一个函数（或其他对象，例如一条线段），以创建所选母线绕 _x_ 轴旋转而成的旋转曲面。
+
+或
+
+* 拖动一个函数（或其他对象，例如一条线段），以创建所选母线绕 _x_ 轴旋转而成的旋转曲面的指定部分。
+--

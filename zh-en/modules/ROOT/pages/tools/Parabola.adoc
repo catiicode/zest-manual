@@ -1,0 +1,24 @@
+= Parabola Tool / 抛物线工具
+:page-en: tools/Parabola
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select in any order an existing point (or click/tap in the _Graphics View_) to specify the focus, and the directrix line of the parabola.
+--
+
+[.lang-zh]
+--
+激活该工具，然后以任意顺序选择一个已有的点（或在 _图形视图 (Graphics View)_ 中点击/轻触）以指定焦点，以及抛物线的准线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* When the directrix line is selected first, a preview of the resulting parabola is shown.
+* See also the xref:/commands/Parabola.adoc[Parabola] command.
+
+[.lang-zh]
+* 当先选择准线时，将显示生成的抛物线的预览。
+* 另请参阅 xref:/commands/Parabola.adoc[Parabola] 命令。
+====

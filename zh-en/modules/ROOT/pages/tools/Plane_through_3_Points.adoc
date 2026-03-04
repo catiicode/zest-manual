@@ -1,0 +1,22 @@
+= Plane through 3 Points Tool / 过三点的平面工具
+:page-en: tools/Plane_through_3_Points
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select three non collinear points to create the plane through the given points.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择三个不共线的点，以创建过这三个给定点的平面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Plane.adoc[Plane] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Plane.adoc[Plane] 命令。
+====

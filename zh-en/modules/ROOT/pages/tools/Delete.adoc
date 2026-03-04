@@ -1,0 +1,28 @@
+= Delete Tool / 删除工具
+:page-en: tools/Delete
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select any object to delete it.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择任意对象以删除它。
+--
+
+[NOTE]
+====
+[.lang-en]
+* Use the image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16] xref:/Edit_Menu.adoc[Undo]
+button to recover accidentally deleted object.
+* Parts of _PenStroke_ created with the xref:/tools/Pen.adoc[Pen Tool] can be erased. Select this tool and move a pen or the finger over the part to erase (touch screens) or click and hold the left mouse button while dragging the pointer over the part of graph to erase (non-touch screens).
+* See also xref:/commands/Delete.adoc[Delete] command.
+
+[.lang-zh]
+* 使用 image:16px-Menu-edit-undo.svg.png[Menu-edit-undo.svg,width=16,height=16] xref:/Edit_Menu.adoc[撤销 (Undo)]
+按钮来恢复意外删除的对象。
+* 使用 xref:/tools/Pen.adoc[画笔工具 (Pen Tool)] 创建的 _PenStroke_ 的部分内容可以被擦除。选择此工具，然后在触摸屏上用笔或手指在要擦除的部分上移动，或在非触摸屏上点击并按住鼠标左键同时将指针拖过要擦除的图形部分。
+* 另请参阅 xref:/commands/Delete.adoc[Delete] 命令。
+====

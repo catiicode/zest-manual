@@ -1,0 +1,32 @@
+= Zoom In Tool / 放大工具
+:page-en: tools/Zoom_In
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then click (or tap) on any place in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[Graphics View] to zoom in.
+--
+
+[.lang-zh]
+--
+激活该工具，然后在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16]
+xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中的任意位置点击（或轻触）以放大。
+--
+
+[NOTE]
+====
+[.lang-en]
+* The position of your click (or tap) determines the center of zoom.
+* See also xref:/commands/ZoomIn.adoc[ZoomIn] command.
+* See also image:22px-Mode_zoomout.svg.png[Mode zoomout.svg,width=22,height=22] xref:/tools/Zoom_Out.adoc[Zoom Out]
+tool.
+* See also the section xref:/Customizing_the_Graphics_View.adoc[Customizing the Graphics View].
+
+[.lang-zh]
+* 你点击（或轻触）的位置决定了缩放的中心。
+* 另请参阅 xref:/commands/ZoomIn.adoc[ZoomIn] 命令。
+* 另请参阅 image:22px-Mode_zoomout.svg.png[Mode zoomout.svg,width=22,height=22] xref:/tools/Zoom_Out.adoc[缩小 (Zoom Out)]
+工具。
+* 另请参阅 xref:/Customizing_the_Graphics_View.adoc[自定义图形视图] 章节。
+====

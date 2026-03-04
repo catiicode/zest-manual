@@ -1,0 +1,63 @@
+= Move Graphics View Tool / 移动图形视图工具
+:page-en: tools/Move_Graphics_View
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+== In image:22px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=22,height=22] Graphics View / 在图形视图中
+
+[.lang-en]
+--
+Activate the tool, then two possible actions are available:
+
+* drag the background of the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View] to change its visible area
+* drag the coordinate axes to scale them.
+--
+
+[.lang-zh]
+--
+激活该工具后，可以执行以下两种操作：
+
+* 拖动 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 的背景来改变其可见区域
+* 拖动坐标轴来缩放它们。
+--
+
+[NOTE]
+====
+[.lang-en]
+Regardless of the selected xref:/Tools.adoc[tool], the background of the _Graphics View_ can be moved or the axes scaled by pressing
+the [.kcode]#Shift# key (MS Windows: also [.kcode]#Ctrl# key) and dragging with the mouse (desktop version only).
+
+[.lang-zh]
+无论选择了哪个 xref:/Tools.adoc[工具]，都可以通过按住 [.kcode]#Shift# 键（MS Windows 下也可按 [.kcode]#Ctrl# 键）并用鼠标拖动来移动 _图形视图_ 的背景或缩放坐标轴（仅限桌面版）。
+====
+
+== In image:22px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=22,height=22] 3D Graphics View / 在 3D 图形视图中
+
+[.lang-en]
+--
+Activate the tool, then two possible actions are available:
+
+* drag the background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_ to change its visible area
+* drag the coordinate axes to scale them.
+
+By clicking (or tapping) the background of the image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D Graphics
+View_ it is possible to toggle between two panning modes:
+
+* *Mode _x_-_y_-plane*: shifts the current view parallel to the _x_-_y_-plane.
+* *Mode _z_-axis*: shifts the current view parallel to the _z_-axis.
+--
+
+[.lang-zh]
+--
+激活该工具后，可以执行以下两种操作：
+
+* 拖动 image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图 (3D Graphics View)_ 的背景来改变其可见区域
+* 拖动坐标轴来缩放它们。
+
+通过点击（或轻触） image:16px-Perspectives_algebra_3Dgraphics.svg.png[Perspectives algebra 3Dgraphics.svg,width=16,height=16] _3D 图形视图_ 的背景，可以在两种平移模式之间切换：
+
+* *_x_-_y_ 平面模式*：平行于 _x_-_y_ 平面移动当前视图。
+* *_z_ 轴模式*：平行于 _z_ 轴移动当前视图。
+--

@@ -1,0 +1,32 @@
+= Attach / Detach Point Tool / 附着/分离点工具
+:page-en: tools/Attach_Detach_Point
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a xref:/Free_Dependent_and_Auxiliary_Objects.adoc[free] point, then a xref:/Geometric_Objects.adoc[path] or a xref:/Geometric_Objects.adoc[region] to *attach* the point to the selected object. An _attached_ point can be moved only within the object, using the image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[Move Tool].
+
+* Select a point which is currently bounded to a path or region to *detach* the point from its constraint and set it free.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择一个xref:/Free_Dependent_and_Auxiliary_Objects.adoc[自由]点，然后选择一条xref:/Geometric_Objects.adoc[路径]或一个xref:/Geometric_Objects.adoc[区域]，以将该点**附着**到所选对象上。_附着的_点只能在对象内移动，使用 image:22px-Mode_move.svg.png[Mode move.svg,width=22,height=22]xref:/tools/Move.adoc[移动工具 (Move Tool)]。
+
+* 选择一个当前约束在路径或区域上的点，以将该点从约束中**分离**并使其成为自由点。
+--
+
+[NOTE]
+====
+[.lang-en]
+* You can also use xref:/commands/Point.adoc[Point Command] and xref:/commands/PointIn.adoc[PointIn Command] to attach a point to a curve or surface.
+* See also xref:/commands/CopyFreeObject.adoc[CopyFreeObject Command].
+
+[.lang-zh]
+* 你也可以使用 xref:/commands/Point.adoc[Point 命令] 和 xref:/commands/PointIn.adoc[PointIn 命令] 将点附着到曲线或曲面上。
+* 另请参阅 xref:/commands/CopyFreeObject.adoc[CopyFreeObject 命令]。
+====

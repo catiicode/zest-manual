@@ -1,0 +1,28 @@
+= Area Tool / 面积工具
+:page-en: tools/Area
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select a circle or an ellipse to measure their area and display it in _Algebra View_, and to create a dynamic text in _Graphics View_ containing the same value.
+* Select a polygon to measure its area and create a dynamic text in _Graphics View_ containing that value.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择一个圆或一个椭圆以测量其面积，并在 _代数视图 (Algebra View)_ 中显示结果，同时在 _图形视图 (Graphics View)_ 中创建包含相同值的动态文本。
+* 选择一个多边形以测量其面积，并在 _图形视图 (Graphics View)_ 中创建包含该值的动态文本。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Area.adoc[Area] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Area.adoc[Area] 命令。
+====

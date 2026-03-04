@@ -1,0 +1,112 @@
+= Function Inspector Tool / 函数检查器工具
+:page-en: tools/Function_Inspector
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[NOTE]
+====
+[.lang-en]
+The _Function Inspector_ tool is available only in _GeoGebra Classic_.
+
+[.lang-zh]
+_函数检查器 (Function Inspector)_ 工具仅在 _GeoGebra 经典版 (GeoGebra Classic)_ 中可用。
+====
+
+[.lang-en]
+--
+Activate the tool, then select the function to explore. A dialog window with two tabs, *Interval* and *Points*, appears.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择要探索的函数。将出现一个包含两个选项卡 *区间 (Interval)* 和 *点 (Points)* 的对话框窗口。
+--
+
+== Interval Tab / 区间选项卡
+
+[.lang-en]
+--
+The Interval tab shows information about the function over the specified interval at the bottom, including the minimum value, maximum value, roots, integral, area, mean, and curve length.
+--
+
+[.lang-zh]
+--
+区间选项卡在底部显示函数在指定区间上的信息，包括最小值、最大值、根、积分、面积、平均值和曲线长度。
+--
+
+== Points Tab / 点选项卡
+
+[.lang-en]
+--
+The Points tab displays a table of values for the function. The corresponding points are displayed on the graph in the
+image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]
+but are not available as variables in the image:16px-Menu_view_algebra.svg.png[Algebra
+View,title="Algebra View",width=16,height=16] xref:/Algebra_View.adoc[Algebra View].
+
+The Points tab includes the following four buttons, each representing a different operation:
+
+* *Show table of points* +
+A table displaying _y_-coordinates corresponding to 9 _x_-coordinates is shown. The graph in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View] displays these 9 points.
+The point corresponding to the _x_-coordinate in the middle row is highlighted in red on the graph.
+The _x_-coordinate in the middle of its column can be edited manually in the table or by dragging the red point
+in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+Additionally, the steps that specify the interval between _x_-values can be modified.
+--
+
+[NOTE]
+====
+[.lang-en]
+In the default table, the _x_-coordinate and _y_-coordinate are displayed.
+Use the *+* button in the upper right corner to add columns for the values of the first derivative, the second derivative, the difference from the previous column, and the curvature of the function corresponding to the _x_-coordinate. Use the *x* button to remove columns. Reorder columns by dragging their headers.
+
+[.lang-zh]
+在默认表格中，显示 _x_ 坐标和 _y_ 坐标。
+使用右上角的 *+* 按钮可添加对应于 _x_ 坐标的一阶导数值、二阶导数值、与前一列的差值以及函数曲率的列。使用 *x* 按钮可移除列。通过拖动列标题可重新排列列的顺序。
+====
+
+[.lang-en]
+--
+* *Show x,y position lines* +
+Display the projections of the red point's x-coordinate and y-coordinate on the axes in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+* *Show tangent line* +
+Display the tangent line to the graph at the red point in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+
+* *Show osculating circle* +
+Display the osculating circle representing the radius of curvature at the red point on the graph in the image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View].
+--
+
+[.lang-zh]
+--
+* *显示点的值表* +
+显示一个包含 9 个 _x_ 坐标对应的 _y_ 坐标的表格。image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 的图形上显示这 9 个点。
+中间行 _x_ 坐标对应的点在图形上以红色高亮显示。
+列中间的 _x_ 坐标可以在表格中手动编辑，或通过在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中拖动红色点来编辑。
+此外，可以修改指定 _x_ 值之间间隔的步长。
+
+* *显示 x,y 位置线* +
+在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中显示红色点的 x 坐标和 y 坐标在坐标轴上的投影。
+
+* *显示切线* +
+在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中显示图形在红色点处的切线。
+
+* *显示密切圆* +
+在 image:16px-Menu_view_graphics.svg.png[Menu view
+graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[绘图区] 中显示图形上红色点处表示曲率半径的密切圆。
+--
+
+[NOTE]
+====
+[.lang-en]
+Select the icon image:24px-Menu-tools.svg.png[Menu-tools.svg,width=24,height=24] in the upper right corner of the window
+to set the rounding of the displayed values to the desired number of decimal places or significant figures.
+
+[.lang-zh]
+选择窗口右上角的 image:24px-Menu-tools.svg.png[Menu-tools.svg,width=24,height=24] 图标，将显示值的四舍五入设置为所需的小数位数或有效数字位数。
+====

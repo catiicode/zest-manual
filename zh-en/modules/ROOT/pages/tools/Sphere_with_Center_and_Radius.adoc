@@ -1,0 +1,22 @@
+= Sphere: Center & Radius Tool / 球面：圆心和半径工具
+:page-en: tools/Sphere_with_Center_and_Radius
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, select or create the center point, then enter the measure of the radius in the displayed input box to create the sphere with given center and radius.
+--
+
+[.lang-zh]
+--
+激活该工具，选择或创建圆心点，然后在弹出的输入框中输入半径值，以创建具有给定圆心和半径的球面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also the xref:/commands/Sphere.adoc[Sphere] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Sphere.adoc[Sphere] 命令。
+====

@@ -1,0 +1,36 @@
+= Extrude to Pyramid or Cone Tool / 拉伸为棱锥或圆锥工具
+:page-en: tools/Extrude_to_Pyramid_or_Cone
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Select and drag a polygon or a circle to create a pyramid or cone.
+
+or
+
+* Select a polygon or a circle, then enter the value of the _height_ in the appearing input box to create a pyramid or cone.
+The height can be positive or negative. In Classic v.5, the default setting is to have the positive direction of the altitude towards the user, indicated by the _Positive values follow the view_ checkbox being checked by default.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 选择并拖动一个多边形或圆，以创建一个棱锥或圆锥。
+
+或
+
+* 选择一个多边形或圆，然后在弹出的输入框中输入 _高度_ 值，以创建一个棱锥或圆锥。
+高度可以为正值或负值。在经典版 v.5 中，默认设置为正高度方向朝向用户，这通过默认勾选的 _正值跟随视图 (Positive values follow the view)_ 复选框来指示。
+--
+
+[NOTE]
+====
+[.lang-en]
+A right pyramid or cone is created with the apex positioned above the centroid of the base.
+
+[.lang-zh]
+创建的直棱锥或圆锥的顶点位于底面重心的正上方。
+====

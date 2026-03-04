@@ -1,0 +1,38 @@
+= Best Fit Line Tool / 最佳拟合线工具
+:page-en: tools/Best_Fit_Line
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then:
+
+* Create a xref:/Selecting_objects.adoc[selection rectangle] containing just points to create the best fit line of the selected points
+
+or
+
+
+* Select a xref:/Lists.adoc[list of points] in _Algebra View_ to create the best fit line of the points in the list.
+--
+
+[.lang-zh]
+--
+激活该工具，然后：
+
+* 创建一个仅包含点的 xref:/Selecting_objects.adoc[选择矩形]，以创建所选点的最佳拟合线
+
+或者
+
+
+* 在 _代数视图 (Algebra View)_ 中选择一个 xref:/Lists.adoc[点的列表]，以创建列表中各点的最佳拟合线。
+--
+
+[NOTE]
+====
+[.lang-en]
+* It is also possible do the reverse: selecting points with a rectangle or from _Algebra View_, then activating the tool to create the best fit line of the selected points.
+* See also the xref:/commands/FitLine.adoc[FitLine] command.
+
+[.lang-zh]
+* 也可以反向操作：先用矩形或从 _代数视图_ 中选择点，然后再激活该工具以创建所选点的最佳拟合线。
+* 另请参阅 xref:/commands/FitLine.adoc[FitLine] 命令。
+====

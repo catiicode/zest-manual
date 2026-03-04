@@ -1,0 +1,22 @@
+= Plane Tool / 平面工具
+:page-en: tools/Plane
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select three points (non-collinear), a point and line (the point must not be on the line), two lines (either parallel or intersecting), or a polygon to create the plane containing the selected objects.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择三个点（不共线）、一个点和一条线（该点不在该线上）、两条线（平行或相交），或一个多边形，以创建包含所选对象的平面。
+--
+
+[NOTE]
+====
+[.lang-en]
+See also xref:/commands/Plane.adoc[Plane] command.
+
+[.lang-zh]
+另请参阅 xref:/commands/Plane.adoc[Plane] 命令。
+====

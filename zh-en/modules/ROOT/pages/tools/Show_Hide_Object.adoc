@@ -1,0 +1,22 @@
+= Show / Hide Object Tool / 显示 / 隐藏对象工具
+:page-en: tools/Show_Hide_Object
+ifdef::env-github[:imagesdir: /zh-en/modules/ROOT/assets/images]
+
+[.lang-en]
+--
+Activate the tool, then select the object to show or hide. Switch to another tool to apply the visibility changes to the selected object.
+--
+
+[.lang-zh]
+--
+激活该工具，然后选择要显示或隐藏的对象。切换到其他工具以将可见性更改应用到所选对象。
+--
+
+[NOTE]
+====
+[.lang-en]
+When this tool is activated, all objects that should be hidden are displayed and highlighted in the image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[Graphics View]. Deselect the objects to be shown before switching to another tool.
+
+[.lang-zh]
+当此工具被激活时，所有应隐藏的对象都会在 image:16px-Menu_view_graphics.svg.png[Menu view graphics.svg,width=16,height=16] xref:/Graphics_View.adoc[图形视图 (Graphics View)] 中显示并高亮。在切换到其他工具之前，请取消选择要显示的对象。
+====
