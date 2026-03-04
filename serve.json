@@ -1,6 +1,6 @@
 {
   "cleanUrls": false,
-  "rewrites": [
-    { "source": "/", "destination": "/index.html" }
+  "redirects": [
+    { "source": "/", "destination": "/manual/zh-en/index.html", "type": 302 }
   ]
 }

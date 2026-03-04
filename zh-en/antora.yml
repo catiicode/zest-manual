@@ -1,6 +1,6 @@
 name: manual
 title: Bilingual Manual
-version: zh
+version: zh-en
 display_version: '中文-English'
 start_page: index.adoc
 asciidoc:

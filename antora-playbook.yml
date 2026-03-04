@@ -12,7 +12,6 @@ content:
       branches: HEAD
       edit_url: false
       start_paths:
-        - en
         - zh-en
 ui:
   bundle:
