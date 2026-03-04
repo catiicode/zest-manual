@@ -50,6 +50,17 @@ body {
 }
 
 /* --------------------------------------------------------------------------
+   Wider Nav for Bilingual Labels
+   Antora default: width:15rem. Override to 23rem for bilingual nav.
+   -------------------------------------------------------------------------- */
+
+@media screen and (min-width: 769px) {
+  .nav-container {
+    width: 23rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
    Hide Nav Explore Panel (bottom-left version/language selector)
    -------------------------------------------------------------------------- */
 
@@ -208,6 +219,15 @@ body {
     width: 300px;
     min-width: unset;
   }
+}
+
+/* --------------------------------------------------------------------------
+   Wider Article Content for Bilingual Text
+   Antora default: article.doc max-width ~45rem. Override for bilingual.
+   -------------------------------------------------------------------------- */
+
+article.doc {
+  max-width: none !important;
 }
 
 /* --------------------------------------------------------------------------
